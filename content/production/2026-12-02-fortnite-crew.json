@@ -34,12 +34,12 @@
       "narration": "So this is a trade: more V-Bucks and extra XP, but no new monthly Crew outfit packs after December. Check your subscription tier before assuming you qualify for the maximum amount."
     }
   ],
-  "verified_at": "2026-12-01T21:50:00+00:00",
+  "verified_at": "2026-12-01T21:58:00+00:00",
   "sources": [
     {
       "name": "Epic Games — Big Changes to Fortnite Crew Launching December 5",
       "url": "https://www.fortnite.com/news/big-changes-to-fortnite-crew-launching-december-5"
     }
   ],
-  "render_revision": "scene-synced-kokoro-v1"
+  "render_revision": "scene-aligned-single-pass-kokoro-stereo-music-v2"
 }
