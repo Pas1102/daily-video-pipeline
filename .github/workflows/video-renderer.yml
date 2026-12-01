@@ -18,6 +18,9 @@ jobs:
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
       - name: Cache Kokoro model downloads
         uses: actions/cache@v4
         with:
@@ -29,7 +32,7 @@ jobs:
           sudo apt-get install -y ffmpeg espeak-ng fonts-dejavu-core python3-pil python3-venv
       - name: Install free neural narration dependencies
         run: |
-          python3 -m venv .venv
+          python -m venv .venv
           .venv/bin/python -m pip install --upgrade pip
           .venv/bin/pip install 'kokoro>=0.9.4' soundfile
       - name: Render changed production packages (or smoke-test sample)
