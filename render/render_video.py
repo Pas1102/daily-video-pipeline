@@ -308,26 +308,39 @@ def main():
         from kokoro import KPipeline
     except ImportError as exc:
         raise SystemExit("Kokoro TTS dependencies are missing; refusing to fall back to robotic placeholder narration.") from exc
+    scene_scripts = [scene.get("narration", "").strip() for scene in scenes]
+    use_scene_scripts = len(scene_scripts) == len(scenes) and all(scene_scripts)
+    if use_scene_scripts:
+        data["narration"] = " ".join(scene_scripts)
+        narration_segments = scene_scripts
+    else:
+        narration_segments = [data["narration"]]
     pipeline = KPipeline(lang_code="b", device="cpu")
     audio_chunks = []
     timed_words = []
+    scene_durations = []
     audio_offset = 0.0
-    for result in pipeline(data["narration"], voice="bf_emma", speed=0.80):
-        audio = result.audio
-        if audio is None:
-            continue
-        chunk = audio.detach().cpu().numpy()
-        audio_chunks.append(chunk)
-        for token in (result.tokens or []):
-            token_text = getattr(token, "text", "").strip()
-            token_start = getattr(token, "start_ts", None)
-            token_end = getattr(token, "end_ts", None)
-            if token_text and token_start is not None and token_end is not None:
-                timed_words.append((token_text, audio_offset + float(token_start), audio_offset + float(token_end)))
-        audio_offset += len(chunk) / 24000.0
+    for segment in narration_segments:
+        segment_start = audio_offset
+        for result in pipeline(segment, voice="bf_emma", speed=0.80):
+            audio = result.audio
+            if audio is None:
+                continue
+            chunk = audio.detach().cpu().numpy()
+            audio_chunks.append(chunk)
+            for token in (result.tokens or []):
+                token_text = getattr(token, "text", "").strip()
+                token_start = getattr(token, "start_ts", None)
+                token_end = getattr(token, "end_ts", None)
+                if token_text and token_start is not None and token_end is not None:
+                    timed_words.append((token_text, audio_offset + float(token_start), audio_offset + float(token_end)))
+            audio_offset += len(chunk) / 24000.0
+        scene_durations.append(audio_offset - segment_start)
     if not audio_chunks:
         raise SystemExit("Kokoro did not produce narration audio.")
     narration_audio = np.concatenate(audio_chunks)
+    if not use_scene_scripts:
+        scene_durations = [len(narration_audio) / 24000.0 / len(scenes)] * len(scenes)
     sf.write(str(wav), narration_audio, 24000)
     audio_duration = float(probe(wav)["format"]["duration"])
     if audio_duration < 60 or audio_duration > 82:
@@ -336,8 +349,10 @@ def main():
     music = work / "music.wav"
     make_music_bed(data["category"], audio_duration, music)
     segment_paths = []
-    scene_duration = audio_duration / len(scenes)
+    if len(scene_durations) != len(scenes):
+        raise SystemExit("Scene narration timing does not match the number of visual scenes.")
     for i, scene in enumerate(scenes):
+        scene_duration = scene_durations[i]
         png = work / f"scene-{i+1:02d}.png"
         mp4 = work / f"scene-{i+1:02d}.mp4"
         make_scene(scene, i, len(scenes), png, data["category"])
