@@ -5,27 +5,33 @@
   "scenes": [
     {
       "title": "Crew changes December 5",
-      "visual_text": "A new reward system is coming"
+      "visual_text": "A new reward system is coming",
+      "narration": "Fortnite Crew changes on December fifth, and there is one big catch: December is the final monthly Crew outfit pack."
     },
     {
       "title": "The outfit packs end",
-      "visual_text": "December is the final monthly Crew Pack"
+      "visual_text": "December is the final monthly Crew Pack",
+      "narration": "After that, the subscription changes its rewards. Epic says the monthly V-Bucks amount will depend on how long you have stayed subscribed."
     },
     {
       "title": "V-Bucks scale with loyalty",
-      "visual_text": "1,000 • 1,200 • 1,400 • 1,600"
+      "visual_text": "1,000 • 1,200 • 1,400 • 1,600",
+      "narration": "One to two months gets one thousand V-Bucks. Three to five months gets twelve hundred. Six to eleven months gets fourteen hundred. Twelve months or more gets sixteen hundred."
     },
     {
       "title": "XP boost added",
-      "visual_text": "20% for Crew • 10% for party teammates"
+      "visual_text": "20% for Crew • 10% for party teammates",
+      "narration": "Crew members also receive a twenty percent Fortnite XP boost, while non-Crew teammates in their party get ten percent. Those boosts do not stack."
     },
     {
       "title": "Core benefits remain",
-      "visual_text": "Battle Pass • Music Pass • LEGO Pass • Rocket Pass Premium"
+      "visual_text": "Battle Pass • Music Pass • LEGO Pass • Rocket Pass Premium",
+      "narration": "The monthly price stays the same, and the Battle Pass, Music Pass, LEGO Pass and Rocket Pass Premium remain included. The OG Pass also leaves on December fifth."
     },
     {
       "title": "The trade-off",
-      "visual_text": "More currency and XP — no monthly outfit packs after December"
+      "visual_text": "More currency and XP — no monthly outfit packs after December",
+      "narration": "So this is a trade: more V-Bucks and extra XP, but no new monthly Crew outfit packs after December. Check your subscription tier before assuming you qualify for the maximum amount."
     }
   ],
   "verified_at": "2026-12-01T21:50:00+00:00",
@@ -35,5 +41,5 @@
       "url": "https://www.fortnite.com/news/big-changes-to-fortnite-crew-launching-december-5"
     }
   ],
-  "render_revision": "kokoro-0.80-stereo48k-wordtimed-music-v1"
+  "render_revision": "scene-synced-kokoro-v1"
 }
