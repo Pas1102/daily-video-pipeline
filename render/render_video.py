@@ -241,7 +241,7 @@ def main():
         raise SystemExit("Kokoro TTS dependencies are missing; refusing to fall back to robotic placeholder narration.") from exc
     pipeline = KPipeline(lang_code="b", device="cpu")
     audio_chunks = []
-    for _, _, audio in pipeline(data["narration"], voice="bf_emma", speed=0.96):
+    for _, _, audio in pipeline(data["narration"], voice="bf_emma", speed=0.85):
         if audio is not None:
             audio_chunks.append(audio.detach().cpu().numpy())
     if not audio_chunks:
