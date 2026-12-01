@@ -1,0 +1,31 @@
+{
+  "title": "Renderer demonstration",
+  "category": "Pipeline test",
+  "narration": "This is a technical demonstration of the original video renderer. It creates a portrait video from a reviewed story package, generates spoken narration, builds timed captions, and assembles original motion graphic scenes. The goal is to prove that the cloud can create a complete video file without depending on a laptop or a monthly avatar generation allowance. This demonstration is not a real Fortnite update and it is not a football news report. It must never be published as editorial content. A real daily video still needs a timely story, verified facts, an original script, relevant visuals, and a human quality review. The renderer checks the exported file for its duration, portrait dimensions, narration track, and basic file integrity. If any check fails, the video should be rejected rather than sent to a publishing queue. This is the first technical stage of replacing the video generation bottleneck while leaving the existing publishing service untouched.",
+  "scenes": [
+    {
+      "title": "A new rendering route",
+      "visual_text": "Cloud rendering instead of monthly avatar credits"
+    },
+    {
+      "title": "Narration is generated",
+      "visual_text": "British English voice track created on the runner"
+    },
+    {
+      "title": "Captions are timed",
+      "visual_text": "Readable subtitles are burned into the final MP4"
+    },
+    {
+      "title": "Original visuals",
+      "visual_text": "Custom motion-graphic scenes, not copied footage"
+    },
+    {
+      "title": "Quality checks",
+      "visual_text": "Duration, dimensions, audio and export integrity"
+    },
+    {
+      "title": "Not editorial content",
+      "visual_text": "Technical sample only — never publish this test"
+    }
+  ]
+}
