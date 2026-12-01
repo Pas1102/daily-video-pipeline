@@ -368,11 +368,19 @@ def main():
     duration = float(info["format"]["duration"])
     if not video or (video.get("width"),video.get("height")) != (1080,1920): raise SystemExit("QA FAIL: wrong video dimensions.")
     if not audio: raise SystemExit("QA FAIL: missing narration audio.")
-    if duration < 60: raise SystemExit("QA FAIL: video is under 60 seconds.")
+    if int(audio.get("sample_rate", 0)) != 48000 or int(audio.get("channels", 0)) != 2:
+        raise SystemExit("QA FAIL: audio must be 48 kHz stereo.")
+    if duration < 60 or duration > 82: raise SystemExit("QA FAIL: duration is outside the 60–82 second range.")
+    if not ass.exists() or len([line for line in ass.read_text(encoding="utf-8").splitlines() if line.startswith("Dialogue:")]) < 10:
+        raise SystemExit("QA FAIL: captions are missing or incomplete.")
+    caption_events = len([line for line in ass.read_text(encoding="utf-8").splitlines() if line.startswith("Dialogue:")])
+    if not music.exists() or music.stat().st_size < 1000: raise SystemExit("QA FAIL: original music bed is missing.")
     if final.stat().st_size < 150_000: raise SystemExit("QA FAIL: export file is unexpectedly small.")
     report = {"file":str(final),"duration_seconds":round(duration,2),"dimensions":"1080x1920","video_codec":video.get("codec_name"),
-              "audio_codec":audio.get("codec_name"),"narration_words":len(words),"file_bytes":final.stat().st_size,
-              "caption_file":str(ass),"visuals":"original generated motion-graphic scenes","voice":"Kokoro British English bf_emma","captions":"ASS word-timed lower-third captions","music":"original procedural ambient synth bed","publishing":"not performed"}
+              "audio_codec":audio.get("codec_name"),"audio_sample_rate":int(audio.get("sample_rate",0)),"audio_channels":int(audio.get("channels",0)),
+              "narration_words":len(words),"file_bytes":final.stat().st_size,"caption_events":caption_events,
+              "caption_file":str(ass),"visuals":"original generated motion-graphic scenes","voice":"Kokoro British English bf_emma",
+              "captions":"ASS word-timed lower-third captions","music":"original procedural ambient synth bed","publishing":"not performed"}
     (out/"qa-report.json").write_text(json.dumps(report,indent=2),encoding="utf-8")
     print(json.dumps(report,indent=2))
 
