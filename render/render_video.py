@@ -415,9 +415,11 @@ def main():
     filters.append(f"{joined}concat=n={len(segment_paths)}:v=1:a=0[vout]")
     final = out / "final.mp4"
     music_fade_start = max(0.0, audio_duration - 2.0)
+    narration_input_index = len(segment_paths)
+    music_input_index = narration_input_index + 1
     audio_mix = (
-        "[1:a]loudnorm=I=-16:TP=-1.5:LRA=11[voice];"
-        "[2:a]volume=0.20,afade=t=in:st=0:d=1.5,"
+        f"[{narration_input_index}:a]loudnorm=I=-16:TP=-1.5:LRA=11[voice];"
+        f"[{music_input_index}:a]volume=0.20,afade=t=in:st=0:d=1.5,"
         f"afade=t=out:st={music_fade_start:.3f}:d=2[music];"
         "[voice][music]amix=inputs=2:duration=first:dropout_transition=2:normalize=0[a]"
     )
