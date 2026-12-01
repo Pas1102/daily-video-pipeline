@@ -359,7 +359,7 @@ def main():
     run(["ffmpeg","-y","-hide_banner","-loglevel","error","-f","concat","-safe","0","-i",str(concat),
          "-i",str(wav),"-i",str(music),"-vf",f"ass={ass.as_posix()}","-filter_complex",audio_mix,
          "-map","0:v:0","-map","[a]","-t",f"{audio_duration:.3f}",
-         "-c:v","libx264","-preset","veryfast","-crf","20","-pix_fmt","yuv420p","-c:a","aac","-b:a","160k",
+         "-c:v","libx264","-preset","veryfast","-crf","20","-pix_fmt","yuv420p","-c:a","aac","-b:a","160k","-ar","48000","-ac","2",
          "-movflags","+faststart",str(final)])
     info = probe(final)
     streams = info["streams"]
