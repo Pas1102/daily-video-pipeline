@@ -118,6 +118,68 @@ def draw_football_art(d, index, accent):
             x=310+i*105
             d.ellipse((x,1280,x+34,1314),fill=gold if i==0 else (*accent,255))
 
+def make_music_bed(category, duration, path):
+    """Create a quiet, original synth bed; no stock track or copyrighted recording is used."""
+    import numpy as np
+    import soundfile as sf
+    sample_rate = 24000
+    count = int(duration * sample_rate)
+    t = np.arange(count, dtype=np.float32) / sample_rate
+    if "FORTNITE" in category.upper():
+        progression = [
+            (146.83, 174.61, 220.00),
+            (116.54, 146.83, 174.61),
+            (174.61, 220.00, 261.63),
+            (130.81, 164.81, 196.00),
+        ]
+        tempo = 104
+    else:
+        progression = [
+            (110.00, 130.81, 164.81),
+            (87.31, 110.00, 130.81),
+            (130.81, 164.81, 196.00),
+            (98.00, 123.47, 146.83),
+        ]
+        tempo = 108
+    pad = np.zeros(count, dtype=np.float32)
+    bass = np.zeros(count, dtype=np.float32)
+    plucks = np.zeros(count, dtype=np.float32)
+    chord_seconds = 4.8
+    for chord_index, start in enumerate(np.arange(0, duration, chord_seconds)):
+        end = min(duration, start + chord_seconds)
+        left = int(start * sample_rate)
+        right = min(count, int(end * sample_rate))
+        local = t[left:right] - start
+        fade = np.minimum(1.0, local / 0.65) * np.minimum(1.0, (end - start - local) / 0.65)
+        lfo = 0.86 + 0.14 * np.sin(2 * np.pi * 0.09 * local)
+        chord = progression[chord_index % len(progression)]
+        for note_index, frequency in enumerate(chord):
+            pad[left:right] += (0.010 * fade * lfo * np.sin(2 * np.pi * frequency * local + note_index * 0.35)).astype(np.float32)
+            pad[left:right] += (0.0018 * fade * np.sin(2 * np.pi * frequency * 2 * local)).astype(np.float32)
+    beat_seconds = 60.0 / tempo
+    beat = 0
+    for start in np.arange(0, duration, beat_seconds):
+        left = int(start * sample_rate)
+        length = min(int(0.28 * sample_rate), count - left)
+        if length <= 0:
+            continue
+        local = np.arange(length, dtype=np.float32) / sample_rate
+        chord = progression[int(start / chord_seconds) % len(progression)]
+        kick_frequency = 62.0 if beat % 4 == 0 else 48.0
+        bass[left:left+length] += (0.020 * np.sin(2 * np.pi * (kick_frequency - 28 * local) * local) * np.exp(-local * 16)).astype(np.float32)
+        note = chord[beat % 3] * 2.0
+        plucks[left:left+length] += (0.0045 * np.sin(2 * np.pi * note * local) * np.exp(-local * 8)).astype(np.float32)
+        beat += 1
+    left_channel = pad + bass + plucks
+    right_channel = pad * 0.985 + bass + np.roll(plucks, int(0.012 * sample_rate))
+    stereo = np.stack((left_channel, right_channel), axis=1)
+    fade = np.minimum(1.0, t / 1.5) * np.minimum(1.0, (duration - t) / 2.0)
+    stereo *= fade[:, None]
+    peak = float(np.max(np.abs(stereo))) if stereo.size else 0.0
+    if peak > 0:
+        stereo *= (0.16 / peak)
+    sf.write(str(path), stereo, sample_rate)
+
 def make_scene(scene, index, total, out_path, category):
     image = Image.new("RGB", (W, H))
     px = image.load()
@@ -271,6 +333,8 @@ def main():
     if audio_duration < 60 or audio_duration > 82:
         raise SystemExit(f"Rendered narration duration {audio_duration:.2f}s is outside the safe 60–82s range.")
     make_ass(data["narration"], audio_duration, ass, timed_words)
+    music = work / "music.wav"
+    make_music_bed(data["category"], audio_duration, music)
     segment_paths = []
     scene_duration = audio_duration / len(scenes)
     for i, scene in enumerate(scenes):
@@ -285,9 +349,16 @@ def main():
     concat = work / "segments.txt"
     concat.write_text("".join(f"file '{p.as_posix()}'\n" for p in segment_paths), encoding="utf-8")
     final = out / "final.mp4"
-    run(["ffmpeg","-y","-hide_banner","-loglevel","error","-f","concat","-safe","0","-i",str(concat),"-i",str(wav),
-         "-vf",f"ass={ass.as_posix()}",
-         "-map","0:v:0","-map","1:a:0","-af","loudnorm=I=-16:TP=-1.5:LRA=11","-t",f"{audio_duration:.3f}",
+    music_fade_start = max(0.0, audio_duration - 2.0)
+    audio_mix = (
+        "[1:a]loudnorm=I=-16:TP=-1.5:LRA=11[voice];"
+        "[2:a]volume=0.20,afade=t=in:st=0:d=1.5,"
+        f"afade=t=out:st={music_fade_start:.3f}:d=2[music];"
+        "[voice][music]amix=inputs=2:duration=first:dropout_transition=2:normalize=0[a]"
+    )
+    run(["ffmpeg","-y","-hide_banner","-loglevel","error","-f","concat","-safe","0","-i",str(concat),
+         "-i",str(wav),"-i",str(music),"-vf",f"ass={ass.as_posix()}","-filter_complex",audio_mix,
+         "-map","0:v:0","-map","[a]","-t",f"{audio_duration:.3f}",
          "-c:v","libx264","-preset","veryfast","-crf","20","-pix_fmt","yuv420p","-c:a","aac","-b:a","160k",
          "-movflags","+faststart",str(final)])
     info = probe(final)
@@ -301,7 +372,7 @@ def main():
     if final.stat().st_size < 150_000: raise SystemExit("QA FAIL: export file is unexpectedly small.")
     report = {"file":str(final),"duration_seconds":round(duration,2),"dimensions":"1080x1920","video_codec":video.get("codec_name"),
               "audio_codec":audio.get("codec_name"),"narration_words":len(words),"file_bytes":final.stat().st_size,
-              "caption_file":str(ass),"visuals":"original generated motion-graphic scenes","voice":"Kokoro British English bf_emma","captions":"ASS lower-third captions","publishing":"not performed"}
+              "caption_file":str(ass),"visuals":"original generated motion-graphic scenes","voice":"Kokoro British English bf_emma","captions":"ASS word-timed lower-third captions","music":"original procedural ambient synth bed","publishing":"not performed"}
     (out/"qa-report.json").write_text(json.dumps(report,indent=2),encoding="utf-8")
     print(json.dumps(report,indent=2))
 
