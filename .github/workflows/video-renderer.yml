@@ -21,14 +21,19 @@ jobs:
       - name: Install free cloud rendering dependencies
         run: |
           sudo apt-get update
-          sudo apt-get install -y ffmpeg espeak-ng fonts-dejavu-core python3-pil
+          sudo apt-get install -y ffmpeg espeak-ng fonts-dejavu-core python3-pil python3-venv
+      - name: Install free neural narration dependencies
+        run: |
+          python3 -m venv .venv
+          .venv/bin/python -m pip install --upgrade pip
+          .venv/bin/pip install 'kokoro>=0.9.4' soundfile
       - name: Render every reviewed production package
         run: |
           mkdir -p output
           for input in content/production/*.json; do
             [ -f "$input" ] || continue
             slug="$(basename "$input" .json)"
-            python3 render/render_video.py --input "$input" --output "output/$slug"
+            .venv/bin/python render/render_video.py --input "$input" --output "output/$slug"
           done
       - name: Upload rendered MP4s and QA reports
         uses: actions/upload-artifact@v4
