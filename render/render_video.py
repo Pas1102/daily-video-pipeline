@@ -318,29 +318,55 @@ def main():
     pipeline = KPipeline(lang_code="b", device="cpu")
     audio_chunks = []
     timed_words = []
-    scene_durations = []
     audio_offset = 0.0
-    for segment in narration_segments:
-        segment_start = audio_offset
-        for result in pipeline(segment, voice="bf_emma", speed=0.80):
-            audio = result.audio
-            if audio is None:
-                continue
-            chunk = audio.detach().cpu().numpy()
-            audio_chunks.append(chunk)
-            for token in (result.tokens or []):
-                token_text = getattr(token, "text", "").strip()
-                token_start = getattr(token, "start_ts", None)
-                token_end = getattr(token, "end_ts", None)
-                if token_text and token_start is not None and token_end is not None:
-                    timed_words.append((token_text, audio_offset + float(token_start), audio_offset + float(token_end)))
-            audio_offset += len(chunk) / 24000.0
-        scene_durations.append(audio_offset - segment_start)
+    for result in pipeline(data["narration"], voice="bf_emma", speed=0.80):
+        audio = result.audio
+        if audio is None:
+            continue
+        chunk = audio.detach().cpu().numpy()
+        audio_chunks.append(chunk)
+        for token in (result.tokens or []):
+            token_text = getattr(token, "text", "").strip()
+            token_start = getattr(token, "start_ts", None)
+            token_end = getattr(token, "end_ts", None)
+            if token_text and token_start is not None and token_end is not None:
+                timed_words.append((token_text, audio_offset + float(token_start), audio_offset + float(token_end)))
+        audio_offset += len(chunk) / 24000.0
     if not audio_chunks:
         raise SystemExit("Kokoro did not produce narration audio.")
     narration_audio = np.concatenate(audio_chunks)
-    if not use_scene_scripts:
-        scene_durations = [len(narration_audio) / 24000.0 / len(scenes)] * len(scenes)
+    audio_duration_for_scenes = len(narration_audio) / 24000.0
+    if use_scene_scripts and timed_words:
+        def normalize_word(value):
+            return re.sub(r"[^a-z0-9]", "", value.lower())
+        scene_durations = []
+        cursor = 0.0
+        token_cursor = 0
+        aligned = True
+        for segment in scene_scripts:
+            segment_words = re.findall(r"\S+", segment)
+            if not segment_words:
+                aligned = False
+                break
+            target = normalize_word(segment_words[-1])
+            found = None
+            for j in range(token_cursor, len(timed_words)):
+                if normalize_word(timed_words[j][0]) == target:
+                    found = j
+                    break
+            if found is None:
+                aligned = False
+                break
+            end_time = min(audio_duration_for_scenes, float(timed_words[found][2]))
+            scene_durations.append(max(0.15, end_time - cursor))
+            cursor = end_time
+            token_cursor = found + 1
+        if aligned and len(scene_durations) == len(scenes):
+            scene_durations[-1] += max(0.0, audio_duration_for_scenes - cursor)
+        else:
+            scene_durations = [audio_duration_for_scenes / len(scenes)] * len(scenes)
+    else:
+        scene_durations = [audio_duration_for_scenes / len(scenes)] * len(scenes)
     sf.write(str(wav), narration_audio, 24000)
     audio_duration = float(probe(wav)["format"]["duration"])
     if audio_duration < 60 or audio_duration > 82:
