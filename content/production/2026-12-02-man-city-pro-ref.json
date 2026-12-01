@@ -5,27 +5,33 @@
   "scenes": [
     {
       "title": "City want answers",
-      "visual_text": "Formal letter after the 2–2 draw at Arsenal"
+      "visual_text": "Formal letter after the 2–2 draw at Arsenal",
+      "narration": "Five incidents. One formal letter. Manchester City want answers after their two-two draw with Arsenal."
     },
     {
       "title": "Five incidents raised",
-      "visual_text": "One match • five complaints"
+      "visual_text": "One match • five complaints",
+      "narration": "City sent a formal letter to refereeing body Pro Ref, raising five incidents from the match."
     },
     {
       "title": "The main flashpoint",
-      "visual_text": "Gyökeres handball appeal • no penalty after VAR"
+      "visual_text": "Gyökeres handball appeal • no penalty after VAR",
+      "narration": "The biggest flashpoint was a handball appeal involving Viktor Gyokeres: Josko Gvardiol's header struck his arm, but VAR did not award a penalty."
     },
     {
       "title": "Four other incidents",
-      "visual_text": "Doku • Donnarumma • Guehi • disputed contact"
+      "visual_text": "Doku • Donnarumma • Guehi • disputed contact",
+      "narration": "City also raised two alleged hair-pulling incidents involving Jeremy Doku, one involving Jurrien Timber and another involving Bruno Guimaraes, plus an apparent elbow by Gabriel on goalkeeper Gianluigi Donnarumma and a challenge by Max Dowman on Marc Guehi."
     },
     {
       "title": "Pro Ref responds",
-      "visual_text": "The refereeing body acknowledged City's letter"
+      "visual_text": "The refereeing body acknowledged City's letter",
+      "narration": "Sky Sports reports Pro Ref acknowledged receipt and will discuss the complaints privately with City."
     },
     {
       "title": "Complaint is not proof",
-      "visual_text": "Five questions raised — decisions still disputed"
+      "visual_text": "Five questions raised — decisions still disputed",
+      "narration": "But here is the important distinction: a club complaint does not prove that officials made five mistakes. Referee analyst Dermot Gallagher gave different assessments of the incidents, with some below the threshold for further action. So the next question is whether Pro Ref explains the decisions clearly. Five incidents are under scrutiny, but the argument is not settled."
     }
   ],
   "verified_at": "2026-12-01T21:50:00+00:00",
@@ -39,5 +45,5 @@
       "url": "https://www.reuters.com/sports/soccer/whole-world-confused-by-handball-controversy-says-man-citys-maresca-2026-12-01/"
     }
   ],
-  "render_revision": "kokoro-0.80-stereo48k-wordtimed-music-v1"
+  "render_revision": "scene-synced-kokoro-v1"
 }
