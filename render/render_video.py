@@ -60,21 +60,56 @@ def make_scene(scene, index, total, out_path, category):
     d.text((140, 1570), "ORIGINAL MOTION-GRAPHIC EXPLAINER", font=small, fill=(165,180,205,220))
     image.save(out_path, quality=95)
 
-def make_srt(text, duration, path):
+def make_ass(text, duration, path):
+    """Write subtitles with an explicit 1080x1920 canvas and lower-third placement."""
     words = re.findall(r"\S+", text)
-    groups = [words[i:i+7] for i in range(0, len(words), 7)]
-    weights = [sum(max(1, len(w.strip(".,!?;:"))) ** 0.65 for w in g) for g in groups]
+    groups = [words[i:i+6] for i in range(0, len(words), 6)]
+    weights = [sum(max(1, len(w.strip(".,!?;:")))**0.65 for w in g) for g in groups]
     total = sum(weights)
-    cursor, blocks = 0.0, []
-    for i, (group, weight) in enumerate(zip(groups, weights), 1):
+
+    def ass_time(seconds):
+        centis = int(round(seconds * 100))
+        hours, centis = divmod(centis, 360000)
+        minutes, centis = divmod(centis, 6000)
+        secs, centis = divmod(centis, 100)
+        return "{}:{:02d}:{:02d}.{:02d}".format(hours, minutes, secs, centis)
+
+    def safe_text(group):
+        tokens, lines, current = [], [], ""
+        for raw in group:
+            word = raw.replace("{", "").replace("}", "").replace("\\", "")
+            candidate = (current + " " + word).strip()
+            if len(candidate) <= 34:
+                current = candidate
+            else:
+                if current:
+                    lines.append(current)
+                current = word
+        if current:
+            lines.append(current)
+        return r"\N".join(lines[:2])
+
+    header = """[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DejaVu Sans,42,&H00FFFFFF,&H0000FFFF,&H00101010,&H99000000,1,0,0,0,100,100,0,0,3,0,0,2,90,90,250,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+"""
+    cursor, events = 0.0, []
+    for group, weight in zip(groups, weights):
         span = duration * weight / total
         start, end = cursor, min(duration, cursor + span)
-        def stamp(sec):
-            ms = int(round(sec * 1000)); h, ms = divmod(ms, 3600000); m, ms = divmod(ms, 60000); s, ms = divmod(ms, 1000)
-            return f"{h:02d}:{m:02d}:{s:02d},{ms:03d}"
-        blocks.append(f"{i}\n{stamp(start)} --> {stamp(end)}\n{' '.join(group)}")
+        events.append("Dialogue: 0,{},{},Default,,0,0,0,,{}".format(ass_time(start), ass_time(end), safe_text(group)))
         cursor = end
-    path.write_text("\n\n".join(blocks) + "\n", encoding="utf-8")
+    path.write_text(header + "\n".join(events) + "\n", encoding="utf-8")
 
 def probe(path):
     raw = subprocess.check_output(["ffprobe","-v","error","-show_streams","-show_format","-of","json",str(path)], text=True)
@@ -98,7 +133,7 @@ def main():
     out = Path(args.output).resolve(); out.mkdir(parents=True, exist_ok=True)
     work = out / "work"; work.mkdir(exist_ok=True)
     wav = work / "narration.wav"
-    srt = work / "captions.srt"
+    ass = work / "captions.ass"
     # Write narration separately so the JSON wrapper is never sent to the voice engine.
     narration_txt = work / "narration.txt"
     narration_txt.write_text(data["narration"], encoding="utf-8")
@@ -106,7 +141,7 @@ def main():
     audio_duration = float(probe(wav)["format"]["duration"])
     if audio_duration < 60 or audio_duration > 82:
         raise SystemExit(f"Rendered narration duration {audio_duration:.2f}s is outside the safe 60–82s range.")
-    make_srt(data["narration"], audio_duration, srt)
+    make_ass(data["narration"], audio_duration, ass)
     segment_paths = []
     scene_duration = audio_duration / len(scenes)
     for i, scene in enumerate(scenes):
@@ -122,7 +157,7 @@ def main():
     concat.write_text("".join(f"file '{p.as_posix()}'\n" for p in segment_paths), encoding="utf-8")
     final = out / "final.mp4"
     run(["ffmpeg","-y","-hide_banner","-loglevel","error","-f","concat","-safe","0","-i",str(concat),"-i",str(wav),
-         "-vf",f"subtitles={srt.as_posix()}:force_style='FontName=DejaVu Sans,FontSize=23,PrimaryColour=&H00FFFFFF,OutlineColour=&H80000000,BorderStyle=1,Outline=2,Shadow=1,Alignment=2,MarginV=150'",
+         "-vf",f"ass={ass.as_posix()}",
          "-map","0:v:0","-map","1:a:0","-af","loudnorm=I=-16:TP=-1.5:LRA=11","-t",f"{audio_duration:.3f}",
          "-c:v","libx264","-preset","veryfast","-crf","20","-pix_fmt","yuv420p","-c:a","aac","-b:a","160k",
          "-movflags","+faststart",str(final)])
@@ -137,7 +172,7 @@ def main():
     if final.stat().st_size < 150_000: raise SystemExit("QA FAIL: export file is unexpectedly small.")
     report = {"file":str(final),"duration_seconds":round(duration,2),"dimensions":"1080x1920","video_codec":video.get("codec_name"),
               "audio_codec":audio.get("codec_name"),"narration_words":len(words),"file_bytes":final.stat().st_size,
-              "caption_file":str(srt),"visuals":"original generated motion-graphic scenes","publishing":"not performed"}
+              "caption_file":str(ass),"visuals":"original generated motion-graphic scenes","publishing":"not performed"}
     (out/"qa-report.json").write_text(json.dumps(report,indent=2),encoding="utf-8")
     print(json.dumps(report,indent=2))
 
