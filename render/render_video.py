@@ -33,11 +33,9 @@ def make_scene(scene, index, total, out_path, category):
     accent = ACCENTS[index % len(ACCENTS)]
     top = (8 + index * 3, 13 + index * 2, 28 + index * 4)
     bottom = (20 + index * 2, 28 + index * 3, 52 + index * 2)
-    for y in range(H):
-        t = y / (H - 1)
-        c = tuple(int(top[k] * (1-t) + bottom[k] * t) for k in range(3))
-        for x in range(W):
-            px[x, y] = c
+    gradient = Image.new("RGB", (1, H))
+    gradient.putdata([tuple(int(top[k] * (1-y/(H-1)) + bottom[k] * (y/(H-1))) for k in range(3)) for y in range(H)])
+    image = gradient.resize((W, H))
     d = ImageDraw.Draw(image, "RGBA")
     d.ellipse((690, 170, 1320, 800), outline=(*accent, 55), width=5)
     d.ellipse((760, 240, 1250, 730), outline=(*accent, 35), width=3)
@@ -100,14 +98,8 @@ def main():
     out = Path(args.output).resolve(); out.mkdir(parents=True, exist_ok=True)
     work = out / "work"; work.mkdir(exist_ok=True)
     wav = work / "narration.wav"
-    run(["espeak-ng","-s","125","-v","en-gb","-f",args.input,"-w",str(wav)])
-    audio_info = probe(wav)
-    audio_duration = float(audio_info["format"]["duration"])
-    if audio_duration < 60 or audio_duration > 82:
-        raise SystemExit(f"Narration duration {audio_duration:.2f}s is outside the safe 60–82s render range.")
     srt = work / "captions.srt"
-    make_srt(data["narration"], audio_duration, srt)
-    # Espeak reads the full JSON file only if it is plain text, so write a dedicated narration file.
+    # Write narration separately so the JSON wrapper is never sent to the voice engine.
     narration_txt = work / "narration.txt"
     narration_txt.write_text(data["narration"], encoding="utf-8")
     run(["espeak-ng","-s","125","-v","en-gb","-f",str(narration_txt),"-w",str(wav)])
