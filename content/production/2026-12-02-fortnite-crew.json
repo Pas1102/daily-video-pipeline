@@ -28,11 +28,12 @@
       "visual_text": "More currency and XP — no monthly outfit packs after December"
     }
   ],
-  "verified_at": "2026-12-01T21:40:00+00:00",
+  "verified_at": "2026-12-01T21:50:00+00:00",
   "sources": [
     {
       "name": "Epic Games — Big Changes to Fortnite Crew Launching December 5",
       "url": "https://www.fortnite.com/news/big-changes-to-fortnite-crew-launching-december-5"
     }
-  ]
+  ],
+  "render_revision": "kokoro-0.80-stereo48k-wordtimed-music-v1"
 }
