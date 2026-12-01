@@ -1,0 +1,78 @@
+name: Cloud render smoke test
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '5 6 * * *'
+
+permissions:
+  contents: read
+
+jobs:
+  render-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Install free rendering tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg espeak-ng fonts-dejavu-core
+      - name: Generate narration, captions and vertical MP4
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p output
+          cat > output/narration.txt <<'EOF'
+          This is a cloud rendering test for the daily video pipeline. It checks hosted narration, captions, and a portrait video export without using the creator's laptop. This is a technical sample only, not Fortnite news or a football report, and it must never be published as a finished social video. Production still requires verified research, original or licensed visuals, factual review, and secure publishing access.
+          EOF
+          espeak-ng -s 125 -v en-gb -f output/narration.txt -w output/narration.wav
+          cat > output/captions.srt <<'EOF'
+          1
+          00:00:00,000 --> 00:00:13,000
+          CLOUD RENDER TEST
+
+          2
+          00:00:13,000 --> 00:00:26,000
+          Hosted narration and captions
+
+          3
+          00:00:26,000 --> 00:00:39,000
+          Portrait video export
+
+          4
+          00:00:39,000 --> 00:00:52,000
+          Technical sample — do not publish
+
+          5
+          00:00:52,000 --> 00:01:05,000
+          Target duration: at least 60 seconds
+          EOF
+          FONT=/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf
+          ffmpeg -y -f lavfi -i 'color=c=0x101827:s=1080x1920:r=30:d=65' -i output/narration.wav -vf "drawtext=fontfile=$FONT:text='DAILY VIDEO PIPELINE':fontcolor=white:fontsize=64:x=(w-text_w)/2:y=450,drawtext=fontfile=$FONT:text='CLOUD RENDER TEST':fontcolor=0x65D6AD:fontsize=58:x=(w-text_w)/2:y=560,subtitles=output/captions.srt" -af 'apad=pad_dur=65' -t 65 -r 30 -c:v libx264 -preset veryfast -pix_fmt yuv420p -c:a aac -b:a 128k -movflags +faststart output/cloud-render-test.mp4
+      - name: Verify export properties
+        shell: bash
+        run: |
+          set -euo pipefail
+          ffprobe -v error -show_entries format=duration -of csv=p=0 output/cloud-render-test.mp4 > duration.txt
+          ffprobe -v error -select_streams v:0 -show_entries stream=width,height -of csv=s=x:p=0 output/cloud-render-test.mp4 > dimensions.txt
+          ffprobe -v error -select_streams a:0 -show_entries stream=codec_name -of csv=p=0 output/cloud-render-test.mp4 > audio.txt
+          python3 - <<'PY'
+          import os
+          duration=float(open('duration.txt').read().strip())
+          dimensions=open('dimensions.txt').read().strip()
+          audio=open('audio.txt').read().strip()
+          size=os.path.getsize('output/cloud-render-test.mp4')
+          print(f'Duration={duration:.2f}s; dimensions={dimensions}; audio={audio}; size={size} bytes')
+          assert duration >= 60, 'Duration below 60 seconds'
+          assert dimensions == '1080x1920', 'Incorrect dimensions'
+          assert audio, 'Missing audio stream'
+          assert size > 100000, 'Export file unexpectedly small'
+          print('PASS: basic MP4 export checks')
+          PY
+      - name: Upload smoke-test artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: cloud-render-smoke-test
+          path: output/cloud-render-test.mp4
+          retention-days: 3
+          if-no-files-found: error
