@@ -1,6 +1,9 @@
 name: Cloud render smoke test
 
 on:
+  push:
+    paths:
+      - '.github/workflows/cloud-render-smoke-test.yml'
   workflow_dispatch:
   schedule:
     - cron: '5 6 * * *'
