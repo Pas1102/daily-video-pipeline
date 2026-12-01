@@ -300,7 +300,6 @@ def main():
     ass = work / "captions.ass"
     # Write narration separately so the JSON wrapper is never sent to the voice engine.
     narration_txt = work / "narration.txt"
-    narration_txt.write_text(data["narration"], encoding="utf-8")
     # Kokoro provides a natural-sounding British English neural voice without paid credits.
     try:
         import numpy as np
@@ -315,6 +314,7 @@ def main():
         narration_segments = scene_scripts
     else:
         narration_segments = [data["narration"]]
+    narration_txt.write_text(data["narration"], encoding="utf-8")
     pipeline = KPipeline(lang_code="b", device="cpu")
     audio_chunks = []
     timed_words = []
