@@ -312,7 +312,7 @@ def main():
     audio_chunks = []
     timed_words = []
     audio_offset = 0.0
-    for result in pipeline(data["narration"], voice="bf_emma", speed=0.85):
+    for result in pipeline(data["narration"], voice="bf_emma", speed=0.80):
         audio = result.audio
         if audio is None:
             continue
