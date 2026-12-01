@@ -10,14 +10,19 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   render:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
+      - name: Cache Kokoro model downloads
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface/hub
+          key: kokoro-hf-${{ runner.os }}-v1
       - name: Install free cloud rendering dependencies
         run: |
           sudo apt-get update
@@ -27,20 +32,56 @@ jobs:
           python3 -m venv .venv
           .venv/bin/python -m pip install --upgrade pip
           .venv/bin/pip install 'kokoro>=0.9.4' soundfile
-      - name: Render every reviewed production package
+      - name: Render changed production packages (or smoke-test sample)
+        id: render
+        env:
+          BEFORE_SHA: ${{ github.event.before }}
         run: |
           mkdir -p output
-          for input in content/production/*.json; do
+          shopt -s nullglob
+          inputs=()
+          production_changed=false
+          if [ "$GITHUB_EVENT_NAME" = "push" ] && [ -n "$BEFORE_SHA" ] && [ "$BEFORE_SHA" != "0000000000000000000000000000000000000000" ]; then
+            mapfile -t changed < <(git diff --name-only "$BEFORE_SHA" "$GITHUB_SHA" -- 'content/production/*.json')
+            if [ "${#changed[@]}" -gt 0 ]; then
+              inputs=("${changed[@]}")
+              production_changed=true
+            fi
+          elif [ "$GITHUB_EVENT_NAME" = "workflow_dispatch" ]; then
+            inputs=(content/production/*.json)
+          fi
+          if [ "${#inputs[@]}" -eq 0 ]; then
+            inputs=(content/sample.json)
+          fi
+          for input in "${inputs[@]}"; do
             [ -f "$input" ] || continue
             slug="$(basename "$input" .json)"
             .venv/bin/python render/render_video.py --input "$input" --output "output/$slug"
           done
+          echo "production_changed=$production_changed" >> "$GITHUB_OUTPUT"
       - name: Upload rendered MP4s and QA reports
         uses: actions/upload-artifact@v4
         with:
-          name: production-render-tests
+          name: production-render-${{ github.run_id }}
           path: |
             output/*/final.mp4
             output/*/qa-report.json
           retention-days: 7
           if-no-files-found: error
+      - name: Publish MP4s to a public release for Buffer ingestion
+        if: steps.render.outputs.production_changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p output/public-assets
+          for dir in output/*/; do
+            [ -f "$dir/final.mp4" ] || continue
+            slug="$(basename "$dir")"
+            cp "$dir/final.mp4" "output/public-assets/$slug.mp4"
+          done
+          count="$(find output/public-assets -maxdepth 1 -type f -name '*.mp4' | wc -l)"
+          test "$count" -gt 0
+          tag="render-$GITHUB_RUN_ID"
+          gh release create "$tag" output/public-assets/*.mp4 \
+            --title "Rendered video assets $GITHUB_RUN_ID" \
+            --notes "Cloud-rendered MP4 assets. Technical checks passed for duration, dimensions and audio stream. Editorial review is still required before social publishing."
