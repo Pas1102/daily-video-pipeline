@@ -155,7 +155,7 @@ def make_scene(scene, index, total, out_path, category):
     d.text((140, 1570), "ORIGINAL MOTION-GRAPHIC EXPLAINER", font=small, fill=(165,180,205,220))
     image.save(out_path, quality=95)
 
-def make_ass(text, duration, path):
+def make_ass(text, duration, path, timed_words=None):
     """Write subtitles with an explicit 1080x1920 canvas and lower-third placement."""
     words = re.findall(r"\S+", text)
     groups = [words[i:i+6] for i in range(0, len(words), 6)]
@@ -199,11 +199,20 @@ Style: Default,DejaVu Sans,42,&H00FFFFFF,&H0000FFFF,&H00101010,&H99000000,1,0,0,
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
     cursor, events = 0.0, []
-    for group, weight in zip(groups, weights):
-        span = duration * weight / total
-        start, end = cursor, min(duration, cursor + span)
-        events.append("Dialogue: 0,{},{},Default,,0,0,0,,{}".format(ass_time(start), ass_time(end), safe_text(group)))
-        cursor = end
+    if timed_words and len(timed_words) >= 12:
+        timed_groups = [timed_words[i:i+6] for i in range(0, len(timed_words), 6)]
+        for group in timed_groups:
+            start = max(cursor, max(0.0, float(group[0][1])))
+            end = min(duration, max(start + 0.15, float(group[-1][2]) + 0.12))
+            events.append("Dialogue: 0,{},{},Default,,0,0,0,,{}".format(
+                ass_time(start), ass_time(end), safe_text([item[0] for item in group])))
+            cursor = end
+    else:
+        for group, weight in zip(groups, weights):
+            span = duration * weight / total
+            start, end = cursor, min(duration, cursor + span)
+            events.append("Dialogue: 0,{},{},Default,,0,0,0,,{}".format(ass_time(start), ass_time(end), safe_text(group)))
+            cursor = end
     path.write_text(header + "\n".join(events) + "\n", encoding="utf-8")
 
 def probe(path):
@@ -241,9 +250,21 @@ def main():
         raise SystemExit("Kokoro TTS dependencies are missing; refusing to fall back to robotic placeholder narration.") from exc
     pipeline = KPipeline(lang_code="b", device="cpu")
     audio_chunks = []
-    for _, _, audio in pipeline(data["narration"], voice="bf_emma", speed=0.85):
-        if audio is not None:
-            audio_chunks.append(audio.detach().cpu().numpy())
+    timed_words = []
+    audio_offset = 0.0
+    for result in pipeline(data["narration"], voice="bf_emma", speed=0.85):
+        audio = result.audio
+        if audio is None:
+            continue
+        chunk = audio.detach().cpu().numpy()
+        audio_chunks.append(chunk)
+        for token in (result.tokens or []):
+            token_text = getattr(token, "text", "").strip()
+            token_start = getattr(token, "start_ts", None)
+            token_end = getattr(token, "end_ts", None)
+            if token_text and token_start is not None and token_end is not None:
+                timed_words.append((token_text, audio_offset + float(token_start), audio_offset + float(token_end)))
+        audio_offset += len(chunk) / 24000.0
     if not audio_chunks:
         raise SystemExit("Kokoro did not produce narration audio.")
     narration_audio = np.concatenate(audio_chunks)
@@ -251,7 +272,7 @@ def main():
     audio_duration = float(probe(wav)["format"]["duration"])
     if audio_duration < 60 or audio_duration > 82:
         raise SystemExit(f"Rendered narration duration {audio_duration:.2f}s is outside the safe 60–82s range.")
-    make_ass(data["narration"], audio_duration, ass)
+    make_ass(data["narration"], audio_duration, ass, timed_words)
     segment_paths = []
     scene_duration = audio_duration / len(scenes)
     for i, scene in enumerate(scenes):
