@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Render an original 9:16 narrated explainer from a reviewed JSON story package."""
-import argparse, json, math, os, re, subprocess, sys
+import argparse, json, math, os, re, shutil, subprocess, sys
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 
@@ -295,7 +295,11 @@ def main():
     if len(words) < 140:
         raise SystemExit(f"Narration is too short ({len(words)} words); provide at least 140 for a 65–75 second target.")
     out = Path(args.output).resolve(); out.mkdir(parents=True, exist_ok=True)
-    work = out / "work"; work.mkdir(exist_ok=True)
+    work = out / "work"
+    # Never reuse scene images or encoded segments from an earlier render.
+    if work.exists():
+        shutil.rmtree(work)
+    work.mkdir(parents=True, exist_ok=True)
     wav = work / "narration.wav"
     ass = work / "captions.ass"
     # Write narration separately so the JSON wrapper is never sent to the voice engine.
@@ -393,13 +397,22 @@ def main():
         png = work / f"scene-{i+1:02d}.png"
         mp4 = work / f"scene-{i+1:02d}.mp4"
         make_scene(scene, i, len(scenes), png, data["category"])
+        frame_count = max(1, int(round(scene_duration * FPS)))
         run(["ffmpeg","-y","-hide_banner","-loglevel","error","-loop","1","-framerate",str(FPS),"-i",str(png),
-             "-t",f"{scene_duration:.4f}","-vf",
+             "-frames:v",str(frame_count),"-vf",
              "zoompan=z='min(zoom+0.00035,1.05)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=1080x1920:fps=30,format=yuv420p",
-             "-an","-c:v","libx264","-preset","veryfast","-crf","21",str(mp4)])
+             "-an","-r",str(FPS),"-fps_mode","cfr","-c:v","libx264","-preset","veryfast","-crf","21",
+             "-video_track_timescale","90000",str(mp4)])
         segment_paths.append(mp4)
-    concat = work / "segments.txt"
-    concat.write_text("".join(f"file '{p.as_posix()}'\n" for p in segment_paths), encoding="utf-8")
+    # Normalize every segment to a zero-based CFR timeline, then concatenate
+    # explicitly in scene-array order. This avoids concat-demuxer timestamp drift.
+    inputs = []
+    filters = []
+    for i, path in enumerate(segment_paths):
+        inputs.extend(["-i", str(path)])
+        filters.append(f"[{i}:v]settb=AVTB,setpts=PTS-STARTPTS,fps={FPS},format=yuv420p[v{i}]")
+    joined = "".join(f"[v{i}]" for i in range(len(segment_paths)))
+    filters.append(f"{joined}concat=n={len(segment_paths)}:v=1:a=0[vout]")
     final = out / "final.mp4"
     music_fade_start = max(0.0, audio_duration - 2.0)
     audio_mix = (
@@ -408,10 +421,12 @@ def main():
         f"afade=t=out:st={music_fade_start:.3f}:d=2[music];"
         "[voice][music]amix=inputs=2:duration=first:dropout_transition=2:normalize=0[a]"
     )
-    run(["ffmpeg","-y","-hide_banner","-loglevel","error","-f","concat","-safe","0","-i",str(concat),
-         "-i",str(wav),"-i",str(music),"-vf",f"ass={ass.as_posix()}","-filter_complex",audio_mix,
-         "-map","0:v:0","-map","[a]","-t",f"{audio_duration:.3f}",
-         "-c:v","libx264","-preset","veryfast","-crf","20","-pix_fmt","yuv420p","-c:a","aac","-b:a","160k","-ar","48000","-ac","2",
+    run(["ffmpeg","-y","-hide_banner","-loglevel","error",*inputs,
+         "-i",str(wav),"-i",str(music),"-filter_complex",
+         ";".join(filters) + f";[vout]ass={ass.as_posix()}[vfinal];" + audio_mix,
+         "-map","[vfinal]","-map","[a]","-t",f"{audio_duration:.3f}",
+         "-c:v","libx264","-preset","veryfast","-crf","20","-pix_fmt","yuv420p","-r",str(FPS),
+         "-c:a","aac","-b:a","160k","-ar","48000","-ac","2",
          "-movflags","+faststart",str(final)])
     info = probe(final)
     streams = info["streams"]
