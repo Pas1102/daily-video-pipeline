@@ -5,6 +5,7 @@ on:
     paths:
       - 'render/**'
       - 'content/sample.json'
+      - 'content/production/**'
       - '.github/workflows/video-renderer.yml'
   workflow_dispatch:
 
@@ -21,15 +22,20 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y ffmpeg espeak-ng fonts-dejavu-core python3-pil
-      - name: Render and run quality checks
+      - name: Render every reviewed production package
         run: |
-          python3 render/render_video.py --input content/sample.json --output output
-      - name: Upload verified MP4 and QA report
+          mkdir -p output
+          for input in content/production/*.json; do
+            [ -f "$input" ] || continue
+            slug="$(basename "$input" .json)"
+            python3 render/render_video.py --input "$input" --output "output/$slug"
+          done
+      - name: Upload rendered MP4s and QA reports
         uses: actions/upload-artifact@v4
         with:
-          name: cloud-video-renderer-test
+          name: production-render-tests
           path: |
-            output/final.mp4
-            output/qa-report.json
-          retention-days: 3
+            output/*/final.mp4
+            output/*/qa-report.json
+          retention-days: 7
           if-no-files-found: error
