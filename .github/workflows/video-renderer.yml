@@ -47,32 +47,34 @@ jobs:
           .venv/bin/python -m pip install --upgrade pip
           .venv/bin/pip install torch --index-url https://download.pytorch.org/whl/cpu
           .venv/bin/pip install 'kokoro>=0.9.4' soundfile pillow
-      - name: Render changed production packages (or smoke-test sample)
+      - name: Render every production package
         id: render
-        env:
-          BEFORE_SHA: ${{ github.event.before }}
         run: |
           mkdir -p output
           shopt -s nullglob
-          inputs=()
+          inputs=(content/production/*.json)
           production_changed=false
-          if [ "$GITHUB_EVENT_NAME" = "push" ] && [ -n "$BEFORE_SHA" ] && [ "$BEFORE_SHA" != "0000000000000000000000000000000000000000" ]; then
-            mapfile -t changed < <(git diff --name-only "$BEFORE_SHA" "$GITHUB_SHA" -- 'content/production/*.json')
-            if [ "${#changed[@]}" -gt 0 ]; then
-              inputs=("${changed[@]}")
-              production_changed=true
-            fi
-          elif [ "$GITHUB_EVENT_NAME" = "workflow_dispatch" ]; then
-            inputs=(content/production/*.json)
-          fi
-          if [ "${#inputs[@]}" -eq 0 ]; then
+          if [ "${#inputs[@]}" -gt 0 ]; then
+            production_changed=true
+          else
             inputs=(content/sample.json)
           fi
+          rendered=0
           for input in "${inputs[@]}"; do
             [ -f "$input" ] || continue
             slug="$(basename "$input" .json)"
             .venv/bin/python render/render_video.py --input "$input" --output "output/$slug"
+            test -s "output/$slug/final.mp4"
+            test -s "output/$slug/qa-report.json"
+            rendered=$((rendered + 1))
           done
+          test "$rendered" -eq "${#inputs[@]}"
+          if [ "$production_changed" = "true" ]; then
+            mp4_count="$(find output -mindepth 2 -maxdepth 2 -type f -name final.mp4 | wc -l)"
+            report_count="$(find output -mindepth 2 -maxdepth 2 -type f -name qa-report.json | wc -l)"
+            test "$mp4_count" -eq "${#inputs[@]}"
+            test "$report_count" -eq "${#inputs[@]}"
+          fi
           echo "production_changed=$production_changed" >> "$GITHUB_OUTPUT"
       - name: Upload rendered MP4s and QA reports
         uses: actions/upload-artifact@v4
