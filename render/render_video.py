@@ -27,6 +27,96 @@ def wrap(draw, text, fnt, max_width):
     if current: lines.append(current)
     return lines
 
+def draw_fortnite_art(d, index, accent):
+    panel = (120, 930, 960, 1450)
+    d.rounded_rectangle(panel, radius=38, fill=(255,255,255,10), outline=(*accent,105), width=3)
+    white = (242,247,255,255)
+    muted = (165,184,212,255)
+    gold = (255,195,80,255)
+    cx, cy = 540, 1180
+    if index == 0:
+        d.rounded_rectangle((390, 1010, 690, 1350), radius=28, fill=(22,36,62,255), outline=(*accent,255), width=6)
+        d.rounded_rectangle((390, 1010, 690, 1090), radius=22, fill=(*accent,220))
+        d.text((455, 1030), "DEC 05", font=font("DejaVuSans-Bold.ttf",34), fill=(5,14,28,255))
+        d.line((440, 1150, 640, 1150), fill=muted, width=5)
+        d.line((440, 1210, 640, 1210), fill=muted, width=5)
+        d.line((440, 1270, 590, 1270), fill=muted, width=5)
+    elif index == 1:
+        d.rounded_rectangle((350, 1035, 730, 1325), radius=35, fill=(38,49,76,255), outline=(*accent,255), width=6)
+        d.polygon([(350,1080),(540,980),(730,1080),(540,1175)], fill=(67,86,125,255), outline=(*accent,255))
+        d.line((540,1175,540,1320), fill=gold, width=7)
+        d.text((415, 1200), "FINAL CREW PACK", font=font("DejaVuSans-Bold.ttf",31), fill=white)
+    elif index == 2:
+        for x,y,r in [(360,1200,105),(540,1135,145),(720,1200,105)]:
+            d.ellipse((x-r,y-r,x+r,y+r), fill=(42,52,78,255), outline=gold, width=10)
+            d.ellipse((x-r+18,y-r+18,x+r-18,y+r-18), outline=(255,225,145,255), width=4)
+            d.text((x-28,y-45), "V", font=font("DejaVuSans-Bold.ttf",86), fill=gold)
+    elif index == 3:
+        d.rounded_rectangle((210, 1080, 870, 1195), radius=35, fill=(30,43,67,255), outline=(*accent,255), width=4)
+        d.rounded_rectangle((225, 1095, 800, 1180), radius=25, fill=(*accent,210))
+        d.text((280, 1010), "+20% CREW XP", font=font("DejaVuSans-Bold.ttf",46), fill=white)
+        d.text((280, 1240), "+10% SQUAD XP", font=font("DejaVuSans-Bold.ttf",46), fill=gold)
+    elif index == 4:
+        labels = ["BATTLE","MUSIC","LEGO","ROCKET"]
+        for i,label in enumerate(labels):
+            x=165+i*195
+            d.rounded_rectangle((x,1040,x+165,1320),radius=22,fill=(32+i*8,45+i*4,76+i*3,255),outline=(*accent,230),width=4)
+            d.ellipse((x+48,1080,x+117,1149),outline=gold,width=6)
+            d.text((x+12,1200),label,font=font("DejaVuSans-Bold.ttf",22),fill=white)
+    else:
+        d.rounded_rectangle((205, 1030, 485, 1335), radius=28, fill=(31,47,75,255), outline=gold, width=5)
+        d.rounded_rectangle((595, 1030, 875, 1335), radius=28, fill=(31,47,75,255), outline=(*accent,255), width=5)
+        d.text((265, 1080), "MORE", font=font("DejaVuSans-Bold.ttf",44), fill=gold)
+        d.text((650, 1080), "NO PACK", font=font("DejaVuSans-Bold.ttf",39), fill=white)
+        d.text((260, 1170), "V-BUCKS", font=font("DejaVuSans-Bold.ttf",30), fill=muted)
+        d.text((650, 1170), "AFTER DEC", font=font("DejaVuSans-Bold.ttf",30), fill=muted)
+        d.line((500,1180,580,1180),fill=white,width=8)
+        d.polygon([(580,1180),(550,1155),(550,1205)],fill=white)
+
+def draw_football_art(d, index, accent):
+    panel = (120, 930, 960, 1450)
+    d.rounded_rectangle(panel, radius=38, fill=(255,255,255,10), outline=(*accent,105), width=3)
+    white=(242,247,255,255)
+    green=(53,126,100,210)
+    d.rounded_rectangle((175, 1000, 905, 1380), radius=22, fill=(17,54,48,255), outline=(104,205,160,255), width=5)
+    d.rectangle((215,1040,865,1340),outline=(202,239,220,220),width=4)
+    d.line((540,1040,540,1340),fill=(202,239,220,220),width=4)
+    d.ellipse((460,1145,620,1305),outline=(202,239,220,220),width=4)
+    d.rectangle((215,1110,315,1270),outline=(202,239,220,220),width=4)
+    d.rectangle((765,1110,865,1270),outline=(202,239,220,220),width=4)
+    if index == 0:
+        d.rounded_rectangle((610, 970, 830, 1260), radius=18, fill=(240,244,250,255), outline=(*accent,255), width=5)
+        d.polygon([(760,970),(830,1040),(760,1040)],fill=(175,190,210,255))
+        d.line((650,1080,780,1080),fill=(75,95,120,255),width=6)
+        d.line((650,1130,780,1130),fill=(75,95,120,255),width=6)
+        d.line((650,1180,745,1180),fill=(75,95,120,255),width=6)
+    elif index == 1:
+        for i in range(5):
+            x=250+i*135
+            d.ellipse((x,1120,x+90,1210),fill=(*accent,230),outline=white,width=3)
+            d.text((x+27,1136),str(i+1),font=font("DejaVuSans-Bold.ttf",43),fill=(8,24,34,255))
+    elif index == 2:
+        d.ellipse((655,1090,825,1260),fill=(248,248,245,255),outline=(20,25,30,255),width=7)
+        d.polygon([(740,1120),(775,1140),(765,1180),(725,1180),(705,1140)],fill=(22,30,40,255))
+        d.text((260, 1065), "2  -  2", font=font("DejaVuSans-Bold.ttf",62), fill=white)
+    elif index == 3:
+        for i in range(4):
+            x=250+i*155
+            d.rounded_rectangle((x,1100,x+112,1260),radius=18,fill=(30,76,67,255),outline=(*accent,240),width=4)
+            d.ellipse((x+30,1130,x+82,1182),outline=gold if i%2==0 else white,width=5)
+            d.text((x+43,1195),str(i+1),font=font("DejaVuSans-Bold.ttf",31),fill=white)
+    elif index == 4:
+        d.rounded_rectangle((340, 1040, 740, 1320), radius=25, fill=(237,242,248,255), outline=(*accent,255), width=5)
+        d.text((400, 1090), "PRO REF", font=font("DejaVuSans-Bold.ttf",50), fill=(18,36,56,255))
+        for y in [1180,1230,1280]:
+            d.line((400,y,680,y),fill=(110,130,150,255),width=6)
+    else:
+        d.text((350, 1050), "5", font=font("DejaVuSans-Bold.ttf",180), fill=white)
+        d.text((490, 1110), "INCIDENTS", font=font("DejaVuSans-Bold.ttf",48), fill=(*accent,255))
+        for i in range(5):
+            x=310+i*105
+            d.ellipse((x,1280,x+34,1314),fill=gold if i==0 else (*accent,255))
+
 def make_scene(scene, index, total, out_path, category):
     image = Image.new("RGB", (W, H))
     px = image.load()
@@ -56,6 +146,10 @@ def make_scene(scene, index, total, out_path, category):
     for line in wrap(d, scene.get("visual_text", ""), body_font, 790)[:5]:
         d.text((140, y), line, font=body_font, fill=(203,215,235,255))
         y += 64
+    if "FORTNITE" in category.upper():
+        draw_fortnite_art(d, index, accent)
+    else:
+        draw_football_art(d, index, accent)
     d.rounded_rectangle((140, 1510, 940, 1522), radius=6, fill=(*accent, 210))
     d.text((140, 1570), "ORIGINAL MOTION-GRAPHIC EXPLAINER", font=small, fill=(165,180,205,220))
     image.save(out_path, quality=95)
