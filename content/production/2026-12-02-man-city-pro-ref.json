@@ -28,7 +28,7 @@
       "visual_text": "Five questions raised — decisions still disputed"
     }
   ],
-  "verified_at": "2026-12-01T21:40:00+00:00",
+  "verified_at": "2026-12-01T21:50:00+00:00",
   "sources": [
     {
       "name": "Sky Sports — Man City complain to Pro Ref about five separate incidents",
@@ -38,5 +38,6 @@
       "name": "Reuters — Whole world confused by handball controversy, says Man City's Maresca",
       "url": "https://www.reuters.com/sports/soccer/whole-world-confused-by-handball-controversy-says-man-citys-maresca-2026-12-01/"
     }
-  ]
+  ],
+  "render_revision": "kokoro-0.80-stereo48k-wordtimed-music-v1"
 }
