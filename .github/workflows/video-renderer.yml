@@ -26,8 +26,10 @@ jobs:
       - name: Cache Kokoro model downloads
         uses: actions/cache@v4
         with:
-          path: ~/.cache/huggingface/hub
-          key: kokoro-hf-${{ runner.os }}-v1
+          path: |
+            ~/.cache/huggingface/hub
+            ~/.cache/pip
+          key: kokoro-hf-pip-${{ runner.os }}-py312-v1
       - name: Install free cloud rendering dependencies
         run: |
           sudo apt-get update
