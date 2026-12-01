@@ -137,7 +137,22 @@ def main():
     # Write narration separately so the JSON wrapper is never sent to the voice engine.
     narration_txt = work / "narration.txt"
     narration_txt.write_text(data["narration"], encoding="utf-8")
-    run(["espeak-ng","-s","125","-v","en-gb","-f",str(narration_txt),"-w",str(wav)])
+    # Kokoro provides a natural-sounding British English neural voice without paid credits.
+    try:
+        import numpy as np
+        import soundfile as sf
+        from kokoro import KPipeline
+    except ImportError as exc:
+        raise SystemExit("Kokoro TTS dependencies are missing; refusing to fall back to robotic placeholder narration.") from exc
+    pipeline = KPipeline(lang_code="b", device="cpu")
+    audio_chunks = []
+    for _, _, audio in pipeline(data["narration"], voice="bf_emma", speed=0.96):
+        if audio is not None:
+            audio_chunks.append(audio.detach().cpu().numpy())
+    if not audio_chunks:
+        raise SystemExit("Kokoro did not produce narration audio.")
+    narration_audio = np.concatenate(audio_chunks)
+    sf.write(str(wav), narration_audio, 24000)
     audio_duration = float(probe(wav)["format"]["duration"])
     if audio_duration < 60 or audio_duration > 82:
         raise SystemExit(f"Rendered narration duration {audio_duration:.2f}s is outside the safe 60–82s range.")
@@ -172,7 +187,7 @@ def main():
     if final.stat().st_size < 150_000: raise SystemExit("QA FAIL: export file is unexpectedly small.")
     report = {"file":str(final),"duration_seconds":round(duration,2),"dimensions":"1080x1920","video_codec":video.get("codec_name"),
               "audio_codec":audio.get("codec_name"),"narration_words":len(words),"file_bytes":final.stat().st_size,
-              "caption_file":str(ass),"visuals":"original generated motion-graphic scenes","publishing":"not performed"}
+              "caption_file":str(ass),"visuals":"original generated motion-graphic scenes","voice":"Kokoro British English bf_emma","captions":"ASS lower-third captions","publishing":"not performed"}
     (out/"qa-report.json").write_text(json.dumps(report,indent=2),encoding="utf-8")
     print(json.dumps(report,indent=2))
 
