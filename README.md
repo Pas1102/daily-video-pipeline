@@ -17,7 +17,8 @@ A cloud-first production pipeline for one Fortnite TikTok and one football YouTu
 - Minimum 60 seconds; target 65–75 seconds.
 - H.264 video and AAC narration.
 - British-English Kokoro neural narration (current voice preset: `bf_emma`).
-- ASS captions positioned in the lower third.
+- Word-timed ASS captions positioned in the lower third.
+- An original, low-volume ambient synth bed generated in code and mixed under narration.
 - Original generated scene illustrations, with separate Fortnite and football visual treatments.
 - QA report alongside each MP4.
 
