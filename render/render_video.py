@@ -77,6 +77,7 @@ def draw_football_art(d, index, accent):
     panel = (120, 930, 960, 1450)
     d.rounded_rectangle(panel, radius=38, fill=(255,255,255,10), outline=(*accent,105), width=3)
     white=(242,247,255,255)
+    gold=(255,195,80,255)
     green=(53,126,100,210)
     d.rounded_rectangle((175, 1000, 905, 1380), radius=22, fill=(17,54,48,255), outline=(104,205,160,255), width=5)
     d.rectangle((215,1040,865,1340),outline=(202,239,220,220),width=4)
