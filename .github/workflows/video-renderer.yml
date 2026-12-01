@@ -1,0 +1,35 @@
+name: Cloud video renderer test
+
+on:
+  push:
+    paths:
+      - 'render/**'
+      - 'content/sample.json'
+      - '.github/workflows/video-renderer.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install free cloud rendering dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg espeak-ng fonts-dejavu-core python3-pil
+      - name: Render and run quality checks
+        run: |
+          python3 render/render_video.py --input content/sample.json --output output
+      - name: Upload verified MP4 and QA report
+        uses: actions/upload-artifact@v4
+        with:
+          name: cloud-video-renderer-test
+          path: |
+            output/final.mp4
+            output/qa-report.json
+          retention-days: 3
+          if-no-files-found: error
