@@ -1,0 +1,31 @@
+{
+  "title": "Fortnite Crew Changes on December 5",
+  "category": "FORTNITE UPDATE",
+  "narration": "Fortnite Crew is changing on December fifth, and the biggest twist is that the monthly outfit packs are ending. Epic says December will be the final Crew Pack. But the subscription is not simply losing value: the V-Bucks allowance is changing from a flat eight hundred to a tier system based on how long you stay subscribed. One to two months gets one thousand V-Bucks. Three to five months gets twelve hundred. Six to eleven months gets fourteen hundred. Twelve months or more reaches sixteen hundred. There is another new perk: Crew members get twenty percent more Fortnite XP, while non-Crew teammates playing with them get ten percent. Those boosts do not stack. The price is staying the same, and the Battle Pass, Music Pass, LEGO Pass and Rocket Pass Premium remain included. The OG Pass ends on December fifth too. So this is a trade: more currency and XP, but no more monthly Crew outfit packs after December. Check your tier in the Crew tab before assuming you get the top amount.",
+  "scenes": [
+    {
+      "title": "A major Crew change",
+      "visual_text": "December 5 brings a new subscription structure"
+    },
+    {
+      "title": "The outfit packs end",
+      "visual_text": "December is the final monthly Crew Pack"
+    },
+    {
+      "title": "V-Bucks now scale",
+      "visual_text": "1,000 → 1,200 → 1,400 → 1,600"
+    },
+    {
+      "title": "XP gets a boost",
+      "visual_text": "20% for Crew • 10% for non-Crew teammates"
+    },
+    {
+      "title": "Some benefits stay",
+      "visual_text": "Battle Pass, Music Pass, LEGO Pass and Rocket Pass Premium"
+    },
+    {
+      "title": "The real trade-off",
+      "visual_text": "More V-Bucks and XP — no monthly outfit packs after December"
+    }
+  ]
+}
