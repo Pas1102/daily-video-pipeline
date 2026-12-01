@@ -336,7 +336,10 @@ def main():
         raise SystemExit("Kokoro did not produce narration audio.")
     narration_audio = np.concatenate(audio_chunks)
     audio_duration_for_scenes = len(narration_audio) / 24000.0
-    if use_scene_scripts and timed_words:
+    scene_boundaries = []
+    if use_scene_scripts:
+        if not timed_words:
+            raise SystemExit("Scene-synced rendering requires Kokoro word timestamps; refusing unsynced fallback.")
         def normalize_word(value):
             return re.sub(r"[^a-z0-9]", "", value.lower())
         scene_durations = []
@@ -358,19 +361,27 @@ def main():
                 aligned = False
                 break
             end_time = min(audio_duration_for_scenes, float(timed_words[found][2]))
-            scene_durations.append(max(0.15, end_time - cursor))
+            if end_time <= cursor:
+                aligned = False
+                break
+            scene_durations.append(end_time - cursor)
             cursor = end_time
             token_cursor = found + 1
-        if aligned and len(scene_durations) == len(scenes):
-            scene_durations[-1] += max(0.0, audio_duration_for_scenes - cursor)
-        else:
-            scene_durations = [audio_duration_for_scenes / len(scenes)] * len(scenes)
+        if not aligned or len(scene_durations) != len(scenes):
+            raise SystemExit("Scene narration could not be aligned to word timestamps; refusing unsynced fallback.")
+        scene_durations[-1] += max(0.0, audio_duration_for_scenes - cursor)
+        boundary = 0.0
+        for scene_duration in scene_durations:
+            scene_boundaries.append(round(boundary, 3))
+            boundary += scene_duration
     else:
         scene_durations = [audio_duration_for_scenes / len(scenes)] * len(scenes)
     sf.write(str(wav), narration_audio, 24000)
     audio_duration = float(probe(wav)["format"]["duration"])
     if audio_duration < 60 or audio_duration > 82:
         raise SystemExit(f"Rendered narration duration {audio_duration:.2f}s is outside the safe 60–82s range.")
+    if use_scene_scripts and len(timed_words) < 12:
+        raise SystemExit("Word-timed captions are unavailable; refusing unsynced caption fallback.")
     make_ass(data["narration"], audio_duration, ass, timed_words)
     music = work / "music.wav"
     make_music_bed(data["category"], audio_duration, music)
@@ -420,7 +431,7 @@ def main():
     report = {"file":str(final),"duration_seconds":round(duration,2),"dimensions":"1080x1920","video_codec":video.get("codec_name"),
               "audio_codec":audio.get("codec_name"),"audio_sample_rate":int(audio.get("sample_rate",0)),"audio_channels":int(audio.get("channels",0)),
               "narration_words":len(words),"file_bytes":final.stat().st_size,"caption_events":caption_events,
-              "caption_file":str(ass),"visuals":"original generated motion-graphic scenes","voice":"Kokoro British English bf_emma",
+              "caption_file":str(ass),"visuals":"original generated motion-graphic scenes","scene_start_seconds":scene_boundaries,"scene_durations_seconds":[round(x,3) for x in scene_durations],"voice":"Kokoro British English bf_emma",
               "captions":"ASS word-timed lower-third captions","music":"original procedural ambient synth bed","publishing":"not performed"}
     (out/"qa-report.json").write_text(json.dumps(report,indent=2),encoding="utf-8")
     print(json.dumps(report,indent=2))
