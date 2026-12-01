@@ -151,8 +151,6 @@ def make_scene(scene, index, total, out_path, category):
         draw_fortnite_art(d, index, accent)
     else:
         draw_football_art(d, index, accent)
-    d.rounded_rectangle((140, 1510, 940, 1522), radius=6, fill=(*accent, 210))
-    d.text((140, 1570), "ORIGINAL MOTION-GRAPHIC EXPLAINER", font=small, fill=(165,180,205,220))
     image.save(out_path, quality=95)
 
 def make_ass(text, duration, path, timed_words=None):
