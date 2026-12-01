@@ -34,7 +34,7 @@
       "narration": "But here is the important distinction: a club complaint does not prove that officials made five mistakes. Referee analyst Dermot Gallagher gave different assessments of the incidents, with some below the threshold for further action. So the next question is whether Pro Ref explains the decisions clearly. Five incidents are under scrutiny, but the argument is not settled."
     }
   ],
-  "verified_at": "2026-12-01T21:50:00+00:00",
+  "verified_at": "2026-12-01T21:58:00+00:00",
   "sources": [
     {
       "name": "Sky Sports — Man City complain to Pro Ref about five separate incidents",
@@ -45,5 +45,5 @@
       "url": "https://www.reuters.com/sports/soccer/whole-world-confused-by-handball-controversy-says-man-citys-maresca-2026-12-01/"
     }
   ],
-  "render_revision": "scene-synced-kokoro-v1"
+  "render_revision": "scene-aligned-single-pass-kokoro-stereo-music-v2"
 }
