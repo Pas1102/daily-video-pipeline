@@ -447,11 +447,21 @@ def main():
             raise SystemExit("A football scene uses an unverified footage licence.")
         if len({str(visual.get("asset_id")) for visual in visuals}) != len(scenes):
             raise SystemExit("Football scenes must use distinct source videos; repeated stock clips are not allowed.")
+    elif visual_mode == "animated_fortnite_perception_v1":
+        # Original procedural UEFN animation is approved only with explicit rights
+        # declarations and the known scene types used by this renderer.
+        rights = data.get("rights") or {}
+        if rights.get("video_visuals") is None:
+            raise SystemExit("Animated Fortnite scenes require an explicit visual-rights declaration.")
+        kinds = [str((scene.get("visual") or {}).get("kind", "")) for scene in scenes]
+        allowed = {"opening_world", "node_network", "three_senses", "signal_flow",
+                   "experimental_gate", "touch_limit", "closing_choice"}
+        if any(kind not in allowed for kind in kinds):
+            raise SystemExit("Animated UEFN story contains an unsupported visual scene.")
     elif visual_mode:
         raise SystemExit(
-            "This visual mode is not approved for editorial publishing. "
-            "Procedural Fortnite illustrations and reusable graphic-card scenes "
-            "are technical demos only; use genuine, rights-cleared gameplay capture."
+            "This visual mode is not approved. Use licensed moving football footage "
+            "or the explicitly rights-cleared UEFN procedural animation mode."
         )
     elif str(data.get("category", "")).upper().startswith(("FOOTBALL", "FORTNITE")):
         raise SystemExit(
