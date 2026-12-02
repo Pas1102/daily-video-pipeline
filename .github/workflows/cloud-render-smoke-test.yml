@@ -1,4 +1,5 @@
 name: Cloud render smoke test
+# Manual pipeline test requested in chat; this harmless change triggers the smoke-test workflow.
 
 on:
   push:
