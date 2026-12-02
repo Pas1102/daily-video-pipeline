@@ -298,7 +298,7 @@ def download_pexels_video(scene, work):
     page_url = str(visual.get("asset_page_url", "")).strip()
     asset_host = urlparse(asset_url)
     page_host = urlparse(page_url)
-    if not re.fullmatch(r"\\d+", asset_id):
+    if not re.fullmatch(r"\d+", asset_id):
         raise ValueError("Pexels asset ID is missing or invalid.")
     if asset_host.scheme != "https" or asset_host.hostname != "videos.pexels.com" or not asset_host.path.startswith("/video-files/"):
         raise ValueError("Refusing a video asset outside the verified Pexels CDN.")
@@ -342,8 +342,8 @@ def make_pexels_footage_scene_video(scene, index, total, duration, out_path, wor
             + str(round(source_duration, 2)) + "s, requested "
             + str(round(float(duration), 2)) + "s."
         )
-    label = re.sub(r"[\\r\\n]+", " ", str(visual.get("label", scene.get("title", "")))).strip()
-    callout = re.sub(r"[\\r\\n]+", " ", str(visual.get("callout", scene.get("visual_text", "")))).strip()
+    label = re.sub(r"[\r\n]+", " ", str(visual.get("label", scene.get("title", "")))).strip()
+    callout = re.sub(r"[\r\n]+", " ", str(visual.get("callout", scene.get("visual_text", "")))).strip()
     tag = "ILLUSTRATIVE STOCK • NOT MAN UTD FOOTAGE"
     if not label or not callout:
         raise ValueError("Every licensed-footage scene needs a title and a story-specific callout.")
