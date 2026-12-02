@@ -12,7 +12,7 @@ on:
       production_packages:
         description: 'Comma-separated production JSON files to render'
         required: true
-        default: 'content/production/2026-12-02-fortnite-uefn-perception.json,content/production/2026-12-02-man-city-pro-ref.json'
+        default: 'content/production/2026-12-02-fortnite-uefn-perception.json'
         type: string
 
 permissions:
