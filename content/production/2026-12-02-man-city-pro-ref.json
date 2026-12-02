@@ -3,47 +3,18 @@
   "category": "FOOTBALL NEWS",
   "narration": "Five incidents. One formal letter. Manchester City want answers after their two-two draw with Arsenal. City wrote to refereeing body Pro Ref about five moments. First, Viktor Gyokeres was involved in a handball appeal after Josko Gvardiol's header struck his arm. VAR did not award a penalty. City also questioned two alleged hair-pulling incidents involving Jeremy Doku, one involving Jurrien Timber and another involving Bruno Guimaraes, plus an apparent elbow by Gabriel on Gianluigi Donnarumma and Max Dowman's challenge on Marc Guehi. Sky Sports reports Pro Ref acknowledged the letter and will discuss the complaints privately with City. But a club complaint is not proof of five refereeing errors. Analyst Dermot Gallagher offered different assessments, with some incidents below the threshold for action. The key question now is whether Pro Ref explains the decisions. Five moments are under scrutiny, but the debate is not settled.",
   "scenes": [
-    {
-      "title": "City want answers",
-      "visual_text": "Formal letter after the 2–2 draw at Arsenal",
-      "narration": "Five incidents. One formal letter. Manchester City want answers after their two-two draw with Arsenal."
-    },
-    {
-      "title": "Five incidents raised",
-      "visual_text": "One match • five complaints",
-      "narration": "City wrote to refereeing body Pro Ref about five moments."
-    },
-    {
-      "title": "The main flashpoint",
-      "visual_text": "Gyökeres handball appeal • no penalty after VAR",
-      "narration": "First, Viktor Gyokeres was involved in a handball appeal after Josko Gvardiol's header struck his arm. VAR did not award a penalty."
-    },
-    {
-      "title": "Four other incidents",
-      "visual_text": "Doku • Donnarumma • Guehi • disputed contact",
-      "narration": "City also questioned two alleged hair-pulling incidents involving Jeremy Doku, one involving Jurrien Timber and another involving Bruno Guimaraes, plus an apparent elbow by Gabriel on Gianluigi Donnarumma and Max Dowman's challenge on Marc Guehi."
-    },
-    {
-      "title": "Pro Ref responds",
-      "visual_text": "The refereeing body acknowledged City's letter",
-      "narration": "Sky Sports reports Pro Ref acknowledged the letter and will discuss the complaints privately with City."
-    },
-    {
-      "title": "Complaint is not proof",
-      "visual_text": "Five questions raised — decisions still disputed",
-      "narration": "But a club complaint is not proof of five refereeing errors. Analyst Dermot Gallagher offered different assessments, with some incidents below the threshold for action. The key question now is whether Pro Ref explains the decisions. Five moments are under scrutiny, but the debate is not settled."
-    }
+    {"title":"City want answers","visual_text":"Formal letter after the 2–2 draw at Arsenal","narration":"Five incidents. One formal letter. Manchester City want answers after their two-two draw with Arsenal."},
+    {"title":"Five incidents raised","visual_text":"One match • five complaints","narration":"City wrote to refereeing body Pro Ref about five moments."},
+    {"title":"The main flashpoint","visual_text":"Gyökeres handball appeal • no penalty after VAR","narration":"First, Viktor Gyokeres was involved in a handball appeal after Josko Gvardiol's header struck his arm. VAR did not award a penalty."},
+    {"title":"Four other incidents","visual_text":"Doku • Donnarumma • Guehi • disputed contact","narration":"City also questioned two alleged hair-pulling incidents involving Jeremy Doku, one involving Jurrien Timber and another involving Bruno Guimaraes, plus an apparent elbow by Gabriel on Gianluigi Donnarumma and Max Dowman's challenge on Marc Guehi."},
+    {"title":"Pro Ref responds","visual_text":"The refereeing body acknowledged City's letter","narration":"Sky Sports reports Pro Ref acknowledged the letter and will discuss the complaints privately with City."},
+    {"title":"Complaint is not proof","visual_text":"Five questions raised — decisions still disputed","narration":"But a club complaint is not proof of five refereeing errors. Analyst Dermot Gallagher offered different assessments, with some incidents below the threshold for action. The key question now is whether Pro Ref explains the decisions. Five moments are under scrutiny, but the debate is not settled."}
   ],
-  "verified_at": "2026-12-01T21:58:00+00:00",
-  "sources": [
-    {
-      "name": "Sky Sports — Man City complain to Pro Ref about five separate incidents",
-      "url": "https://www.skysports.com/football/news/13618539/man-city-complain-to-pro-ref-about-five-separate-incidents-in-controversial-arsenal-draw"
-    },
-    {
-      "name": "Reuters — Whole world confused by handball controversy, says Man City's Maresca",
-      "url": "https://www.reuters.com/sports/soccer/whole-world-confused-by-handball-controversy-says-man-citys-maresca-2026-12-01/"
-    }
+  "verified_at":"2026-12-02T19:10:00+00:00",
+  "sources":[
+    {"name":"Sky Sports — Man City complain to Pro Ref about five separate incidents","url":"https://www.skysports.com/football/news/13618539/man-city-complain-to-pro-ref-about-five-separate-incidents-in-controversial-arsenal-draw"},
+    {"name":"Reuters — Arteta defends Arsenal amid fallout from City handball row","url":"https://www.reuters.com/sports/soccer/arteta-defends-arsenal-amid-fallout-city-handball-row-2026-12-01/"},
+    {"name":"Reuters — Man City seek explanation from Pro Ref after contentious Arsenal draw","url":"https://www.reuters.com/sports/soccer/man-city-seek-explanation-pro-ref-after-contentious-arsenal-draw-2026-11-29/"}
   ],
-  "render_revision": "scene-aligned-single-pass-kokoro-stereo-music-v2"
+  "render_revision":"fact-checked-dec02-rerender-v1"
 }
