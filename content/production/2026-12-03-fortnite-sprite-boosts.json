@@ -4,7 +4,7 @@
   "platform": "tiktok",
   "channel": "@prime_pas",
   "visual_mode": "animated_sprite_boosts_v1",
-  "voice_speed": 0.82,
+  "voice_speed": 0.76,
   "narration": "Fortnite has a three-day Sprite boost running right now, and the featured type changes every day. Here is the schedule so you know what to look for. Wednesday, December second, is Fortune Sprites. Thursday, December third, switches to Cursed Sprites. Then Friday, December fourth, is the Gold Sprite day. But the daily boost is not just about which Sprite appears more often. Every day from two PM UTC, Epic says you get double Sprite XP, double Sprite Dust, and more Sprite Chests across the map. That means the bonus rewards run alongside the featured daily spawn boost. If you are planning a session, remember the order: Fortune on Wednesday, Cursed on Thursday, and Gold on Friday. The start time is two PM UTC each day. These are temporary daily boosts, not permanent spawn changes. Which Sprite are you prioritising? Check the in-game event panel before you drop in, because limited-time rotations can change.",
   "scenes": [
     {
@@ -145,5 +145,5 @@
     "caption_punctuation_spacing": "No spaces before punctuation; QA fails if found."
   },
   "production_note": "TikTok-only Fortnite Sprite boost story. Render in cloud; inspect actual MP4 and QA report before scheduling.",
-  "render_revision": "sprite-footer-caption-overlap-fixed-v5"
+  "render_revision": "sprite-watermark-no-footer-65s-target-v6"
 }
