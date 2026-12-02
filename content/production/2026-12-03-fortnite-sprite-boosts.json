@@ -1,0 +1,148 @@
+{
+  "title": "Fortnite Is Boosting Sprites for Three Days — Here’s the Rotation",
+  "category": "FORTNITE BATTLE ROYALE UPDATE",
+  "platform": "tiktok",
+  "channel": "@prime_pas",
+  "visual_mode": "animated_sprite_boosts_v1",
+  "voice_speed": 0.82,
+  "narration": "Fortnite has a three-day Sprite boost running right now, and the featured type changes every day. Here is the schedule so you know what to look for. Wednesday, December second, is Fortune Sprites. Thursday, December third, switches to Cursed Sprites. Then Friday, December fourth, is the Gold Sprite day. But the daily boost is not just about which Sprite appears more often. Every day from two PM UTC, Epic says you get double Sprite XP, double Sprite Dust, and more Sprite Chests across the map. That means the bonus rewards run alongside the featured daily spawn boost. If you are planning a session, remember the order: Fortune on Wednesday, Cursed on Thursday, and Gold on Friday. The start time is two PM UTC each day. These are temporary daily boosts, not permanent spawn changes. Which Sprite are you prioritising?",
+  "scenes": [
+    {
+      "title": "Three days of boosted Sprites",
+      "visual_text": "FORTNITE • DEC 2–4",
+      "narration": "Fortnite has a three-day Sprite boost running right now, and the featured type changes every day.",
+      "visual": {
+        "kind": "intro",
+        "theme": "general",
+        "headline": "THREE DAYS OF BOOSTS",
+        "subhead": "FORTNITE • DECEMBER 2–4",
+        "footer": "A DIFFERENT SPRITE EACH DAY"
+      }
+    },
+    {
+      "title": "Wednesday: Fortune Sprites",
+      "visual_text": "WEDNESDAY 2 DECEMBER",
+      "narration": "Here is the schedule so you know what to look for. Wednesday, December second, is Fortune Sprites.",
+      "visual": {
+        "kind": "fortune",
+        "theme": "fortune",
+        "headline": "WEDNESDAY • FORTUNE",
+        "subhead": "BOOSTED SPAWNS ALL DAY",
+        "footer": "FORTUNE SPRITES"
+      }
+    },
+    {
+      "title": "Thursday: Cursed Sprites",
+      "visual_text": "THURSDAY 3 DECEMBER",
+      "narration": "Thursday, December third, switches to Cursed Sprites.",
+      "visual": {
+        "kind": "cursed",
+        "theme": "cursed",
+        "headline": "THURSDAY • CURSED",
+        "subhead": "BOOSTED SPAWNS ALL DAY",
+        "footer": "CURSED SPRITES"
+      }
+    },
+    {
+      "title": "Friday: Gold Sprites",
+      "visual_text": "FRIDAY 4 DECEMBER",
+      "narration": "Then Friday, December fourth, is the Gold Sprite day.",
+      "visual": {
+        "kind": "gold",
+        "theme": "gold",
+        "headline": "FRIDAY • GOLD",
+        "subhead": "BOOSTED SPAWNS ALL DAY",
+        "footer": "GOLD SPRITES"
+      }
+    },
+    {
+      "title": "Daily rewards are doubled",
+      "visual_text": "2× SPRITE XP • 2× SPRITE DUST",
+      "narration": "But the daily boost is not just about which Sprite appears more often. Every day from two PM UTC, Epic says you get double Sprite XP, double Sprite Dust, and more Sprite Chests across the map.",
+      "visual": {
+        "kind": "rewards",
+        "theme": "general",
+        "headline": "2× XP + 2× DUST",
+        "subhead": "MORE SPRITE CHESTS",
+        "footer": "EVERY DAY FROM 2 PM UTC"
+      }
+    },
+    {
+      "title": "The full rotation",
+      "visual_text": "FORTUNE → CURSED → GOLD",
+      "narration": "That means the bonus rewards run alongside the featured daily spawn boost. If you are planning a session, remember the order: Fortune on Wednesday, Cursed on Thursday, and Gold on Friday.",
+      "visual": {
+        "kind": "rotation",
+        "theme": "general",
+        "headline": "WED • THU • FRI",
+        "subhead": "FORTUNE → CURSED → GOLD",
+        "footer": "SAVE THE THREE-DAY ROTATION"
+      }
+    },
+    {
+      "title": "Start time and final reminder",
+      "visual_text": "2 PM UTC EACH DAY",
+      "narration": "The start time is two PM UTC each day. These are temporary daily boosts, not permanent spawn changes. Which Sprite are you prioritising?",
+      "visual": {
+        "kind": "closing",
+        "theme": "gold",
+        "headline": "STARTS 2 PM UTC",
+        "subhead": "WHICH SPRITE ARE YOU CHASING?",
+        "footer": "TEMPORARY DAILY BOOSTS"
+      }
+    }
+  ],
+  "story_angle": "A practical daily schedule explainer: each day's featured Sprite, plus the shared XP, Dust and chest bonuses.",
+  "verified_at": "2026-12-02T19:05:00+00:00",
+  "verified_timezone": "Europe/London",
+  "sources": [
+    {
+      "role": "primary",
+      "name": "Epic Games Communities — Daily Sprite Boosts Begin December 2",
+      "url": "https://communities.epicgames.com/thread/daily-sprite-boosts-begin-december-2/Cb9X?lang=id",
+      "published_at": "2026-12-02"
+    },
+    {
+      "role": "corroborating",
+      "name": "Fortnite official YouTube channel",
+      "url": "https://www.youtube.com/channel/UClG8odDC8TS6Zpqk9CGVQiQ"
+    }
+  ],
+  "confirmed_facts": [
+    "December 2: Fortune Sprites spawn more often all day.",
+    "December 3: Cursed Sprites spawn more often all day.",
+    "December 4: Gold Sprites spawn more often all day.",
+    "Daily boosts start at 9 AM ET / 2 PM UTC and include 2x Sprite XP, 2x Sprite Dust and more Sprite Chests."
+  ],
+  "editorial_caveats": [
+    "This is a limited three-day event, not a permanent change.",
+    "Visuals are original illustrative animations, not Fortnite gameplay or official screenshots.",
+    "2 PM UTC is stated as UTC; do not convert without checking the date-specific local offset."
+  ],
+  "rights": {
+    "video_visuals": "Original procedural animated infographic scenes generated by render/animated_sprite_boosts.py. No Fortnite gameplay, screenshots, character likenesses, map assets, or third-party images. Visuals are illustrative and are not presented as actual gameplay.",
+    "music": "Original procedural synth bed generated by render/render_video.py.",
+    "narration": {
+      "model": "Kokoro-82M",
+      "voice": "bf_emma",
+      "license": "Apache-2.0"
+    }
+  },
+  "render_requirements": {
+    "target_duration_seconds": [
+      65,
+      75
+    ],
+    "minimum_duration_seconds": 60,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "scene_visuals": "Frame-by-frame original animation; not static cards.",
+    "captions": "Word-timed lower-third ASS captions.",
+    "audio": "British-English Kokoro narration with original low-volume procedural synth bed.",
+    "editorial_review_required": true,
+    "publish_only_after_actual_mp4_inspection": true,
+    "caption_punctuation_spacing": "No spaces before punctuation; QA fails if found."
+  },
+  "production_note": "TikTok-only Fortnite Sprite boost story. Render in cloud; inspect actual MP4 and QA report before scheduling."
+}
