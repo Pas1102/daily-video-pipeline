@@ -3,6 +3,7 @@
 import argparse, json, math, os, re, shutil, subprocess, sys
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
+from animated_fortnite import make_animated_scene_video
 
 W, H, FPS = 1080, 1920, 30
 ROOT = Path(__file__).resolve().parents[1]
@@ -314,16 +315,28 @@ def main():
     scene_scripts = [scene.get("narration", "").strip() for scene in scenes]
     use_scene_scripts = len(scene_scripts) == len(scenes) and all(scene_scripts)
     if use_scene_scripts:
-        data["narration"] = " ".join(scene_scripts)
+        joined_scene_narration = " ".join(scene_scripts)
+        if data["narration"].strip() != joined_scene_narration:
+            raise SystemExit("Top-level narration must exactly equal scene narration fields joined in scene order.")
+        data["narration"] = joined_scene_narration
         narration_segments = scene_scripts
     else:
         narration_segments = [data["narration"]]
+    visual_mode = data.get("visual_mode")
+    if visual_mode:
+        if visual_mode != "animated_fortnite_perception_v1":
+            raise SystemExit("Unknown visual_mode; refusing unreviewed visual fallback.")
+        if any(not scene.get("visual", {}).get("kind") or not scene.get("visual", {}).get("label") for scene in scenes):
+            raise SystemExit("Every animated scene needs its own visual kind and label.")
     narration_txt.write_text(data["narration"], encoding="utf-8")
+    voice_speed = float(data.get("voice_speed", 0.80))
+    if not 0.65 <= voice_speed <= 1.10:
+        raise SystemExit("Voice speed must be between 0.65 and 1.10.")
     pipeline = KPipeline(lang_code="b", device="cpu")
     audio_chunks = []
     timed_words = []
     audio_offset = 0.0
-    for result in pipeline(data["narration"], voice="bf_emma", speed=0.80):
+    for result in pipeline(data["narration"], voice="bf_emma", speed=voice_speed):
         audio = result.audio
         if audio is None:
             continue
