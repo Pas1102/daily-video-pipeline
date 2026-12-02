@@ -52,14 +52,31 @@ def frame(scene, t, duration):
     center(d,815,v.get("footer","2 PM UTC • DAILY"),22,(255,255,255))
     return img
 def make_animated_sprite_scene_video(scene,index,total,duration,out_path,category):
-    work=Path(out_path).parent/(Path(out_path).stem+"-frames")
-    work.mkdir(parents=True,exist_ok=True)
-    count=max(2,int(round(float(duration)*FPS)))
-    for n in range(count):
-        frame(scene,n/FPS,duration).save(work/f"frame-{n:05d}.png")
-    subprocess.run(["ffmpeg","-y","-hide_banner","-loglevel","error","-framerate",str(FPS),
-        "-i",str(work/"frame-%05d.png"),"-frames:v",str(count),"-an","-vf","scale=1080:1920:flags=lanczos,format=yuv420p",
-        "-c:v","libx264","-preset","veryfast","-crf","20","-r",str(FPS),"-fps_mode","cfr",
-        "-video_track_timescale","90000",str(out_path)],check=True)
+    """Stream unique animated frames directly to FFmpeg to avoid huge PNG intermediates."""
+    frame_count=max(2,int(math.ceil(float(duration)*FPS)))
+    command=[
+        "ffmpeg","-y","-hide_banner","-loglevel","error",
+        "-f","rawvideo","-pix_fmt","rgb24","-s",f"{W}x{H}",
+        "-r",str(FPS),"-i","-","-an",
+        "-vf","scale=1080:1920:flags=lanczos,fps=30,format=yuv420p",
+        "-t",f"{float(duration):.3f}","-c:v","libx264",
+        "-preset","veryfast","-crf","19","-r","30",
+        "-video_track_timescale","90000","-movflags","+faststart",
+        str(out_path)
+    ]
+    proc=subprocess.Popen(command,stdin=subprocess.PIPE,stdout=subprocess.DEVNULL,stderr=subprocess.PIPE)
+    try:
+        for frame_index in range(frame_count):
+            t=min(float(duration),frame_index/FPS)
+            proc.stdin.write(frame(scene,t,duration).tobytes())
+        proc.stdin.close()
+        error=proc.stderr.read().decode("utf-8","replace")
+        code=proc.wait()
+    except Exception:
+        proc.kill()
+        proc.wait()
+        raise
+    if code!=0:
+        raise RuntimeError("Sprite animation export failed: "+error[-3000:])
     if not Path(out_path).is_file() or Path(out_path).stat().st_size<50000:
         raise RuntimeError("Sprite scene animation export failed.")
