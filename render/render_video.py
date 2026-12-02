@@ -448,12 +448,17 @@ def main():
         if len({str(visual.get("asset_id")) for visual in visuals}) != len(scenes):
             raise SystemExit("Football scenes must use distinct source videos; repeated stock clips are not allowed.")
     elif visual_mode:
-        if visual_mode != "animated_fortnite_perception_v1":
-            raise SystemExit("Unknown visual_mode; refusing unreviewed visual fallback.")
-        if any(not scene.get("visual", {}).get("kind") or not scene.get("visual", {}).get("label") for scene in scenes):
-            raise SystemExit("Every animated scene needs its own visual kind and label.")
-    elif str(data.get("category", "")).upper().startswith("FOOTBALL"):
-        raise SystemExit("Football videos cannot fall back to static motion-graphic cards; licensed moving footage is required.")
+        raise SystemExit(
+            "This visual mode is not approved for editorial publishing. "
+            "Procedural Fortnite illustrations and reusable graphic-card scenes "
+            "are technical demos only; use genuine, rights-cleared gameplay capture."
+        )
+    elif str(data.get("category", "")).upper().startswith(("FOOTBALL", "FORTNITE")):
+        raise SystemExit(
+            "Editorial videos cannot fall back to static motion-graphic cards. "
+            "Football requires properly licensed, story-relevant moving footage; "
+            "Fortnite requires genuine, rights-cleared gameplay capture."
+        )
     narration_txt.write_text(data["narration"], encoding="utf-8")
     voice_speed = float(data.get("voice_speed", 0.80))
     if not 0.65 <= voice_speed <= 1.10:
