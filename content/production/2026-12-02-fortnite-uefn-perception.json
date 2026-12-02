@@ -137,6 +137,6 @@
     "publish_only_after_actual_mp4_inspection": true,
     "caption_punctuation_spacing": "No spaces before punctuation; QA fails if found."
   },
-  "render_revision": "animated-perception-scene-sync-v4",
+  "render_revision": 2,
   "production_note": "Fresh cloud render requested 2026-12-02; TikTok-only Fortnite package. Editorial review required; do not publish automatically."
 }
