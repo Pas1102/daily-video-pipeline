@@ -16,6 +16,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: daily-video-production
+  cancel-in-progress: true
+
 jobs:
   render:
     runs-on: ubuntu-latest
