@@ -305,8 +305,22 @@ def draw_closing(img, t, duration):
         d = ImageDraw.Draw(img)
         text_center(d, (270, 230), "CREATOR TOOL • NOT BATTLE ROYALE", 15, AMBER)
     elif phase == 1:
-        img = draw_hearing_example(img, local)
         d = ImageDraw.Draw(img)
+        world_floor(d)
+        # A distinct interactive puzzle example replaces the repeated hearing shot.
+        text_center(d, (270, 180), "INTERACTIVE PUZZLE LOGIC", 20, WHITE)
+        tiles = [(105, 390), (270, 390), (435, 390),
+                 (105, 565), (270, 565), (435, 565)]
+        active = int(local * 1.25) % len(tiles)
+        for i, (x, y) in enumerate(tiles):
+            color = MINT if i == active else (VIOLET if i in ((active+1)%6, (active+3)%6) else (83, 105, 145))
+            rounded(d, (x-55, y-55, x+55, y+55), 16, (17, 34, 54), outline=color, width=4)
+            text_center(d, (x, y-12), str(i+1), 25, color)
+            if i == active:
+                sensor(d, x, y+4, 24, color, local*5)
+        for a, b in [(0,1),(1,4),(4,3),(3,0),(1,2),(2,5),(5,4)]:
+            x1,y1=tiles[a]; x2,y2=tiles[b]
+            d.line((x1,y1,x2,y2), fill=(62, 87, 125), width=3)
         text_center(d, (270, 230), "CREATORS CHOOSE THE LOGIC", 17, MINT)
     else:
         d = ImageDraw.Draw(img)
