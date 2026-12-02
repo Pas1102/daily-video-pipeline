@@ -1,0 +1,65 @@
+#!/usr/bin/env python3
+"""Original animated infographic scenes for Fortnite's December Sprite boost rotation.
+All scenes are original vector illustrations, not Fortnite gameplay or screenshots.
+"""
+import math, subprocess
+from pathlib import Path
+from PIL import Image, ImageDraw, ImageFont
+
+W, H, FPS = 540, 960, 24
+FONT = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
+PALETTES = {
+    "fortune": ((20, 75, 56), (105, 226, 151)),
+    "cursed": ((43, 30, 72), (187, 133, 255)),
+    "gold": ((79, 54, 18), (255, 207, 83)),
+    "general": ((12, 31, 58), (83, 205, 245)),
+}
+def ft(size):
+    return ImageFont.truetype(FONT, size)
+def center(d, y, text, size, fill):
+    f=ft(size); b=d.textbbox((0,0),text,font=f)
+    d.text(((W-(b[2]-b[0]))/2,y),text,font=f,fill=fill)
+def frame(scene, t, duration):
+    v=scene.get("visual") or {}; kind=v.get("kind","intro")
+    theme=v.get("theme","general")
+    top, accent=PALETTES.get(theme,PALETTES["general"])
+    img=Image.new("RGB",(W,H))
+    pix=img.load()
+    for y in range(H):
+        p=y/(H-1); col=tuple(int(top[i]*(1-p)+ (7,13,27)[i]*p) for i in range(3))
+        for x in range(W): pix[x,y]=col
+    d=ImageDraw.Draw(img)
+    for k in range(8):
+        x=(k*91+int(t*22*(k%2+1)))%620-40
+        y=(k*137+int(t*31))%1000
+        r=8+(k%3)*5
+        d.ellipse((x-r,y-r,x+r,y+r),outline=(*accent,150),width=3)
+    center(d,90,"FORTNITE • SPRITE BOOSTS",22,(225,238,255))
+    center(d,160,v.get("headline","THREE DAYS. THREE SPRITES."),29,(255,255,255))
+    center(d,225,v.get("subhead","DECEMBER 2–4"),21,accent)
+    # A deliberately stylised collectible orb and reward chest.
+    cx=270+int(10*math.sin(t*1.8)); cy=475
+    radius=92+int(7*math.sin(t*2.4))
+    d.ellipse((cx-radius,cy-radius,cx+radius,cy+radius),fill=(*accent,45),outline=accent,width=7)
+    d.ellipse((cx-radius+18,cy-radius+18,cx+radius-18,cy+radius-18),outline=(255,255,255),width=3)
+    for a in range(0,360,45):
+        rad=math.radians(a+t*22); x1=cx+radius*math.cos(rad); y1=cy+radius*math.sin(rad)
+        x2=cx+(radius+24)*math.cos(rad); y2=cy+(radius+24)*math.sin(rad)
+        d.line((x1,y1,x2,y2),fill=accent,width=4)
+    d.rounded_rectangle((145,625,395,770),radius=22,fill=(25,38,62),outline=accent,width=6)
+    d.rectangle((145,660,395,700),fill=(*accent,180))
+    d.ellipse((250,680,290,720),fill=(255,255,255),outline=accent,width=3)
+    center(d,815,v.get("footer","2 PM UTC • DAILY"),22,(255,255,255))
+    return img
+def make_animated_sprite_scene_video(scene,index,total,duration,out_path,category):
+    work=Path(out_path).parent/(Path(out_path).stem+"-frames")
+    work.mkdir(parents=True,exist_ok=True)
+    count=max(2,int(round(float(duration)*FPS)))
+    for n in range(count):
+        frame(scene,n/FPS,duration).save(work/f"frame-{n:05d}.png")
+    subprocess.run(["ffmpeg","-y","-hide_banner","-loglevel","error","-framerate",str(FPS),
+        "-i",str(work/"frame-%05d.png"),"-frames:v",str(count),"-an","-vf","format=yuv420p",
+        "-c:v","libx264","-preset","veryfast","-crf","20","-r",str(FPS),"-fps_mode","cfr",
+        "-video_track_timescale","90000",str(out_path)],check=True)
+    if not Path(out_path).is_file() or Path(out_path).stat().st_size<50000:
+        raise RuntimeError("Sprite scene animation export failed.")
