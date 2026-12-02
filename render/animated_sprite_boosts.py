@@ -3,6 +3,7 @@
 All scenes are original vector illustrations, not Fortnite gameplay or screenshots.
 """
 import math, subprocess
+from functools import lru_cache
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 
@@ -19,15 +20,18 @@ def ft(size):
 def center(d, y, text, size, fill):
     f=ft(size); b=d.textbbox((0,0),text,font=f)
     d.text(((W-(b[2]-b[0]))/2,y),text,font=f,fill=fill)
+@lru_cache(maxsize=4)
+def base_background(theme):
+    top, _=PALETTES.get(theme,PALETTES["general"])
+    gradient=Image.new("RGB",(1,H))
+    gradient.putdata([tuple(int(top[i]*(1-y/(H-1))+(7,13,27)[i]*(y/(H-1))) for i in range(3)) for y in range(H)])
+    return gradient.resize((W,H))
+
 def frame(scene, t, duration):
     v=scene.get("visual") or {}; kind=v.get("kind","intro")
     theme=v.get("theme","general")
-    top, accent=PALETTES.get(theme,PALETTES["general"])
-    img=Image.new("RGB",(W,H))
-    pix=img.load()
-    for y in range(H):
-        p=y/(H-1); col=tuple(int(top[i]*(1-p)+ (7,13,27)[i]*p) for i in range(3))
-        for x in range(W): pix[x,y]=col
+    _, accent=PALETTES.get(theme,PALETTES["general"])
+    img=base_background(theme).copy()
     d=ImageDraw.Draw(img)
     for k in range(8):
         x=(k*91+int(t*22*(k%2+1)))%620-40
