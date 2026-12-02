@@ -245,6 +245,15 @@ def make_ass(text, duration, path, timed_words=None):
             lines.append(current)
         return r"\N".join(lines[:2])
 
+    if timed_words:
+        merged_words = []
+        for token_text, token_start, token_end in timed_words:
+            if re.fullmatch(r"[.,!?;:]+", token_text) and merged_words:
+                previous = merged_words[-1]
+                merged_words[-1] = (previous[0] + token_text, previous[1], token_end)
+            else:
+                merged_words.append((token_text, token_start, token_end))
+        timed_words = merged_words
     header = """[Script Info]
 ScriptType: v4.00+
 PlayResX: 1080
@@ -458,13 +467,18 @@ def main():
     if duration < 60 or duration > 82: raise SystemExit("QA FAIL: duration is outside the 60–82 second range.")
     if not ass.exists() or len([line for line in ass.read_text(encoding="utf-8").splitlines() if line.startswith("Dialogue:")]) < 10:
         raise SystemExit("QA FAIL: captions are missing or incomplete.")
-    caption_events = len([line for line in ass.read_text(encoding="utf-8").splitlines() if line.startswith("Dialogue:")])
+    caption_lines = [line for line in ass.read_text(encoding="utf-8").splitlines() if line.startswith("Dialogue:")]
+    caption_events = len(caption_lines)
+    caption_body = "\n".join(line.split(",,", 1)[-1] for line in caption_lines)
+    if re.search(r"\s[.,!?;:]", caption_body):
+        raise SystemExit("QA FAIL: captions contain spaces before punctuation.")
+    caption_punctuation_spacing = "clean"
     if not music.exists() or music.stat().st_size < 1000: raise SystemExit("QA FAIL: original music bed is missing.")
     if final.stat().st_size < 150_000: raise SystemExit("QA FAIL: export file is unexpectedly small.")
     report = {"file":str(final),"duration_seconds":round(duration,2),"dimensions":"1080x1920","video_codec":video.get("codec_name"),
               "audio_codec":audio.get("codec_name"),"audio_sample_rate":int(audio.get("sample_rate",0)),"audio_channels":int(audio.get("channels",0)),
               "narration_words":len(words),"file_bytes":final.stat().st_size,"caption_events":caption_events,
-              "caption_file":str(ass),"visuals":("distinct original frame-by-frame animated scenes; no static cards" if visual_mode == "animated_fortnite_perception_v1" else "legacy motion-graphic cards"),"visual_mode":visual_mode or "legacy_static_cards","scene_visual_kinds":[(s.get("visual") or {}).get("kind") for s in scenes],"asset_rights":data.get("rights",{}),"voice_speed":voice_speed,"scene_start_seconds":scene_boundaries,"scene_durations_seconds":[round(x,3) for x in scene_durations],"voice":"Kokoro British English bf_emma",
+              "caption_file":str(ass),"visuals":("distinct original frame-by-frame animated scenes; no static cards" if visual_mode == "animated_fortnite_perception_v1" else "legacy motion-graphic cards"),"visual_mode":visual_mode or "legacy_static_cards","scene_visual_kinds":[(s.get("visual") or {}).get("kind") for s in scenes],"asset_rights":data.get("rights",{}),"voice_speed":voice_speed,"caption_punctuation_spacing":caption_punctuation_spacing,"scene_start_seconds":scene_boundaries,"scene_durations_seconds":[round(x,3) for x in scene_durations],"voice":"Kokoro British English bf_emma",
               "captions":"ASS word-timed lower-third captions","music":"original procedural ambient synth bed","publishing":"not performed"}
     (out/"qa-report.json").write_text(json.dumps(report,indent=2),encoding="utf-8")
     print(json.dumps(report,indent=2))

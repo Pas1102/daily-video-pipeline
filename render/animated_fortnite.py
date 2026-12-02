@@ -135,10 +135,13 @@ def node(draw, x, y, title, color, pulse, width=142):
 
 def top_brand(draw, label):
     rounded(draw, (22, 24, 330, 65), 17, (7, 18, 32), outline=(72, 162, 190), width=2)
-    draw.text((38, 34), label[:29].upper(), font=fnt(15, True), fill=CYAN)
+    value = str(label).upper()
+    size = 15
+    while size > 10 and draw.textbbox((0, 0), value, font=fnt(size, True))[2] > 274:
+        size -= 1
+    draw.text((38, 34), value, font=fnt(size, True), fill=CYAN)
     draw.text((390, 37), "@prime_pas", font=fnt(15, True), fill=WHITE)
     draw.text((24, 79), "ILLUSTRATIVE VISUAL", font=fnt(11, True), fill=(170, 192, 210))
-
 def world_floor(draw):
     draw.polygon([(0, 690), (120, 640), (240, 685), (360, 625),
                   (540, 680), (540, 960), (0, 960)], fill=(13, 50, 51))
@@ -166,7 +169,7 @@ def draw_opening(img, t, duration):
 def draw_network(img, t):
     d = ImageDraw.Draw(img)
     # Connections draw first; animated signal beads make the diagram feel alive.
-    points = [(115, 330), (405, 330), (260, 565), (260, 770)]
+    points = [(115, 300), (405, 300), (260, 440), (260, 580)]
     edges = [(0,1), (1,2), (2,3)]
     for a,b in edges:
         x1,y1=points[a]; x2,y2=points[b]
@@ -180,7 +183,6 @@ def draw_network(img, t):
     node(d, *points[3], "GAMEPLAY", MINT, t*3+3)
     text_center(d, (270, 175), "A SIGNAL BECOMES A GAME EVENT", 20, WHITE)
     return img
-
 def draw_sight_example(img, t):
     d = ImageDraw.Draw(img)
     world_floor(d)
@@ -295,21 +297,45 @@ def draw_touch_limit(img, t, duration):
     return draw_object_touch(img, t-half, True)
 
 def draw_closing(img, t, duration):
-    d = ImageDraw.Draw(img)
-    world_floor(d)
-    # Two independent examples remain active as the camera sweeps across the scene.
-    rounded(d, (65, 440, 220, 650), 20, (22, 44, 62), outline=CYAN, width=3)
-    d.ellipse((105, 470, 180, 545), outline=CYAN, width=4)
-    for i in range(3):
-        r = 45 + ((t*55+i*42) % 110)
-        d.arc((310-r, 540-r, 310+r, 540+r), start=205, end=335, fill=AMBER, width=4)
-    person(d, 410, 690, 1.0, WHITE, t*3)
-    d.line((220, 540, 310, 540), fill=(105, 175, 191), width=3)
-    text_center(d, (270, 180), "A CREATOR TOOLKIT — NOT A LIVE BR CHANGE", 17, WHITE)
-    rounded(d, (38, 720, 502, 790), 18, (8, 22, 36), outline=MINT, width=2)
-    text_center(d, (270, 742), "STEALTH MAPS OR INTERACTIVE PUZZLES?", 17, MINT)
+    phase_length = max(0.1, duration / 3.0)
+    phase = min(2, int(t / phase_length))
+    local = t - phase * phase_length
+    if phase == 0:
+        img = draw_sight_example(img, local)
+        d = ImageDraw.Draw(img)
+        text_center(d, (270, 230), "CREATOR TOOL • NOT BATTLE ROYALE", 15, AMBER)
+    elif phase == 1:
+        img = draw_hearing_example(img, local)
+        d = ImageDraw.Draw(img)
+        text_center(d, (270, 230), "CREATORS CHOOSE THE LOGIC", 17, MINT)
+    else:
+        d = ImageDraw.Draw(img)
+        world_floor(d)
+        # Two distinct creator-map concepts animate side by side.
+        rounded(d, (38, 350, 250, 650), 18, (15, 34, 51), outline=CYAN, width=3)
+        d.rectangle((78, 430, 145, 630), outline=CYAN, width=4)
+        d.ellipse((126, 525, 137, 536), fill=CYAN)
+        angle = -0.7 + 0.7 * math.sin(local * 1.7)
+        origin = (145, 475)
+        beam_end = (145 + math.cos(angle) * 120, 475 + math.sin(angle) * 120)
+        d.line((origin, beam_end), fill=(104, 232, 255), width=5)
+        person(d, 190 + 18 * math.sin(local * 2.0), 635, 0.72, WHITE, local * 4)
+        text_center(d, (144, 668), "STEALTH", 14, CYAN)
+        rounded(d, (290, 350, 502, 650), 18, (19, 31, 53), outline=VIOLET, width=3)
+        cx, cy = 396, 500
+        angle = local * 1.6
+        d.ellipse((cx-65, cy-65, cx+65, cy+65), outline=VIOLET, width=7)
+        d.ellipse((cx-24, cy-24, cx+24, cy+24), outline=MINT, width=5)
+        for i in range(8):
+            a = angle + i * math.pi / 4
+            d.line((cx+26*math.cos(a), cy+26*math.sin(a), cx+59*math.cos(a), cy+59*math.sin(a)), fill=VIOLET, width=6)
+        d.ellipse((cx-8, cy-8, cx+8, cy+8), fill=MINT)
+        text_center(d, (396, 668), "PUZZLE", 14, VIOLET)
+        text_center(d, (270, 180), "YOUR CREATIVE IDEA", 20, WHITE)
+        panel_top = 710 - int(18 * min(1.0, local / 0.8))
+        rounded(d, (38, panel_top, 502, panel_top+62), 18, (8, 22, 36), outline=MINT, width=2)
+        text_center(d, (270, panel_top+18), "STEALTH MAPS OR INTERACTIVE PUZZLES?", 15, MINT)
     return img
-
 def render_frame(scene, t, duration):
     visual = scene.get("visual") or {}
     kind = visual.get("kind")

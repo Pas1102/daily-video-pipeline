@@ -134,7 +134,8 @@
     "captions": "Word-timed lower-third ASS captions; no overlap with top-third action labels.",
     "audio": "British-English Kokoro narration with original low-volume procedural synth bed.",
     "editorial_review_required": true,
-    "publish_only_after_actual_mp4_inspection": true
+    "publish_only_after_actual_mp4_inspection": true,
+    "caption_punctuation_spacing": "No spaces before punctuation; QA fails if found."
   },
-  "render_revision": "animated-perception-scene-sync-v2"
+  "render_revision": "animated-perception-scene-sync-v3"
 }
