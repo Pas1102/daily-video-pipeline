@@ -336,11 +336,17 @@ def make_pexels_footage_scene_video(scene, index, total, duration, out_path, wor
         raise RuntimeError("Pexels asset has no video stream: " + str(visual.get("asset_id")))
     source_duration = float(source_info.get("format", {}).get("duration", 0))
     clip_start = float(visual.get("clip_start_seconds", 0))
-    if clip_start < 0 or clip_start + float(duration) > source_duration + 0.05:
+    available_duration = source_duration - clip_start
+    if clip_start < 0 or available_duration <= 0:
+        raise RuntimeError("Pexels clip start is outside the source video: " + str(visual.get("asset_id")))
+    # Allow a very small, visually imperceptible slowdown (maximum 8%) when
+    # narration timing exceeds a licensed source clip by a fraction.
+    speed_factor = max(1.0, float(duration) / available_duration)
+    if speed_factor > 1.08:
         raise RuntimeError(
-            "Pexels clip is too short for its narration scene: asset "
-            + str(visual.get("asset_id")) + ", source "
-            + str(round(source_duration, 2)) + "s, requested "
+            "Pexels clip is materially too short for its narration scene: asset "
+            + str(visual.get("asset_id")) + ", available "
+            + str(round(available_duration, 2)) + "s, requested "
             + str(round(float(duration), 2)) + "s."
         )
     label = re.sub(r"[\r\n]+", " ", str(visual.get("label", scene.get("title", "")))).strip()
@@ -363,6 +369,7 @@ def make_pexels_footage_scene_video(scene, index, total, duration, out_path, wor
     filter_complex = (
         "[0:v]scale=1200:2134:force_original_aspect_ratio=increase,"
         "crop=1080:1920:x='(iw-ow)*(0.5+0.10*sin(t*0.22))':y='(ih-oh)*0.5',"
+        + f"setpts=PTS*{speed_factor:.8f},"
         "setsar=1,eq=contrast=1.08:saturation=1.12:brightness=-0.015,"
         "unsharp=5:5:0.45:5:5:0.0,vignette=PI/5,"
         "drawbox=x=0:y=0:w=iw:h=190:color=black@0.34:t=fill,"
