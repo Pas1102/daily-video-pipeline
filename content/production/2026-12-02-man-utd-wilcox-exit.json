@@ -101,7 +101,7 @@
       }
     }
   ],
-  "verified_at": "2026-12-02T06:36:56+00:00",
+  "verified_at": "2026-12-02T07:03:12+00:00",
   "sources": [
     {
       "name": "Manchester United — official Jason Wilcox departure statement",
@@ -129,9 +129,46 @@
       "url": "https://huggingface.co/hexgrad/Kokoro-82M"
     },
     {
-      "name": "Kokoro inference library — MIT licence",
+      "name": "Kokoro inference library — Apache-2.0 licence",
       "type": "narration_code",
-      "url": "https://github.com/hexgrad/kokoro"
+      "url": "https://github.com/hexgrad/kokoro/blob/main/LICENSE"
+    },
+    {
+      "name": "The Guardian — Pochettino wants input into major first-team decisions",
+      "type": "corroborating",
+      "url": "https://www.theguardian.com/football/2026/nov/20/mauricio-pochettino-manchester-united-demands-say-decisions-fitness"
+    },
+    {
+      "name": "Pexels stock video — 40867848",
+      "type": "visual_asset",
+      "url": "https://www.pexels.com/video/aerial-night-view-of-illuminated-football-stadium-40867848/",
+      "download_url": "https://videos.pexels.com/video-files/40867848/17467632_1080_1920_60fps.mp4",
+      "creator": "Suarez Media",
+      "license": "Pexels License"
+    },
+    {
+      "name": "Pexels stock video — 6078634",
+      "type": "visual_asset",
+      "url": "https://www.pexels.com/video/football-players-listening-to-their-coach-6078634/",
+      "download_url": "https://videos.pexels.com/video-files/6078634/6078634-uhd_3840_2160_25fps.mp4",
+      "creator": "Tima Miroshnichenko",
+      "license": "Pexels License"
+    },
+    {
+      "name": "Pexels stock video — 9441631",
+      "type": "visual_asset",
+      "url": "https://www.pexels.com/video/a-man-planning-with-his-team-9441631/",
+      "download_url": "https://videos.pexels.com/video-files/9441631/9441631-uhd_4096_2160_24fps.mp4",
+      "creator": "Anastasia Shuraeva",
+      "license": "Pexels License"
+    },
+    {
+      "name": "Pexels stock video — 35147275",
+      "type": "visual_asset",
+      "url": "https://www.pexels.com/video/nighttime-stadium-with-illuminated-design-35147275/",
+      "download_url": "https://videos.pexels.com/video-files/35147275/14889491_1920_1080_60fps.mp4",
+      "creator": "Anna Chip",
+      "license": "Pexels License"
     },
     {
       "name": "Pexels stock video — 6077703",
@@ -142,9 +179,12 @@
       "license": "Pexels License"
     },
     {
-      "name": "The Guardian — Pochettino wants input into major first-team decisions",
-      "type": "corroborating",
-      "url": "https://www.theguardian.com/football/2026/nov/20/mauricio-pochettino-manchester-united-demands-say-decisions-fitness"
+      "name": "Pexels stock video — 40981870",
+      "type": "visual_asset",
+      "url": "https://www.pexels.com/video/energetic-crowd-cheering-at-football-stadium-40981870/",
+      "download_url": "https://videos.pexels.com/video-files/40981870/17528891_1920_1080_30fps.mp4",
+      "creator": "なかむーちょ Nakamuhcho",
+      "license": "Pexels License"
     }
   ],
   "rights": {
@@ -157,8 +197,8 @@
     "narration_model": "Kokoro-82M",
     "narration_model_license": "Apache-2.0",
     "narration_model_url": "https://huggingface.co/hexgrad/Kokoro-82M",
-    "narration_inference_code_license": "MIT",
-    "narration_inference_code_url": "https://github.com/hexgrad/kokoro",
+    "narration_inference_code_license": "Apache-2.0",
+    "narration_inference_code_url": "https://github.com/hexgrad/kokoro/blob/main/LICENSE",
     "music": "Original procedural synth generated in the cloud renderer; no third-party recording."
   },
   "editorial_notes": {
