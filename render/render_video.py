@@ -344,7 +344,9 @@ def make_pexels_footage_scene_video(scene, index, total, duration, out_path, wor
         )
     label = re.sub(r"[\r\n]+", " ", str(visual.get("label", scene.get("title", "")))).strip()
     callout = re.sub(r"[\r\n]+", " ", str(visual.get("callout", scene.get("visual_text", "")))).strip()
-    tag = "ILLUSTRATIVE STOCK • NOT MAN UTD FOOTAGE"
+    # Pexels clips are licensed illustrative context, never represented as footage
+    # from the named club, player, fixture, or incident.
+    tag = "LICENSED STOCK • ILLUSTRATIVE CONTEXT"
     if not label or not callout:
         raise ValueError("Every licensed-footage scene needs a title and a story-specific callout.")
     label_path = work / ("scene-" + str(index + 1) + "-label.txt")
@@ -354,15 +356,19 @@ def make_pexels_footage_scene_video(scene, index, total, duration, out_path, wor
     callout_path.write_text(callout, encoding="utf-8")
     tag_path.write_text(tag, encoding="utf-8")
     font_path = str(FONT_DIR / "DejaVuSans-Bold.ttf")
+    # Full-bleed footage replaces the old blurred duplicate-background layout.
+    # A restrained moving crop, filmic contrast, and small editorial lower-third
+    # let the actual shot carry the scene instead of burying it under a template.
     filter_complex = (
-        "[0:v]split=2[bg][fg];"
-        "[bg]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=28:10,eq=brightness=-0.30[bg];"
-        "[fg]scale=1080:1920:force_original_aspect_ratio=decrease[fg];"
-        "[bg][fg]overlay=(W-w)/2:(H-h)/2,setsar=1,"
-        "drawbox=x=42:y=132:w=996:h=202:color=black@0.56:t=fill,"
-        + "drawtext=fontfile=" + font_path + ":textfile=" + str(tag_path) + ":expansion=none:x=82:y=150:fontsize=19:fontcolor=0xA9D7E8:borderw=1:bordercolor=black@0.6,"
-        + "drawtext=fontfile=" + font_path + ":textfile=" + str(label_path) + ":expansion=none:x=82:y=184:fontsize=42:fontcolor=white:borderw=2:bordercolor=black@0.7,"
-        + "drawtext=fontfile=" + font_path + ":textfile=" + str(callout_path) + ":expansion=none:x=82:y=245:fontsize=29:fontcolor=0xFFE2A0:borderw=1:bordercolor=black@0.7,"
+        "[0:v]scale=1200:2134:force_original_aspect_ratio=increase,"
+        "crop=1080:1920:x='(iw-ow)*(0.5+0.10*sin(t*0.22))':y='(ih-oh)*0.5',"
+        "setsar=1,eq=contrast=1.08:saturation=1.12:brightness=-0.015,"
+        "unsharp=5:5:0.45:5:5:0.0,vignette=PI/5,"
+        "drawbox=x=0:y=0:w=iw:h=190:color=black@0.34:t=fill,"
+        "drawbox=x=0:y=ih-330:w=iw:h=330:color=black@0.48:t=fill,"
+        + "drawtext=fontfile=" + font_path + ":textfile=" + str(tag_path) + ":expansion=none:x=64:y=42:fontsize=18:fontcolor=0xB8D9E8:borderw=1:bordercolor=black@0.65,"
+        + "drawtext=fontfile=" + font_path + ":textfile=" + str(label_path) + ":expansion=none:x=64:y=88:fontsize=43:fontcolor=white:borderw=2:bordercolor=black@0.72,"
+        + "drawtext=fontfile=" + font_path + ":textfile=" + str(callout_path) + ":expansion=none:x=64:y=ih-245:fontsize=31:fontcolor=0xFFE3AE:borderw=2:bordercolor=black@0.72,"
         + "fps=30,format=yuv420p[vout]"
     )
     run([
