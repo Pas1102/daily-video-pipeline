@@ -8,6 +8,12 @@ on:
       - 'content/production/**'
       - '.github/workflows/video-renderer.yml'
   workflow_dispatch:
+    inputs:
+      production_packages:
+        description: 'Comma-separated production JSON files to render'
+        required: true
+        default: 'content/production/2026-12-02-fortnite-uefn-perception.json,content/production/2026-12-02-man-city-pro-ref.json'
+        type: string
 
 permissions:
   contents: write
@@ -51,17 +57,22 @@ jobs:
         id: render
         env:
           BEFORE_SHA: ${{ github.event.before }}
+          PRODUCTION_PACKAGES: ${{ inputs.production_packages }}
         run: |
           mkdir -p output
           shopt -s nullglob
           inputs=()
+          production_changed=false
           if [ "$GITHUB_EVENT_NAME" = "push" ] && [ -n "${BEFORE_SHA:-}" ] && [ "$BEFORE_SHA" != "0000000000000000000000000000000000000000" ]; then
             mapfile -t inputs < <(git diff --name-only "$BEFORE_SHA" "$GITHUB_SHA" -- 'content/production/*.json')
-          fi
-          production_changed=false
-          if [ "${#inputs[@]}" -gt 0 ]; then
+            if [ "${#inputs[@]}" -gt 0 ]; then
+              production_changed=true
+            fi
+          elif [ "$GITHUB_EVENT_NAME" = "workflow_dispatch" ]; then
+            IFS=',' read -r -a inputs <<< "$PRODUCTION_PACKAGES"
             production_changed=true
-          else
+          fi
+          if [ "${#inputs[@]}" -eq 0 ]; then
             inputs=(content/sample.json)
           fi
           rendered=0
