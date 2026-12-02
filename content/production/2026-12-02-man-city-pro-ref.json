@@ -38,10 +38,10 @@
       "visual_text": "Gyökeres handball appeal • no penalty after VAR",
       "narration": "First, Viktor Gyokeres was involved in a handball appeal after Josko Gvardiol's header struck his arm. VAR did not award a penalty.",
       "visual": {
-        "asset_id": "9441631",
-        "asset_url": "https://videos.pexels.com/video-files/9441631/9441631-uhd_4096_2160_24fps.mp4",
-        "asset_page_url": "https://www.pexels.com/video/a-man-planning-with-his-team-9441631/",
-        "creator": "Anastasia Shuraeva",
+        "asset_id": "6077714",
+        "asset_url": "https://videos.pexels.com/video-files/6077714/6077714-uhd_2560_1440_25fps.mp4",
+        "asset_page_url": "https://www.pexels.com/video/a-person-kicking-a-football-6077714/",
+        "creator": "Tima Miroshnichenko",
         "license": "Pexels License",
         "label": "THE HANDBALL APPEAL",
         "callout": "GYÖKERES • NO PENALTY AFTER VAR",
@@ -124,7 +124,7 @@
       "url": "https://www.reuters.com/sports/soccer/man-city-seek-explanation-pro-ref-after-contentious-arsenal-draw-2026-11-29/"
     }
   ],
-  "render_revision": "football-visuals-replaced-and-split-v2",
+  "render_revision": "football-action-footage-replaced-v3",
   "visual_mode": "licensed_pexels_football_v1",
   "platform": "youtube",
   "channel": "Prime_pas",
@@ -146,5 +146,5 @@
       "license": "Apache-2.0"
     }
   },
-  "editorial_notes": "Pexels footage is illustrative only and must not be presented as footage of the match or incidents.,The club's complaint is attributed; do not state that any alleged incident was definitely an error. Replaced unrelated architecture footage with two distinct Pexels football-action clips; split the four-incident narration into two shorter scenes so both sources are used within their native durations."
+  "editorial_notes": "Pexels footage is illustrative only and must not be presented as footage of the match or incidents.,The club's complaint is attributed; do not state that any alleged incident was definitely an error. Replaced unrelated architecture footage with two distinct Pexels football-action clips; split the four-incident narration into two shorter scenes so both sources are used within their native durations. Replaced the unrelated planning footage in the handball scene with a 12-second Pexels football-action clip, long enough for the scene."
 }
