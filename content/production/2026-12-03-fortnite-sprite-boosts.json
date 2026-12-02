@@ -145,5 +145,5 @@
     "caption_punctuation_spacing": "No spaces before punctuation; QA fails if found."
   },
   "production_note": "TikTok-only Fortnite Sprite boost story. Render in cloud; inspect actual MP4 and QA report before scheduling.",
-  "render_revision": "sprite-cached-background-streamed-rerender-v4"
+  "render_revision": "sprite-footer-caption-overlap-fixed-v5"
 }
