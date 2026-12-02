@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Render an original 9:16 narrated explainer from a reviewed JSON story package."""
-import argparse, json, math, os, re, shutil, subprocess, sys
+import argparse, json, math, os, re, shutil, subprocess, sys, urllib.request
 from pathlib import Path
+from urllib.parse import urlparse
 from PIL import Image, ImageDraw, ImageFont
 from animated_fortnite import make_animated_scene_video
 
@@ -289,6 +290,102 @@ def probe(path):
     raw = subprocess.check_output(["ffprobe","-v","error","-show_streams","-show_format","-of","json",str(path)], text=True)
     return json.loads(raw)
 
+
+def download_pexels_video(scene, work):
+    visual = scene.get("visual") or {}
+    asset_id = str(visual.get("asset_id", "")).strip()
+    asset_url = str(visual.get("asset_url", "")).strip()
+    page_url = str(visual.get("asset_page_url", "")).strip()
+    asset_host = urlparse(asset_url)
+    page_host = urlparse(page_url)
+    if not re.fullmatch(r"\\d+", asset_id):
+        raise ValueError("Pexels asset ID is missing or invalid.")
+    if asset_host.scheme != "https" or asset_host.hostname != "videos.pexels.com" or not asset_host.path.startswith("/video-files/"):
+        raise ValueError("Refusing a video asset outside the verified Pexels CDN.")
+    if page_host.scheme != "https" or page_host.hostname not in ("www.pexels.com", "pexels.com") or not page_host.path.startswith("/video/"):
+        raise ValueError("Refusing a Pexels asset without its public source page.")
+    if visual.get("license") != "Pexels License" or not visual.get("creator"):
+        raise ValueError("Every Pexels asset must include its creator and verified licence.")
+    target = work / ("pexels-" + asset_id + ".mp4")
+    if not target.exists() or target.stat().st_size < 150_000:
+        request = urllib.request.Request(
+            asset_url,
+            headers={
+                "User-Agent": "Mozilla/5.0 (compatible; PrimePasCloudRenderer/1.0)",
+                "Referer": "https://www.pexels.com/"
+            }
+        )
+        try:
+            with urllib.request.urlopen(request, timeout=120) as response, target.open("wb") as output:
+                shutil.copyfileobj(response, output)
+        except Exception as exc:
+            if target.exists():
+                target.unlink()
+            raise RuntimeError("Could not retrieve the licensed Pexels video asset " + asset_id + ": " + str(exc)) from exc
+    if not target.is_file() or target.stat().st_size < 150_000:
+        raise RuntimeError("Downloaded Pexels video is missing or unexpectedly small: " + asset_id)
+    return target
+
+def make_pexels_footage_scene_video(scene, index, total, duration, out_path, work):
+    visual = scene.get("visual") or {}
+    source = download_pexels_video(scene, work)
+    source_info = probe(source)
+    source_video = next((stream for stream in source_info.get("streams", []) if stream.get("codec_type") == "video"), None)
+    if not source_video:
+        raise RuntimeError("Pexels asset has no video stream: " + str(visual.get("asset_id")))
+    source_duration = float(source_info.get("format", {}).get("duration", 0))
+    clip_start = float(visual.get("clip_start_seconds", 0))
+    if clip_start < 0 or clip_start + float(duration) > source_duration + 0.05:
+        raise RuntimeError(
+            "Pexels clip is too short for its narration scene: asset "
+            + str(visual.get("asset_id")) + ", source "
+            + str(round(source_duration, 2)) + "s, requested "
+            + str(round(float(duration), 2)) + "s."
+        )
+    label = re.sub(r"[\\r\\n]+", " ", str(visual.get("label", scene.get("title", "")))).strip()
+    callout = re.sub(r"[\\r\\n]+", " ", str(visual.get("callout", scene.get("visual_text", "")))).strip()
+    tag = "ILLUSTRATIVE STOCK • NOT MAN UTD FOOTAGE"
+    if not label or not callout:
+        raise ValueError("Every licensed-footage scene needs a title and a story-specific callout.")
+    label_path = work / ("scene-" + str(index + 1) + "-label.txt")
+    callout_path = work / ("scene-" + str(index + 1) + "-callout.txt")
+    tag_path = work / ("scene-" + str(index + 1) + "-tag.txt")
+    label_path.write_text(label, encoding="utf-8")
+    callout_path.write_text(callout, encoding="utf-8")
+    tag_path.write_text(tag, encoding="utf-8")
+    font_path = str(FONT_DIR / "DejaVuSans-Bold.ttf")
+    filter_complex = (
+        "[0:v]split=2[bg][fg];"
+        "[bg]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=28:10,eq=brightness=-0.30[bg];"
+        "[fg]scale=1080:1920:force_original_aspect_ratio=decrease[fg];"
+        "[bg][fg]overlay=(W-w)/2:(H-h)/2,setsar=1,"
+        "drawbox=x=42:y=132:w=996:h=202:color=black@0.56:t=fill,"
+        + "drawtext=fontfile=" + font_path + ":textfile=" + str(tag_path) + ":expansion=none:x=82:y=150:fontsize=19:fontcolor=0xA9D7E8:borderw=1:bordercolor=black@0.6,"
+        + "drawtext=fontfile=" + font_path + ":textfile=" + str(label_path) + ":expansion=none:x=82:y=184:fontsize=42:fontcolor=white:borderw=2:bordercolor=black@0.7,"
+        + "drawtext=fontfile=" + font_path + ":textfile=" + str(callout_path) + ":expansion=none:x=82:y=245:fontsize=29:fontcolor=0xFFE2A0:borderw=1:bordercolor=black@0.7,"
+        + "fps=30,format=yuv420p[vout]"
+    )
+    run([
+        "ffmpeg", "-y", "-hide_banner", "-loglevel", "error",
+        "-ss", f"{clip_start:.3f}", "-i", str(source), "-t", f"{float(duration):.3f}",
+        "-filter_complex", filter_complex, "-map", "[vout]", "-an",
+        "-c:v", "libx264", "-preset", "veryfast", "-crf", "19",
+        "-r", "30", "-fps_mode", "cfr", "-video_track_timescale", "90000",
+        "-movflags", "+faststart", str(out_path)
+    ])
+    if not out_path.is_file() or out_path.stat().st_size < 100_000:
+        raise RuntimeError("Licensed-footage scene export is missing or unexpectedly small.")
+    return {
+        "asset_id": str(visual.get("asset_id")),
+        "asset_page_url": str(visual.get("asset_page_url")),
+        "asset_url": str(visual.get("asset_url")),
+        "creator": str(visual.get("creator")),
+        "license": str(visual.get("license")),
+        "source_duration_seconds": round(source_duration, 2),
+        "scene_duration_seconds": round(float(duration), 3),
+        "scene_title": str(scene.get("title", ""))
+    }
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--input", required=True)
@@ -332,11 +429,25 @@ def main():
     else:
         narration_segments = [data["narration"]]
     visual_mode = data.get("visual_mode")
-    if visual_mode:
+    if visual_mode == "licensed_pexels_football_v1":
+        rights = data.get("rights") or {}
+        if rights.get("source") != "Pexels" or rights.get("license_url") != "https://www.pexels.com/license/" or rights.get("commercial_use") is not True:
+            raise SystemExit("Football footage requires a verified free Pexels commercial-use licence.")
+        visuals = [scene.get("visual") or {} for scene in scenes]
+        required = ("asset_id", "asset_url", "asset_page_url", "creator", "license", "label", "callout")
+        if any(any(not visual.get(key) for key in required) for visual in visuals):
+            raise SystemExit("Every football scene needs its own licensed moving-video asset and story-specific overlays.")
+        if any(visual.get("license") != "Pexels License" for visual in visuals):
+            raise SystemExit("A football scene uses an unverified footage licence.")
+        if len({str(visual.get("asset_id")) for visual in visuals}) != len(scenes):
+            raise SystemExit("Football scenes must use distinct source videos; repeated stock clips are not allowed.")
+    elif visual_mode:
         if visual_mode != "animated_fortnite_perception_v1":
             raise SystemExit("Unknown visual_mode; refusing unreviewed visual fallback.")
         if any(not scene.get("visual", {}).get("kind") or not scene.get("visual", {}).get("label") for scene in scenes):
             raise SystemExit("Every animated scene needs its own visual kind and label.")
+    elif str(data.get("category", "")).upper().startswith("FOOTBALL"):
+        raise SystemExit("Football videos cannot fall back to static motion-graphic cards; licensed moving footage is required.")
     narration_txt.write_text(data["narration"], encoding="utf-8")
     voice_speed = float(data.get("voice_speed", 0.80))
     if not 0.65 <= voice_speed <= 1.10:
@@ -412,6 +523,7 @@ def main():
     music = work / "music.wav"
     make_music_bed(data["category"], audio_duration, music)
     segment_paths = []
+    scene_asset_records = []
     if len(scene_durations) != len(scenes):
         raise SystemExit("Scene narration timing does not match the number of visual scenes.")
     for i, scene in enumerate(scenes):
@@ -419,6 +531,8 @@ def main():
         mp4 = work / f"scene-{i+1:02d}.mp4"
         if visual_mode == "animated_fortnite_perception_v1":
             make_animated_scene_video(scene, i, len(scenes), scene_duration, mp4, data["category"])
+        elif visual_mode == "licensed_pexels_football_v1":
+            scene_asset_records.append(make_pexels_footage_scene_video(scene, i, len(scenes), scene_duration, mp4, work))
         else:
             png = work / f"scene-{i+1:02d}.png"
             make_scene(scene, i, len(scenes), png, data["category"])
@@ -475,10 +589,16 @@ def main():
     caption_punctuation_spacing = "clean"
     if not music.exists() or music.stat().st_size < 1000: raise SystemExit("QA FAIL: original music bed is missing.")
     if final.stat().st_size < 150_000: raise SystemExit("QA FAIL: export file is unexpectedly small.")
+    if visual_mode == "licensed_pexels_football_v1":
+        visual_description = "six distinct licensed Pexels moving-video clips with story-specific overlays; explicitly illustrative, not Manchester United footage"
+    elif visual_mode == "animated_fortnite_perception_v1":
+        visual_description = "distinct original frame-by-frame animated scenes; no static cards"
+    else:
+        visual_description = "legacy motion-graphic cards"
     report = {"file":str(final),"duration_seconds":round(duration,2),"dimensions":"1080x1920","video_codec":video.get("codec_name"),
               "audio_codec":audio.get("codec_name"),"audio_sample_rate":int(audio.get("sample_rate",0)),"audio_channels":int(audio.get("channels",0)),
               "narration_words":len(words),"file_bytes":final.stat().st_size,"caption_events":caption_events,
-              "caption_file":str(ass),"visuals":("distinct original frame-by-frame animated scenes; no static cards" if visual_mode == "animated_fortnite_perception_v1" else "legacy motion-graphic cards"),"visual_mode":visual_mode or "legacy_static_cards","scene_visual_kinds":[(s.get("visual") or {}).get("kind") for s in scenes],"asset_rights":data.get("rights",{}),"voice_speed":voice_speed,"caption_punctuation_spacing":caption_punctuation_spacing,"scene_start_seconds":scene_boundaries,"scene_durations_seconds":[round(x,3) for x in scene_durations],"voice":"Kokoro British English bf_emma",
+              "caption_file":str(ass),"visuals":visual_description,"visual_mode":visual_mode or "legacy_static_cards","scene_visual_kinds":[(s.get("visual") or {}).get("kind") for s in scenes],"scene_visual_labels":[(s.get("visual") or {}).get("label") for s in scenes],"scene_assets":scene_asset_records,"asset_rights":data.get("rights",{}),"voice_speed":voice_speed,"caption_punctuation_spacing":caption_punctuation_spacing,"scene_start_seconds":scene_boundaries,"scene_durations_seconds":[round(x,3) for x in scene_durations],"voice":"Kokoro British English bf_emma",
               "captions":"ASS word-timed lower-third captions","music":"original procedural ambient synth bed","publishing":"not performed"}
     (out/"qa-report.json").write_text(json.dumps(report,indent=2),encoding="utf-8")
     print(json.dumps(report,indent=2))
