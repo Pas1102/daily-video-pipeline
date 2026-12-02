@@ -53,7 +53,7 @@ def frame(scene, t, duration):
     d.rounded_rectangle((145,625,395,770),radius=22,fill=(25,38,62),outline=accent,width=6)
     d.rectangle((145,660,395,700),fill=(*accent,180))
     d.ellipse((250,680,290,720),fill=(255,255,255),outline=accent,width=3)
-    center(d,815,v.get("footer","2 PM UTC • DAILY"),22,(255,255,255))
+    center(d,48,"@prime_pas",15,(190,210,230))
     return img
 def make_animated_sprite_scene_video(scene,index,total,duration,out_path,category):
     """Stream unique animated frames directly to FFmpeg to avoid huge PNG intermediates."""
