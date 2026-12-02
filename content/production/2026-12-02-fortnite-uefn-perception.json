@@ -1,0 +1,139 @@
+{
+  "title": "Fortnite Creators Can Give Worlds Senses — But There’s a Catch",
+  "category": "FORTNITE CREATOR UPDATE",
+  "platform": "tiktok",
+  "channel": "@prime_pas",
+  "visual_mode": "animated_fortnite_perception_v1",
+  "voice_speed": 0.8,
+  "narration": "Fortnite creators can now give their worlds something close to senses — but there’s a catch. Epic’s v43.10 update introduced an experimental Scene Graph Perception system for UEFN. It lets creators build gameplay around what an entity can see, hear, or touch. Think of a guard detecting someone in its view, a creature reacting to a sound, or a machine responding when an object makes contact. The system uses emitters, detectors, and filtered subscriptions, so creators can decide which detections should trigger gameplay. Here’s the important limit: this is still experimental. Epic says islands using the feature cannot be published yet. And touch detection has another restriction: in this release, it does not detect player or NPC characters. So this is not a new Battle Royale feature, and it does not mean every Creative guard suddenly has smarter AI. It’s an early toolkit for creators. Would you use it to build stealth maps or interactive puzzles?",
+  "scenes": [
+    {
+      "title": "Creators can add senses",
+      "visual_text": "SIGHT • SOUND • TOUCH",
+      "narration": "Fortnite creators can now give their worlds something close to senses — but there’s a catch.",
+      "visual": {
+        "kind": "opening_world",
+        "label": "UEFN 43.10 / PERCEPTION API",
+        "description": "A generic stylised game-world lookout scans an approaching silhouette with a moving sight cone and pulsing sensor."
+      }
+    },
+    {
+      "title": "A new experimental system",
+      "visual_text": "Scene Graph Perception for UEFN",
+      "narration": "Epic’s v43.10 update introduced an experimental Scene Graph Perception system for UEFN. It lets creators build gameplay around what an entity can see, hear, or touch.",
+      "visual": {
+        "kind": "node_network",
+        "label": "SCENE GRAPH / THREE SENSES",
+        "description": "Animated emitter, detector, filter and gameplay nodes connect with moving signal pulses."
+      }
+    },
+    {
+      "title": "Three possible reactions",
+      "visual_text": "A guard sees • a creature hears • an object is touched",
+      "narration": "Think of a guard detecting someone in its view, a creature reacting to a sound, or a machine responding when an object makes contact.",
+      "visual": {
+        "kind": "three_senses",
+        "label": "SIGHT / HEARING / TOUCH",
+        "description": "Three distinct animated mini-shots show a scanning sight cone, expanding sound waves and an object making contact with a sensor pad."
+      }
+    },
+    {
+      "title": "How the system routes events",
+      "visual_text": "Emitters • detectors • filtered subscriptions",
+      "narration": "The system uses emitters, detectors, and filtered subscriptions, so creators can decide which detections should trigger gameplay.",
+      "visual": {
+        "kind": "signal_flow",
+        "label": "FILTERED DETECTION EVENTS",
+        "description": "A close-up animated signal path moves from emitter to detector to filter, then into gameplay logic."
+      }
+    },
+    {
+      "title": "The first big limitation",
+      "visual_text": "EXPERIMENTAL • ISLANDS CANNOT BE PUBLISHED",
+      "narration": "Here’s the important limit: this is still experimental. Epic says islands using the feature cannot be published yet.",
+      "visual": {
+        "kind": "experimental_gate",
+        "label": "EXPERIMENTAL / NOT PUBLISHABLE",
+        "description": "An original editor-inspired workspace animates an experimental marker and a disabled publish control; clearly illustrative, not a screenshot."
+      }
+    },
+    {
+      "title": "Touch has another restriction",
+      "visual_text": "PLAYER + NPC CHARACTERS ARE NOT DETECTED BY TOUCH",
+      "narration": "And touch detection has another restriction: in this release, it does not detect player or NPC characters.",
+      "visual": {
+        "kind": "touch_limit",
+        "label": "TOUCH LIMITATION / 43.10",
+        "description": "An object contact triggers a sensor, then a generic player-like silhouette crosses the same area while the touch detector remains inactive."
+      }
+    },
+    {
+      "title": "What it really means",
+      "visual_text": "STEALTH MAPS OR INTERACTIVE PUZZLES?",
+      "narration": "So this is not a new Battle Royale feature, and it does not mean every Creative guard suddenly has smarter AI. It’s an early toolkit for creators. Would you use it to build stealth maps or interactive puzzles?",
+      "visual": {
+        "kind": "closing_choice",
+        "label": "CREATOR TOOLKIT / YOUR IDEA?",
+        "description": "A stylised world shows independent sight and sound reactions, then lands on a moving audience question about stealth maps or puzzles."
+      }
+    }
+  ],
+  "story_angle": "A creator-focused explanation of Epic’s experimental UEFN Scene Graph Perception system, leading with what sight, hearing and touch can enable, then revealing that islands using it cannot yet be published and touch does not detect player or NPC characters in this release.",
+  "verified_at": "2026-12-02T06:02:39+00:00",
+  "verified_timezone": "Europe/London",
+  "sources": [
+    {
+      "role": "primary",
+      "name": "Epic Developer Community — 43.10 Fortnite Ecosystem Updates and Release Notes",
+      "url": "https://dev.epicgames.com/documentation/en-us/fortnite/43-10-fortnite-ecosystem-updates-and-release-notes",
+      "published_at": "2026-11-12"
+    },
+    {
+      "role": "corroborating",
+      "name": "Epic Developer Community — Perception with Scene Graph",
+      "url": "https://dev.epicgames.com/documentation/fortnite/perception-with-scene-graph",
+      "published_at": "not stated"
+    }
+  ],
+  "confirmed_facts": [
+    "Fortnite v43.10 introduced experimental Scene Graph Perception and Verse APIs for UEFN.",
+    "Epic documents built-in sight, hearing and touch senses using emitters, detectors and subscriptions.",
+    "Epic states that islands using the experimental feature cannot be published.",
+    "Epic's Perception documentation states that in 43.10 touch does not detect player or NPC characters."
+  ],
+  "editorial_caveats": [
+    "This is a UEFN creator-tool story, not a new Battle Royale gameplay feature.",
+    "Do not imply the feature is ready for public islands.",
+    "The touch limitation is specific to the documented 43.10 implementation."
+  ],
+  "rights": {
+    "video_visuals": "Original procedural vector animation authored in render/animated_fortnite.py for this production. No Fortnite screenshots, gameplay captures, map assets, character likenesses, stock footage or third-party images are used. All visuals are explicitly illustrative, not actual gameplay or UEFN screenshots.",
+    "music": "Original procedural ambient synth generated in code by render/render_video.py; no samples or third-party recordings.",
+    "narration": {
+      "model": "Kokoro-82M",
+      "voice": "bf_emma",
+      "license": "Apache-2.0",
+      "license_url": "https://huggingface.co/hexgrad/Kokoro-82M"
+    },
+    "fonts": {
+      "family": "DejaVu Sans",
+      "license": "Bitstream Vera Fonts Copyright; DejaVu modifications are public domain",
+      "license_url": "https://github.com/fontsource/font-files/blob/main/sources/dejavu-sans/license.txt"
+    }
+  },
+  "render_requirements": {
+    "target_duration_seconds": [
+      65,
+      75
+    ],
+    "minimum_duration_seconds": 60,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "scene_visuals": "Distinct frame-by-frame scene animation, not static generated cards or slow-zoom stills.",
+    "captions": "Word-timed lower-third ASS captions; no overlap with top-third action labels.",
+    "audio": "British-English Kokoro narration with original low-volume procedural synth bed.",
+    "editorial_review_required": true,
+    "publish_only_after_actual_mp4_inspection": true
+  }
+}

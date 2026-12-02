@@ -394,15 +394,18 @@ def main():
         raise SystemExit("Scene narration timing does not match the number of visual scenes.")
     for i, scene in enumerate(scenes):
         scene_duration = scene_durations[i]
-        png = work / f"scene-{i+1:02d}.png"
         mp4 = work / f"scene-{i+1:02d}.mp4"
-        make_scene(scene, i, len(scenes), png, data["category"])
-        frame_count = max(1, int(round(scene_duration * FPS)))
-        run(["ffmpeg","-y","-hide_banner","-loglevel","error","-loop","1","-framerate",str(FPS),"-i",str(png),
-             "-frames:v",str(frame_count),"-vf",
-             "zoompan=z='min(zoom+0.00035,1.05)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=1080x1920:fps=30,format=yuv420p",
-             "-an","-r",str(FPS),"-fps_mode","cfr","-c:v","libx264","-preset","veryfast","-crf","21",
-             "-video_track_timescale","90000",str(mp4)])
+        if visual_mode == "animated_fortnite_perception_v1":
+            make_animated_scene_video(scene, i, len(scenes), scene_duration, mp4, data["category"])
+        else:
+            png = work / f"scene-{i+1:02d}.png"
+            make_scene(scene, i, len(scenes), png, data["category"])
+            frame_count = max(1, int(round(scene_duration * FPS)))
+            run(["ffmpeg","-y","-hide_banner","-loglevel","error","-loop","1","-framerate",str(FPS),"-i",str(png),
+                 "-frames:v",str(frame_count),"-vf",
+                 "zoompan=z='min(zoom+0.00035,1.05)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=1080x1920:fps=30,format=yuv420p",
+                 "-an","-r",str(FPS),"-fps_mode","cfr","-c:v","libx264","-preset","veryfast","-crf","21",
+                 "-video_track_timescale","90000",str(mp4)])
         segment_paths.append(mp4)
     # Normalize every segment to a zero-based CFR timeline, then concatenate
     # explicitly in scene-array order. This avoids concat-demuxer timestamp drift.
@@ -448,7 +451,7 @@ def main():
     report = {"file":str(final),"duration_seconds":round(duration,2),"dimensions":"1080x1920","video_codec":video.get("codec_name"),
               "audio_codec":audio.get("codec_name"),"audio_sample_rate":int(audio.get("sample_rate",0)),"audio_channels":int(audio.get("channels",0)),
               "narration_words":len(words),"file_bytes":final.stat().st_size,"caption_events":caption_events,
-              "caption_file":str(ass),"visuals":"original generated motion-graphic scenes","scene_start_seconds":scene_boundaries,"scene_durations_seconds":[round(x,3) for x in scene_durations],"voice":"Kokoro British English bf_emma",
+              "caption_file":str(ass),"visuals":("distinct original frame-by-frame animated scenes; no static cards" if visual_mode == "animated_fortnite_perception_v1" else "legacy motion-graphic cards"),"visual_mode":visual_mode or "legacy_static_cards","scene_visual_kinds":[(s.get("visual") or {}).get("kind") for s in scenes],"asset_rights":data.get("rights",{}),"voice_speed":voice_speed,"scene_start_seconds":scene_boundaries,"scene_durations_seconds":[round(x,3) for x in scene_durations],"voice":"Kokoro British English bf_emma",
               "captions":"ASS word-timed lower-third captions","music":"original procedural ambient synth bed","publishing":"not performed"}
     (out/"qa-report.json").write_text(json.dumps(report,indent=2),encoding="utf-8")
     print(json.dumps(report,indent=2))

@@ -47,12 +47,17 @@ jobs:
           .venv/bin/python -m pip install --upgrade pip
           .venv/bin/pip install torch --index-url https://download.pytorch.org/whl/cpu
           .venv/bin/pip install 'kokoro>=0.9.4' soundfile pillow
-      - name: Render every production package
+      - name: Render only production packages changed by this push
         id: render
+        env:
+          BEFORE_SHA: ${{ github.event.before }}
         run: |
           mkdir -p output
           shopt -s nullglob
-          inputs=(content/production/*.json)
+          inputs=()
+          if [ "$GITHUB_EVENT_NAME" = "push" ] && [ -n "${BEFORE_SHA:-}" ] && [ "$BEFORE_SHA" != "0000000000000000000000000000000000000000" ]; then
+            mapfile -t inputs < <(git diff --name-only "$BEFORE_SHA" "$GITHUB_SHA" -- 'content/production/*.json')
+          fi
           production_changed=false
           if [ "${#inputs[@]}" -gt 0 ]; then
             production_changed=true
