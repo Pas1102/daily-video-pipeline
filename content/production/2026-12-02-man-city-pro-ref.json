@@ -1,7 +1,7 @@
 {
   "title": "Manchester City Want Answers Over Five Incidents",
   "category": "FOOTBALL NEWS",
-  "narration": "Five incidents. One formal letter. Manchester City want answers after their two-two draw with Arsenal. City wrote to refereeing body Pro Ref about five moments. First, Viktor Gyokeres was involved in a handball appeal after Josko Gvardiol's header struck his arm. VAR did not award a penalty. City also questioned two alleged hair-pulling incidents involving Jeremy Doku, one involving Jurrien Timber and another involving Bruno Guimaraes, plus an apparent elbow by Gabriel on Gianluigi Donnarumma and Max Dowman's challenge on Marc Guehi. Sky Sports reports Pro Ref acknowledged the letter and will discuss the complaints privately with City. But a club complaint is not proof of five refereeing errors. Analyst Dermot Gallagher offered different assessments, with some incidents below the threshold for action. The key question now is whether Pro Ref explains the decisions. Five moments are under scrutiny, but the debate is not settled.",
+  "narration": "Five incidents. One formal letter. Manchester City want answers after their two-two draw with Arsenal. City wrote to refereeing body Pro Ref about five moments. First, Viktor Gyokeres was involved in a handball appeal after Josko Gvardiol's header struck his arm. VAR did not award a penalty. City also questioned two alleged hair-pulling incidents involving Jeremy Doku: one involving Jurrien Timber and another involving Bruno Guimaraes. The letter also raised an apparent elbow by Gabriel on Gianluigi Donnarumma, and Max Dowman's challenge on Marc Guehi. Sky Sports reports Pro Ref acknowledged the letter and will discuss the complaints privately with City. But a club complaint is not proof of five refereeing errors. Analyst Dermot Gallagher offered different assessments, with some incidents below the threshold for action. The key question now is whether Pro Ref explains the decisions. Five moments are under scrutiny, but the debate is not settled.",
   "scenes": [
     {
       "title": "City want answers",
@@ -49,17 +49,32 @@
       }
     },
     {
-      "title": "Four other incidents",
-      "visual_text": "Doku • Donnarumma • Guehi • disputed contact",
-      "narration": "City also questioned two alleged hair-pulling incidents involving Jeremy Doku, one involving Jurrien Timber and another involving Bruno Guimaraes, plus an apparent elbow by Gabriel on Gianluigi Donnarumma and Max Dowman's challenge on Marc Guehi.",
+      "title": "Doku incidents",
+      "visual_text": "Two alleged hair-pulling incidents • Doku",
+      "narration": "City also questioned two alleged hair-pulling incidents involving Jeremy Doku: one involving Jurrien Timber and another involving Bruno Guimaraes.",
       "visual": {
-        "asset_id": "35147275",
-        "asset_url": "https://videos.pexels.com/video-files/35147275/14889491_1920_1080_60fps.mp4",
-        "asset_page_url": "https://www.pexels.com/video/nighttime-stadium-with-illuminated-design-35147275/",
-        "creator": "Anna Chip",
+        "asset_id": "6077710",
+        "asset_url": "https://videos.pexels.com/video-files/6077710/6077710-uhd_2560_1440_25fps.mp4",
+        "asset_page_url": "https://www.pexels.com/video/soccer-players-training-6077710/",
+        "creator": "Tima Miroshnichenko",
         "license": "Pexels License",
-        "label": "FOUR OTHER INCIDENTS",
-        "callout": "DOKU • GABRIEL • DOWMAN • GUEHI",
+        "label": "TWO ALLEGED DOKU INCIDENTS",
+        "callout": "TIMBER • GUIMARAES",
+        "clip_start_seconds": 0
+      }
+    },
+    {
+      "title": "Two more challenges",
+      "visual_text": "Gabriel • Donnarumma • Dowman • Guehi",
+      "narration": "The letter also raised an apparent elbow by Gabriel on Gianluigi Donnarumma, and Max Dowman's challenge on Marc Guehi.",
+      "visual": {
+        "asset_id": "6078270",
+        "asset_url": "https://videos.pexels.com/video-files/6078270/6078270-uhd_2560_1440_25fps.mp4",
+        "asset_page_url": "https://www.pexels.com/video/people-playing-football-6078270/",
+        "creator": "Tima Miroshnichenko",
+        "license": "Pexels License",
+        "label": "TWO MORE INCIDENTS",
+        "callout": "GABRIEL • DOWMAN",
         "clip_start_seconds": 0
       }
     },
@@ -109,7 +124,7 @@
       "url": "https://www.reuters.com/sports/soccer/man-city-seek-explanation-pro-ref-after-contentious-arsenal-draw-2026-11-29/"
     }
   ],
-  "render_revision": "pexels-short-clip-timing-rerender-v2",
+  "render_revision": "football-visuals-replaced-and-split-v2",
   "visual_mode": "licensed_pexels_football_v1",
   "platform": "youtube",
   "channel": "Prime_pas",
@@ -118,7 +133,7 @@
     65,
     75
   ],
-  "narration_word_count": 145,
+  "narration_word_count": 148,
   "rights": {
     "source": "Pexels",
     "license_url": "https://www.pexels.com/license/",
@@ -131,8 +146,5 @@
       "license": "Apache-2.0"
     }
   },
-  "editorial_notes": [
-    "Pexels footage is illustrative only and must not be presented as footage of the match or incidents.",
-    "The club's complaint is attributed; do not state that any alleged incident was definitely an error."
-  ]
+  "editorial_notes": "Pexels footage is illustrative only and must not be presented as footage of the match or incidents.,The club's complaint is attributed; do not state that any alleged incident was definitely an error. Replaced unrelated architecture footage with two distinct Pexels football-action clips; split the four-incident narration into two shorter scenes so both sources are used within their native durations."
 }
