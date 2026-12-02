@@ -58,7 +58,7 @@ def make_animated_sprite_scene_video(scene,index,total,duration,out_path,categor
     for n in range(count):
         frame(scene,n/FPS,duration).save(work/f"frame-{n:05d}.png")
     subprocess.run(["ffmpeg","-y","-hide_banner","-loglevel","error","-framerate",str(FPS),
-        "-i",str(work/"frame-%05d.png"),"-frames:v",str(count),"-an","-vf","format=yuv420p",
+        "-i",str(work/"frame-%05d.png"),"-frames:v",str(count),"-an","-vf","scale=1080:1920:flags=lanczos,format=yuv420p",
         "-c:v","libx264","-preset","veryfast","-crf","20","-r",str(FPS),"-fps_mode","cfr",
         "-video_track_timescale","90000",str(out_path)],check=True)
     if not Path(out_path).is_file() or Path(out_path).stat().st_size<50000:
