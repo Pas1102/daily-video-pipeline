@@ -368,7 +368,7 @@ def make_pexels_footage_scene_video(scene, index, total, duration, out_path, wor
         "drawbox=x=0:y=ih-330:w=iw:h=330:color=black@0.48:t=fill,"
         + "drawtext=fontfile=" + font_path + ":textfile=" + str(tag_path) + ":expansion=none:x=64:y=42:fontsize=18:fontcolor=0xB8D9E8:borderw=1:bordercolor=black@0.65,"
         + "drawtext=fontfile=" + font_path + ":textfile=" + str(label_path) + ":expansion=none:x=64:y=88:fontsize=43:fontcolor=white:borderw=2:bordercolor=black@0.72,"
-        + "drawtext=fontfile=" + font_path + ":textfile=" + str(callout_path) + ":expansion=none:x=64:y=ih-245:fontsize=31:fontcolor=0xFFE3AE:borderw=2:bordercolor=black@0.72,"
+        + "drawtext=fontfile=" + font_path + ":textfile=" + str(callout_path) + ":expansion=none:x=64:y=h-245:fontsize=31:fontcolor=0xFFE3AE:borderw=2:bordercolor=black@0.72,"
         + "fps=30,format=yuv420p[vout]"
     )
     run([
