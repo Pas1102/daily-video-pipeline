@@ -5,6 +5,7 @@ from pathlib import Path
 from urllib.parse import urlparse
 from PIL import Image, ImageDraw, ImageFont
 from animated_fortnite import make_animated_scene_video
+from animated_sprite_boosts import make_animated_sprite_scene_video
 
 W, H, FPS = 1080, 1920, 30
 ROOT = Path(__file__).resolve().parents[1]
@@ -458,10 +459,18 @@ def main():
                    "experimental_gate", "touch_limit", "closing_choice"}
         if any(kind not in allowed for kind in kinds):
             raise SystemExit("Animated UEFN story contains an unsupported visual scene.")
+    elif visual_mode == "animated_sprite_boosts_v1":
+        rights = data.get("rights") or {}
+        if rights.get("video_visuals") is None:
+            raise SystemExit("Sprite animation requires an explicit illustrative-visuals rights declaration.")
+        allowed = {"intro", "fortune", "cursed", "gold", "rewards", "rotation", "closing"}
+        kinds = [str((scene.get("visual") or {}).get("kind", "")) for scene in scenes]
+        if any(kind not in allowed for kind in kinds):
+            raise SystemExit("Sprite story contains an unsupported animated scene.")
     elif visual_mode:
         raise SystemExit(
             "This visual mode is not approved. Use licensed moving football footage "
-            "or the explicitly rights-cleared UEFN procedural animation mode."
+            "or an explicitly rights-cleared original animation mode."
         )
     elif str(data.get("category", "")).upper().startswith(("FOOTBALL", "FORTNITE")):
         raise SystemExit(
@@ -552,6 +561,8 @@ def main():
         mp4 = work / f"scene-{i+1:02d}.mp4"
         if visual_mode == "animated_fortnite_perception_v1":
             make_animated_scene_video(scene, i, len(scenes), scene_duration, mp4, data["category"])
+        elif visual_mode == "animated_sprite_boosts_v1":
+            make_animated_sprite_scene_video(scene, i, len(scenes), scene_duration, mp4, data["category"])
         elif visual_mode == "licensed_pexels_football_v1":
             scene_asset_records.append(make_pexels_footage_scene_video(scene, i, len(scenes), scene_duration, mp4, work))
         else:
@@ -613,7 +624,9 @@ def main():
     if visual_mode == "licensed_pexels_football_v1":
         visual_description = "six distinct licensed Pexels moving-video clips with story-specific overlays; explicitly illustrative, not Manchester United footage"
     elif visual_mode == "animated_fortnite_perception_v1":
-        visual_description = "distinct original frame-by-frame animated scenes; no static cards"
+        visual_description = "distinct original frame-by-frame animated UEFN explainer scenes; not gameplay"
+    elif visual_mode == "animated_sprite_boosts_v1":
+        visual_description = "distinct original frame-by-frame animated Sprite infographic scenes; not gameplay"
     else:
         visual_description = "legacy motion-graphic cards"
     report = {"file":str(final),"duration_seconds":round(duration,2),"dimensions":"1080x1920","video_codec":video.get("codec_name"),
