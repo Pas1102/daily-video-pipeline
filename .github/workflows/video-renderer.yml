@@ -3,8 +3,6 @@ name: Cloud video renderer test
 on:
   push:
     paths:
-      - 'render/**'
-      - 'content/sample.json'
       - 'content/production/**'
       - '.github/workflows/video-renderer.yml'
   workflow_dispatch:
