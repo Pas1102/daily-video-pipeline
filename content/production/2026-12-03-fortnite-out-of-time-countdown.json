@@ -5,7 +5,7 @@
   "channel": "@prime_pas",
   "visual_mode": "animated_chapter_finale_v1",
   "voice_speed": 0.8,
-  "narration": "Fortnite's Chapter Seven finale is this Saturday. Epic calls it a one-time-only event. Here's the key information before it begins. The Out of Time event centres on the Mega Chest, with a musical performance set to reveal who's behind the Captain X mask. Epic says this marks the end of Chapter Seven and the beginning of something new. The performance itself happens only once. Doors open at 1:20 pm Eastern, with the event starting at 2. In the UK, that's 6:20 and 7 pm on Saturday. Everyone attending gets one random Gold Captain outfit they don't own from this season, plus the Out of Time loading screen. Log in from 9 am to 3 pm Eastern for the Community Brella, Gold Streak Wrap and Hope's Rucksack Back Bling. That's 2 to 8 pm UK time. Finish your matches first, then choose the Out of Time playlist in Discover and arrive early.",
+  "narration": "Fortnite's Chapter Seven finale is this Saturday. Epic calls it a one-time-only event. Here's the key information before it begins. The Out of Time event centres on the Mega Chest, with a musical performance set to reveal who's behind the Captain X mask. Epic says this marks the end of Chapter Seven and the beginning of something new. The performance itself happens only once. Doors open at 1:20 pm Eastern, with the event starting at 2. In the UK, that's 6:20 and 7 pm on Saturday. Everyone attending gets one random Gold Captain outfit they don't own from this season, plus the Out of Time loading screen. Log in from 9 am to 3 pm Eastern for the Golden Community Brella, Gold Streak Wrap and Hope's Rucksack Back Bling. That's 2 to 8 pm UK time. Finish your matches first, then choose the Out of Time playlist in Discover and arrive early.",
   "scenes": [
     {
       "title": "Chapter Seven ends on Saturday",
@@ -55,7 +55,7 @@
     {
       "title": "Free login rewards and final reminder",
       "visual_text": "2 PM–8 PM UK • 5 DECEMBER",
-      "narration": "Log in from 9 am to 3 pm Eastern for the Community Brella, Gold Streak Wrap and Hope's Rucksack Back Bling. That's 2 to 8 pm UK time. Finish your matches first, then choose the Out of Time playlist in Discover and arrive early.",
+      "narration": "Log in from 9 am to 3 pm Eastern for the Golden Community Brella, Gold Streak Wrap and Hope's Rucksack Back Bling. That's 2 to 8 pm UK time. Finish your matches first, then choose the Out of Time playlist in Discover and arrive early.",
       "visual": {
         "kind": "countdown",
         "headline": "SATURDAY 5 DECEMBER"
@@ -63,7 +63,7 @@
     }
   ],
   "story_angle": "A practical UK-timed countdown to Epic's one-time Out of Time Chapter Seven finale, with Captain X reveal, attendance reward and login reward window.",
-  "verified_at": "2026-12-03T06:25:00+00:00",
+  "verified_at": "2026-12-03T06:37:17+00:00",
   "verified_timezone": "Europe/London",
   "sources": [
     {
@@ -73,14 +73,15 @@
       "published_at": "2026-11-28"
     },
     {
-      "role": "corroborating",
-      "name": "Fortnite by Epic — official news and Battle Royale community highlights",
-      "url": "https://www.fortnite.com/@epic/battle-royale?lang=en-US"
+      "role": "primary",
+      "name": "Epic Games Store — Out of Time Chapter Finale Event | December 5",
+      "url": "https://store.epicgames.com/news/out-of-time-chapter-finale-event-or-december-5",
+      "published_at": "2026-11-30"
     }
   ],
   "confirmed_facts": [
     "Epic's Out of Time event is on Saturday, December 5, 2026, and is described as a one-time-only musical performance.",
-    "The Mega Chest is about to open and the event reveals who is behind the Captain X mask.",
+    "The Mega Chest is about to open and the event reveals who's behind the Captain X mask.",
     "Doors open at 1:20 PM ET and the event starts at 2:00 PM ET.",
     "Attendees receive one random Gold Captain Outfit they do not already own from this season and the Out of Time Loading Screen.",
     "Logging in between 9:00 AM and 3:00 PM ET on December 5 earns the Golden Community Brella, Gold Streak Wrap and Hope's Rucksack Back Bling.",
@@ -117,5 +118,5 @@
     "caption_punctuation_spacing": "No spaces before punctuation; QA fails if found."
   },
   "production_note": "Fortnite-only TikTok package. Render on GitHub-hosted cloud runner, inspect actual MP4 frames and audio, and publish only if editorial and technical QA pass.",
-  "render_revision": "out-of-time-six-cinematic-scenes-v1"
+  "render_revision": "out-of-time-six-cinematic-scenes-v2-caption-safe-area"
 }
