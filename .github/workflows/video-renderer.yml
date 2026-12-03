@@ -1,4 +1,4 @@
-name: Cloud video renderer test
+name: Cloud video production
 
 on:
   push:
@@ -89,6 +89,16 @@ jobs:
             fi
             grep -q "EDITORIAL BLOCK: Fortnite videos require genuine, rights-cleared gameplay footage" /tmp/fortnite-block-test.log
             echo "Renderer syntax and Fortnite fail-closed guard tests passed."
+            {
+              echo "## Renderer smoke test passed"
+              echo ""
+              echo "- Python syntax and dependency checks: passed."
+              echo "- Fortnite fail-closed safety guard: passed."
+              echo "- **No production video was rendered in this run.**"
+              echo "- No MP4, QA report, release asset, or Buffer handoff was created."
+              echo ""
+              echo "A production package change or explicit workflow dispatch is required for a real render."
+            } >> "$GITHUB_STEP_SUMMARY"
             exit 0
           fi
           rendered=0
@@ -109,6 +119,14 @@ jobs:
           fi
           echo "production_changed=$production_changed" >> "$GITHUB_OUTPUT"
           echo "has_output=true" >> "$GITHUB_OUTPUT"
+          {
+            echo "## Production render completed"
+            echo ""
+            echo "- Rendered packages: $rendered"
+            echo "- MP4 and QA report files: verified present."
+            echo "- Release publishing runs only after this step succeeds."
+            echo "- Editorial review is still required before Buffer scheduling."
+          } >> "$GITHUB_STEP_SUMMARY"
       - name: Upload rendered MP4s and QA reports
         if: steps.render.outputs.has_output == 'true'
         uses: actions/upload-artifact@v4
