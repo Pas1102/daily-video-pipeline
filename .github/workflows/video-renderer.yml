@@ -78,7 +78,17 @@ jobs:
           if [ "${#inputs[@]}" -eq 0 ]; then
             echo "production_changed=false" >> "$GITHUB_OUTPUT"
             echo "has_output=false" >> "$GITHUB_OUTPUT"
-            echo "No production package changed; skipping render."
+            echo "No production package changed; running renderer code smoke tests."
+            .venv/bin/python -m py_compile render/*.py
+            cat > /tmp/fortnite-block-test.json <<'JSON'
+          {"title":"QA guard test","category":"FORTNITE TEST","narration":"This is a renderer guard test.","scenes":[{"title":"Test 1","narration":"This is a renderer guard test."},{"title":"Test 2","narration":"This is a renderer guard test."},{"title":"Test 3","narration":"This is a renderer guard test."},{"title":"Test 4","narration":"This is a renderer guard test."}],"visual_mode":"animated_sprite_boosts_v1"}
+          JSON
+            if .venv/bin/python render/render_video.py --input /tmp/fortnite-block-test.json --output /tmp/fortnite-block-test > /tmp/fortnite-block-test.log 2>&1; then
+              echo "ERROR: Fortnite illustrative video was not blocked." >&2
+              exit 1
+            fi
+            grep -q "EDITORIAL BLOCK: Fortnite videos require genuine, rights-cleared gameplay footage" /tmp/fortnite-block-test.log
+            echo "Renderer syntax and Fortnite fail-closed guard tests passed."
             exit 0
           fi
           rendered=0
