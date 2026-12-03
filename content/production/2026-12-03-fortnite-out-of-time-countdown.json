@@ -1,0 +1,121 @@
+{
+  "title": "Fortnite Chapter Seven Finale: Out of Time — Everything to Know",
+  "category": "FORTNITE BATTLE ROYALE EVENT",
+  "platform": "tiktok",
+  "channel": "@prime_pas",
+  "visual_mode": "animated_chapter_finale_v1",
+  "voice_speed": 0.8,
+  "narration": "Fortnite's Chapter Seven finale is happening this Saturday, and Epic says this is a one-time-only event. Here's what you need to know before it begins. The Out of Time event centres on the Mega Chest, with Epic promising to reveal who's behind the Captain X mask during a musical performance. The mystery is the main attraction, and Epic describes the performance as a one-time-only moment marking the end of Chapter Seven and the start of something new. Doors open at 1:20 pm Eastern, and the event starts at 2 pm Eastern. In the UK, that's 6:20 and 7 pm on Saturday. Everyone who attends gets one random Gold Captain outfit they don't already own from this season, plus the Out of Time loading screen. Epic also says log in between 9 am and 3 pm Eastern for the Golden Community Brella, Gold Streak Wrap and Hope's Rucksack Back Bling. That's 2 pm to 8 pm UK time. Finish your matches before doors open, select the Out of Time playlist in Discover, and get there early. Chapter Seven ends, and something new begins.",
+  "scenes": [
+    {
+      "title": "Chapter Seven ends on Saturday",
+      "visual_text": "OUT OF TIME • 5 DECEMBER",
+      "narration": "Fortnite's Chapter Seven finale is happening this Saturday, and Epic says this is a one-time-only event. Here's what you need to know before it begins.",
+      "visual": {
+        "kind": "opening",
+        "headline": "THE FINAL CHAPTER"
+      }
+    },
+    {
+      "title": "The Mega Chest and Captain X",
+      "visual_text": "WHO IS BEHIND THE MASK?",
+      "narration": "The Out of Time event centres on the Mega Chest, with Epic promising to reveal who's behind the Captain X mask during a musical performance.",
+      "visual": {
+        "kind": "vault",
+        "headline": "THE MEGA CHEST OPENS"
+      }
+    },
+    {
+      "title": "A mystery is about to be revealed",
+      "visual_text": "ONE-TIME-ONLY MUSICAL PERFORMANCE",
+      "narration": "The mystery is the main attraction, and Epic describes the performance as a one-time-only moment marking the end of Chapter Seven and the start of something new.",
+      "visual": {
+        "kind": "mystery",
+        "headline": "WHO IS CAPTAIN X?"
+      }
+    },
+    {
+      "title": "Doors open before the show",
+      "visual_text": "6:20 PM DOORS • 7 PM EVENT UK",
+      "narration": "Doors open at 1:20 pm Eastern, and the event starts at 2 pm Eastern. In the UK, that's 6:20 and 7 pm on Saturday.",
+      "visual": {
+        "kind": "stage",
+        "headline": "GET THERE EARLY"
+      }
+    },
+    {
+      "title": "Everyone attending gets a reward",
+      "visual_text": "ONE RANDOM GOLD CAPTAIN OUTFIT",
+      "narration": "Everyone who attends gets one random Gold Captain outfit they don't already own from this season, plus the Out of Time loading screen.",
+      "visual": {
+        "kind": "rewards",
+        "headline": "ATTEND • UNLOCK REWARDS"
+      }
+    },
+    {
+      "title": "Free login rewards and final reminder",
+      "visual_text": "2 PM–8 PM UK • 5 DECEMBER",
+      "narration": "Epic also says log in between 9 am and 3 pm Eastern for the Golden Community Brella, Gold Streak Wrap and Hope's Rucksack Back Bling. That's 2 pm to 8 pm UK time. Finish your matches before doors open, select the Out of Time playlist in Discover, and get there early. Chapter Seven ends, and something new begins.",
+      "visual": {
+        "kind": "countdown",
+        "headline": "SATURDAY 5 DECEMBER"
+      }
+    }
+  ],
+  "story_angle": "A practical UK-timed countdown to Epic's one-time Out of Time Chapter Seven finale, with Captain X reveal, attendance reward and login reward window.",
+  "verified_at": "2026-12-03T06:25:00+00:00",
+  "verified_timezone": "Europe/London",
+  "sources": [
+    {
+      "role": "primary",
+      "name": "Epic Games — Out of Time Chapter Finale Event | December 5",
+      "url": "https://www.fortnite.com/news/out-of-time-chapter-finale-event-or-december-5",
+      "published_at": "2026-11-28"
+    },
+    {
+      "role": "corroborating",
+      "name": "Fortnite by Epic — official news and Battle Royale community highlights",
+      "url": "https://www.fortnite.com/@epic/battle-royale?lang=en-US"
+    }
+  ],
+  "confirmed_facts": [
+    "Epic's Out of Time event is on Saturday, December 5, 2026, and is described as a one-time-only musical performance.",
+    "The Mega Chest is about to open and the event reveals who is behind the Captain X mask.",
+    "Doors open at 1:20 PM ET and the event starts at 2:00 PM ET.",
+    "Attendees receive one random Gold Captain Outfit they do not already own from this season and the Out of Time Loading Screen.",
+    "Logging in between 9:00 AM and 3:00 PM ET on December 5 earns the Golden Community Brella, Gold Streak Wrap and Hope's Rucksack Back Bling.",
+    "On December 5, Eastern Time is UTC-5 and the UK is on GMT: doors 6:20 PM, event 7:00 PM, login reward window 2:00 PM–8:00 PM UK."
+  ],
+  "editorial_caveats": [
+    "Do not imply that the event is already live; it is scheduled for December 5.",
+    "Original illustrative animation only; it is not Fortnite gameplay or official game footage.",
+    "Do not suggest that a particular outfit is guaranteed; Epic says attendees receive one random outfit they do not already own from this season."
+  ],
+  "rights": {
+    "video_visuals": "Original procedural cinematic illustrations generated in render/animated_chapter_finale.py. No Fortnite gameplay, screenshots, map assets, logos, character likenesses, or third-party images. Captain X is represented by an anonymous original silhouette, not a copied character.",
+    "music": "Original procedural synth bed generated by render/render_video.py; no third-party recording or copyrighted track.",
+    "narration": {
+      "model": "Kokoro-82M",
+      "voice": "bf_emma",
+      "license": "Apache-2.0"
+    }
+  },
+  "render_requirements": {
+    "target_duration_seconds": [
+      65,
+      75
+    ],
+    "minimum_duration_seconds": 60,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "scene_visuals": "Six distinct original frame-by-frame cinematic environments: floating island and rift, opening Mega Chest, anonymous masked figure, live performance stage, gold reward silhouettes, and event countdown doors.",
+    "captions": "Word-timed ASS captions in the lower third; verify punctuation, timing, readability and overlap.",
+    "audio": "British-English Kokoro narration with original low-volume procedural synth bed.",
+    "editorial_review_required": true,
+    "publish_only_after_actual_mp4_inspection": true,
+    "caption_punctuation_spacing": "No spaces before punctuation; QA fails if found."
+  },
+  "production_note": "Fortnite-only TikTok package. Render on GitHub-hosted cloud runner, inspect actual MP4 frames and audio, and publish only if editorial and technical QA pass.",
+  "render_revision": "out-of-time-six-cinematic-scenes-v1"
+}
