@@ -6,6 +6,7 @@ from urllib.parse import urlparse
 from PIL import Image, ImageDraw, ImageFont
 from animated_fortnite import make_animated_scene_video
 from animated_sprite_boosts import make_animated_sprite_scene_video
+from animated_chapter_finale import make_animated_chapter_finale_scene_video
 
 W, H, FPS = 1080, 1920, 30
 ROOT = Path(__file__).resolve().parents[1]
@@ -474,6 +475,14 @@ def main():
         kinds = [str((scene.get("visual") or {}).get("kind", "")) for scene in scenes]
         if any(kind not in allowed for kind in kinds):
             raise SystemExit("Sprite story contains an unsupported animated scene.")
+    elif visual_mode == "animated_chapter_finale_v1":
+        rights = data.get("rights") or {}
+        if rights.get("video_visuals") is None or rights.get("music") is None:
+            raise SystemExit("Finale animation requires explicit original-visual and audio rights declarations.")
+        allowed = {"opening", "vault", "mystery", "stage", "rewards", "countdown"}
+        kinds = [str((scene.get("visual") or {}).get("kind", "")) for scene in scenes]
+        if len(set(kinds)) != len(scenes) or any(kind not in allowed for kind in kinds):
+            raise SystemExit("Finale story requires distinct supported animated environments for every scene.")
     elif visual_mode:
         raise SystemExit(
             "This visual mode is not approved. Use licensed moving football footage "
@@ -570,6 +579,8 @@ def main():
             make_animated_scene_video(scene, i, len(scenes), scene_duration, mp4, data["category"])
         elif visual_mode == "animated_sprite_boosts_v1":
             make_animated_sprite_scene_video(scene, i, len(scenes), scene_duration, mp4, data["category"])
+        elif visual_mode == "animated_chapter_finale_v1":
+            make_animated_chapter_finale_scene_video(scene, i, len(scenes), scene_duration, mp4, data["category"])
         elif visual_mode == "licensed_pexels_football_v1":
             scene_asset_records.append(make_pexels_footage_scene_video(scene, i, len(scenes), scene_duration, mp4, work))
         else:
@@ -634,6 +645,8 @@ def main():
         visual_description = "distinct original frame-by-frame animated UEFN explainer scenes; not gameplay"
     elif visual_mode == "animated_sprite_boosts_v1":
         visual_description = "distinct original frame-by-frame animated Sprite infographic scenes; not gameplay"
+    elif visual_mode == "animated_chapter_finale_v1":
+        visual_description = "six distinct original cinematic animated environments: island rift, opening mega vault, anonymous masked captain, concert stage, reward lineup and event countdown; not gameplay"
     else:
         visual_description = "legacy motion-graphic cards"
     report = {"file":str(final),"duration_seconds":round(duration,2),"dimensions":"1080x1920","video_codec":video.get("codec_name"),
