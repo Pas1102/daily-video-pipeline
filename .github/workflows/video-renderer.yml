@@ -67,7 +67,7 @@ jobs:
           inputs=()
           production_changed=false
           if [ "$GITHUB_EVENT_NAME" = "push" ] && [ -n "${BEFORE_SHA:-}" ] && [ "$BEFORE_SHA" != "0000000000000000000000000000000000000000" ]; then
-            mapfile -t inputs < <(git diff --name-only "$BEFORE_SHA" "$GITHUB_SHA" -- 'content/production/*.json')
+            mapfile -t inputs < <(git diff --name-only "$BEFORE_SHA" "$GITHUB_SHA" -- content/production)
             if [ "${#inputs[@]}" -gt 0 ]; then
               production_changed=true
             fi
@@ -76,7 +76,10 @@ jobs:
             production_changed=true
           fi
           if [ "${#inputs[@]}" -eq 0 ]; then
-            inputs=(content/sample.json)
+            echo "production_changed=false" >> "$GITHUB_OUTPUT"
+            echo "has_output=false" >> "$GITHUB_OUTPUT"
+            echo "No production package changed; skipping render."
+            exit 0
           fi
           rendered=0
           for input in "${inputs[@]}"; do
@@ -95,7 +98,9 @@ jobs:
             test "$report_count" -eq "${#inputs[@]}"
           fi
           echo "production_changed=$production_changed" >> "$GITHUB_OUTPUT"
+          echo "has_output=true" >> "$GITHUB_OUTPUT"
       - name: Upload rendered MP4s and QA reports
+        if: steps.render.outputs.has_output == 'true'
         uses: actions/upload-artifact@v4
         with:
           name: production-render-${{ github.run_id }}
@@ -105,7 +110,7 @@ jobs:
           retention-days: 7
           if-no-files-found: error
       - name: Publish MP4s to a public release for Buffer ingestion
-        if: steps.render.outputs.production_changed == 'true'
+        if: steps.render.outputs.production_changed == 'true' && steps.render.outputs.has_output == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
