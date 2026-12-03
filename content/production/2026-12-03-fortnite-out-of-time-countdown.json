@@ -63,7 +63,7 @@
     }
   ],
   "story_angle": "A practical UK-timed countdown to Epic's one-time Out of Time Chapter Seven finale, with Captain X reveal, attendance reward and login reward window.",
-  "verified_at": "2026-12-03T06:37:17+00:00",
+  "verified_at": "2026-12-03T06:38:30+00:00",
   "verified_timezone": "Europe/London",
   "sources": [
     {
@@ -118,5 +118,5 @@
     "caption_punctuation_spacing": "No spaces before punctuation; QA fails if found."
   },
   "production_note": "Fortnite-only TikTok package. Render on GitHub-hosted cloud runner, inspect actual MP4 frames and audio, and publish only if editorial and technical QA pass.",
-  "render_revision": "out-of-time-six-cinematic-scenes-v2-caption-safe-area"
+  "render_revision": "out-of-time-six-cinematic-scenes-v3-optimized-caption-safe-area"
 }
