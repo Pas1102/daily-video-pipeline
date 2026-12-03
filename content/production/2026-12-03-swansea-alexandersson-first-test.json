@@ -1,0 +1,148 @@
+{
+  "title": "Swansea's New Boss Has a Big First Test",
+  "category": "FOOTBALL NEWS",
+  "narration": "Swansea have a new head coach — and his first test is only days away. Freyr Alexandersson has joined from Norwegian side Rosenborg on a deal running to summer 2030. He replaces Vitor Matos, who left for Strasbourg last month. Alexandersson starts immediately, so there is no long settling-in period before the next Championship match. That first match is away to Bristol City on Saturday. Swansea are seventh after eighteen league games, putting the new coach straight into a promotion race rather than a rebuild from the bottom. But the appointment is not being sold as a total tactical reset. Chief executive Tom Gorringe says Alexandersson's high-tempo attacking approach fits the identity Swansea already want to build. Alexandersson has also signalled continuity. He says there may be tweaks, but the intensity and attacking intention should remain. Long-time colleague Jonathan Hartmann joins him as assistant head coach. So the real story is the balance: a new manager, a familiar style, and almost no preparation time. His first job is to keep the momentum from the Cardiff derby win and show Swansea's play-off position can become a genuine promotion push. The plan is clear. Saturday is the first evidence.",
+  "narration_word_count": 196,
+  "target_duration_seconds": {
+    "min": 65,
+    "max": 75
+  },
+  "voice_speed": 0.84,
+  "visual_mode": "licensed_pexels_football_v1",
+  "editorial_status": "BLOCKED_NOT_PUBLISH_READY",
+  "editorial_approval": false,
+  "block_reason": "No distinct, scene-matched Pexels moving-video assets with verified direct download URLs and creator records were confirmed for this story during this run. The renderer must not substitute static cards or generic gradients.",
+  "captions": {
+    "text": "Swansea have a new head coach — and his first test is only days away. Freyr Alexandersson has joined from Norwegian side Rosenborg on a deal running to summer 2030. He replaces Vitor Matos, who left for Strasbourg last month. Alexandersson starts immediately, so there is no long settling-in period before the next Championship match. That first match is away to Bristol City on Saturday. Swansea are seventh after eighteen league games, putting the new coach straight into a promotion race rather than a rebuild from the bottom. But the appointment is not being sold as a total tactical reset. Chief executive Tom Gorringe says Alexandersson's high-tempo attacking approach fits the identity Swansea already want to build. Alexandersson has also signalled continuity. He says there may be tweaks, but the intensity and attacking intention should remain. Long-time colleague Jonathan Hartmann joins him as assistant head coach. So the real story is the balance: a new manager, a familiar style, and almost no preparation time. His first job is to keep the momentum from the Cardiff derby win and show Swansea's play-off position can become a genuine promotion push. The plan is clear. Saturday is the first evidence.",
+    "method": "Generate word-aligned captions from the approved narration during cloud rendering; keep captions in the lower third, within safe margins, and subordinate to footage.",
+    "status": "TEXT_READY_TIMING_NOT_RENDERED"
+  },
+  "scenes": [
+    {
+      "title": "A new manager, immediately under pressure",
+      "visual_text": "FREYR ALEXANDERSSON • DEAL TO 2030",
+      "narration": "Swansea have a new head coach — and his first test is only days away. Freyr Alexandersson has joined from Norwegian side Rosenborg on a deal running to summer 2030.",
+      "shot_plan": "A dynamic, rights-cleared moving shot of a senior football coach walking onto a training pitch; use only generic stock clearly labelled illustrative, not Swansea footage. Overlay a clean name-and-contract timeline.",
+      "visual": {
+        "status": "PENDING_VERIFIED_RIGHTS_CLEARED_MOVING_ASSET",
+        "required_source": "Pexels or equivalent with verified commercial reuse licence",
+        "license": "PENDING",
+        "label": "LICENSED STOCK • ILLUSTRATIVE CONTEXT",
+        "callout": "FREYR ALEXANDERSSON • DEAL TO 2030"
+      }
+    },
+    {
+      "title": "Why Swansea needed a new appointment",
+      "visual_text": "MATOS LEFT FOR STRASBOURG",
+      "narration": "He replaces Vitor Matos, who left for Strasbourg last month. Alexandersson starts immediately, so there is no long settling-in period before the next Championship match.",
+      "shot_plan": "Distinct moving shot of a professional training ground being prepared before a session; add a simple animated managerial handover timeline, without implying the footage depicts either club.",
+      "visual": {
+        "status": "PENDING_VERIFIED_RIGHTS_CLEARED_MOVING_ASSET",
+        "required_source": "Pexels or equivalent with verified commercial reuse licence",
+        "license": "PENDING",
+        "label": "LICENSED STOCK • ILLUSTRATIVE CONTEXT",
+        "callout": "MATOS LEFT FOR STRASBOURG"
+      }
+    },
+    {
+      "title": "First assignment: Bristol City away",
+      "visual_text": "SATURDAY • AWAY AT BRISTOL CITY",
+      "narration": "That first match is away to Bristol City on Saturday. Swansea are seventh after eighteen league games, putting the new coach straight into a promotion race rather than a rebuild from the bottom.",
+      "shot_plan": "Moving stadium approach and matchday warm-up footage, licensed and explicitly illustrative; use a compact fixture card and a Championship table-position graphic.",
+      "visual": {
+        "status": "PENDING_VERIFIED_RIGHTS_CLEARED_MOVING_ASSET",
+        "required_source": "Pexels or equivalent with verified commercial reuse licence",
+        "license": "PENDING",
+        "label": "LICENSED STOCK • ILLUSTRATIVE CONTEXT",
+        "callout": "SATURDAY • AWAY AT BRISTOL CITY"
+      }
+    },
+    {
+      "title": "Not a complete tactical reset",
+      "visual_text": "HIGH TEMPO • ATTACKING IDENTITY",
+      "narration": "But the appointment is not being sold as a total tactical reset. Chief executive Tom Gorringe says Alexandersson's high-tempo attacking approach fits the identity Swansea already want to build.",
+      "shot_plan": "A distinct moving shot of a coach directing a training drill, with a purposeful animated tactical-board graphic showing pressing lanes and forward movement.",
+      "visual": {
+        "status": "PENDING_VERIFIED_RIGHTS_CLEARED_MOVING_ASSET",
+        "required_source": "Pexels or equivalent with verified commercial reuse licence",
+        "license": "PENDING",
+        "label": "LICENSED STOCK • ILLUSTRATIVE CONTEXT",
+        "callout": "HIGH TEMPO • ATTACKING IDENTITY"
+      }
+    },
+    {
+      "title": "Continuity in the coaching staff",
+      "visual_text": "JONATHAN HARTMANN JOINS AS ASSISTANT",
+      "narration": "Alexandersson has also signalled continuity. He says there may be tweaks, but the intensity and attacking intention should remain. Long-time colleague Jonathan Hartmann joins him as assistant head coach.",
+      "shot_plan": "Moving team huddle or coaching discussion, clearly labelled illustrative stock; use a restrained two-person staff-role graphic, no fabricated portraits.",
+      "visual": {
+        "status": "PENDING_VERIFIED_RIGHTS_CLEARED_MOVING_ASSET",
+        "required_source": "Pexels or equivalent with verified commercial reuse licence",
+        "license": "PENDING",
+        "label": "LICENSED STOCK • ILLUSTRATIVE CONTEXT",
+        "callout": "JONATHAN HARTMANN JOINS AS ASSISTANT"
+      }
+    },
+    {
+      "title": "The first test starts now",
+      "visual_text": "CAN THE SWANS TURN MOMENTUM INTO A PUSH?",
+      "narration": "So the real story is the balance: a new manager, a familiar style, and almost no preparation time. His first job is to keep the momentum from the Cardiff derby win and show Swansea's play-off position can become a genuine promotion push. The plan is clear. Saturday is the first evidence.",
+      "shot_plan": "Distinct moving shot of players warming up and an away-end crowd; finish with an animated Saturday countdown and the question of whether Swansea can sustain their play-off push.",
+      "visual": {
+        "status": "PENDING_VERIFIED_RIGHTS_CLEARED_MOVING_ASSET",
+        "required_source": "Pexels or equivalent with verified commercial reuse licence",
+        "license": "PENDING",
+        "label": "LICENSED STOCK • ILLUSTRATIVE CONTEXT",
+        "callout": "CAN THE SWANS TURN MOMENTUM INTO A PUSH?"
+      }
+    }
+  ],
+  "verified_at": "2026-12-03T06:57:00+00:00",
+  "sources": [
+    {
+      "name": "Swansea City official appointment announcement (club social post linking to its official statement)",
+      "type": "primary",
+      "url": "https://t.co/ZonQzYdAyt"
+    },
+    {
+      "name": "BBC Sport report syndicated by Yahoo Sports",
+      "type": "corroborating",
+      "url": "https://ca.sports.yahoo.com/news/alexandersson-appointed-swansea-head-141803002.html"
+    },
+    {
+      "name": "SoccerNews report on the appointment and Rosenborg move",
+      "type": "corroborating",
+      "url": "https://www.soccernews.com/swansea-appoint-alexandersson-after-matos-exit/409247/"
+    },
+    {
+      "name": "Pexels licence terms",
+      "type": "visual_rights_policy",
+      "url": "https://www.pexels.com/license/"
+    },
+    {
+      "name": "Kokoro-82M model licence",
+      "type": "narration_model",
+      "url": "https://huggingface.co/hexgrad/Kokoro-82M"
+    },
+    {
+      "name": "Kokoro inference library licence",
+      "type": "narration_code",
+      "url": "https://github.com/hexgrad/kokoro/blob/main/LICENSE"
+    }
+  ],
+  "rights": {
+    "source": "Pexels",
+    "license_name": "Pexels License",
+    "license_url": "https://www.pexels.com/license/",
+    "commercial_use": true,
+    "asset_status": "NO_ASSETS_VERIFIED",
+    "usage_note": "No video assets are included. Do not render or publish until each scene has a distinct moving asset with a verified source page, direct download URL, creator and licence. Any stock footage must be labelled illustrative and must not be represented as Swansea, Rosenborg or match footage.",
+    "music": "Original procedural synth planned; not rendered."
+  },
+  "editorial_notes": {
+    "confirmed": "Swansea announced Freyr Alexandersson as head coach on a contract through summer 2030, starting immediately; he replaces Vitor Matos and is joined by assistant Jonathan Hartmann.",
+    "reported": "BBC Sport reporting says his first match is away to Bristol City on Saturday and Swansea are seventh after 18 matches.",
+    "caution": "The video does not claim any stock footage depicts Swansea, Rosenborg, Alexandersson or a real match. The exact match footage is not licensed or included."
+  },
+  "render_revision": "script-shotlist-prepared-assets-blocked"
+}
