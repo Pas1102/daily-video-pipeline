@@ -5,12 +5,12 @@
   "channel": "@prime_pas",
   "visual_mode": "animated_chapter_finale_v1",
   "voice_speed": 0.8,
-  "narration": "Fortnite's Chapter Seven finale is happening this Saturday, and Epic says this is a one-time-only event. Here's what you need to know before it begins. The Out of Time event centres on the Mega Chest, with Epic promising to reveal who's behind the Captain X mask during a musical performance. The mystery is the main attraction, and Epic describes the performance as a one-time-only moment marking the end of Chapter Seven and the start of something new. Doors open at 1:20 pm Eastern, and the event starts at 2 pm Eastern. In the UK, that's 6:20 and 7 pm on Saturday. Everyone who attends gets one random Gold Captain outfit they don't already own from this season, plus the Out of Time loading screen. Epic also says log in between 9 am and 3 pm Eastern for the Golden Community Brella, Gold Streak Wrap and Hope's Rucksack Back Bling. That's 2 pm to 8 pm UK time. Finish your matches before doors open, select the Out of Time playlist in Discover, and get there early. Chapter Seven ends, and something new begins.",
+  "narration": "Fortnite's Chapter Seven finale is this Saturday. Epic calls it a one-time-only event. Here's the key information before it begins. The Out of Time event centres on the Mega Chest, with a musical performance set to reveal who's behind the Captain X mask. Epic says this marks the end of Chapter Seven and the beginning of something new. The performance itself happens only once. Doors open at 1:20 pm Eastern, with the event starting at 2. In the UK, that's 6:20 and 7 pm on Saturday. Everyone attending gets one random Gold Captain outfit they don't own from this season, plus the Out of Time loading screen. Log in from 9 am to 3 pm Eastern for the Community Brella, Gold Streak Wrap and Hope's Rucksack Back Bling. That's 2 to 8 pm UK time. Finish your matches first, then choose the Out of Time playlist in Discover and arrive early.",
   "scenes": [
     {
       "title": "Chapter Seven ends on Saturday",
       "visual_text": "OUT OF TIME • 5 DECEMBER",
-      "narration": "Fortnite's Chapter Seven finale is happening this Saturday, and Epic says this is a one-time-only event. Here's what you need to know before it begins.",
+      "narration": "Fortnite's Chapter Seven finale is this Saturday. Epic calls it a one-time-only event. Here's the key information before it begins.",
       "visual": {
         "kind": "opening",
         "headline": "THE FINAL CHAPTER"
@@ -19,7 +19,7 @@
     {
       "title": "The Mega Chest and Captain X",
       "visual_text": "WHO IS BEHIND THE MASK?",
-      "narration": "The Out of Time event centres on the Mega Chest, with Epic promising to reveal who's behind the Captain X mask during a musical performance.",
+      "narration": "The Out of Time event centres on the Mega Chest, with a musical performance set to reveal who's behind the Captain X mask.",
       "visual": {
         "kind": "vault",
         "headline": "THE MEGA CHEST OPENS"
@@ -28,7 +28,7 @@
     {
       "title": "A mystery is about to be revealed",
       "visual_text": "ONE-TIME-ONLY MUSICAL PERFORMANCE",
-      "narration": "The mystery is the main attraction, and Epic describes the performance as a one-time-only moment marking the end of Chapter Seven and the start of something new.",
+      "narration": "Epic says this marks the end of Chapter Seven and the beginning of something new. The performance itself happens only once.",
       "visual": {
         "kind": "mystery",
         "headline": "WHO IS CAPTAIN X?"
@@ -37,7 +37,7 @@
     {
       "title": "Doors open before the show",
       "visual_text": "6:20 PM DOORS • 7 PM EVENT UK",
-      "narration": "Doors open at 1:20 pm Eastern, and the event starts at 2 pm Eastern. In the UK, that's 6:20 and 7 pm on Saturday.",
+      "narration": "Doors open at 1:20 pm Eastern, with the event starting at 2. In the UK, that's 6:20 and 7 pm on Saturday.",
       "visual": {
         "kind": "stage",
         "headline": "GET THERE EARLY"
@@ -46,7 +46,7 @@
     {
       "title": "Everyone attending gets a reward",
       "visual_text": "ONE RANDOM GOLD CAPTAIN OUTFIT",
-      "narration": "Everyone who attends gets one random Gold Captain outfit they don't already own from this season, plus the Out of Time loading screen.",
+      "narration": "Everyone attending gets one random Gold Captain outfit they don't own from this season, plus the Out of Time loading screen.",
       "visual": {
         "kind": "rewards",
         "headline": "ATTEND • UNLOCK REWARDS"
@@ -55,7 +55,7 @@
     {
       "title": "Free login rewards and final reminder",
       "visual_text": "2 PM–8 PM UK • 5 DECEMBER",
-      "narration": "Epic also says log in between 9 am and 3 pm Eastern for the Golden Community Brella, Gold Streak Wrap and Hope's Rucksack Back Bling. That's 2 pm to 8 pm UK time. Finish your matches before doors open, select the Out of Time playlist in Discover, and get there early. Chapter Seven ends, and something new begins.",
+      "narration": "Log in from 9 am to 3 pm Eastern for the Community Brella, Gold Streak Wrap and Hope's Rucksack Back Bling. That's 2 to 8 pm UK time. Finish your matches first, then choose the Out of Time playlist in Discover and arrive early.",
       "visual": {
         "kind": "countdown",
         "headline": "SATURDAY 5 DECEMBER"
