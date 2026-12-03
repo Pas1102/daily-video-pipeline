@@ -407,6 +407,14 @@ def main():
     ap.add_argument("--output", default="output")
     args = ap.parse_args()
     data = json.loads(Path(args.input).read_text(encoding="utf-8"))
+    # Fail closed before narration or rendering work: Fortnite videos must use
+    # genuine, rights-cleared gameplay footage, never generic illustrative scenes.
+    if str(data.get("category", "")).upper().startswith("FORTNITE") and data.get("visual_mode") != "licensed_fortnite_gameplay_v1":
+        raise SystemExit(
+            "EDITORIAL BLOCK: Fortnite videos require genuine, rights-cleared gameplay footage. "
+            "Illustrative sprite animations and generic cinematic graphics are not publishable. "
+            "No MP4 or release will be produced until each scene has verified gameplay footage."
+        )
     for key in ("title","category","narration","scenes"):
         if key not in data: raise SystemExit(f"Missing required field: {key}")
     scenes = data["scenes"]
@@ -444,16 +452,6 @@ def main():
     else:
         narration_segments = [data["narration"]]
     visual_mode = data.get("visual_mode")
-    # Fail closed for Fortnite editorial videos until genuine, rights-cleared
-    # Fortnite gameplay footage is supplied for every scene. Procedural sprites,
-    # generic UEFN illustrations, and cinematic placeholder animations are not
-    # substitutes for footage that visually proves the story.
-    if str(data.get("category", "")).upper().startswith("FORTNITE") and visual_mode != "licensed_fortnite_gameplay_v1":
-        raise SystemExit(
-            "EDITORIAL BLOCK: Fortnite videos require genuine, rights-cleared gameplay footage. "
-            "Illustrative sprite animations and generic cinematic graphics are not publishable. "
-            "No MP4 or release will be produced until each scene has verified gameplay footage."
-        )
     if visual_mode == "licensed_pexels_football_v1":
         rights = data.get("rights") or {}
         if rights.get("source") != "Pexels" or rights.get("license_url") != "https://www.pexels.com/license/" or rights.get("commercial_use") is not True:
