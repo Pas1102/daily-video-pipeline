@@ -4,6 +4,7 @@ All art is procedural and original; no game capture, Fortnite character likeness
 logos, screenshots, third-party images, or music are used.
 """
 import math, subprocess
+from functools import lru_cache
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 
@@ -20,12 +21,18 @@ def glow(d,x,y,r,c):
     for k in range(5,0,-1):
         rr=r*k/3
         d.ellipse((x-rr,y-rr,x+rr,y+rr),fill=(*c,max(7,22-k*2)))
-def gradient(tone):
-    im=Image.new("RGB",(W,H)); p=im.load()
+@lru_cache(maxsize=16)
+def _gradient_template(tone):
+    # Build each static background once. Per-frame Python pixel loops made
+    # the original renderer needlessly slow; draw horizontal scanlines once.
+    im=Image.new("RGB",(W,H)); d=ImageDraw.Draw(im)
     for y in range(H):
         q=y/(H-1); c=tuple(int(tone[i]*(1-q)+(5,9,24)[i]*q) for i in range(3))
-        for x in range(W): p[x,y]=c
+        d.line((0,y,W,y),fill=c)
     return im
+
+def gradient(tone):
+    return _gradient_template(tuple(tone)).copy()
 
 def stars(d,t,c,n=65):
     for i in range(n):
