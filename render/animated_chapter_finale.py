@@ -138,14 +138,14 @@ def rewards(d,t,c):
         d.line((x+18,570+bob,x+28,640+bob),fill=(255,225,150),width=7)
         d.line((x-25,465+bob,x-52,535+bob),fill=(255,225,150),width=7)
         d.line((x+25,465+bob,x+52,535+bob),fill=(255,225,150),width=7)
-    text_center(d,710,"ONE RANDOM OUTFIT YOU DON'T OWN",16,(255,235,185))
+    text_center(d,665,"ONE RANDOM OUTFIT YOU DON'T OWN",16,(255,235,185))
     # loading-screen / umbrella / wrap reward icons
     for i in range(3):
         x=140+i*130
-        d.ellipse((x-26,775,x+26,827),outline=(*c,230),width=4)
-        if i==0: d.line((x,775,x,827),fill=(*c,220),width=3)
-        elif i==1: d.arc((x-22,780,x+22,820),180,360,fill=(*c,240),width=4)
-        else: d.line((x-15,800,x+15,800),fill=(*c,220),width=4)
+        d.ellipse((x-26,710,x+26,762),outline=(*c,230),width=4)
+        if i==0: d.line((x,710,x,762),fill=(*c,220),width=3)
+        elif i==1: d.arc((x-22,715,x+22,755),180,360,fill=(*c,240),width=4)
+        else: d.line((x-15,735,x+15,735),fill=(*c,220),width=4)
 
 def countdown(d,t,c):
     # A huge clock, sliding doors, and clear event-time markers.
@@ -164,8 +164,8 @@ def countdown(d,t,c):
         x2=270+math.cos(a)*90; y2=430+math.sin(a)*90
         d.line((x1,y1,x2,y2),fill=(240,250,255),width=4)
     d.line((270,430,270+65*math.cos(-math.pi/2+t*.3),430+65*math.sin(-math.pi/2+t*.3)),fill=(255,255,255),width=6)
-    text_center(d,760,"DOORS  •  1:20 PM ET",18,(220,245,255))
-    text_center(d,805,"EVENT  •  2:00 PM ET",22,c)
+    text_center(d,650,"DOORS  •  1:20 PM ET",18,(220,245,255))
+    text_center(d,700,"EVENT  •  2:00 PM ET",22,c)
 
 def render_frame(scene,t):
     kind=scene["visual"]["kind"]; c=PALETTE[kind]
