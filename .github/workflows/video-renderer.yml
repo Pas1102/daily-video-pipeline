@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - 'content/production/**'
+      - 'render/**'
       - '.github/workflows/video-renderer.yml'
   workflow_dispatch:
     inputs:
