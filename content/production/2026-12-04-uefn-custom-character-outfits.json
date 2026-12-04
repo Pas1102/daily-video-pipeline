@@ -79,7 +79,7 @@
     }
   ],
   "story_angle": "Explain the new UEFN custom player-character workflow and the less obvious engagement-payout eligibility trade-off, with dates and the temporary role-based exception.",
-  "verified_at": "2026-12-04T07:02:00+00:00",
+  "verified_at": "2026-12-04T07:04:00+00:00",
   "verified_timezone": "Europe/London",
   "sources": [
     {
@@ -136,5 +136,5 @@
     "caption_punctuation_spacing": "No spaces before punctuation; QA fails if found."
   },
   "production_note": "Fortnite-only TikTok package. New renderer mode added specifically for this story; cloud render and actual MP4/audio/frame inspection required before publication.",
-  "render_revision": "uefn-custom-outfits-seven-scene-original-animation-v1-optimised"
+  "render_revision": "uefn-custom-outfits-seven-scene-original-animation-v1-optimised-smoke-fixed"
 }
