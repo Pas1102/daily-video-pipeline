@@ -13,8 +13,8 @@ PALETTES={
 def ft(n): return ImageFont.truetype(FONT,n)
 def centre(d,y,s,n,c):
  f=ft(n); b=d.textbbox((0,0),s,font=f); d.text(((W-b[2]+b[0])/2,y),s,font=f,fill=c)
-def panel(d,b,c,outline):
- d.rounded_rectangle(b,24,fill=(13,27,47),outline=outline,width=4)
+def panel(d,b,c,outline=None):
+ d.rounded_rectangle(b,24,fill=(13,27,47),outline=(outline or c),width=4)
 def person(d,x,y,scale,t,color):
  bob=math.sin(t*2.8)*8
  y+=bob
