@@ -74,7 +74,7 @@ def frame(scene,t):
   for i,(date,label) in enumerate([("2 DEC 2026","NEW ISLANDS"),("31 MAR 2027","OLDER ISLAND GRACE")]):
    y=360+i*190; panel(d,(55,y,485,y+125),accent)
    centre(d,y+22,date,20,(255,255,255)); centre(d,y+68,label,15,accent)
-  centre(d,790,"TEMPORARY ROLE-BASED SWAPS ARE EXEMPT",14,(230,240,250))
+  centre(d,690,"TEMPORARY ROLE-BASED SWAPS ARE EXEMPT",14,(230,240,250))
  centre(d,900,v.get("footer","EPIC GAMES • UEFN"),13,(175,195,215))
  return im
 def make_animated_uefn_outfit_scene_video(scene,index,total,duration,out_path,category):
