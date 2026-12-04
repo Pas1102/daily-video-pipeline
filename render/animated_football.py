@@ -7,6 +7,10 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 
 W, H, FPS = 540, 960, 24
+
+# Reserve a clean lower-third caption band and footer; keep all pitch graphics above it.
+def py(y):
+    return int(round(560 + (y - 560) * 0.68 - 70))
 FONT = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 PALETTE = {
     "opening": (75, 190, 255),
@@ -26,18 +30,18 @@ def centred(draw, y, text, size, colour):
     draw.text(((W - (box[2] - box[0])) / 2, y), text, font=font, fill=colour)
 
 def pitch(draw, t, colour):
-    draw.rounded_rectangle((28, 300, 512, 850), radius=16, fill=(12, 65, 52), outline=(180, 230, 205), width=3)
-    draw.rectangle((58, 330, 482, 820), outline=(190, 235, 210), width=3)
-    draw.line((270, 330, 270, 820), fill=(190, 235, 210), width=3)
-    draw.ellipse((210, 505, 330, 625), outline=(190, 235, 210), width=3)
-    draw.rectangle((58, 455, 135, 695), outline=(190, 235, 210), width=3)
-    draw.rectangle((405, 455, 482, 695), outline=(190, 235, 210), width=3)
+    draw.rounded_rectangle((28, py(300), 512, py(850)), radius=16, fill=(12, 65, 52), outline=(180, 230, 205), width=3)
+    draw.rectangle((58, py(330), 482, py(820)), outline=(190, 235, 210), width=3)
+    draw.line((270, py(330), 270, py(820)), fill=(190, 235, 210), width=3)
+    draw.ellipse((210, py(505), 330, py(625)), outline=(190, 235, 210), width=3)
+    draw.rectangle((58, py(455), 135, py(695)), outline=(190, 235, 210), width=3)
+    draw.rectangle((405, py(455), 482, py(695)), outline=(190, 235, 210), width=3)
     for i in range(9):
         x = 80 + i * 47
-        y = 360 + int(5 * math.sin(t * 1.6 + i))
+        y = py(360 + int(5 * math.sin(t * 1.6 + i)))
         draw.ellipse((x-7, y-7, x+7, y+7), fill=colour)
     bx = 270 + int(120 * math.sin(t * .8))
-    by = 575 + int(100 * math.cos(t * .65))
+    by = py(575 + int(100 * math.cos(t * .65)))
     draw.ellipse((bx-17, by-17, bx+17, by+17), fill=(250,250,245), outline=(20,30,35), width=3)
     draw.line((bx-8, by, bx+8, by), fill=(20,30,35), width=3)
     draw.line((bx, by-8, bx, by+8), fill=(20,30,35), width=3)
@@ -69,9 +73,9 @@ def render_frame(scene, t):
         pitch(d, t, colour)
         # Animated passing lane and pressing arrows.
         phase = (t * 45) % 250
-        d.line((115, 690, 270, 560, 420, 430), fill=(*colour, 240), width=8)
-        d.polygon([(420,430),(390,438),(409,461)], fill=(*colour,255))
-        d.ellipse((int(115+phase*.6)-12, int(690-phase*.5)-12, int(115+phase*.6)+12, int(690-phase*.5)+12), fill=(255,235,150,255))
+        d.line((115, py(690), 270, py(560), 420, py(430)), fill=(*colour, 240), width=8)
+        d.polygon([(420,py(430)),(390,py(438)),(409,py(461))], fill=(*colour,255))
+        d.ellipse((int(115+phase*.6)-12, py(int(690-phase*.5))-12, int(115+phase*.6)+12, py(int(690-phase*.5))+12), fill=(255,235,150,255))
     elif kind == "form":
         d.rounded_rectangle((48, 350, 492, 790), radius=24, fill=(15,28,48), outline=(*colour,220), width=4)
         heights = [100, 175, 125, 240, 195]
