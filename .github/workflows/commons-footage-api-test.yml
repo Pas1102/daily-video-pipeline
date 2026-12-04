@@ -1,6 +1,12 @@
 name: Commons footage API test
 
 on:
+  push:
+    branches:
+      - feature/commons-footage-api
+    paths:
+      - "render/commons_footage.py"
+      - ".github/workflows/commons-footage-api-test.yml"
   workflow_dispatch:
     inputs:
       query:
@@ -32,7 +38,8 @@ jobs:
       - name: Search, licence-screen and download one Commons video
         id: source
         run: |
-          python render/commons_footage.py --query "${{ inputs.query }}" --output-dir output/commons-test --limit 25 --max-mb 100
+          QUERY="${{ inputs.query || 'football stadium' }}"
+          python render/commons_footage.py --query "$QUERY" --output-dir output/commons-test --limit 25 --max-mb 100
       - name: Verify downloaded file with ffprobe
         if: success()
         run: |
