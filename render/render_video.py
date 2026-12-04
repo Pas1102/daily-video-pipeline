@@ -583,7 +583,10 @@ def main():
         scene_durations = [audio_duration_for_scenes / len(scenes)] * len(scenes)
     sf.write(str(wav), narration_audio, 24000)
     audio_duration = float(probe(wav)["format"]["duration"])
-    if audio_duration < 60 or audio_duration > 82:
+    if str(data.get("category", "")).upper().startswith("FORTNITE"):
+        if not 65 <= audio_duration <= 75:
+            raise SystemExit(f"Fortnite narration duration {audio_duration:.2f}s is outside the required 65–75s range.")
+    elif audio_duration < 60 or audio_duration > 82:
         raise SystemExit(f"Rendered narration duration {audio_duration:.2f}s is outside the safe 60–82s range.")
     if use_scene_scripts and len(timed_words) < 12:
         raise SystemExit("Word-timed captions are unavailable; refusing unsynced caption fallback.")
@@ -654,7 +657,11 @@ def main():
     if not audio: raise SystemExit("QA FAIL: missing narration audio.")
     if int(audio.get("sample_rate", 0)) != 48000 or int(audio.get("channels", 0)) != 2:
         raise SystemExit("QA FAIL: audio must be 48 kHz stereo.")
-    if duration < 60 or duration > 82: raise SystemExit("QA FAIL: duration is outside the 60–82 second range.")
+    if str(data.get("category", "")).upper().startswith("FORTNITE"):
+        if not 65 <= duration <= 75:
+            raise SystemExit(f"QA FAIL: Fortnite duration {duration:.2f}s is outside the required 65–75 second range.")
+    elif duration < 60 or duration > 82:
+        raise SystemExit("QA FAIL: duration is outside the 60–82 second range.")
     if not ass.exists() or len([line for line in ass.read_text(encoding="utf-8").splitlines() if line.startswith("Dialogue:")]) < 10:
         raise SystemExit("QA FAIL: captions are missing or incomplete.")
     caption_lines = [line for line in ass.read_text(encoding="utf-8").splitlines() if line.startswith("Dialogue:")]
