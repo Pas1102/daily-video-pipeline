@@ -1,0 +1,114 @@
+{
+  "title": "Fortnite Out of Time Finale: UK Times and Rewards You Need to Know",
+  "category": "FORTNITE BATTLE ROYALE EVENT",
+  "platform": "tiktok",
+  "channel": "@prime_pas",
+  "visual_mode": "animated_chapter_finale_v1",
+  "voice_speed": 0.8,
+  "narration": "Fortnite's Out of Time event is happening tomorrow, Saturday the fifth of December, and Epic has confirmed this is the Chapter Seven finale. If you are planning to attend, there are a few details you really need to know. Epic says the event is a one-time musical performance, with the mystery of Captain X at the centre of the story. The official start time is two PM Eastern, which is seven PM here in the UK. Do not arrive at the last second. The doors open at one twenty PM Eastern, or six twenty in the evening UK time. Epic says to select the Out of Time playlist in Discover. There are rewards for attending too. Epic says everyone who attends receives one random Solid Gold Captain outfit they do not already own from the listed set, plus the Out of Time loading screen. There is also a separate login reward window from nine AM to three PM Eastern. That is two until eight PM in the UK, and includes the Golden Community umbrella, Gold Streak wrap and Hope's Rucksack back bling. So make your plan now: check your game is updated, log in early, and choose the correct playlist. This is a one-time event, so do not leave it until the final minute.",
+  "scenes": [
+    {
+      "title": "The Chapter Seven finale",
+      "visual_text": "SATURDAY 5 DECEMBER",
+      "narration": "Fortnite's Out of Time event is happening tomorrow, Saturday the fifth of December, and Epic has confirmed this is the Chapter Seven finale. If you are planning to attend, there are a few details you really need to know.",
+      "visual": {
+        "kind": "opening",
+        "headline": "CHAPTER 7 FINALE"
+      }
+    },
+    {
+      "title": "Captain X mystery",
+      "visual_text": "ONE-TIME MUSICAL PERFORMANCE",
+      "narration": "Epic says the event is a one-time musical performance, with the mystery of Captain X at the centre of the story. The official start time is two PM Eastern, which is seven PM here in the UK.",
+      "visual": {
+        "kind": "mystery",
+        "headline": "WHO IS CAPTAIN X?"
+      }
+    },
+    {
+      "title": "Get there early",
+      "visual_text": "DOORS 6:20 PM UK • EVENT 7 PM UK",
+      "narration": "Do not arrive at the last second. The doors open at one twenty PM Eastern, or six twenty in the evening UK time. Epic says to select the Out of Time playlist in Discover.",
+      "visual": {
+        "kind": "countdown",
+        "headline": "DOORS OPEN 6:20 PM UK"
+      }
+    },
+    {
+      "title": "Attendance reward",
+      "visual_text": "ONE RANDOM SOLID GOLD CAPTAIN OUTFIT",
+      "narration": "There are rewards for attending too. Epic says everyone who attends receives one random Solid Gold Captain outfit they do not already own from the listed set, plus the Out of Time loading screen.",
+      "visual": {
+        "kind": "rewards",
+        "headline": "ATTEND TO UNLOCK"
+      }
+    },
+    {
+      "title": "Login rewards",
+      "visual_text": "2 PM–8 PM UK TIME",
+      "narration": "There is also a separate login reward window from nine AM to three PM Eastern. That is two until eight PM in the UK, and includes the Golden Community umbrella, Gold Streak wrap and Hope's Rucksack back bling.",
+      "visual": {
+        "kind": "vault",
+        "headline": "THREE MORE GOLD REWARDS"
+      }
+    },
+    {
+      "title": "Final checklist",
+      "visual_text": "UPDATE • LOG IN EARLY • SELECT PLAYLIST",
+      "narration": "So make your plan now: check your game is updated, log in early, and choose the correct playlist. This is a one-time event, so do not leave it until the final minute.",
+      "visual": {
+        "kind": "stage",
+        "headline": "DON'T MISS THE FINALE"
+      }
+    }
+  ],
+  "story_angle": "A practical UK-time guide to Epic's one-time Chapter Seven finale event and the confirmed attendance/login rewards.",
+  "verified_at": "2026-12-04T22:44:00+00:00",
+  "verified_timezone": "Europe/London",
+  "sources": [
+    {
+      "role": "primary",
+      "name": "Epic Games — Out of Time Chapter Finale Event | December 5",
+      "url": "https://www.fortnite.com/news/out-of-time-chapter-finale-event-or-december-5",
+      "published_at": "2026-11-28"
+    }
+  ],
+  "confirmed_facts": [
+    "Event takes place Saturday 5 December 2026 at 2 PM Eastern.",
+    "Doors open at 1:20 PM Eastern and players should select the Out of Time playlist in Discover.",
+    "Attendees receive one random Solid Gold Captain outfit they do not own and the Out of Time Loading Screen.",
+    "Login rewards are available from 9 AM to 3 PM Eastern."
+  ],
+  "editorial_caveats": [
+    "UK times are converted from Eastern Standard Time (UTC-5) to GMT (UTC+0) for 5 December 2026.",
+    "Visuals are original procedural animations and are not Fortnite gameplay or official screenshots.",
+    "Reward eligibility and event access are subject to Epic's official event rules."
+  ],
+  "rights": {
+    "video_visuals": "Original procedural cinematic animations generated by render/animated_chapter_finale.py. No gameplay capture, character likenesses, screenshots, third-party images or music.",
+    "music": "Original procedural synth bed generated by render/render_video.py.",
+    "narration": {
+      "model": "Kokoro-82M",
+      "voice": "bf_emma",
+      "license": "Apache-2.0"
+    }
+  },
+  "render_requirements": {
+    "target_duration_seconds": [
+      65,
+      75
+    ],
+    "minimum_duration_seconds": 60,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "scene_visuals": "Six distinct frame-by-frame original cinematic animated environments; not gameplay.",
+    "captions": "Word-timed lower-third ASS captions.",
+    "audio": "British-English Kokoro narration with original low-volume procedural synth bed.",
+    "editorial_review_required": true,
+    "publish_only_after_actual_mp4_inspection": true,
+    "caption_punctuation_spacing": "No spaces before punctuation; QA fails if found."
+  },
+  "production_note": "TikTok-only Fortnite event preview. Inspect actual MP4 and QA report before Buffer scheduling.",
+  "render_revision": "out-of-time-uk-event-preview-v1"
+}
