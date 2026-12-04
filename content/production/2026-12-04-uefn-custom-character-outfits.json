@@ -1,0 +1,140 @@
+{
+  "title": "Fortnite UEFN Custom Player Characters: The New Power and Payout Trade-Off",
+  "category": "FORTNITE UEFN CREATOR UPDATE",
+  "platform": "tiktok",
+  "channel": "@prime_pas",
+  "visual_mode": "animated_uefn_outfits_v1",
+  "voice_speed": 0.8,
+  "narration": "Fortnite creators are getting a big new power tomorrow — but it could change how their islands earn. From December fifth, UEFN lets creators replace the player’s equipped outfit with a custom character. Epic says you can generate a Fortnite-ready character from a text prompt or reference images using Unreal Canvas. It then fits the character mesh to Fortnite’s skeleton, so no modelling or rigging is required for that route. Creators can also import their own skeletal mesh, provided it is skinned to the Fortnite skeleton, and use Verse to set it up. Movement can be customised too: walking, sprinting, jumping and gliding can all be tuned for the game’s genre. That means an island can give players a specific hero, mascot or protagonist instead of the outfit they arrived wearing. Here’s the catch. Islands that permanently replace players’ outfits with custom ones will not qualify for engagement payouts. Epic says those islands can still monetise through in-island transactions. New islands published from December second are affected. Older islands get a grace period until March thirty-first, twenty twenty-seven, unless they expand custom outfit use. Temporary role-based swaps, like prop hunts, are treated differently. So creators gain more character freedom, but should check the payout rules before building around it.",
+  "scenes": [
+    {
+      "title": "A new kind of Fortnite character",
+      "visual_text": "CUSTOM PLAYER CHARACTERS • FROM 5 DECEMBER",
+      "narration": "Fortnite creators are getting a big new power tomorrow — but it could change how their islands earn.",
+      "visual": {
+        "kind": "hook",
+        "headline": "A BIG CREATOR CHANGE",
+        "footer": "CUSTOM CHARACTERS ARRIVE 5 DECEMBER"
+      }
+    },
+    {
+      "title": "Build a character from a prompt",
+      "visual_text": "UNREAL CANVAS • TEXT PROMPTS OR REFERENCE IMAGES",
+      "narration": "From December fifth, UEFN lets creators replace the player’s equipped outfit with a custom character. Epic says you can generate a Fortnite-ready character from a text prompt or reference images using Unreal Canvas.",
+      "visual": {
+        "kind": "prompt_mesh",
+        "headline": "PROMPT TO CHARACTER",
+        "footer": "UNREAL CANVAS • GENERATIVE WORKFLOW"
+      }
+    },
+    {
+      "title": "No modelling or rigging required on that route",
+      "visual_text": "GENERATED MESH • FITTED TO THE GAME SKELETON",
+      "narration": "It then fits the character mesh to Fortnite’s skeleton, so no modelling or rigging is required for that route.",
+      "visual": {
+        "kind": "skeleton",
+        "headline": "READY FOR THE SKELETON",
+        "footer": "ILLUSTRATIVE RIG DIAGRAM"
+      }
+    },
+    {
+      "title": "Bring your own mesh and tune movement",
+      "visual_text": "VERSE • WALK • SPRINT • JUMP • GLIDE",
+      "narration": "Creators can also import their own skeletal mesh, provided it is skinned to the Fortnite skeleton, and use Verse to set it up. Movement can be customised too: walking, sprinting, jumping and gliding can all be tuned for the game’s genre.",
+      "visual": {
+        "kind": "movement",
+        "headline": "CUSTOMISE HOW IT MOVES",
+        "footer": "MOVEMENT OPTIONS NAMED BY EPIC"
+      }
+    },
+    {
+      "title": "The player outfit can be replaced",
+      "visual_text": "EQUIPPED OUTFIT → CUSTOM CHARACTER",
+      "narration": "That means an island can give players a specific hero, mascot or protagonist instead of the outfit they arrived wearing.",
+      "visual": {
+        "kind": "replacement",
+        "headline": "YOUR ISLAND'S OWN HERO",
+        "footer": "ABSTRACT EXAMPLE • NOT GAMEPLAY"
+      }
+    },
+    {
+      "title": "But there is a payout trade-off",
+      "visual_text": "PERMANENT CUSTOM OUTFIT REPLACEMENT = NO ENGAGEMENT PAYOUT",
+      "narration": "Here’s the catch. Islands that permanently replace players’ outfits with custom ones will not qualify for engagement payouts. Epic says those islands can still monetise through in-island transactions.",
+      "visual": {
+        "kind": "payout",
+        "headline": "THE IMPORTANT TRADE-OFF",
+        "footer": "CHECK ELIGIBILITY BEFORE YOU BUILD"
+      }
+    },
+    {
+      "title": "Know the dates and exception",
+      "visual_text": "NEW ISLANDS: 2 DEC • OLDER ISLAND GRACE: TO 31 MAR 2027",
+      "narration": "New islands published from December second are affected. Older islands get a grace period until March thirty-first, twenty twenty-seven, unless they expand custom outfit use. Temporary role-based swaps, like prop hunts, are treated differently. So creators gain more character freedom, but should check the payout rules before building around it.",
+      "visual": {
+        "kind": "grace",
+        "headline": "DATES THAT MATTER",
+        "footer": "EPIC'S RULES INCLUDE A TEMPORARY ROLE EXCEPTION"
+      }
+    }
+  ],
+  "story_angle": "Explain the new UEFN custom player-character workflow and the less obvious engagement-payout eligibility trade-off, with dates and the temporary role-based exception.",
+  "verified_at": "2026-12-04T06:54:11+00:00",
+  "verified_timezone": "Europe/London",
+  "sources": [
+    {
+      "role": "primary",
+      "name": "Epic Games — Custom player character outfits are coming to UEFN",
+      "url": "https://www.fortnite.com/news/custom-player-character-outfits-are-coming-to-uefn",
+      "published_at": "2026-12-02"
+    },
+    {
+      "role": "primary",
+      "name": "Epic Games — Fortnite Developer Rules (linked from the announcement)",
+      "url": "https://www.fortnite.com/news/custom-player-character-outfits-are-coming-to-uefn#fortnite-developer-rules",
+      "published_at": "2026-12-02"
+    }
+  ],
+  "confirmed_facts": [
+    "From December 5, 2026, UEFN creators can set custom player outfits as the player character.",
+    "Unreal Canvas can generate character meshes from text prompts or reference images and fit them to the Fortnite skeleton.",
+    "Creators can import their own skeletal mesh skinned to the Fortnite skeleton and configure it with Verse.",
+    "Movement options include walking, sprinting, jumping and gliding.",
+    "Islands permanently replacing equipped outfits with custom ones are not eligible for engagement payouts, though in-island transactions remain available.",
+    "New islands published on or after December 2, 2026 are affected; qualifying older islands have a grace period until March 31, 2027.",
+    "Temporary custom outfit use applied by a defined rule to every player in the same role, such as prop hunts or infection games, is exempt from the stated payout exclusion."
+  ],
+  "editorial_caveats": [
+    "The animation is original explanatory artwork, not Fortnite gameplay, an official Unreal Editor screenshot, or an official character.",
+    "Do not imply that generated character creation is unlimited; Epic says included models have a monthly generation allowance.",
+    "Do not imply custom outfits can be sold as in-island transactions; Epic's rule prohibits offering replacement custom outfits as those transactions.",
+    "Clearly distinguish permanent outfit replacement from the temporary role-based exception."
+  ],
+  "rights": {
+    "video_visuals": "Original procedural animated diagrams and abstract mannequin silhouettes created in render/animated_uefn_outfits.py. No Fortnite gameplay, screenshots, map assets, logos, official interface, character likenesses, or third-party images.",
+    "music": "Original procedural synth bed generated in render/render_video.py; no third-party recording or copyrighted track.",
+    "narration": {
+      "model": "Kokoro-82M",
+      "voice": "bf_emma",
+      "license": "Apache-2.0"
+    }
+  },
+  "render_requirements": {
+    "target_duration_seconds": [
+      65,
+      75
+    ],
+    "minimum_duration_seconds": 60,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "scene_visuals": "Seven distinct frame-by-frame animated explanatory scenes: original abstract character reveal, Unreal Canvas prompt-to-mesh workflow, skeletal rig diagram, movement options, equipped-to-custom outfit comparison, payout eligibility trade-off, and dated grace-period timeline.",
+    "captions": "Word-timed ASS captions in the lower third; verify punctuation, timing, readability and overlap.",
+    "audio": "British-English Kokoro narration with original low-volume procedural synth bed.",
+    "editorial_review_required": true,
+    "publish_only_after_actual_mp4_inspection": true,
+    "caption_punctuation_spacing": "No spaces before punctuation; QA fails if found."
+  },
+  "production_note": "Fortnite-only TikTok package. New renderer mode added specifically for this story; cloud render and actual MP4/audio/frame inspection required before publication.",
+  "render_revision": "uefn-custom-outfits-seven-scene-original-animation-v1"
+}
