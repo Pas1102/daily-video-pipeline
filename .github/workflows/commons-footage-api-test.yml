@@ -1,0 +1,57 @@
+name: Commons footage API test
+
+on:
+  workflow_dispatch:
+    inputs:
+      query:
+        description: "Subject to search on Wikimedia Commons"
+        required: true
+        default: "football stadium"
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  commons-api-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: feature/commons-footage-api
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Install FFmpeg probe
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg
+      - name: Check source code syntax
+        run: python -m py_compile render/commons_footage.py
+      - name: Search, licence-screen and download one Commons video
+        id: source
+        run: |
+          python render/commons_footage.py --query "${{ inputs.query }}" --output-dir output/commons-test --limit 25 --max-mb 100
+      - name: Verify downloaded file with ffprobe
+        if: success()
+        run: |
+          video="$(find output/commons-test -maxdepth 1 -type f ! -name '*.json' | head -n 1)"
+          test -n "$video"
+          ffprobe -v error -show_entries format=duration,size -show_entries stream=codec_type,codec_name,width,height -of json "$video" | tee output/commons-test/ffprobe.json
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          p = json.loads(Path("output/commons-test/ffprobe.json").read_text())
+          assert any(s.get("codec_type") == "video" for s in p.get("streams", [])), "No video stream"
+          assert float(p.get("format", {}).get("duration", 0)) > 0, "Invalid duration"
+          print("FFPROBE_PASS")
+          PY
+      - name: Upload source test evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: commons-footage-api-test-${{ github.run_id }}
+          path: output/commons-test/
+          if-no-files-found: warn
+          retention-days: 7
