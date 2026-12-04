@@ -8,6 +8,7 @@ from animated_fortnite import make_animated_scene_video
 from animated_sprite_boosts import make_animated_sprite_scene_video
 from animated_chapter_finale import make_animated_chapter_finale_scene_video
 from animated_uefn_outfits import make_animated_uefn_outfit_scene_video
+from animated_football import make_animated_football_scene_video
 
 W, H, FPS = 1080, 1920, 30
 ROOT = Path(__file__).resolve().parents[1]
@@ -488,6 +489,14 @@ def main():
         kinds = [str((scene.get("visual") or {}).get("kind", "")) for scene in scenes]
         if len(set(kinds)) != len(scenes) or any(kind not in allowed for kind in kinds):
             raise SystemExit("UEFN outfit story requires distinct supported animated environments for every scene.")
+    elif visual_mode == "animated_football_story_v1":
+        rights = data.get("rights") or {}
+        if rights.get("video_visuals") is None or rights.get("music") is None:
+            raise SystemExit("Football motion graphics require explicit original-visual and audio rights declarations.")
+        allowed = {"opening", "fixture", "tactics", "form", "debate", "closing"}
+        kinds = [str((scene.get("visual") or {}).get("kind", "")) for scene in scenes]
+        if len(set(kinds)) != len(scenes) or any(kind not in allowed for kind in kinds):
+            raise SystemExit("Football story requires distinct supported original animated scenes.")
     elif visual_mode == "animated_chapter_finale_v1":
         rights = data.get("rights") or {}
         if rights.get("video_visuals") is None or rights.get("music") is None:
@@ -592,6 +601,8 @@ def main():
             make_animated_scene_video(scene, i, len(scenes), scene_duration, mp4, data["category"])
         elif visual_mode == "animated_sprite_boosts_v1":
             make_animated_sprite_scene_video(scene, i, len(scenes), scene_duration, mp4, data["category"])
+        elif visual_mode == "animated_football_story_v1":
+            make_animated_football_scene_video(scene, i, len(scenes), scene_duration, mp4, data["category"])
         elif visual_mode == "animated_chapter_finale_v1":
             make_animated_chapter_finale_scene_video(scene, i, len(scenes), scene_duration, mp4, data["category"])
         elif visual_mode == "animated_uefn_outfits_v1":
@@ -660,6 +671,8 @@ def main():
         visual_description = "distinct original frame-by-frame animated UEFN explainer scenes; not gameplay"
     elif visual_mode == "animated_sprite_boosts_v1":
         visual_description = "distinct original frame-by-frame animated Sprite infographic scenes; not gameplay"
+    elif visual_mode == "animated_football_story_v1":
+        visual_description = "distinct original frame-by-frame football motion-graphic scenes with animated pitch, tactics, form bars and debate layouts; illustrative, not match footage"
     elif visual_mode == "animated_chapter_finale_v1":
         visual_description = "six distinct original cinematic animated environments: island rift, opening mega vault, anonymous masked captain, concert stage, reward lineup and event countdown; not gameplay"
     elif visual_mode == "animated_uefn_outfits_v1":
