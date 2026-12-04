@@ -1,0 +1,114 @@
+#!/usr/bin/env python3
+"""Original procedural football motion graphics for story-led Shorts.
+No broadcast footage, club crests, player likenesses or third-party images.
+"""
+import math, subprocess
+from pathlib import Path
+from PIL import Image, ImageDraw, ImageFont
+
+W, H, FPS = 540, 960, 24
+FONT = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
+PALETTE = {
+    "opening": (75, 190, 255),
+    "fixture": (255, 185, 75),
+    "tactics": (85, 220, 165),
+    "form": (180, 140, 255),
+    "debate": (255, 110, 145),
+    "closing": (255, 215, 100),
+}
+
+def f(size):
+    return ImageFont.truetype(FONT, size)
+
+def centred(draw, y, text, size, colour):
+    font = f(size)
+    box = draw.textbbox((0, 0), text, font=font)
+    draw.text(((W - (box[2] - box[0])) / 2, y), text, font=font, fill=colour)
+
+def pitch(draw, t, colour):
+    draw.rounded_rectangle((28, 300, 512, 850), radius=16, fill=(12, 65, 52), outline=(180, 230, 205), width=3)
+    draw.rectangle((58, 330, 482, 820), outline=(190, 235, 210), width=3)
+    draw.line((270, 330, 270, 820), fill=(190, 235, 210), width=3)
+    draw.ellipse((210, 505, 330, 625), outline=(190, 235, 210), width=3)
+    draw.rectangle((58, 455, 135, 695), outline=(190, 235, 210), width=3)
+    draw.rectangle((405, 455, 482, 695), outline=(190, 235, 210), width=3)
+    for i in range(9):
+        x = 80 + i * 47
+        y = 360 + int(5 * math.sin(t * 1.6 + i))
+        draw.ellipse((x-7, y-7, x+7, y+7), fill=colour)
+    bx = 270 + int(120 * math.sin(t * .8))
+    by = 575 + int(100 * math.cos(t * .65))
+    draw.ellipse((bx-17, by-17, bx+17, by+17), fill=(250,250,245), outline=(20,30,35), width=3)
+    draw.line((bx-8, by, bx+8, by), fill=(20,30,35), width=3)
+    draw.line((bx, by-8, bx, by+8), fill=(20,30,35), width=3)
+
+def render_frame(scene, t):
+    kind = scene["visual"]["kind"]
+    colour = PALETTE[kind]
+    im = Image.new("RGB", (W, H), (7, 13, 25))
+    d = ImageDraw.Draw(im, "RGBA")
+    for y in range(H):
+        shade = int(10 + 12 * y / H)
+        d.line((0, y, W, y), fill=(shade, shade+5, shade+15))
+    # Moving light bands and small particles give the frame continuous motion.
+    for i in range(12):
+        x = int((i * 71 + t * (18 + i % 4 * 5)) % (W + 80)) - 40
+        d.line((x, 0, x-100, H), fill=(*colour, 22), width=2)
+    for i in range(34):
+        x = (i * 83 + int(t * (8 + i % 5))) % W
+        y = (i * 137 + int(t * (12 + i % 3))) % H
+        r = 1 + i % 3
+        d.ellipse((x-r, y-r, x+r, y+r), fill=(*colour, 100))
+    centred(d, 38, "@prime_pas", 16, (190, 215, 240, 225))
+    centred(d, 82, "FOOTBALL • THE STORY", 17, (225, 238, 255, 235))
+    title = scene.get("visual", {}).get("headline", scene.get("title", ""))
+    centred(d, 155, title[:36].upper(), 25, (255,255,255,255))
+    if kind in ("opening", "fixture", "closing"):
+        pitch(d, t, colour)
+    elif kind == "tactics":
+        pitch(d, t, colour)
+        # Animated passing lane and pressing arrows.
+        phase = (t * 45) % 250
+        d.line((115, 690, 270, 560, 420, 430), fill=(*colour, 240), width=8)
+        d.polygon([(420,430),(390,438),(409,461)], fill=(*colour,255))
+        d.ellipse((int(115+phase*.6)-12, int(690-phase*.5)-12, int(115+phase*.6)+12, int(690-phase*.5)+12), fill=(255,235,150,255))
+    elif kind == "form":
+        d.rounded_rectangle((48, 350, 492, 790), radius=24, fill=(15,28,48), outline=(*colour,220), width=4)
+        heights = [100, 175, 125, 240, 195]
+        for i, h in enumerate(heights):
+            x = 90 + i*78
+            animated = int(8*math.sin(t*2+i))
+            d.rounded_rectangle((x, 720-h-animated, x+38, 720), radius=8, fill=(*colour,210))
+        centred(d, 760, "RECENT FORM • CONTEXT MATTERS", 13, (225,235,250,230))
+    elif kind == "debate":
+        d.rounded_rectangle((38, 380, 258, 750), radius=24, fill=(20,36,60), outline=(*colour,255), width=4)
+        d.rounded_rectangle((282, 380, 502, 750), radius=24, fill=(20,36,60), outline=(*colour,255), width=4)
+        centred(d, 470, "CASE A", 25, (255,255,255,255))
+        centred(d, 470, "CASE B", 25, (255,255,255,255))
+        centred(d, 600, "VS", 52, colour)
+        centred(d, 805, "YOU DECIDE", 23, (255,255,255,255))
+    centred(d, 885, scene.get("visual", {}).get("footer", "MATCH PREVIEW • ANALYSIS"), 13, (190,205,225,220))
+    return im.convert("RGB")
+
+def make_animated_football_scene_video(scene, index, total, duration, out_path, category):
+    kind = (scene.get("visual") or {}).get("kind", "")
+    if kind not in PALETTE:
+        raise ValueError("Unsupported football motion scene: " + str(kind))
+    count = max(2, int(math.ceil(float(duration) * FPS)))
+    cmd = ["ffmpeg","-y","-hide_banner","-loglevel","error","-f","rawvideo","-pix_fmt","rgb24",
+           "-s",f"{W}x{H}","-r",str(FPS),"-i","-","-an","-vf",
+           "scale=1080:1920:flags=lanczos,fps=30,format=yuv420p","-t",f"{float(duration):.3f}",
+           "-c:v","libx264","-preset","veryfast","-crf","19","-r","30","-movflags","+faststart",str(out_path)]
+    proc = subprocess.Popen(cmd, stdin=subprocess.PIPE, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE)
+    try:
+        for frame in range(count):
+            proc.stdin.write(render_frame(scene, min(float(duration), frame/FPS)).tobytes())
+        proc.stdin.close()
+        err = proc.stderr.read().decode("utf-8", "replace")
+        code = proc.wait()
+    except Exception:
+        proc.kill()
+        proc.wait()
+        raise
+    if code or not Path(out_path).is_file() or Path(out_path).stat().st_size < 50000:
+        raise RuntimeError("Football animation export failed: " + err[-2500:])
