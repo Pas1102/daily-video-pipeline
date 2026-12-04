@@ -118,5 +118,5 @@
     "caption_punctuation_spacing": "No spaces before punctuation; QA fails if found."
   },
   "production_note": "Football YouTube Shorts baseline pilot. Inspect actual MP4 and QA report before Buffer scheduling.",
-  "render_revision": "animated-football-baseline-v1"
+  "render_revision": "animated-football-baseline-v1-retry"
 }
