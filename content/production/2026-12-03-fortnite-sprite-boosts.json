@@ -145,5 +145,5 @@
     "caption_punctuation_spacing": "No spaces before punctuation; QA fails if found."
   },
   "production_note": "TikTok-only Fortnite Sprite boost story. Render with scene-specific animated illustrations; inspect the actual MP4 before any scheduling.",
-  "render_revision": "sprite-scene-specific-illustrations-v7"
+  "render_revision": "sprite-scene-specific-illustrations-v8-renderer-gate-fix"
 }
