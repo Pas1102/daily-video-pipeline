@@ -1,0 +1,122 @@
+{
+  "title": "Chelsea vs Liverpool: Three Things to Watch at Stamford Bridge",
+  "category": "FOOTBALL MATCH PREVIEW",
+  "platform": "youtube",
+  "channel": "@prime_pas",
+  "visual_mode": "animated_football_story_v1",
+  "voice_speed": 0.8,
+  "narration": "Chelsea and Liverpool meet at Stamford Bridge tomorrow, and this is one of the weekend's headline Premier League fixtures. But what should you actually watch for? First, the official schedule has this one kicking off at half past twelve UK time on Saturday, the fifth of December. That early start makes it a perfect match to set the tone for the weekend. Second, watch the midfield battle. Which side can keep the ball, play forward quickly, and stop the other team building momentum? That could shape the whole contest. Third, pay attention to the space behind the full-backs. If either team commits players forward, the other may find opportunities to break into those spaces. There is also the pressure of expectation. Both clubs know that a big performance in a fixture like this can change the conversation around their season, even before the final whistle. So here is the question: will Chelsea make home advantage count, or can Liverpool take control at Stamford Bridge? Tell us what you think, then come back after the match for the reaction.",
+  "scenes": [
+    {
+      "title": "A huge weekend fixture",
+      "visual_text": "CHELSEA v LIVERPOOL",
+      "narration": "Chelsea and Liverpool meet at Stamford Bridge tomorrow, and this is one of the weekend's headline Premier League fixtures. But what should you actually watch for?",
+      "visual": {
+        "kind": "opening",
+        "headline": "CHELSEA v LIVERPOOL",
+        "footer": "THE WEEKEND STARTS HERE"
+      }
+    },
+    {
+      "title": "The early kick-off",
+      "visual_text": "SATURDAY 5 DECEMBER • 12:30 UK",
+      "narration": "First, the official schedule has this one kicking off at half past twelve UK time on Saturday, the fifth of December. That early start makes it a perfect match to set the tone for the weekend.",
+      "visual": {
+        "kind": "fixture",
+        "headline": "12:30 UK • SATURDAY",
+        "footer": "STAMFORD BRIDGE"
+      }
+    },
+    {
+      "title": "The midfield battle",
+      "visual_text": "CONTROL • PRESSURE • PROGRESSION",
+      "narration": "Second, watch the midfield battle. Which side can keep the ball, play forward quickly, and stop the other team building momentum? That could shape the whole contest.",
+      "visual": {
+        "kind": "tactics",
+        "headline": "WHO OWNS MIDFIELD?",
+        "footer": "CONTROL THE CENTRE"
+      }
+    },
+    {
+      "title": "Space in behind",
+      "visual_text": "FULL-BACKS • TRANSITIONS • SPACE",
+      "narration": "Third, pay attention to the space behind the full-backs. If either team commits players forward, the other may find opportunities to break into those spaces.",
+      "visual": {
+        "kind": "form",
+        "headline": "THE SPACE IN BEHIND",
+        "footer": "WATCH THE TRANSITIONS"
+      }
+    },
+    {
+      "title": "Pressure on both sides",
+      "visual_text": "A BIG PERFORMANCE CHANGES THE MOOD",
+      "narration": "There is also the pressure of expectation. Both clubs know that a big performance in a fixture like this can change the conversation around their season, even before the final whistle.",
+      "visual": {
+        "kind": "debate",
+        "headline": "WHO HANDLES THE PRESSURE?",
+        "footer": "THE STAKES ARE HIGH"
+      }
+    },
+    {
+      "title": "Your call",
+      "visual_text": "CHELSEA OR LIVERPOOL?",
+      "narration": "So here is the question: will Chelsea make home advantage count, or can Liverpool take control at Stamford Bridge? Tell us what you think, then come back after the match for the reaction.",
+      "visual": {
+        "kind": "closing",
+        "headline": "WHO TAKES THE POINTS?",
+        "footer": "COMMENT YOUR PICK"
+      }
+    }
+  ],
+  "story_angle": "A tactical match preview focused on midfield control, transition space and pressure, without unsupported lineup claims.",
+  "verified_at": "2026-12-04T22:44:00+00:00",
+  "verified_timezone": "Europe/London",
+  "sources": [
+    {
+      "role": "primary",
+      "name": "Premier League — 2026/27 fixtures",
+      "url": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-season-2026-27",
+      "published_at": "2026-11"
+    },
+    {
+      "role": "corroborating",
+      "name": "The Guardian — Premier League team news for the weekend",
+      "url": "https://www.theguardian.com/football/2026/dec/04/premier-league-team-news-predicted-lineups-weekend",
+      "published_at": "2026-12-04"
+    }
+  ],
+  "confirmed_facts": [
+    "Chelsea play Liverpool at Stamford Bridge on Saturday 5 December 2026 at 12:30 UK time."
+  ],
+  "editorial_caveats": [
+    "This is a preview, not a prediction or claim about confirmed starting line-ups.",
+    "The tactical points are editorial topics to watch, not claims that either team will use a particular formation."
+  ],
+  "rights": {
+    "video_visuals": "Original procedural animated football motion graphics generated by render/animated_football.py. No broadcast footage, club crests, player likenesses or third-party images.",
+    "music": "Original procedural synth bed generated by render/render_video.py.",
+    "narration": {
+      "model": "Kokoro-82M",
+      "voice": "bf_emma",
+      "license": "Apache-2.0"
+    }
+  },
+  "render_requirements": {
+    "target_duration_seconds": [
+      65,
+      75
+    ],
+    "minimum_duration_seconds": 60,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "scene_visuals": "Six distinct frame-by-frame animated football motion-graphic scenes; illustrative, not match footage.",
+    "captions": "Word-timed lower-third ASS captions.",
+    "audio": "British-English Kokoro narration with original low-volume procedural synth bed.",
+    "editorial_review_required": true,
+    "publish_only_after_actual_mp4_inspection": true,
+    "caption_punctuation_spacing": "No spaces before punctuation; QA fails if found."
+  },
+  "production_note": "Football YouTube Shorts baseline pilot. Inspect actual MP4 and QA report before Buffer scheduling.",
+  "render_revision": "animated-football-baseline-v1"
+}
