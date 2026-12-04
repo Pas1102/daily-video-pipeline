@@ -1,0 +1,140 @@
+{
+  "title": "Fortnite UEFN Custom Player Characters: The New Power and Payout Trade-Off",
+  "category": "FORTNITE UEFN CREATOR UPDATE",
+  "platform": "tiktok",
+  "channel": "@prime_pas",
+  "visual_mode": "animated_uefn_outfits_v1",
+  "voice_speed": 0.9,
+  "narration": "Fortnite creators get a major new tool today — and a change to how some islands earn. From December fifth, UEFN creators can replace a player’s equipped outfit with a custom character. Unreal Canvas can generate character meshes from text prompts or reference images. Epic says Canvas fits the mesh to Fortnite’s skeleton, removing the need to model or rig that character yourself. You can also import your own mesh, skinned to Fortnite’s skeleton, then configure walking, sprinting, jumping and gliding using Verse. That means an island can give everyone a specific hero or mascot instead of their chosen outfit. But permanently replacing equipped outfits makes an island ineligible for engagement payouts. Epic says in-island transactions are still available. New islands published from December second are affected. Older islands have a grace period until March thirty-first, twenty twenty-seven, unless they expand custom outfit use. Temporary role-based swaps, such as prop hunts, are exempt. More creative freedom — but check the payout rules before committing.",
+  "scenes": [
+    {
+      "title": "A new kind of Fortnite character",
+      "visual_text": "CUSTOM PLAYER CHARACTERS • FROM 5 DECEMBER",
+      "narration": "Fortnite creators get a major new tool today — and a change to how some islands earn.",
+      "visual": {
+        "kind": "hook",
+        "headline": "A BIG CREATOR CHANGE",
+        "footer": "CUSTOM CHARACTERS ARRIVE 5 DECEMBER"
+      }
+    },
+    {
+      "title": "Build a character from a prompt",
+      "visual_text": "UNREAL CANVAS • TEXT PROMPTS OR REFERENCE IMAGES",
+      "narration": "From December fifth, UEFN creators can replace a player’s equipped outfit with a custom character. Unreal Canvas can generate character meshes from text prompts or reference images.",
+      "visual": {
+        "kind": "prompt_mesh",
+        "headline": "PROMPT TO CHARACTER",
+        "footer": "UNREAL CANVAS • GENERATIVE WORKFLOW"
+      }
+    },
+    {
+      "title": "No modelling or rigging required on that route",
+      "visual_text": "GENERATED MESH • FITTED TO THE GAME SKELETON",
+      "narration": "Epic says Canvas fits the mesh to Fortnite’s skeleton, removing the need to model or rig that character yourself.",
+      "visual": {
+        "kind": "skeleton",
+        "headline": "READY FOR THE SKELETON",
+        "footer": "ILLUSTRATIVE RIG DIAGRAM"
+      }
+    },
+    {
+      "title": "Bring your own mesh and tune movement",
+      "visual_text": "VERSE • WALK • SPRINT • JUMP • GLIDE",
+      "narration": "You can also import your own mesh, skinned to Fortnite’s skeleton, then configure walking, sprinting, jumping and gliding using Verse.",
+      "visual": {
+        "kind": "movement",
+        "headline": "CUSTOMISE HOW IT MOVES",
+        "footer": "MOVEMENT OPTIONS NAMED BY EPIC"
+      }
+    },
+    {
+      "title": "The player outfit can be replaced",
+      "visual_text": "EQUIPPED OUTFIT → CUSTOM CHARACTER",
+      "narration": "That means an island can give everyone a specific hero or mascot instead of their chosen outfit.",
+      "visual": {
+        "kind": "replacement",
+        "headline": "YOUR ISLAND'S OWN HERO",
+        "footer": "ABSTRACT EXAMPLE • NOT GAMEPLAY"
+      }
+    },
+    {
+      "title": "But there is a payout trade-off",
+      "visual_text": "PERMANENT CUSTOM OUTFIT REPLACEMENT = NO ENGAGEMENT PAYOUT",
+      "narration": "But permanently replacing equipped outfits makes an island ineligible for engagement payouts. Epic says in-island transactions are still available.",
+      "visual": {
+        "kind": "payout",
+        "headline": "THE IMPORTANT TRADE-OFF",
+        "footer": "CHECK ELIGIBILITY BEFORE YOU BUILD"
+      }
+    },
+    {
+      "title": "Know the dates and exception",
+      "visual_text": "NEW ISLANDS: 2 DEC • OLDER ISLAND GRACE: TO 31 MAR 2027",
+      "narration": "New islands published from December second are affected. Older islands have a grace period until March thirty-first, twenty twenty-seven, unless they expand custom outfit use. Temporary role-based swaps, such as prop hunts, are exempt. More creative freedom — but check the payout rules before committing.",
+      "visual": {
+        "kind": "grace",
+        "headline": "DATES THAT MATTER",
+        "footer": "EPIC'S RULES INCLUDE A TEMPORARY ROLE EXCEPTION"
+      }
+    }
+  ],
+  "story_angle": "Explain the new UEFN custom player-character workflow and the less obvious engagement-payout eligibility trade-off, with dates and the temporary role-based exception.",
+  "verified_at": "2026-12-04T22:34:00+00:00",
+  "verified_timezone": "Europe/London",
+  "sources": [
+    {
+      "role": "primary",
+      "name": "Epic Games — Custom player character outfits are coming to UEFN",
+      "url": "https://www.fortnite.com/news/custom-player-character-outfits-are-coming-to-uefn",
+      "published_at": "2026-12-02"
+    },
+    {
+      "role": "primary",
+      "name": "Epic Games — Fortnite Developer Rules (linked from the announcement)",
+      "url": "https://legal.epicgames.com/fortnite/developer-rules",
+      "published_at": "2026-12-02"
+    }
+  ],
+  "confirmed_facts": [
+    "From December 5, 2026, UEFN creators can set custom player outfits as the player character.",
+    "Unreal Canvas can generate character meshes from text prompts or reference images and fit them to the Fortnite skeleton.",
+    "Creators can import their own skeletal mesh skinned to the Fortnite skeleton and configure it with Verse.",
+    "Movement options include walking, sprinting, jumping and gliding.",
+    "Islands permanently replacing equipped outfits with custom ones are not eligible for engagement payouts, though in-island transactions remain available.",
+    "New islands published on or after December 2, 2026 are affected; qualifying older islands have a grace period until March 31, 2027.",
+    "Temporary custom outfit use applied by a defined rule to every player in the same role, such as prop hunts or infection games, is exempt from the stated payout exclusion."
+  ],
+  "editorial_caveats": [
+    "The animation is original explanatory artwork, not Fortnite gameplay, an official Unreal Editor screenshot, or an official character.",
+    "Do not imply that generated character creation is unlimited; Epic says included models have a monthly generation allowance.",
+    "Do not imply custom outfits can be sold as in-island transactions; Epic's rule prohibits offering replacement custom outfits as those transactions.",
+    "Clearly distinguish permanent outfit replacement from the temporary role-based exception."
+  ],
+  "rights": {
+    "video_visuals": "Original procedural animated diagrams and abstract mannequin silhouettes created in render/animated_uefn_outfits.py. No Fortnite gameplay, screenshots, map assets, logos, official interface, character likenesses, or third-party images.",
+    "music": "Original procedural synth bed generated in render/render_video.py; no third-party recording or copyrighted track.",
+    "narration": {
+      "model": "Kokoro-82M",
+      "voice": "bf_emma",
+      "license": "Apache-2.0"
+    }
+  },
+  "render_requirements": {
+    "target_duration_seconds": [
+      65,
+      75
+    ],
+    "minimum_duration_seconds": 60,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "scene_visuals": "Seven distinct frame-by-frame animated explanatory scenes: original abstract character reveal, Unreal Canvas prompt-to-mesh workflow, skeletal rig diagram, movement options, equipped-to-custom outfit comparison, payout eligibility trade-off, and dated grace-period timeline.",
+    "captions": "Word-timed ASS captions in the lower third; verify punctuation, timing, readability and overlap.",
+    "audio": "British-English Kokoro narration with original low-volume procedural synth bed.",
+    "editorial_review_required": true,
+    "publish_only_after_actual_mp4_inspection": true,
+    "caption_punctuation_spacing": "No spaces before punctuation; QA fails if found."
+  },
+  "production_note": "Fortnite-only TikTok package for December 5 publication. Re-render after moving the final-scene static label above the subtitle safe area and enforcing the strict 65–75 second Fortnite duration gate. Publish only after manual MP4, caption and audio inspection.",
+  "render_revision": "uefn-custom-outfits-seven-scene-original-animation-v2-caption-safe-65-75s"
+}
