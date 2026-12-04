@@ -27,10 +27,9 @@ def person(d,x,y,scale,t,color):
  d.line((x+18*scale,y+20*scale,x+32*scale+swing,y+105*scale),fill=color,width=max(6,int(16*scale)))
 def frame(scene,t):
  v=scene.get("visual",{}); k=v["kind"]; bg,accent=PALETTES[k]
- im=Image.new("RGB",(W,H)); p=im.load()
- for y in range(H):
-  q=y/(H-1); c=tuple(int(bg[i]*(1-q)+(5,10,23)[i]*q) for i in range(3))
-  for x in range(W): p[x,y]=c
+ gradient=Image.new("RGB",(1,H))
+ gradient.putdata([tuple(int(bg[i]*(1-y/(H-1))+(5,10,23)[i]*(y/(H-1))) for i in range(3)) for y in range(H)])
+ im=gradient.resize((W,H))
  d=ImageDraw.Draw(im)
  for i in range(32):
   x=(i*83+int(t*(9+i%4)*(-1 if i%2 else 1)))%W
