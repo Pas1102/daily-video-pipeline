@@ -679,7 +679,7 @@ def main():
         visual_description = "seven distinct original frame-by-frame UEFN custom-character explainer animations; abstract illustrative figures and diagrams, not Fortnite gameplay or official interface"
     else:
         visual_description = "legacy motion-graphic cards"
-    report = {"category":str(data.get("category","")),"editorial_gate":"pass","file":str(final),"duration_seconds":round(duration,2),"dimensions":"1080x1920","video_codec":video.get("codec_name"),
+    report = {"category":str(data.get("category","")),"editorial_gate":"technical_pass_manual_review_required","file":str(final),"duration_seconds":round(duration,2),"dimensions":"1080x1920","video_codec":video.get("codec_name"),
               "audio_codec":audio.get("codec_name"),"audio_sample_rate":int(audio.get("sample_rate",0)),"audio_channels":int(audio.get("channels",0)),
               "narration_words":len(words),"file_bytes":final.stat().st_size,"caption_events":caption_events,
               "caption_file":str(ass),"visuals":visual_description,"visual_mode":visual_mode or "legacy_static_cards","scene_visual_kinds":[(s.get("visual") or {}).get("kind") for s in scenes],"scene_visual_labels":[(s.get("visual") or {}).get("label") for s in scenes],"scene_assets":scene_asset_records,"asset_rights":data.get("rights",{}),"voice_speed":voice_speed,"caption_punctuation_spacing":caption_punctuation_spacing,"scene_start_seconds":scene_boundaries,"scene_durations_seconds":[round(x,3) for x in scene_durations],"voice":"Kokoro British English bf_emma",
