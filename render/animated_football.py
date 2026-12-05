@@ -67,8 +67,34 @@ def render_frame(scene, t):
     centred(d, 82, "FOOTBALL • THE STORY", 17, (225, 238, 255, 235))
     title = scene.get("visual", {}).get("headline", scene.get("title", ""))
     centred(d, 155, title[:36].upper(), 25, (255,255,255,255))
-    if kind in ("opening", "fixture", "closing"):
-        pitch(d, t, colour)
+    if kind == "opening":
+        # Split-colour head-to-head reveal; animated panels slide toward the centre.
+        shift = int(18 * math.sin(t * 1.4))
+        d.rounded_rectangle((28, 360, 258 + shift, 760), radius=26, fill=(20, 48, 78), outline=(*colour,245), width=4)
+        d.rounded_rectangle((282 - shift, 360, 512, 760), radius=26, fill=(65, 28, 38), outline=(255,125,135,245), width=4)
+        centred(d, 450, "CHELSEA", 27, (225,240,255,255))
+        centred(d, 590, "LIVERPOOL", 27, (255,225,225,255))
+        centred(d, 515, "VS", 45, (255,255,255,255))
+        for i in range(5):
+            x = 65 + i*92
+            y = 700 + int(12*math.sin(t*2+i))
+            d.ellipse((x-7,y-7,x+7,y+7), fill=(*colour,230))
+    elif kind == "fixture":
+        # Clock face and matchday timeline, not another pitch card.
+        cx, cy, radius = 270, 560, 168
+        d.ellipse((cx-radius,cy-radius,cx+radius,cy+radius), outline=(*colour,240), width=8)
+        for i in range(12):
+            a = math.radians(i*30-90)
+            x1,y1 = cx+int(142*math.cos(a)),cy+int(142*math.sin(a))
+            x2,y2 = cx+int(155*math.cos(a)),cy+int(155*math.sin(a))
+            d.line((x1,y1,x2,y2), fill=(235,245,255,220), width=5)
+        a = math.radians((t*18)%360-90)
+        d.line((cx,cy,cx+int(105*math.cos(a)),cy+int(105*math.sin(a))), fill=(*colour,255), width=10)
+        d.ellipse((cx-12,cy-12,cx+12,cy+12), fill=(255,255,255,255))
+        d.line((70,790,470,790), fill=(180,205,230,190), width=5)
+        for x in (70,270,470):
+            d.ellipse((x-10,780,x+10,800), fill=(*colour,255))
+        centred(d, 820, "MATCHDAY • STAMFORD BRIDGE", 14, (225,235,250,235))
     elif kind == "tactics":
         pitch(d, t, colour)
         # Animated passing lane and pressing arrows.
@@ -91,6 +117,15 @@ def render_frame(scene, t):
         centred(d, 470, "CASE B", 25, (255,255,255,255))
         centred(d, 600, "VS", 52, colour)
         centred(d, 805, "YOU DECIDE", 23, (255,255,255,255))
+    elif kind == "closing":
+        # Final choice reveal with two animated directional lanes.
+        d.rounded_rectangle((35, 385, 505, 535), radius=22, fill=(20,48,78), outline=(*colour,255), width=4)
+        d.rounded_rectangle((35, 575, 505, 725), radius=22, fill=(70,30,42), outline=(255,125,135,255), width=4)
+        centred(d, 430, "CHELSEA", 32, (235,245,255,255))
+        centred(d, 620, "LIVERPOOL", 32, (255,235,235,255))
+        pulse = int(14 + 9 * math.sin(t * 3))
+        d.ellipse((270-pulse, 535-pulse, 270+pulse, 535+pulse), fill=(*colour,235))
+        centred(d, 790, "YOUR CALL", 25, (255,255,255,255))
     centred(d, 885, scene.get("visual", {}).get("footer", "MATCH PREVIEW • ANALYSIS"), 13, (190,205,225,220))
     return im.convert("RGB")
 
