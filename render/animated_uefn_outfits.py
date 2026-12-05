@@ -59,7 +59,8 @@ def frame(scene,t):
    x=80+i*127; y=420+int(16*math.sin(t*2+i))
    panel(d,(x-48,y-95,x+48,y+95),accent)
    person(d,x,y+10,.42,t+i,(235,245,255))
-   centre(d,y+115,s,13,accent)
+   label_font=ft(13); label_box=d.textbbox((0,0),s,font=label_font)
+   d.text((x-(label_box[2]-label_box[0])/2,y+115),s,font=label_font,fill=accent)
  elif k=="replacement":
   panel(d,(45,310,245,690),accent); panel(d,(295,310,495,690),accent)
   person(d,145,480,.95,t,(155,185,220)); person(d,395,480,.95,t,(255,205,125))
