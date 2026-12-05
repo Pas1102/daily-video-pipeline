@@ -79,7 +79,7 @@
     }
   ],
   "story_angle": "Explain the new UEFN custom player-character workflow and the less obvious engagement-payout eligibility trade-off, with dates and the temporary role-based exception.",
-  "verified_at": "2026-12-04T22:34:00+00:00",
+  "verified_at": "2026-12-05T06:50:00+00:00",
   "verified_timezone": "Europe/London",
   "sources": [
     {
@@ -135,6 +135,6 @@
     "publish_only_after_actual_mp4_inspection": true,
     "caption_punctuation_spacing": "No spaces before punctuation; QA fails if found."
   },
-  "production_note": "Fortnite-only TikTok package for December 5 publication. Re-render after moving the final-scene static label above the subtitle safe area and enforcing the strict 65–75 second Fortnite duration gate. Publish only after manual MP4, caption and audio inspection.",
-  "render_revision": "uefn-custom-outfits-seven-scene-original-animation-v2-caption-safe-65-75s"
+  "production_note": "Rerender revision: fix the four movement-mode labels so each sits beneath its own animated panel; all other scene art remains original procedural motion graphics. Require manual MP4 review before Buffer scheduling.",
+  "render_revision": "uefn-custom-outfits-seven-scene-original-animation-v3-separated-movement-labels-65-75s"
 }
