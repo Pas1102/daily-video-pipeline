@@ -1,0 +1,173 @@
+{
+  "title": "Chelsea v Liverpool: Three Tactical Details to Watch Today",
+  "category": "FOOTBALL MATCH PREVIEW",
+  "platform": "youtube",
+  "channel": "@prime_pas",
+  "visual_mode": "animated_football_story_v1",
+  "voice_speed": 0.8,
+  "narration": "Forget the badge names for a second: this match could be decided by who wins the spaces around the ball. Chelsea host Liverpool at Stamford Bridge at 12:30 today, Saturday fifth December. That's confirmed by the Premier League schedule. First, watch the first pass after possession changes. Can the team that wins it turn defence into attack before the other side resets? Second, look at the wide channels. When a full-back moves forward, who covers the space left behind? Third, watch the central lane. If one midfield can receive, turn and play forward, the whole pitch can tilt. These are three things to watch, not predictions or confirmed line-ups. So, who controls the middle: Chelsea at home, or Liverpool away? Pick your side—and tell us the key matchup.",
+  "scenes": [
+    {
+      "title": "The space decides it",
+      "visual_text": "WHO WINS THE SPACE?",
+      "narration": "Forget the badge names for a second: this match could be decided by who wins the spaces around the ball. ",
+      "visual": {
+        "kind": "opening",
+        "headline": "WHO WINS THE SPACE?",
+        "footer": "CHELSEA v LIVERPOOL • MATCHDAY"
+      },
+      "sources": [
+        "https://www.premierleague.com/en/news/4783348/chelsea-vs-liverpool-all-you-need-to-know"
+      ],
+      "verified_at": "2026-12-05T06:12:15+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "Confirmed match details",
+      "visual_text": "SATURDAY 5 DECEMBER • 12:30",
+      "narration": "Chelsea host Liverpool at Stamford Bridge at 12:30 today, Saturday fifth December. That's confirmed by the Premier League schedule. ",
+      "visual": {
+        "kind": "fixture",
+        "headline": "12:30 TODAY • 5 DEC",
+        "footer": "STAMFORD BRIDGE • LONDON"
+      },
+      "sources": [
+        "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-season-2026-27",
+        "https://www.chelseafc.com/en/news/article/chelsea-vs-liverpool-preview-tv-channel-kick-off-time-how-to-watch-26-27"
+      ],
+      "verified_at": "2026-12-05T06:12:15+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "The first pass after winning it",
+      "visual_text": "WIN IT • PLAY FORWARD",
+      "narration": "First, watch the first pass after possession changes. Can the team that wins it turn defence into attack before the other side resets? ",
+      "visual": {
+        "kind": "tactics",
+        "headline": "THE FIRST PASS MATTERS",
+        "footer": "TRANSITION SPEED"
+      },
+      "sources": [
+        "https://www.premierleague.com/en/news/4783348/chelsea-vs-liverpool-all-you-need-to-know"
+      ],
+      "verified_at": "2026-12-05T06:12:15+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "The wide channels",
+      "visual_text": "WHO COVERS THE SPACE?",
+      "narration": "Second, look at the wide channels. When a full-back moves forward, who covers the space left behind? ",
+      "visual": {
+        "kind": "form",
+        "headline": "SPACE OUT WIDE",
+        "footer": "OVERLAP • COVER • RECOVER"
+      },
+      "sources": [
+        "https://www.liverpoolfc.com/news/the-opposition-lowdown-chelsea"
+      ],
+      "verified_at": "2026-12-05T06:12:15+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "Control through the middle",
+      "visual_text": "RECEIVE • TURN • PROGRESS",
+      "narration": "Third, watch the central lane. If one midfield can receive, turn and play forward, the whole pitch can tilt. ",
+      "visual": {
+        "kind": "debate",
+        "headline": "WHO OWNS THE MIDDLE?",
+        "footer": "MIDFIELD CONTROL"
+      },
+      "sources": [
+        "https://www.premierleague.com/en/news/4783348/chelsea-vs-liverpool-all-you-need-to-know"
+      ],
+      "verified_at": "2026-12-05T06:12:15+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "The matchday question",
+      "visual_text": "CHELSEA OR LIVERPOOL?",
+      "narration": "These are three things to watch, not predictions or confirmed line-ups. So, who controls the middle: Chelsea at home, or Liverpool away? Pick your side—and tell us the key matchup.",
+      "visual": {
+        "kind": "closing",
+        "headline": "WHO CONTROLS THE MIDDLE?",
+        "footer": "COMMENT YOUR MATCHUP"
+      },
+      "sources": [
+        "https://www.chelseafc.com/en/news/article/chelsea-vs-liverpool-preview-tv-channel-kick-off-time-how-to-watch-26-27",
+        "https://www.liverpoolfc.com/news/the-opposition-lowdown-chelsea"
+      ],
+      "verified_at": "2026-12-05T06:12:15+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    }
+  ],
+  "story_angle": "A matchday tactical explainer built around transition speed, space behind advancing full-backs and midfield progression. It avoids predicted line-ups and outcome claims.",
+  "verified_at": "2026-12-05T06:12:15+00:00",
+  "verified_timezone": "Europe/London",
+  "sources": [
+    {
+      "role": "primary",
+      "name": "Premier League — Chelsea v Liverpool match preview and background",
+      "url": "https://www.premierleague.com/en/news/4783348/chelsea-vs-liverpool-all-you-need-to-know",
+      "published_at": "2026-12-04"
+    },
+    {
+      "role": "primary",
+      "name": "Premier League — 2026/27 fixture schedule",
+      "url": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-season-2026-27",
+      "published_at": "2026-11"
+    },
+    {
+      "role": "primary",
+      "name": "Chelsea FC — match preview and kick-off details",
+      "url": "https://www.chelseafc.com/en/news/article/chelsea-vs-liverpool-preview-tv-channel-kick-off-time-how-to-watch-26-27",
+      "published_at": "2026-12-04"
+    },
+    {
+      "role": "primary",
+      "name": "Liverpool FC — opposition lowdown: Chelsea",
+      "url": "https://www.liverpoolfc.com/news/the-opposition-lowdown-chelsea",
+      "published_at": "2026-12-05"
+    }
+  ],
+  "confirmed_facts": [
+    "Chelsea host Liverpool at Stamford Bridge on Saturday 5 December 2026 at 12:30 UK time."
+  ],
+  "editorial_caveats": [
+    "The three tactical points are viewing prompts, not claims about either manager's confirmed plan.",
+    "No starting line-up, result or player availability is asserted.",
+    "Visuals are original animation and do not depict actual match footage."
+  ],
+  "rights": {
+    "video_visuals": "Original procedural animated football motion graphics generated by render/animated_football.py; no broadcast footage, club crests, player likenesses or third-party images.",
+    "music": "Original procedural synth bed generated by render/render_video.py.",
+    "narration": {
+      "model": "Kokoro-82M",
+      "voice": "bf_emma",
+      "license": "Apache-2.0"
+    }
+  },
+  "render_requirements": {
+    "target_duration_seconds": [
+      60,
+      75
+    ],
+    "minimum_duration_seconds": 60,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "scene_visuals": "Six distinct animated scene layouts: split head-to-head reveal, matchday clock/timeline, animated tactical pitch, animated wide-channel data bars, two-column midfield debate, and final head-to-head choice.",
+    "captions": "Word-timed lower-third ASS captions.",
+    "audio": "British-English Kokoro narration with original low-volume procedural synth bed.",
+    "editorial_review_required": true,
+    "publish_only_after_actual_mp4_inspection": true,
+    "caption_punctuation_spacing": "No spaces before punctuation; QA fails if found."
+  },
+  "production_note": "December 5 YouTube Shorts matchday pilot. Must pass actual MP4 and QA report inspection before Buffer scheduling.",
+  "render_revision": "distinct-scene-layouts-v1"
+}
