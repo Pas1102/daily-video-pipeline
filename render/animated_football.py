@@ -103,20 +103,22 @@ def render_frame(scene, t):
         d.polygon([(420,py(430)),(390,py(438)),(409,py(461))], fill=(*colour,255))
         d.ellipse((int(115+phase*.6)-12, py(int(690-phase*.5))-12, int(115+phase*.6)+12, py(int(690-phase*.5))+12), fill=(255,235,150,255))
     elif kind == "form":
-        d.rounded_rectangle((48, 350, 492, 790), radius=24, fill=(15,28,48), outline=(*colour,220), width=4)
-        heights = [100, 175, 125, 240, 195]
-        for i, h in enumerate(heights):
-            x = 90 + i*78
-            animated = int(8*math.sin(t*2+i))
-            d.rounded_rectangle((x, 720-h-animated, x+38, 720), radius=8, fill=(*colour,210))
-        centred(d, 760, "RECENT FORM • CONTEXT MATTERS", 13, (225,235,250,230))
+        # Highlight both wide channels on a pitch diagram; no decorative or invented statistics.
+        pitch(d, t, colour)
+        d.rounded_rectangle((62, py(390), 150, py(760)), radius=12, fill=(*colour,75), outline=(*colour,235), width=4)
+        d.rounded_rectangle((390, py(390), 478, py(760)), radius=12, fill=(*colour,75), outline=(*colour,235), width=4)
+        phase = int(18 * math.sin(t * 2.2))
+        d.line((105, py(690), 105+phase, py(470), 210, py(430)), fill=(*colour,245), width=8)
+        d.polygon([(210,py(430)),(184,py(434)),(203,py(456))], fill=(*colour,255))
+        d.line((435, py(690), 435-phase, py(470), 330, py(430)), fill=(255,205,125,245), width=8)
+        d.polygon([(330,py(430)),(357,py(434)),(337,py(456))], fill=(255,205,125,255))
     elif kind == "debate":
         d.rounded_rectangle((38, 380, 258, 750), radius=24, fill=(20,36,60), outline=(*colour,255), width=4)
         d.rounded_rectangle((282, 380, 502, 750), radius=24, fill=(20,36,60), outline=(*colour,255), width=4)
-        centred(d, 470, "CASE A", 25, (255,255,255,255))
-        centred(d, 470, "CASE B", 25, (255,255,255,255))
+        centred(d, 470, "TURN", 25, (255,255,255,255))
+        centred(d, 470, "PRESS", 25, (255,255,255,255))
         centred(d, 600, "VS", 52, colour)
-        centred(d, 805, "YOU DECIDE", 23, (255,255,255,255))
+        centred(d, 805, "TIME ON THE BALL", 18, (255,255,255,255))
     elif kind == "closing":
         # Final choice reveal with two animated directional lanes.
         d.rounded_rectangle((35, 385, 505, 535), radius=22, fill=(20,48,78), outline=(*colour,255), width=4)
@@ -126,7 +128,7 @@ def render_frame(scene, t):
         pulse = int(14 + 9 * math.sin(t * 3))
         d.ellipse((270-pulse, 535-pulse, 270+pulse, 535+pulse), fill=(*colour,235))
         centred(d, 790, "YOUR CALL", 25, (255,255,255,255))
-    centred(d, 885, scene.get("visual", {}).get("footer", "MATCH PREVIEW • ANALYSIS"), 13, (190,205,225,220))
+    # Keep the lower caption band completely clear; all labels live above it.
     return im.convert("RGB")
 
 def make_animated_football_scene_video(scene, index, total, duration, out_path, category):
