@@ -94,7 +94,6 @@ def render_frame(scene, t):
         d.line((70,790,470,790), fill=(180,205,230,190), width=5)
         for x in (70,270,470):
             d.ellipse((x-10,780,x+10,800), fill=(*colour,255))
-        centred(d, 820, "MATCHDAY • STAMFORD BRIDGE", 14, (225,235,250,235))
     elif kind == "tactics":
         pitch(d, t, colour)
         # Animated passing lane and pressing arrows.
@@ -115,10 +114,9 @@ def render_frame(scene, t):
     elif kind == "debate":
         d.rounded_rectangle((38, 380, 258, 750), radius=24, fill=(20,36,60), outline=(*colour,255), width=4)
         d.rounded_rectangle((282, 380, 502, 750), radius=24, fill=(20,36,60), outline=(*colour,255), width=4)
-        centred(d, 470, "TURN", 25, (255,255,255,255))
-        centred(d, 470, "PRESS", 25, (255,255,255,255))
+        d.text((148, 455), "TURN", font=f(25), fill=(255,255,255,255), anchor="mm")
+        d.text((392, 455), "PRESS", font=f(25), fill=(255,255,255,255), anchor="mm")
         centred(d, 600, "VS", 52, colour)
-        centred(d, 805, "TIME ON THE BALL", 18, (255,255,255,255))
     elif kind == "closing":
         # Final choice reveal with two animated directional lanes.
         d.rounded_rectangle((35, 385, 505, 535), radius=22, fill=(20,48,78), outline=(*colour,255), width=4)
