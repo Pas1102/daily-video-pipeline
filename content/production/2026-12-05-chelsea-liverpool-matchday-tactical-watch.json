@@ -5,7 +5,7 @@
   "channel": "@prime_pas",
   "visual_mode": "animated_football_story_v1",
   "voice_speed": 0.8,
-  "narration": "Forget the badge names for a second: this match could be decided by who wins the spaces around the ball. Chelsea host Liverpool at Stamford Bridge at 12:30 today, Saturday fifth December. That's confirmed by the Premier League schedule. First, watch the first pass after possession changes. Can the team that wins it turn defence into attack before the other side resets?  That first decision can turn one recovery into a chance to attack before the defence resets. Second, look at the wide channels. When a full-back moves forward, who covers the space left behind? Third, watch the central lane. If one midfield can receive, turn and play forward, the whole pitch can tilt. These are three things to watch, not predictions or confirmed line-ups. So, who controls the middle: Chelsea at home, or Liverpool away? Pick your side—and tell us the key matchup.",
+  "narration": "Forget the badge names for a second: this match could be decided by who wins the spaces around the ball. Chelsea host Liverpool at Stamford Bridge at 12:30 today, Saturday fifth December. That's confirmed by the Premier League schedule. First, watch the first pass after possession changes. Can the team that wins it turn defence into attack before the other side resets?  That first decision can turn one recovery into a chance to attack before the defence resets. Watch whether the receiver has time to turn, or is forced to play backwards under pressure. Second, look at the wide channels. When a full-back moves forward, who covers the space left behind? Third, watch the central lane. If one midfield can receive, turn and play forward, the whole pitch can tilt. These are three things to watch, not predictions or confirmed line-ups. So, who controls the middle: Chelsea at home, or Liverpool away? Pick your side—and tell us the key matchup.",
   "scenes": [
     {
       "title": "The space decides it",
@@ -43,7 +43,7 @@
     {
       "title": "The first pass after winning it",
       "visual_text": "WIN IT • PLAY FORWARD",
-      "narration": "First, watch the first pass after possession changes. Can the team that wins it turn defence into attack before the other side resets?  That first decision can turn one recovery into a chance to attack before the defence resets.",
+      "narration": "First, watch the first pass after possession changes. Can the team that wins it turn defence into attack before the other side resets?  That first decision can turn one recovery into a chance to attack before the defence resets. Watch whether the receiver has time to turn, or is forced to play backwards under pressure.",
       "visual": {
         "kind": "tactics",
         "headline": "THE FIRST PASS MATTERS",
