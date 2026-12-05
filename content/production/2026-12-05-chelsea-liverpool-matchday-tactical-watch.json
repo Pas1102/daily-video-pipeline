@@ -161,7 +161,7 @@
     "width": 1080,
     "height": 1920,
     "fps": 30,
-    "scene_visuals": "Six distinct animated scene layouts: split head-to-head reveal, matchday clock/timeline, animated tactical pitch, animated wide-channel data bars, two-column midfield debate, and final head-to-head choice.",
+    "scene_visuals": "Six distinct animated scene layouts: split head-to-head reveal, matchday clock/timeline, animated tactical pitch, wide-channel tactical pitch with highlighted flank lanes, two-column midfield decision graphic, and final head-to-head choice. No footer text in the caption-safe band.",
     "captions": "Word-timed lower-third ASS captions.",
     "audio": "British-English Kokoro narration with original low-volume procedural synth bed.",
     "editorial_review_required": true,
@@ -169,5 +169,5 @@
     "caption_punctuation_spacing": "No spaces before punctuation; QA fails if found."
   },
   "production_note": "December 5 YouTube Shorts matchday pilot. Must pass actual MP4 and QA report inspection before Buffer scheduling.",
-  "render_revision": "distinct-scene-layouts-v1"
+  "render_revision": "caption-clear-wide-lanes-v2"
 }
