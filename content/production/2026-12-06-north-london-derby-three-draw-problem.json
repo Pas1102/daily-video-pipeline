@@ -1,0 +1,173 @@
+{
+  "title": "North London Derby: Arsenal's Three-Draw Problem",
+  "category": "FOOTBALL DERBY STORY",
+  "platform": "youtube",
+  "channel": "@prime_pas",
+  "visual_mode": "animated_football_story_v1",
+  "voice_speed": 0.8,
+  "narration": "Arsenal are top of the Premier League. So why does this derby feel like a test of nerves? At 4:30 this afternoon, Arsenal visit Tottenham. The table says first against tenth: thirty points against nineteen, with both clubs having played thirteen matches. Here is the twist. Arsenal's last three league games have all ended level: Newcastle, Manchester City, then Brentford. Three draws in a row have slowed their momentum. Spurs arrive from a one-all draw with Fulham. Their recent league run includes wins over Palace, Leeds and Ipswich, but also a defeat at Sunderland. They have been harder to read. So this is not simply top versus tenth. It is Arsenal trying to turn control into three points, against a Spurs side with a chance to disrupt the leaders in front of their own crowd. Can Arsenal stop the draws, or will Tottenham make the title race even tighter? Pick your side before kick-off.",
+  "scenes": [
+    {
+      "title": "A test of nerves",
+      "visual_text": "TOP OF THE TABLE — BUT THREE DRAWS",
+      "narration": "Arsenal are top of the Premier League. So why does this derby feel like a test of nerves? ",
+      "visual": {
+        "kind": "opening",
+        "headline": "A TEST OF NERVES",
+        "footer": "NORTH LONDON DERBY"
+      },
+      "sources": [
+        "https://www.premierleague.com/en/clubs/3/arsenal",
+        "https://www.premierleague.com/en/clubs/6/tottenham-hotspur"
+      ],
+      "verified_at": "2026-12-06T06:34:00+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "First against tenth",
+      "visual_text": "ARSENAL 30 PTS • SPURS 19 PTS",
+      "narration": "At 4:30 this afternoon, Arsenal visit Tottenham. The table says first against tenth: thirty points against nineteen, with both clubs having played thirteen matches. ",
+      "visual": {
+        "kind": "fixture",
+        "headline": "1ST v 10TH",
+        "footer": "SUNDAY • 16:30 GMT"
+      },
+      "sources": [
+        "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-season-2026-27",
+        "https://www.premierleague.com/en/clubs/3/arsenal",
+        "https://www.premierleague.com/en/clubs/6/tottenham-hotspur"
+      ],
+      "verified_at": "2026-12-06T06:34:00+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "Three draws in a row",
+      "visual_text": "NEWCASTLE • MAN CITY • BRENTFORD",
+      "narration": "Here is the twist. Arsenal's last three league games have all ended level: Newcastle, Manchester City, then Brentford. Three draws in a row have slowed their momentum. ",
+      "visual": {
+        "kind": "tactics",
+        "headline": "THREE STRAIGHT DRAWS",
+        "footer": "NEWCASTLE • MAN CITY • BRENTFORD"
+      },
+      "sources": [
+        "https://www.premierleague.com/en/clubs/3/arsenal"
+      ],
+      "verified_at": "2026-12-06T06:34:00+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "Spurs are harder to read",
+      "visual_text": "WINS: PALACE • LEEDS • IPSWICH",
+      "narration": "Spurs arrive from a one-all draw with Fulham. Their recent league run includes wins over Palace, Leeds and Ipswich, but also a defeat at Sunderland. They have been harder to read. ",
+      "visual": {
+        "kind": "form",
+        "headline": "SPURS: MIXED FORM",
+        "footer": "THREE WINS • ONE DEFEAT • ONE DRAW"
+      },
+      "sources": [
+        "https://www.premierleague.com/en/clubs/6/tottenham-hotspur"
+      ],
+      "verified_at": "2026-12-06T06:34:00+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "What is really at stake?",
+      "visual_text": "CONTROL v DISRUPTION",
+      "narration": "So this is not simply top versus tenth. It is Arsenal trying to turn control into three points, against a Spurs side with a chance to disrupt the leaders in front of their own crowd. ",
+      "visual": {
+        "kind": "debate",
+        "headline": "CONTROL v DISRUPTION",
+        "footer": "WHO HANDLES THE PRESSURE?"
+      },
+      "sources": [
+        "https://www.premierleague.com/en/clubs/3/arsenal",
+        "https://www.premierleague.com/en/clubs/6/tottenham-hotspur"
+      ],
+      "verified_at": "2026-12-06T06:34:00+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "Your derby call",
+      "visual_text": "CAN ARSENAL STOP THE DRAWS?",
+      "narration": "Can Arsenal stop the draws, or will Tottenham make the title race even tighter? Pick your side before kick-off.",
+      "visual": {
+        "kind": "closing",
+        "headline": "WHO BLINKS FIRST?",
+        "footer": "COMMENT YOUR PICK"
+      },
+      "sources": [
+        "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-season-2026-27",
+        "https://www.premierleague.com/en/clubs/3/arsenal"
+      ],
+      "verified_at": "2026-12-06T06:34:00+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    }
+  ],
+  "story_angle": "A derby-day pressure story: Arsenal remain top but arrive after three consecutive Premier League draws; Spurs are tenth and bring mixed recent form. Frames the game as a test for the leaders without predicting the result.",
+  "verified_at": "2026-12-06T06:34:00+00:00",
+  "verified_timezone": "Europe/London",
+  "sources": [
+    {
+      "role": "primary",
+      "name": "Premier League — Arsenal club form and table",
+      "url": "https://www.premierleague.com/en/clubs/3/arsenal",
+      "published_at": "live club page checked 2026-12-06"
+    },
+    {
+      "role": "primary",
+      "name": "Premier League — Tottenham Hotspur club form and table",
+      "url": "https://www.premierleague.com/en/clubs/6/tottenham-hotspur",
+      "published_at": "live club page checked 2026-12-06"
+    },
+    {
+      "role": "primary",
+      "name": "Premier League — 2026/27 fixture list",
+      "url": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-season-2026-27",
+      "published_at": "2026-11"
+    }
+  ],
+  "confirmed_facts": [
+    "Tottenham host Arsenal on Sunday 6 December 2026 at 16:30 GMT.",
+    "Arsenal are top with 30 points from 13 matches; Tottenham are tenth with 19 points from 13 matches.",
+    "Arsenal's three most recent league results shown on the Premier League club page are draws against Newcastle, Manchester City and Brentford.",
+    "Tottenham's five most recent league results shown on the Premier League club page include wins over Crystal Palace, Leeds and Ipswich, a defeat to Sunderland and a draw with Fulham."
+  ],
+  "editorial_caveats": [
+    "The match outcome is not predicted.",
+    "The pressure and disruption framing is editorial opinion, not a factual claim about either team's mindset.",
+    "Visuals are original animation and are not real match footage."
+  ],
+  "rights": {
+    "video_visuals": "Original procedural football motion graphics; no broadcast footage, club crests, player likenesses or third-party images.",
+    "music": "Original procedural synth bed generated by renderer.",
+    "narration": {
+      "model": "Kokoro-82M",
+      "voice": "bf_emma",
+      "license": "Apache-2.0"
+    }
+  },
+  "render_requirements": {
+    "target_duration_seconds": [
+      60,
+      75
+    ],
+    "minimum_duration_seconds": 60,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "scene_visuals": "Six distinct animated layouts: split derby tension reveal, animated fixture clock, three-result timeline, form sequence, control-versus-disruption split debate, final question reveal. Keep lower caption band clear.",
+    "captions": "Word-timed lower-third ASS captions.",
+    "audio": "British-English Kokoro narration with original low-volume procedural synth bed.",
+    "editorial_review_required": true,
+    "publish_only_after_actual_mp4_inspection": true,
+    "caption_punctuation_spacing": "No spaces before punctuation; QA fails if found."
+  },
+  "production_note": "December 6 derby-day story. Must pass actual MP4 and QA report inspection before Buffer scheduling.",
+  "render_revision": "derby-pressure-story-v1"
+}
