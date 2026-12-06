@@ -14,7 +14,9 @@
       "visual": {
         "kind": "opening",
         "headline": "A TEST OF NERVES",
-        "footer": "NORTH LONDON DERBY"
+        "footer": "NORTH LONDON DERBY",
+        "left_label": "TOTTENHAM",
+        "right_label": "ARSENAL"
       },
       "sources": [
         "https://www.premierleague.com/en/clubs/3/arsenal",
@@ -47,9 +49,23 @@
       "visual_text": "NEWCASTLE • MAN CITY • BRENTFORD",
       "narration": "Here is the twist. Arsenal's last three league games have all ended level: Newcastle, Manchester City, then Brentford. Three draws in a row have slowed their momentum. ",
       "visual": {
-        "kind": "tactics",
+        "kind": "results",
         "headline": "THREE STRAIGHT DRAWS",
-        "footer": "NEWCASTLE • MAN CITY • BRENTFORD"
+        "footer": "ARSENAL'S LAST THREE",
+        "results": [
+          {
+            "opponent": "NEWCASTLE",
+            "score": "2–2"
+          },
+          {
+            "opponent": "MAN CITY",
+            "score": "2–2"
+          },
+          {
+            "opponent": "BRENTFORD",
+            "score": "1–1"
+          }
+        ]
       },
       "sources": [
         "https://www.premierleague.com/en/clubs/3/arsenal"
@@ -63,9 +79,31 @@
       "visual_text": "WINS: PALACE • LEEDS • IPSWICH",
       "narration": "Spurs arrive from a one-all draw with Fulham. Their recent league run includes wins over Palace, Leeds and Ipswich, but also a defeat at Sunderland. They have been harder to read. ",
       "visual": {
-        "kind": "form",
+        "kind": "formline",
         "headline": "SPURS: MIXED FORM",
-        "footer": "THREE WINS • ONE DEFEAT • ONE DRAW"
+        "footer": "LAST FIVE LEAGUE GAMES",
+        "form": [
+          {
+            "opponent": "PALACE",
+            "result": "W"
+          },
+          {
+            "opponent": "LEEDS",
+            "result": "W"
+          },
+          {
+            "opponent": "IPSWICH",
+            "result": "W"
+          },
+          {
+            "opponent": "SUNDERLAND",
+            "result": "L"
+          },
+          {
+            "opponent": "FULHAM",
+            "result": "D"
+          }
+        ]
       },
       "sources": [
         "https://www.premierleague.com/en/clubs/6/tottenham-hotspur"
@@ -98,7 +136,9 @@
       "visual": {
         "kind": "closing",
         "headline": "WHO BLINKS FIRST?",
-        "footer": "COMMENT YOUR PICK"
+        "footer": "COMMENT YOUR PICK",
+        "left_label": "TOTTENHAM",
+        "right_label": "ARSENAL"
       },
       "sources": [
         "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-season-2026-27",
