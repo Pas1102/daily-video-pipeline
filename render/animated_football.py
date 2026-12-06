@@ -145,8 +145,11 @@ def render_frame(scene, t):
     elif kind == "debate":
         d.rounded_rectangle((38, 380, 258, 750), radius=24, fill=(20,36,60), outline=(*colour,255), width=4)
         d.rounded_rectangle((282, 380, 502, 750), radius=24, fill=(20,36,60), outline=(*colour,255), width=4)
-        d.text((148, 455), "TURN", font=f(25), fill=(255,255,255,255), anchor="mm")
-        d.text((392, 455), "PRESS", font=f(25), fill=(255,255,255,255), anchor="mm")
+        visual = scene.get("visual", {})
+        left_label = str(visual.get("left_label", "TURN"))[:15].upper()
+        right_label = str(visual.get("right_label", "PRESS"))[:15].upper()
+        d.text((148, 455), left_label, font=f(17), fill=(255,255,255,255), anchor="mm")
+        d.text((392, 455), right_label, font=f(17), fill=(255,255,255,255), anchor="mm")
         centred(d, 600, "VS", 52, colour)
     elif kind == "closing":
         # Final choice reveal with two animated directional lanes.
