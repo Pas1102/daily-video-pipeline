@@ -1,0 +1,122 @@
+{
+  "title": "Fortnite Infinite: Why Victory Is Only the Beginning",
+  "category": "FORTNITE BATTLE ROYALE UPDATE",
+  "platform": "tiktok",
+  "channel": "@prime_pas",
+  "visual_mode": "animated_fortnite_infinite_v1",
+  "voice_speed": 0.84,
+  "narration": "Fortnite has just changed what winning means. Imagine getting a Victory Royale, then being thrown straight back into another match instead of heading to the lobby. That's the big idea behind Infinite Season One. The new season takes place on Barrier Bay, an uncharted continent with farmland, seaside towns, a huge lake and a giant wall hiding what lies beyond it. Even the Storm can split the map into separate safe zones, each with its own winner. Here's the twist. Win a Battle Royale match and you become an Infinite. Your next drop sends you into a match already in progress, carrying the loadout from your previous win. Epic says that arrival creates a shockwave across Barrier Bay, and the new match opens up more powerful gear for everyone to find. Win again, and you move on to yet another match. It's a win-streak loop built directly into the mode. And it isn't only about surviving. New Sprites are hidden around Barrier Bay, with the SpriteDeck tracking the ones you've found and the generations that came before. You can even wishlist the ones you're hunting so friends know what to look for. So Fortnite is turning one Victory Royale into the start of a longer challenge, not the finish line. Would you rather keep your winning run alive, or take the win and leave on top? Tell us below.",
+  "scenes": [
+    {
+      "title": "A win doesn't end your run",
+      "visual_text": "FORTNITE INFINITE • WIN AGAIN, GO AGAIN",
+      "narration": "Fortnite has just changed what winning means. Imagine getting a Victory Royale, then being thrown straight back into another match instead of heading to the lobby. That's the big idea behind Infinite Season One.",
+      "visual": {
+        "kind": "hook",
+        "headline": "VICTORY ISN'T THE END"
+      }
+    },
+    {
+      "title": "Meet Barrier Bay",
+      "visual_text": "A NEW CONTINENT • FARMLAND • COAST • VAST LAKE",
+      "narration": "The new season takes place on Barrier Bay, an uncharted continent with farmland, seaside towns, a huge lake and a giant wall hiding what lies beyond it. Even the Storm can split the map into separate safe zones, each with its own winner.",
+      "visual": {
+        "kind": "continent",
+        "headline": "WELCOME TO BARRIER BAY"
+      }
+    },
+    {
+      "title": "Win once, become an Infinite",
+      "visual_text": "WIN A BATTLE ROYALE MATCH → BECOME AN INFINITE",
+      "narration": "Here's the twist. Win a Battle Royale match and you become an Infinite. Your next drop sends you into a match already in progress, carrying the loadout from your previous win.",
+      "visual": {
+        "kind": "victory",
+        "headline": "ONE WIN UNLOCKS THE NEXT RUN"
+      }
+    },
+    {
+      "title": "Your run carries forward",
+      "visual_text": "ONGOING MATCH • PREVIOUS WINNING LOADOUT",
+      "narration": "Epic says that arrival creates a shockwave across Barrier Bay, and the new match opens up more powerful gear for everyone to find. Win again, and you move on to yet another match. It's a win-streak loop built directly into the mode.",
+      "visual": {
+        "kind": "transfer",
+        "headline": "THE RUN KEEPS MOVING"
+      }
+    },
+    {
+      "title": "There's more to collect",
+      "visual_text": "NEW SPRITES • SPRITEDECK • WISHLIST",
+      "narration": "And it isn't only about surviving. New Sprites are hidden around Barrier Bay, with the SpriteDeck tracking the ones you've found and the generations that came before. You can even wishlist the ones you're hunting so friends know what to look for.",
+      "visual": {
+        "kind": "sprite",
+        "headline": "FILL YOUR SPRITEDECK"
+      }
+    },
+    {
+      "title": "Genius change or too much?",
+      "visual_text": "WIN • CARRY ON • WIN AGAIN",
+      "narration": "So Fortnite is turning one Victory Royale into the start of a longer challenge, not the finish line. Would you rather keep your winning run alive, or take the win and leave on top? Tell us below.",
+      "visual": {
+        "kind": "verdict",
+        "headline": "WHAT WOULD YOU DO?"
+      }
+    }
+  ],
+  "story_angle": "An entertaining explanation of Fortnite Infinite's win-to-next-match loop, Barrier Bay and the SpriteDeck; focus on the surprising change to what happens after a Victory Royale.",
+  "verified_at": "2026-12-06T06:51:12+00:00",
+  "verified_timezone": "Europe/London",
+  "sources": [
+    {
+      "role": "primary",
+      "name": "Epic Games — Fortnite Infinite: Victory Is Only the Beginning",
+      "url": "https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning",
+      "published_at": "2026-12-05"
+    },
+    {
+      "role": "corroboration",
+      "name": "Epic Games — Fortnite Battle Royale island page",
+      "url": "https://www.fortnite.com/@epic/battle-royale",
+      "published_at": "2026-12-05"
+    }
+  ],
+  "confirmed_facts": [
+    "Epic announced Fortnite Infinite Season 1 on December 5, 2026.",
+    "Winning a Battle Royale match makes the player an Infinite and lets them drop into a live match with their previous winning loadout.",
+    "The arrival sends a shockwave across Barrier Bay.",
+    "Barrier Bay includes farmland, seaside towns, a lake, a giant wall, and Storm behavior that can split the map into separate safe zones with their own winners.",
+    "The SpriteDeck tracks new Sprites and previous generations, and players can wishlist Sprites."
+  ],
+  "editorial_caveats": [
+    "All visuals are original abstract animation, not Fortnite gameplay or screenshots.",
+    "Do not show or describe specific weapons, weapon use, or combat techniques.",
+    "Do not imply every match outcome guarantees a win streak; the next match is a new challenge.",
+    "Do not present the illustrative island or characters as actual in-game assets."
+  ],
+  "rights": {
+    "video_visuals": "Original procedural animation created in render/animated_fortnite_infinite.py: abstract topographic island, portal, victory signal, carried-loadout tiles, SpriteDeck-inspired abstract collection. No Fortnite gameplay, screenshots, logos, character likenesses, or third-party images.",
+    "music": "Original procedural synth bed generated in render/render_video.py; no third-party recording or copyrighted track.",
+    "narration": {
+      "model": "Kokoro-82M",
+      "voice": "bf_emma",
+      "license": "Apache-2.0"
+    }
+  },
+  "render_requirements": {
+    "target_duration_seconds": [
+      65,
+      75
+    ],
+    "minimum_duration_seconds": 60,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "scene_visuals": "Six distinct animated scenes with moving parallax island layers, rotating portal, animated route markers, victory signal, transition portal, floating collection sprites, and looping visual motif. No static-card sequence.",
+    "captions": "Word-timed ASS captions in lower third; verify timing, readability, punctuation and safe margins.",
+    "audio": "British-English Kokoro narration and original low-volume procedural synth bed.",
+    "editorial_review_required": true,
+    "publish_only_after_actual_mp4_inspection": true,
+    "caption_punctuation_spacing": "No spaces before punctuation; QA fails if found."
+  },
+  "production_note": "Storytelling emphasis: entertaining win-to-next-match premise, vivid scene changes, brisk pacing, curiosity hook and comment-worthy ending. Original motion graphics only; reject if render appears repetitive or card-like.",
+  "render_revision": "fortnite-infinite-six-scene-original-motion-animated-v1"
+}
