@@ -76,13 +76,12 @@ def render_frame(scene,t):
     elif kind=="transfer":
         floating_map(d,t,c)
         portal(d,t,c)
-        # Loadout represented by abstract carried-energy tiles, not item depictions.
-        for i in range(3):
-            x=120+i*115; y=710+int(12*math.sin(t*2+i))
-            d.rounded_rectangle((x,y,x+75,y+90),radius=15,fill=(27,33,61),outline=(*c,230),width=4)
-            d.ellipse((x+25,y+22,x+50,y+47),outline=(245,245,255),width=3)
+        # Arrival shockwave: concentric rings ripple across the abstract island.
+        for i in range(5):
+            r=55+i*62+int((t*48)%62)
+            d.ellipse((270-r,545-r,270+r,545+r),outline=(*c,max(30,220-i*30)),width=5)
         centre(d,225,"DROP INTO A LIVE MATCH",22,(255,255,255))
-        centre(d,825,"KEEP YOUR WINNING LOADOUT",17,c)
+        centre(d,825,"YOUR PREVIOUS WIN CARRIES FORWARD",15,c)
     elif kind=="sprite":
         for i in range(5):
             x=75+i*98; bob=int(14*math.sin(t*2+i))
