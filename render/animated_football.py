@@ -19,6 +19,8 @@ PALETTE = {
     "form": (180, 140, 255),
     "debate": (255, 110, 145),
     "closing": (255, 215, 100),
+    "results": (100, 225, 175),
+    "formline": (180, 140, 255),
 }
 
 def f(size):
@@ -72,8 +74,11 @@ def render_frame(scene, t):
         shift = int(18 * math.sin(t * 1.4))
         d.rounded_rectangle((28, 360, 258 + shift, 760), radius=26, fill=(20, 48, 78), outline=(*colour,245), width=4)
         d.rounded_rectangle((282 - shift, 360, 512, 760), radius=26, fill=(65, 28, 38), outline=(255,125,135,245), width=4)
-        centred(d, 450, "CHELSEA", 27, (225,240,255,255))
-        centred(d, 590, "LIVERPOOL", 27, (255,225,225,255))
+        visual = scene.get("visual", {})
+        left_label = str(visual.get("left_label", "HOME"))[:14].upper()
+        right_label = str(visual.get("right_label", "AWAY"))[:14].upper()
+        centred(d, 450, left_label, 24, (225,240,255,255))
+        centred(d, 590, right_label, 24, (255,225,225,255))
         centred(d, 515, "VS", 45, (255,255,255,255))
         for i in range(5):
             x = 65 + i*92
@@ -101,6 +106,32 @@ def render_frame(scene, t):
         d.line((115, py(690), 270, py(560), 420, py(430)), fill=(*colour, 240), width=8)
         d.polygon([(420,py(430)),(390,py(438)),(409,py(461))], fill=(*colour,255))
         d.ellipse((int(115+phase*.6)-12, py(int(690-phase*.5))-12, int(115+phase*.6)+12, py(int(690-phase*.5))+12), fill=(255,235,150,255))
+    elif kind == "results":
+        # Story-specific recent-results timeline. Scores and opponents come from the verified package.
+        results = scene.get("visual", {}).get("results", [])
+        for i, item in enumerate(results[:3]):
+            y = 405 + i * 125
+            xshift = int(8 * math.sin(t * 2.0 + i))
+            d.rounded_rectangle((55 + xshift, y, 485 + xshift, y + 88), radius=18,
+                                fill=(18, 43, 58), outline=(*colour, 235), width=3)
+            d.text((78 + xshift, y + 26), str(item.get("opponent", "OPPONENT"))[:13].upper(),
+                   font=f(18), fill=(225, 235, 248, 255), anchor="lm")
+            d.text((445 + xshift, y + 24), str(item.get("score", "—")),
+                   font=f(25), fill=(255, 255, 255, 255), anchor="rm")
+            d.line((78 + xshift, y + 69, 445 + xshift, y + 69), fill=(*colour, 100), width=3)
+    elif kind == "formline":
+        # Five recent outcomes displayed as a clear form strip, with no inferred ratings.
+        form = scene.get("visual", {}).get("form", [])
+        for i, item in enumerate(form[:5]):
+            x = 38 + i * 101
+            result = str(item.get("result", "D")).upper()[:1]
+            outcome = {"W": (65, 190, 125, 255), "D": (225, 175, 65, 255), "L": (220, 85, 95, 255)}.get(result, colour)
+            pulse = int(5 * math.sin(t * 2.5 + i))
+            d.rounded_rectangle((x, 470 - pulse, x + 84, 600 + pulse), radius=15,
+                                fill=(20, 35, 57), outline=outcome, width=4)
+            d.text((x + 42, 510), result, font=f(36), fill=outcome, anchor="mm")
+            d.text((x + 42, 635), str(item.get("opponent", ""))[:8].upper(),
+                   font=f(12), fill=(225, 235, 248, 255), anchor="mm")
     elif kind == "form":
         # Highlight both wide channels on a pitch diagram; no decorative or invented statistics.
         pitch(d, t, colour)
@@ -121,8 +152,11 @@ def render_frame(scene, t):
         # Final choice reveal with two animated directional lanes.
         d.rounded_rectangle((35, 385, 505, 535), radius=22, fill=(20,48,78), outline=(*colour,255), width=4)
         d.rounded_rectangle((35, 575, 505, 725), radius=22, fill=(70,30,42), outline=(255,125,135,255), width=4)
-        centred(d, 430, "CHELSEA", 32, (235,245,255,255))
-        centred(d, 620, "LIVERPOOL", 32, (255,235,235,255))
+        visual = scene.get("visual", {})
+        left_label = str(visual.get("left_label", "HOME"))[:14].upper()
+        right_label = str(visual.get("right_label", "AWAY"))[:14].upper()
+        centred(d, 430, left_label, 26, (235,245,255,255))
+        centred(d, 620, right_label, 26, (255,235,235,255))
         pulse = int(14 + 9 * math.sin(t * 3))
         d.ellipse((270-pulse, 535-pulse, 270+pulse, 535+pulse), fill=(*colour,235))
         centred(d, 790, "YOUR CALL", 25, (255,255,255,255))
