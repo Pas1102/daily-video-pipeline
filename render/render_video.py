@@ -493,7 +493,7 @@ def main():
         rights = data.get("rights") or {}
         if rights.get("video_visuals") is None or rights.get("music") is None:
             raise SystemExit("Football motion graphics require explicit original-visual and audio rights declarations.")
-        allowed = {"opening", "fixture", "tactics", "form", "debate", "closing"}
+        allowed = {"opening", "fixture", "tactics", "form", "debate", "closing", "results", "formline"}
         kinds = [str((scene.get("visual") or {}).get("kind", "")) for scene in scenes]
         if len(set(kinds)) != len(scenes) or any(kind not in allowed for kind in kinds):
             raise SystemExit("Football story requires distinct supported original animated scenes.")
