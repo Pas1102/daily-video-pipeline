@@ -209,5 +209,5 @@
     "caption_punctuation_spacing": "No spaces before punctuation; QA fails if found."
   },
   "production_note": "December 6 derby-day story. Must pass actual MP4 and QA report inspection before Buffer scheduling.",
-  "render_revision": "derby-pressure-story-v1"
+  "render_revision": "derby-pressure-story-v2-story-specific-scenes"
 }
