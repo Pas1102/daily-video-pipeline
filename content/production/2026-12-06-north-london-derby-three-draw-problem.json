@@ -13,7 +13,7 @@
       "narration": "Arsenal are top of the Premier League. So why does this derby feel like a test of nerves? ",
       "visual": {
         "kind": "opening",
-        "headline": "A TEST OF NERVES",
+        "headline": "ARSENAL'S DRAW PROBLEM",
         "footer": "NORTH LONDON DERBY",
         "left_label": "TOTTENHAM",
         "right_label": "ARSENAL"
@@ -119,7 +119,9 @@
       "visual": {
         "kind": "debate",
         "headline": "CONTROL v DISRUPTION",
-        "footer": "WHO HANDLES THE PRESSURE?"
+        "footer": "WHO HANDLES THE PRESSURE?",
+        "left_label": "ARSENAL CONTROL",
+        "right_label": "SPURS DISRUPT"
       },
       "sources": [
         "https://www.premierleague.com/en/clubs/3/arsenal",
@@ -209,5 +211,5 @@
     "caption_punctuation_spacing": "No spaces before punctuation; QA fails if found."
   },
   "production_note": "December 6 derby-day story. Must pass actual MP4 and QA report inspection before Buffer scheduling.",
-  "render_revision": "derby-pressure-story-v2-story-specific-scenes"
+  "render_revision": "derby-pressure-story-v3"
 }
