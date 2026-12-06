@@ -9,6 +9,7 @@ from animated_sprite_boosts import make_animated_sprite_scene_video
 from animated_chapter_finale import make_animated_chapter_finale_scene_video
 from animated_uefn_outfits import make_animated_uefn_outfit_scene_video
 from animated_football import make_animated_football_scene_video
+from animated_fortnite_infinite import make_animated_infinite_scene_video
 
 W, H, FPS = 1080, 1920, 30
 ROOT = Path(__file__).resolve().parents[1]
@@ -489,6 +490,14 @@ def main():
         kinds = [str((scene.get("visual") or {}).get("kind", "")) for scene in scenes]
         if len(set(kinds)) != len(scenes) or any(kind not in allowed for kind in kinds):
             raise SystemExit("UEFN outfit story requires distinct supported animated environments for every scene.")
+    elif visual_mode == "animated_fortnite_infinite_v1":
+        rights = data.get("rights") or {}
+        if rights.get("video_visuals") is None or rights.get("music") is None:
+            raise SystemExit("Fortnite Infinite animation requires explicit original-visual and audio rights declarations.")
+        allowed = {"hook", "continent", "victory", "transfer", "sprite", "verdict"}
+        kinds = [str((scene.get("visual") or {}).get("kind", "")) for scene in scenes]
+        if len(set(kinds)) != len(scenes) or any(kind not in allowed for kind in kinds):
+            raise SystemExit("Fortnite Infinite story requires six distinct supported animated scenes.")
     elif visual_mode == "animated_football_story_v1":
         rights = data.get("rights") or {}
         if rights.get("video_visuals") is None or rights.get("music") is None:
@@ -604,6 +613,8 @@ def main():
             make_animated_scene_video(scene, i, len(scenes), scene_duration, mp4, data["category"])
         elif visual_mode == "animated_sprite_boosts_v1":
             make_animated_sprite_scene_video(scene, i, len(scenes), scene_duration, mp4, data["category"])
+        elif visual_mode == "animated_fortnite_infinite_v1":
+            make_animated_infinite_scene_video(scene, i, len(scenes), scene_duration, mp4, data["category"])
         elif visual_mode == "animated_football_story_v1":
             make_animated_football_scene_video(scene, i, len(scenes), scene_duration, mp4, data["category"])
         elif visual_mode == "animated_chapter_finale_v1":
