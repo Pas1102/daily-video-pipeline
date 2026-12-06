@@ -5,7 +5,7 @@
   "channel": "@prime_pas",
   "visual_mode": "animated_fortnite_infinite_v1",
   "voice_speed": 0.84,
-  "narration": "Fortnite has changed what winning means. Get a Victory Royale, then drop straight into another match. That's the big idea behind Infinite Season One. Your new setting is Barrier Bay: an uncharted continent with farmland, seaside towns, a huge lake and a giant wall hiding what lies beyond. Here's the twist. Win a Battle Royale match and you become an Infinite. Your next drop takes you into a live match already underway. Epic says you arrive with your previous winning loadout, and your entrance sends a shockwave across Barrier Bay. Win again, and the run continues. There's a collection to chase too. New Sprites are hidden around the map, while the SpriteDeck tracks what you've found and lets you wishlist what you want next. So one Victory Royale can now start a chain of matches. Clever new idea, or would you rather take the win and leave on top? Tell us below.",
+  "narration": "Fortnite has changed what winning means. Get a Victory Royale, then drop straight into another match. That's the big idea behind Infinite Season One. Your new setting is Barrier Bay: an uncharted continent with farmland, seaside towns, a huge lake and a giant wall hiding what lies beyond. Here's the twist. Win a Battle Royale match and you become an Infinite. Your next drop takes you into a live match already underway. Epic says your arrival sends a shockwave across Barrier Bay, carrying your previous win forward. Win again, and you move on to another live match. So the victory isn't the ending screen any more; it's the ticket to the next round. There's a collection to chase too. New Sprites are hidden around the map, while the SpriteDeck tracks what you've found and lets you wishlist what you want next. So one Victory Royale can now start a chain of matches. Clever new idea, or would you rather take the win and leave on top? Tell us below.",
   "scenes": [
     {
       "title": "A win doesn't end your run",
@@ -36,8 +36,8 @@
     },
     {
       "title": "Your run carries forward",
-      "visual_text": "ONGOING MATCH • PREVIOUS WINNING LOADOUT",
-      "narration": "Epic says you arrive with your previous winning loadout, and your entrance sends a shockwave across Barrier Bay. Win again, and the run continues.",
+      "visual_text": "LIVE MATCH • ARRIVAL SHOCKWAVE • THE RUN CONTINUES",
+      "narration": "Epic says your arrival sends a shockwave across Barrier Bay, carrying your previous win forward. Win again, and you move on to another live match. So the victory isn't the ending screen any more; it's the ticket to the next round.",
       "visual": {
         "kind": "transfer",
         "headline": "THE RUN KEEPS MOVING"
@@ -117,6 +117,6 @@
     "publish_only_after_actual_mp4_inspection": true,
     "caption_punctuation_spacing": "No spaces before punctuation; QA fails if found."
   },
-  "production_note": "Entertainment-first pacing: short hook, surprise, quick map reveal, repeatable win-loop explanation, collection twist and comment-worthy question. Script shortened to a realistic 65–75 second target. Original motion graphics only; reject if render appears repetitive or card-like.",
+  "production_note": "Entertainment-first pacing: short hook, surprise, quick map reveal, repeatable win-loop explanation, collection twist and comment-worthy question. All visuals are original abstract motion graphics; no gameplay capture, weapon imagery, or third-party assets. Reject if render appears repetitive or card-like.",
   "render_revision": "fortnite-infinite-six-scene-original-motion-animated-v1"
 }
