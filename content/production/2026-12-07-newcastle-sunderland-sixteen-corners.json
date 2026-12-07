@@ -80,7 +80,7 @@
       "narration": "But pressure is not the same as clear chances. Sunderland stayed organised, and goalkeeper Robin Roefs made important saves as Newcastle pushed for an equaliser. ",
       "visual": {
         "kind": "tactics",
-        "headline": "BLOCK THE ROUTE. PROTECT THE BOX.",
+        "headline": "THE LOW BLOCK WORKED",
         "footer": "SUNDERLAND HELD THEIR SHAPE"
       },
       "sources": [
@@ -97,7 +97,7 @@
       "narration": "The turning point came in a frantic spell before half-time. Amar Dedić conceded the penalty by fouling Wilson Isidor, then was sent off for a second yellow card moments later. ",
       "visual": {
         "kind": "debate",
-        "headline": "ONE SPELL CHANGED THE GAME",
+        "headline": "PENALTY. THEN A RED CARD.",
         "footer": "HUME SCORES • DEDIĆ DISMISSED",
         "left_label": "PENALTY",
         "right_label": "RED CARD"
@@ -195,6 +195,6 @@
     "publish_only_after_actual_mp4_inspection": true,
     "caption_punctuation_spacing": "No spaces before punctuation; QA fails if found."
   },
-  "production_note": "December 7 post-match story. Do not reuse the December 6 North London Derby subject. Pass actual MP4 and QA report inspection before Buffer scheduling.",
-  "render_revision": "tyne-wear-derby-pressure-v1"
+  "production_note": "Revision 2 after manual frame inspection: fit all headings and full labels inside safe areas; move opening/debate/closing panels above lower-third captions. Reject any clipping or caption collision before Buffer delivery.",
+  "render_revision": "tyne-wear-derby-pressure-v2-safe-layout"
 }
