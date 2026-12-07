@@ -1,0 +1,119 @@
+{
+  "title": "Fortnite Infinite: What If the Storm Splits the Final?",
+  "category": "FORTNITE BATTLE ROYALE UPDATE",
+  "platform": "tiktok",
+  "channel": "@prime_pas",
+  "visual_mode": "animated_fortnite_infinite_v1",
+  "voice_speed": 0.88,
+  "narration": "Hold on—Fortnite might have just made the end of a match completely unpredictable. What if the island didn't have just one final safe zone? In the new Infinite season, Epic says the Storm can randomly split the map into separate safe zones in Solos and Duos. Each zone can have its own winner. Yes, more than one ending on the same island. That means two groups could be reaching separate endgames at the same time. One part of the map reaches its finish while another is still going. Same match, two completely different stories. But don't get it twisted: this won't happen every single game. The split is random, so you might get the usual endgame—or see the island divide. That's what makes it unpredictable. And Barrier Bay has another mystery. A giant wall stands at the edge of the new continent. Epic says what's beyond it is still unknown. So even after the Storm changes the match, there's a whole secret left hanging. Now be honest: would you rather have one final circle for everyone, or separate zones with different winners? Is this the best twist in Infinite, or would it make matches chaotic? Pick a side in the comments.",
+  "scenes": [
+    {
+      "title": "What if the Storm splits the final?",
+      "visual_text": "ONE ISLAND. MORE THAN ONE ENDING?",
+      "narration": "Hold on—Fortnite might have just made the end of a match completely unpredictable. What if the island didn't have just one final safe zone?",
+      "visual": {
+        "kind": "hook",
+        "headline": "WHAT IF THE STORM SPLITS THE FINAL?"
+      }
+    },
+    {
+      "title": "Separate safe zones",
+      "visual_text": "SOLOS & DUOS • RANDOM SPLIT",
+      "narration": "In the new Infinite season, Epic says the Storm can randomly split the map into separate safe zones in Solos and Duos. Each zone can have its own winner. Yes, more than one ending on the same island.",
+      "visual": {
+        "kind": "continent",
+        "headline": "ONE ISLAND • SEPARATE SAFE ZONES"
+      }
+    },
+    {
+      "title": "Two endgames at once",
+      "visual_text": "SAME MATCH • DIFFERENT FINISHES",
+      "narration": "That means two groups could be reaching separate endgames at the same time. One part of the map reaches its finish while another is still going. Same match, two completely different stories.",
+      "visual": {
+        "kind": "victory",
+        "headline": "TWO ENDGAMES • SAME MATCH"
+      }
+    },
+    {
+      "title": "It will not happen every time",
+      "visual_text": "RANDOM DOES NOT MEAN GUARANTEED",
+      "narration": "But don't get it twisted: this won't happen every single game. The split is random, so you might get the usual endgame—or see the island divide. That's what makes it unpredictable.",
+      "visual": {
+        "kind": "transfer",
+        "headline": "RANDOM • NOT EVERY MATCH"
+      }
+    },
+    {
+      "title": "Barrier Bay's mystery",
+      "visual_text": "A GIANT WALL • WHAT IS BEYOND?",
+      "narration": "And Barrier Bay has another mystery. A giant wall stands at the edge of the new continent. Epic says what's beyond it is still unknown. So even after the Storm changes the match, there's a whole secret left hanging.",
+      "visual": {
+        "kind": "sprite",
+        "headline": "BARRIER BAY'S BIG MYSTERY"
+      }
+    },
+    {
+      "title": "One winner or more?",
+      "visual_text": "PICK YOUR SIDE IN THE COMMENTS",
+      "narration": "Now be honest: would you rather have one final circle for everyone, or separate zones with different winners? Is this the best twist in Infinite, or would it make matches chaotic? Pick a side in the comments.",
+      "visual": {
+        "kind": "verdict",
+        "headline": "ONE WINNER OR MORE THAN ONE?"
+      }
+    }
+  ],
+  "story_angle": "Entertainment-first, curiosity-led explanation of the random Storm split in Solos and Duos. Open with the surprising possibility of separate endgames, build a simple visual comparison, clearly state that it is random and not guaranteed, then use Barrier Bay's wall as a mystery beat before a direct audience debate.",
+  "verified_at": "2026-12-07T17:08:00+00:00",
+  "verified_timezone": "Europe/London",
+  "sources": [
+    {
+      "role": "primary",
+      "name": "Epic Games — Fortnite Infinite: Victory Is Only the Beginning",
+      "url": "https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning",
+      "published_at": "2026-12-05"
+    },
+    {
+      "role": "corroboration",
+      "name": "Epic Games — Fortnite News",
+      "url": "https://www.fortnite.com/news",
+      "published_at": "2026-12-05"
+    }
+  ],
+  "confirmed_facts": [
+    "Epic states that in Barrier Bay the Storm can randomly split the map into separate safe zones, each with its own winner.",
+    "Epic describes the split as random, so it is a possibility rather than a guaranteed event in every match.",
+    "Epic states that a giant wall stands at the edge of Barrier Bay and what lies beyond it is currently a mystery."
+  ],
+  "editorial_caveats": [
+    "Do not imply the split happens in every match.",
+    "Keep the explanation high-level and avoid gameplay tactics.",
+    "Do not depict combat or present invented footage as Fortnite gameplay.",
+    "All visuals are original abstract procedural animation, not gameplay, screenshots, official UI, or third-party imagery."
+  ],
+  "rights": {
+    "video_visuals": "Original procedural animation generated by render/animated_fortnite_infinite.py. No gameplay capture, screenshots, logos, character likenesses, or third-party images.",
+    "music": "Original procedural synth bed generated by render/render_video.py; no third-party recording or copyrighted track.",
+    "narration": {
+      "model": "Kokoro-82M",
+      "voice": "bf_emma",
+      "license": "Apache-2.0"
+    }
+  },
+  "render_requirements": {
+    "target_duration_seconds": [
+      65,
+      75
+    ],
+    "minimum_duration_seconds": 60,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "scene_visuals": "Six distinct moving animated scenes: portal-led cold open, animated abstract continent and route traces, rising split-endgame visual, shockwave and uncertainty reveal, floating Sprite mystery motif, animated final poll. No static-card sequence.",
+    "captions": "Word-timed ASS captions in lower third; verify timing, readability, punctuation and safe margins.",
+    "audio": "British-English Kokoro narration and original low-volume procedural synth bed.",
+    "editorial_review_required": true,
+    "publish_only_after_actual_mp4_inspection": true
+  },
+  "production_note": "Second duration-safe revision after the previous 60.62-second narration failed the 65–75-second Fortnite gate. The 203-word script keeps the pace lively while adding enough story detail for the target duration. Preserve the cold-open question, quick visual explanation, random-not-guaranteed caveat, wall mystery and direct viewer debate.",
+  "render_revision": "fortnite-storm-split-entertainment-cut-v2-203-words"
+}
