@@ -31,6 +31,34 @@ def centred(draw, y, text, size, colour):
     box = draw.textbbox((0, 0), text, font=font)
     draw.text(((W - (box[2] - box[0])) / 2, y), text, font=font, fill=colour)
 
+def fit_centered(draw, box, text, max_size, colour, min_size=12):
+    """Fit a complete label inside a fixed safe area; never clip or silently truncate it."""
+    x1, y1, x2, y2 = box
+    for size in range(max_size, min_size - 1, -1):
+        font = f(size)
+        bounds = draw.textbbox((0, 0), text, font=font)
+        if (bounds[2] - bounds[0] <= (x2 - x1 - 20) and
+                bounds[3] - bounds[1] <= (y2 - y1 - 8)):
+            draw.text(((x1 + x2) / 2, (y1 + y2) / 2), text, font=font,
+                      fill=colour, anchor="mm")
+            return
+    # Last-resort readable fallback: wrap words over two centred lines.
+    words = text.split()
+    lines, line = [], ""
+    for word in words:
+        candidate = (line + " " + word).strip()
+        if draw.textbbox((0, 0), candidate, font=f(min_size))[2] <= x2 - x1 - 20:
+            line = candidate
+        else:
+            if line: lines.append(line)
+            line = word
+    if line: lines.append(line)
+    line_h = min_size + 4
+    start_y = (y1 + y2 - len(lines) * line_h) / 2
+    for i, item in enumerate(lines[:2]):
+        draw.text(((x1 + x2) / 2, start_y + i * line_h), item,
+                  font=f(min_size), fill=colour, anchor="mt")
+
 def pitch(draw, t, colour):
     draw.rounded_rectangle((28, py(300), 512, py(850)), radius=16, fill=(12, 65, 52), outline=(180, 230, 205), width=3)
     draw.rectangle((58, py(330), 482, py(820)), outline=(190, 235, 210), width=3)
@@ -68,21 +96,21 @@ def render_frame(scene, t):
     centred(d, 38, "@prime_pas", 16, (190, 215, 240, 225))
     centred(d, 82, "FOOTBALL • THE STORY", 17, (225, 238, 255, 235))
     title = scene.get("visual", {}).get("headline", scene.get("title", ""))
-    centred(d, 155, title[:36].upper(), 25, (255,255,255,255))
+    fit_centered(d, (20, 135, 520, 205), title.upper(), 25, (255,255,255,255), 13)
     if kind == "opening":
         # Split-colour head-to-head reveal; animated panels slide toward the centre.
         shift = int(18 * math.sin(t * 1.4))
-        d.rounded_rectangle((28, 360, 258 + shift, 760), radius=26, fill=(20, 48, 78), outline=(*colour,245), width=4)
-        d.rounded_rectangle((282 - shift, 360, 512, 760), radius=26, fill=(65, 28, 38), outline=(255,125,135,245), width=4)
+        d.rounded_rectangle((28, 330, 258 + shift, 650), radius=26, fill=(20, 48, 78), outline=(*colour,245), width=4)
+        d.rounded_rectangle((282 - shift, 330, 512, 650), radius=26, fill=(65, 28, 38), outline=(255,125,135,245), width=4)
         visual = scene.get("visual", {})
         left_label = str(visual.get("left_label", "HOME"))[:14].upper()
         right_label = str(visual.get("right_label", "AWAY"))[:14].upper()
-        centred(d, 450, left_label, 24, (225,240,255,255))
-        centred(d, 590, right_label, 24, (255,225,225,255))
-        centred(d, 515, "VS", 45, (255,255,255,255))
+        fit_centered(d, (38, 390, 248, 465), left_label, 24, (225,240,255,255), 14)
+        fit_centered(d, (292, 515, 502, 590), right_label, 24, (255,225,225,255), 14)
+        centred(d, 475, "VS", 42, (255,255,255,255))
         for i in range(5):
             x = 65 + i*92
-            y = 700 + int(12*math.sin(t*2+i))
+            y = 600 + int(12*math.sin(t*2+i))
             d.ellipse((x-7,y-7,x+7,y+7), fill=(*colour,230))
     elif kind == "fixture":
         # Clock face and matchday timeline, not another pitch card.
@@ -143,26 +171,26 @@ def render_frame(scene, t):
         d.line((435, py(690), 435-phase, py(470), 330, py(430)), fill=(255,205,125,245), width=8)
         d.polygon([(330,py(430)),(357,py(434)),(337,py(456))], fill=(255,205,125,255))
     elif kind == "debate":
-        d.rounded_rectangle((38, 380, 258, 750), radius=24, fill=(20,36,60), outline=(*colour,255), width=4)
-        d.rounded_rectangle((282, 380, 502, 750), radius=24, fill=(20,36,60), outline=(*colour,255), width=4)
+        d.rounded_rectangle((38, 350, 258, 635), radius=24, fill=(20,36,60), outline=(*colour,255), width=4)
+        d.rounded_rectangle((282, 350, 502, 635), radius=24, fill=(20,36,60), outline=(*colour,255), width=4)
         visual = scene.get("visual", {})
-        left_label = str(visual.get("left_label", "TURN"))[:15].upper()
-        right_label = str(visual.get("right_label", "PRESS"))[:15].upper()
-        d.text((148, 455), left_label, font=f(17), fill=(255,255,255,255), anchor="mm")
-        d.text((392, 455), right_label, font=f(17), fill=(255,255,255,255), anchor="mm")
-        centred(d, 600, "VS", 52, colour)
+        left_label = str(visual.get("left_label", "TURN")).upper()
+        right_label = str(visual.get("right_label", "PRESS")).upper()
+        fit_centered(d, (48, 410, 248, 500), left_label, 20, (255,255,255,255), 12)
+        fit_centered(d, (292, 410, 492, 500), right_label, 20, (255,255,255,255), 12)
+        centred(d, 550, "VS", 48, colour)
     elif kind == "closing":
         # Final choice reveal with two animated directional lanes.
-        d.rounded_rectangle((35, 385, 505, 535), radius=22, fill=(20,48,78), outline=(*colour,255), width=4)
-        d.rounded_rectangle((35, 575, 505, 725), radius=22, fill=(70,30,42), outline=(255,125,135,255), width=4)
+        d.rounded_rectangle((35, 350, 505, 475), radius=22, fill=(20,48,78), outline=(*colour,255), width=4)
+        d.rounded_rectangle((35, 520, 505, 645), radius=22, fill=(70,30,42), outline=(255,125,135,255), width=4)
         visual = scene.get("visual", {})
-        left_label = str(visual.get("left_label", "HOME"))[:14].upper()
-        right_label = str(visual.get("right_label", "AWAY"))[:14].upper()
-        centred(d, 430, left_label, 26, (235,245,255,255))
-        centred(d, 620, right_label, 26, (255,235,235,255))
-        pulse = int(14 + 9 * math.sin(t * 3))
-        d.ellipse((270-pulse, 535-pulse, 270+pulse, 535+pulse), fill=(*colour,235))
-        centred(d, 790, "YOUR CALL", 25, (255,255,255,255))
+        left_label = str(visual.get("left_label", "HOME")).upper()
+        right_label = str(visual.get("right_label", "AWAY")).upper()
+        fit_centered(d, (55, 365, 485, 460), left_label, 26, (235,245,255,255), 13)
+        fit_centered(d, (55, 535, 485, 630), right_label, 26, (255,235,235,255), 13)
+        pulse = int(12 + 7 * math.sin(t * 3))
+        d.ellipse((270-pulse, 497-pulse, 270+pulse, 497+pulse), fill=(*colour,235))
+        centred(d, 675, "YOUR CALL", 23, (255,255,255,255))
     # Keep the lower caption band completely clear; all labels live above it.
     return im.convert("RGB")
 
