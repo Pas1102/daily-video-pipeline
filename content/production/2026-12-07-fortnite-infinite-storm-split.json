@@ -5,12 +5,12 @@
   "channel": "@prime_pas",
   "visual_mode": "animated_fortnite_infinite_v1",
   "voice_speed": 0.9,
-  "narration": "Imagine loading into Fortnite and discovering there isn't just one final circle. There could be several winners on the same island. That's one of the strangest twists in Fortnite Infinite, and it's easy to miss. In Solos and Duos, Epic says the Storm can randomly split the map into separate safe zones. Each zone has its own winner. So the match can become a set of smaller endgames instead of one giant showdown. Picture the island dividing like a map in a strategy game. One safe zone forms here, another appears miles away, and suddenly the whole lobby isn't chasing the same finish line. That's the big visual change this season introduces. But don't mistake that for a guaranteed easy win. The zones are random, and every one still has its own last player standing. Epic hasn't said every match will split, so treat it as a possibility, not a promise. And Barrier Bay adds another mystery: a giant wall stands at the edge of the continent, with Epic keeping what's beyond it secret for now. That gives the new island a question mark as well as a new layout. So here's the debate: would you rather fight for one island-wide Victory Royale, or have several separate zones creating their own champions? One map, multiple endings. Is that clever, or does it take something away from the win? Tell us.",
+  "narration": "Imagine Fortnite ending with more than one champion. In Infinite, the Storm can split the island into separate safe zones, each with its own winner. Wait, what? Epic says this can happen in Solos and Duos, and the split is random. So instead of one final circle for everyone, different parts of the map could have their own endgames. Picture the map dividing into separate arenas. One group is racing towards its finish, while another safe zone has a completely different final battle. Same match, different endings. There's a catch: this is not guaranteed every game. Epic says the Storm can split the map, so it is a possibility, not a promise. Don't assume every drop will play out this way. Barrier Bay has another mystery too. A giant wall stands at the edge of the new continent, and Epic says what's beyond it is still unknown. That's a pretty big cliff-hanger. So, one island with several possible winners: genius idea, or does Fortnite need one champion? Which version would you rather play? Tell us in the comments.",
   "scenes": [
     {
       "title": "One island. More than one winner?",
       "visual_text": "THE STORM COULD SPLIT THE ENDGAME",
-      "narration": "Imagine loading into Fortnite and discovering there isn't just one final circle. There could be several winners on the same island. That's one of the strangest twists in Fortnite Infinite, and it's easy to miss.",
+      "narration": "Imagine Fortnite ending with more than one champion. In Infinite, the Storm can split the island into separate safe zones, each with its own winner. Wait, what?",
       "visual": {
         "kind": "hook",
         "headline": "ONE ISLAND. MULTIPLE FINISHES"
@@ -19,7 +19,7 @@
     {
       "title": "The Storm can split the map",
       "visual_text": "SOLOS & DUOS • SEPARATE SAFE ZONES",
-      "narration": "In Solos and Duos, Epic says the Storm can randomly split the map into separate safe zones. Each zone has its own winner. So the match can become a set of smaller endgames instead of one giant showdown.",
+      "narration": "Epic says this can happen in Solos and Duos, and the split is random. So instead of one final circle for everyone, different parts of the map could have their own endgames.",
       "visual": {
         "kind": "continent",
         "headline": "THE MAP CAN DIVIDE"
@@ -28,7 +28,7 @@
     {
       "title": "Two endgames at once",
       "visual_text": "RANDOM ZONES • DIFFERENT WINNERS",
-      "narration": "Picture the island dividing like a map in a strategy game. One safe zone forms here, another appears miles away, and suddenly the whole lobby isn't chasing the same finish line. That's the big visual change this season introduces.",
+      "narration": "Picture the map dividing into separate arenas. One group is racing towards its finish, while another safe zone has a completely different final battle. Same match, different endings.",
       "visual": {
         "kind": "victory",
         "headline": "MORE THAN ONE FINAL CIRCLE"
@@ -37,7 +37,7 @@
     {
       "title": "Not every match is guaranteed",
       "visual_text": "A POSSIBILITY — NOT EVERY MATCH",
-      "narration": "But don't mistake that for a guaranteed easy win. The zones are random, and every one still has its own last player standing. Epic hasn't said every match will split, so treat it as a possibility, not a promise.",
+      "narration": "There's a catch: this is not guaranteed every game. Epic says the Storm can split the map, so it is a possibility, not a promise. Don't assume every drop will play out this way.",
       "visual": {
         "kind": "transfer",
         "headline": "RANDOM DOES NOT MEAN ALWAYS"
@@ -46,7 +46,7 @@
     {
       "title": "Barrier Bay keeps a secret",
       "visual_text": "A GIANT WALL • WHAT'S BEYOND?",
-      "narration": "And Barrier Bay adds another mystery: a giant wall stands at the edge of the continent, with Epic keeping what's beyond it secret for now. That gives the new island a question mark as well as a new layout.",
+      "narration": "Barrier Bay has another mystery too. A giant wall stands at the edge of the new continent, and Epic says what's beyond it is still unknown. That's a pretty big cliff-hanger.",
       "visual": {
         "kind": "sprite",
         "headline": "THE WALL HIDES THE UNKNOWN"
@@ -55,7 +55,7 @@
     {
       "title": "One winner or several?",
       "visual_text": "WHAT WOULD YOU RATHER PLAY?",
-      "narration": "So here's the debate: would you rather fight for one island-wide Victory Royale, or have several separate zones creating their own champions? One map, multiple endings. Is that clever, or does it take something away from the win? Tell us.",
+      "narration": "So, one island with several possible winners: genius idea, or does Fortnite need one champion? Which version would you rather play? Tell us in the comments.",
       "visual": {
         "kind": "verdict",
         "headline": "ONE MAP. MULTIPLE ENDINGS?"
@@ -63,7 +63,7 @@
     }
   ],
   "story_angle": "Entertainment-first explanation of Epic's new random Storm split mechanic in Solos and Duos: separate safe zones can each have their own winner. Focus on the surprising possibility of multiple endgames, not tactics.",
-  "verified_at": "2026-12-07T06:44:00+00:00",
+  "verified_at": "2026-12-07T06:47:30+00:00",
   "verified_timezone": "Europe/London",
   "sources": [
     {
@@ -113,6 +113,6 @@
     "editorial_review_required": true,
     "publish_only_after_actual_mp4_inspection": true
   },
-  "production_note": "More entertaining story structure: surprising cold open, escalating map split, clear visual explanation, caveat that it is random, mystery reveal, and comment-worthy final choice. Keep visuals moving and scene-specific.",
-  "render_revision": "fortnite-infinite-storm-split-six-scene-motion-v1"
+  "production_note": "Tighter entertainment-first cut after first render exceeded target duration. Keep the cold-open surprise, quick visual map split, clear random-not-guaranteed caveat, mystery reveal and direct audience debate. Original moving abstract visuals only.",
+  "render_revision": "fortnite-infinite-storm-split-six-scene-motion-v2-shorter-65-75"
 }
