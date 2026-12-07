@@ -1,0 +1,200 @@
+{
+  "title": "Newcastle Had 16 Corners. Sunderland Won the Derby.",
+  "category": "FOOTBALL MATCH STORY",
+  "platform": "youtube",
+  "channel": "@prime_pas",
+  "visual_mode": "animated_football_story_v1",
+  "voice_speed": 0.8,
+  "narration": "Newcastle had sixteen corners. Sunderland had the only goal. How did that happen? At St James’ Park on Sunday, Sunderland beat Newcastle one-nil in the Tyne-Wear derby, with Trai Hume converting a first-half stoppage-time penalty. The numbers make this one fascinating: Newcastle had sixty-nine per cent possession and twenty shots to Sunderland’s five. They also won sixteen corners. But pressure is not the same as clear chances. Sunderland stayed organised, and goalkeeper Robin Roefs made important saves as Newcastle pushed for an equaliser. The turning point came in a frantic spell before half-time. Amar Dedić conceded the penalty by fouling Wilson Isidor, then was sent off for a second yellow card moments later. Newcastle had the ball, the territory and the corners, but Sunderland had the result. So what decided it: Sunderland’s defensive discipline, or Newcastle’s failure to turn pressure into goals? Tell us what you think.",
+  "scenes": [
+    {
+      "title": "Sixteen corners. Zero goals.",
+      "visual_text": "NEWCASTLE HAD THE PRESSURE — SUNDERLAND HAD THE WIN",
+      "narration": "Newcastle had sixteen corners. Sunderland had the only goal. How did that happen? ",
+      "visual": {
+        "kind": "opening",
+        "headline": "PRESSURE WITHOUT THE PAYOFF",
+        "footer": "TYNE-WEAR DERBY",
+        "left_label": "NEWCASTLE",
+        "right_label": "SUNDERLAND"
+      },
+      "sources": [
+        "https://www.skysports.com/football/newcastle-vs-sunderland/report/559581",
+        "https://www.nbc.com/sports/news/newcastle-vs-sunderland-live-updates-score-goals-highlights-stats-2026-december-6"
+      ],
+      "verified_at": "2026-12-07T06:47:00+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "The derby result",
+      "visual_text": "NEWCASTLE 0–1 SUNDERLAND • 6 DECEMBER",
+      "narration": "At St James’ Park on Sunday, Sunderland beat Newcastle one-nil in the Tyne-Wear derby, with Trai Hume converting a first-half stoppage-time penalty. ",
+      "visual": {
+        "kind": "fixture",
+        "headline": "HUME SETTLES THE DERBY",
+        "footer": "FULL TIME • 0–1"
+      },
+      "sources": [
+        "https://www.newcastleunited.com/en/news/sunderland-h-2627-report",
+        "https://www.skysports.com/football/newcastle-vs-sunderland/report/559581"
+      ],
+      "verified_at": "2026-12-07T06:47:00+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "The numbers are wild",
+      "visual_text": "69% POSSESSION • 20 SHOTS • 16 CORNERS",
+      "narration": "The numbers make this one fascinating: Newcastle had sixty-nine per cent possession and twenty shots to Sunderland’s five. They also won sixteen corners. ",
+      "visual": {
+        "kind": "results",
+        "headline": "NEWCASTLE'S PRESSURE",
+        "footer": "POSSESSION • SHOTS • CORNERS",
+        "results": [
+          {
+            "opponent": "POSSESSION",
+            "score": "69%"
+          },
+          {
+            "opponent": "SHOTS",
+            "score": "20–5"
+          },
+          {
+            "opponent": "CORNERS",
+            "score": "16"
+          }
+        ]
+      },
+      "sources": [
+        "https://www.nbc.com/sports/news/newcastle-vs-sunderland-live-updates-score-goals-highlights-stats-2026-december-6",
+        "https://www.skysports.com/football/newcastle-vs-sunderland/report/559581"
+      ],
+      "verified_at": "2026-12-07T06:47:00+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "Pressure is not a goal",
+      "visual_text": "MORE POSSESSION DOES NOT GUARANTEE BETTER CHANCES",
+      "narration": "But pressure is not the same as clear chances. Sunderland stayed organised, and goalkeeper Robin Roefs made important saves as Newcastle pushed for an equaliser. ",
+      "visual": {
+        "kind": "tactics",
+        "headline": "BLOCK THE ROUTE. PROTECT THE BOX.",
+        "footer": "SUNDERLAND HELD THEIR SHAPE"
+      },
+      "sources": [
+        "https://www.newcastleunited.com/en/news/sunderland-h-2627-report",
+        "https://www.theguardian.com/football/2026/dec/06/newcastle-sunderland-premier-league-match-report"
+      ],
+      "verified_at": "2026-12-07T06:47:00+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "A chaotic turning point",
+      "visual_text": "PENALTY • SECOND YELLOW • RED CARD",
+      "narration": "The turning point came in a frantic spell before half-time. Amar Dedić conceded the penalty by fouling Wilson Isidor, then was sent off for a second yellow card moments later. ",
+      "visual": {
+        "kind": "debate",
+        "headline": "ONE SPELL CHANGED THE GAME",
+        "footer": "HUME SCORES • DEDIĆ DISMISSED",
+        "left_label": "PENALTY",
+        "right_label": "RED CARD"
+      },
+      "sources": [
+        "https://www.newcastleunited.com/en/news/sunderland-h-2627-report",
+        "https://www.skysports.com/football/newcastle-vs-sunderland/report/559581"
+      ],
+      "verified_at": "2026-12-07T06:47:00+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "What actually decided it?",
+      "visual_text": "SUNDERLAND'S DISCIPLINE OR NEWCASTLE'S MISSED OPPORTUNITY?",
+      "narration": "Newcastle had the ball, the territory and the corners, but Sunderland had the result. So what decided it: Sunderland’s defensive discipline, or Newcastle’s failure to turn pressure into goals? Tell us what you think.",
+      "visual": {
+        "kind": "closing",
+        "headline": "WHAT WON THE DERBY?",
+        "footer": "YOUR TAKE IN THE COMMENTS",
+        "left_label": "SUNDERLAND'S SHAPE",
+        "right_label": "NEWCASTLE'S WASTE"
+      },
+      "sources": [
+        "https://www.nbc.com/sports/news/newcastle-vs-sunderland-live-updates-score-goals-highlights-stats-2026-december-6",
+        "https://www.theguardian.com/football/2026/dec/06/newcastle-sunderland-premier-league-match-report"
+      ],
+      "verified_at": "2026-12-07T06:47:00+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    }
+  ],
+  "story_angle": "A numbers-led post-match debate: Newcastle dominated possession, shots and corners but lost 1-0 to Sunderland. Explains the penalty/red-card sequence and asks whether defensive organisation or Newcastle's lack of conversion decided the derby.",
+  "verified_at": "2026-12-07T06:47:00+00:00",
+  "verified_timezone": "Europe/London",
+  "sources": [
+    {
+      "role": "primary",
+      "name": "Newcastle United — official match report",
+      "url": "https://www.newcastleunited.com/en/news/sunderland-h-2627-report",
+      "published_at": "2026-12-06"
+    },
+    {
+      "role": "secondary",
+      "name": "Sky Sports — Newcastle 0-1 Sunderland match report and statistics",
+      "url": "https://www.skysports.com/football/newcastle-vs-sunderland/report/559581",
+      "published_at": "2026-12-06"
+    },
+    {
+      "role": "secondary",
+      "name": "NBC Sports — match recap and team statistics",
+      "url": "https://www.nbc.com/sports/news/newcastle-vs-sunderland-live-updates-score-goals-highlights-stats-2026-december-6",
+      "published_at": "2026-12-06"
+    },
+    {
+      "role": "secondary",
+      "name": "The Guardian — Sunderland take derby glory",
+      "url": "https://www.theguardian.com/football/2026/dec/06/newcastle-sunderland-premier-league-match-report",
+      "published_at": "2026-12-06"
+    }
+  ],
+  "confirmed_facts": [
+    "Sunderland beat Newcastle United 1-0 at St James' Park on 6 December 2026.",
+    "Trai Hume scored the only goal from a first-half stoppage-time penalty.",
+    "Amar Dedić conceded the penalty after fouling Wilson Isidor and was later sent off for a second yellow card.",
+    "Newcastle had 69 per cent possession, 20 shots to Sunderland's five, and 16 corners."
+  ],
+  "editorial_caveats": [
+    "The question about which factor decided the match is presented as opinion, not an objective conclusion.",
+    "The video uses original animated diagrams and statistics, not real match footage.",
+    "No claim is made that possession or corners alone should have produced a goal."
+  ],
+  "rights": {
+    "video_visuals": "Original procedural football motion graphics; no broadcast footage, club crests, player likenesses or third-party images.",
+    "music": "Original procedural synth bed generated by renderer.",
+    "narration": {
+      "model": "Kokoro-82M",
+      "voice": "bf_emma",
+      "license": "Apache-2.0"
+    }
+  },
+  "render_requirements": {
+    "target_duration_seconds": [
+      60,
+      75
+    ],
+    "minimum_duration_seconds": 60,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "scene_visuals": "Six distinct animated layouts: derby split-screen hook; matchday clock/result reveal; animated stat comparison; tactical pitch pressure map; penalty/red-card split debate; final two-sided audience question. Keep lower caption band clear.",
+    "captions": "Word-timed lower-third ASS captions.",
+    "audio": "British-English Kokoro narration with original low-volume procedural synth bed.",
+    "editorial_review_required": true,
+    "publish_only_after_actual_mp4_inspection": true,
+    "caption_punctuation_spacing": "No spaces before punctuation; QA fails if found."
+  },
+  "production_note": "December 7 post-match story. Do not reuse the December 6 North London Derby subject. Pass actual MP4 and QA report inspection before Buffer scheduling.",
+  "render_revision": "tyne-wear-derby-pressure-v1"
+}
