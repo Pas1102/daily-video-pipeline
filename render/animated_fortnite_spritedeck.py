@@ -133,7 +133,6 @@ def scene_hook(im, d, t):
         x=cx+int(142*math.cos(a)); y=390+int(185*math.sin(a))
         glow(d,x,y,4,PALETTE[i%6],t+i)
     centre(d,105,"A NEW WAY TO TRACK THE HUNT",18)
-    centre(d,805,"MEET SPRITEDECK",25,c)
 
 def scene_deck(im,d,t):
     c=PALETTE[2]
@@ -156,7 +155,6 @@ def scene_deck(im,d,t):
     scan=280+int((t*72)%420)
     d.line((42,scan,498,scan-44),fill=(*c,150),width=4)
     centre(d,105,"FOUND • MISSING • STILL TO FIND",18)
-    centre(d,825,"ONE HOME FOR EVERY DISCOVERY",16,c)
 
 def scene_stamps(im,d,t):
     c=PALETTE[1]
@@ -193,7 +191,6 @@ def scene_calendar(im,d,t):
     d.ellipse((205,420,335,550),fill=(7,24,39,245),outline=(*c,240),width=4)
     crystal(d,270,480,38,c,t)
     centre(d,105,"PLAN WHAT TO HUNT NEXT",21)
-    centre(d,805,"A LIVE ROTATION GUIDE • NOT A PROMISE",13,c)
 
 def scene_wishlist(im,d,t):
     c=PALETTE[4]
@@ -216,7 +213,6 @@ def scene_wishlist(im,d,t):
         d.ellipse((x0-20,650,x0+20,690),outline=(*col,230),width=3)
         d.arc((x0-38,672,x0+38,730),180,360,fill=(*col,190),width=4)
     centre(d,105,"MAKE YOUR WISHLIST SHAREABLE",18)
-    centre(d,805,"LET FRIENDS SEE WHAT YOU'RE CHASING",13,c)
 
 def scene_filters(im,d,t):
     c=PALETTE[5]
@@ -235,7 +231,6 @@ def scene_filters(im,d,t):
     sweep=(t*85)%360
     d.arc((95,335,445,685),sweep,sweep+95,fill=(255,255,255,205),width=5)
     centre(d,105,"FIND THE EXACT THING YOU NEED",18)
-    centre(d,805,"OWNED • WISHLIST • MASTERED",15,c)
 
 def frame(scene,t):
     visual=scene.get("visual") or {}
