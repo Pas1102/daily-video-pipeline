@@ -38,13 +38,9 @@ def mix(a, b, p):
     return tuple(int(a[i]*(1-p)+b[i]*p) for i in range(3))
 
 def gradient(top, bottom, t, kind):
-    im = Image.new("RGB", (W, H))
-    px = im.load()
-    for y in range(H):
-        p = y/(H-1)
-        col = mix(top, bottom, p)
-        for x in range(W):
-            px[x, y] = col
+    strip = Image.new("RGB", (1, H))
+    strip.putdata([mix(top, bottom, y/(H-1)) for y in range(H)])
+    im = strip.resize((W, H))
     d = ImageDraw.Draw(im, "RGBA")
     # Deep-space star field with slow parallax and restrained atmospheric glow.
     for i in range(58):
