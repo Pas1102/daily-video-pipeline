@@ -1,0 +1,113 @@
+{
+  "title": "Fortnite SpriteDeck: Track Every Discovery",
+  "category": "FORTNITE SPRITEDECK FEATURE",
+  "platform": "tiktok",
+  "channel": "@prime_pas",
+  "visual_mode": "animated_fortnite_spritedeck_v1",
+  "voice_speed": 0.86,
+  "narration": "Fortnite has a new way to track island discoveries: SpriteDeck. It's a collection tracker, giving your hunt one organised home instead of another reward screen. It brings the search together. Epic says you can track every Sprite hiding across Barrier Bay, plus earlier generations. The deck keeps found and still-missing discoveries together, so your collection is easier to follow over time. Instead of trying to remember what you've found, you can follow the Sprites you're still hunting and the ones already collected. It's a clearer way to organise the search and see what's missing. There's also a release calendar. Epic says it shows what's arriving or leaving the vault, helping you see what changes next. Think of it as a planning tool, not a guarantee that every Sprite is available right now. Then there's the wishlist. Add the Sprites you're looking for, and friends can see what you're after. It's a simple way to share collection goals and help each other keep track. So SpriteDeck brings discovery, timing and sharing into one feature: a tracker, a calendar and a shared wishlist. Which part would you use most: finding what's missing, checking what's next, or sharing your list?",
+  "scenes": [
+    {
+      "title": "Meet SpriteDeck",
+      "visual_text": "YOUR SPRITE COLLECTION, IN ONE PLACE",
+      "narration": "Fortnite has a new way to track island discoveries: SpriteDeck. It's a collection tracker, giving your hunt one organised home instead of another reward screen. It brings the search together.",
+      "visual": {
+        "kind": "hook",
+        "headline": "MEET THE SPRITEDECK"
+      }
+    },
+    {
+      "title": "One home for every discovery",
+      "visual_text": "TRACK SPRITES ACROSS BARRIER BAY",
+      "narration": "Epic says you can track every Sprite hiding across Barrier Bay, plus earlier generations. The deck keeps found and still-missing discoveries together, so your collection is easier to follow over time.",
+      "visual": {
+        "kind": "deck",
+        "headline": "EVERY SPRITE HAS A PLACE"
+      }
+    },
+    {
+      "title": "See what you have and what is missing",
+      "visual_text": "FOUND • STILL HUNTING • TRACKED",
+      "narration": "Instead of trying to remember what you've found, you can follow the Sprites you're still hunting and the ones already collected. It's a clearer way to organise the search and see what's missing.",
+      "visual": {
+        "kind": "stamps",
+        "headline": "TRACK YOUR COLLECTION"
+      }
+    },
+    {
+      "title": "Check the release calendar",
+      "visual_text": "SEE WHAT IS ARRIVING OR LEAVING",
+      "narration": "There's also a release calendar. Epic says it shows what's arriving or leaving the vault, helping you see what changes next. Think of it as a planning tool, not a guarantee that every Sprite is available right now.",
+      "visual": {
+        "kind": "calendar",
+        "headline": "SEE WHAT ARRIVES NEXT"
+      }
+    },
+    {
+      "title": "Share your wishlist",
+      "visual_text": "LET FRIENDS KNOW WHAT YOU WANT",
+      "narration": "Then there's the wishlist. Add the Sprites you're looking for, and friends can see what you're after. It's a simple way to share collection goals and help each other keep track.",
+      "visual": {
+        "kind": "wishlist",
+        "headline": "SHARE YOUR WISHLIST"
+      }
+    },
+    {
+      "title": "Which feature would you use?",
+      "visual_text": "COLLECTION • CALENDAR • WISHLIST",
+      "narration": "So SpriteDeck brings discovery, timing and sharing into one feature: a tracker, a calendar and a shared wishlist. Which part would you use most: finding what's missing, checking what's next, or sharing your list?",
+      "visual": {
+        "kind": "filters",
+        "headline": "WHICH FEATURE WINS?"
+      }
+    }
+  ],
+  "story_angle": "A feature-focused showcase of Fortnite's new SpriteDeck collection tracker, covering collection tracking, the release calendar and the shared wishlist. Keep it focused on discovery and collecting, not combat.",
+  "verified_at": "2026-12-08T19:24:00+00:00",
+  "verified_timezone": "Europe/London",
+  "sources": [
+    {
+      "role": "primary",
+      "name": "Epic Games — Fortnite Infinite: Victory Is Only the Beginning",
+      "url": "https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning",
+      "published_at": "2026-12-05"
+    }
+  ],
+  "confirmed_facts": [
+    "Epic says Sprites are hidden across Barrier Bay and SpriteDeck tracks them and earlier generations.",
+    "Epic says SpriteDeck includes a release calendar showing what is arriving or leaving the vault.",
+    "Epic says players can add Sprites to a Wishlist so friends know what they are looking for."
+  ],
+  "editorial_caveats": [
+    "Describe the SpriteDeck features only as Epic announces them; do not invent rotation dates, availability or collection counts.",
+    "Do not present original procedural visuals as official Fortnite UI or recorded gameplay.",
+    "Use original abstract collectible designs only; no character likenesses, logos, screenshots or third-party assets."
+  ],
+  "rights": {
+    "video_visuals": "Original procedural animation in render/animated_fortnite_spritedeck.py: layered floating-island environment, animated rift and crystal, perspective collection wall, progress medallions, non-dated orbital vault calendar, connected wishlist panels and rotating filter constellation. No gameplay, character likenesses, weapons, logos, screenshots, official UI or third-party assets.",
+    "music": "Original procedural synth bed generated in render/render_video.py; no third-party recording or copyrighted track.",
+    "narration": {
+      "model": "Kokoro-82M",
+      "voice": "bf_emma",
+      "license": "Apache-2.0"
+    }
+  },
+  "render_requirements": {
+    "target_duration_seconds": [
+      65,
+      75
+    ],
+    "minimum_duration_seconds": 60,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "scene_visuals": "Six distinct cinematic original scenes with continuous camera/parallax movement and scene-specific animation: floating-island rift reveal, perspective collection wall, progress medallions, orbiting non-dated vault calendar, connected wishlist panels and rotating filter constellation. No static-card sequence; no official UI or gameplay claims.",
+    "captions": "Word-timed ASS captions in lower third; verify timing, readability, punctuation and safe margins.",
+    "audio": "British-English Kokoro narration and original low-volume procedural synth bed.",
+    "editorial_review_required": true,
+    "publish_only_after_actual_mp4_inspection": true,
+    "caption_punctuation_spacing": "No spaces before punctuation; QA fails if found."
+  },
+  "production_note": "Re-render of the rejected SpriteDeck story after replacing flat collectible-card illustrations with six materially different cinematic parallax environments. Each scene has a distinct composition and continuous scene-specific motion: island rift reveal, perspective collection wall, progress medallions, orbiting non-dated calendar, connected wishlist panels and rotating filter constellation. These are original illustrative visuals, not official Fortnite footage or UI. Editorial review of the actual MP4 remains mandatory.",
+  "render_revision": "spritedeck-cinematic-parallax-v2"
+}
