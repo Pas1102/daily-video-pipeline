@@ -5,7 +5,7 @@
   "channel": "@prime_pas",
   "visual_mode": "animated_fortnite_infinite_v1",
   "voice_speed": 0.8,
-  "narration": "Imagine dropping into Fortnite Battle Royale and seeing the island from your character’s own point of view. No pulled-back camera following behind. Epic has now made that a real option. Epic calls it Battle Royale First-Person. The catch is that it is a limited-time mode, and it is part of Zero Build. It is not a permanent camera switch for every playlist. Instead of watching your character from behind, the scenery is presented from their eyes. Buildings feel closer, the horizon fills the screen, and familiar places can look completely different. Epic highlights sliding into cover and mantling over ledges. Those familiar movement moments now happen from a tighter viewpoint, giving players a different perspective on movement they already know. Because it is Zero Build, the mode keeps that no-building format. Think of it as a separate way to experience Battle Royale, not proof that every mode has switched to first person. So would you queue for the first-person view, or stick with the classic camera? Epic has opened the door. Now players get to decide whether this limited-time experiment deserves a longer run. Tell us below.",
+  "narration": "Imagine dropping into Fortnite Battle Royale and seeing the island from your character’s own point of view. No pulled-back camera following behind. Epic has now made that a real option. Epic calls it Battle Royale First-Person. The catch is that it is a limited-time mode, and it is part of Zero Build. It is not a permanent camera switch for every playlist. Instead of watching your character from behind, the scenery is presented from their eyes. Buildings feel closer, the horizon fills the screen, and familiar places can look completely different. Epic highlights sliding and mantling over ledges. Those familiar movement moments now happen from a tighter viewpoint, giving players a different perspective on movement they already know. Because it is Zero Build, the mode keeps that no-building format. Think of it as a separate way to experience Battle Royale, not proof that every mode has switched to first person. So would you queue for the first-person view, or stick with the classic camera? Epic has opened the door. Now players get to decide whether this limited-time experiment deserves a longer run. Tell us below.",
   "scenes": [
     {
       "title": "Battle Royale, through your eyes",
@@ -37,7 +37,7 @@
     {
       "title": "Movement feels closer",
       "visual_text": "SLIDE • MANTLE • EXPLORE",
-      "narration": "Epic highlights sliding into cover and mantling over ledges. Those familiar movement moments now happen from a tighter viewpoint, giving players a different perspective on movement they already know.",
+      "narration": "Epic highlights sliding and mantling over ledges. Those familiar movement moments now happen from a tighter viewpoint, giving players a different perspective on movement they already know.",
       "visual": {
         "kind": "transfer",
         "headline": "CLOSER TO EVERY MOVE"
@@ -82,14 +82,14 @@
   "confirmed_facts": [
     "Epic announced Battle Royale First-Person as a limited-time Zero Build mode in its December 5, 2026 Fortnite Infinite launch article.",
     "Epic describes the mode as the first time Battle Royale is playable fully in first person.",
-    "Epic's article highlights aiming down sights, sliding into cover and mantling over ledges; this video only discusses the general camera and movement perspective.",
     "The first-person mode is a limited-time mode and is not described by Epic as a permanent camera change to every Battle Royale playlist."
   ],
   "editorial_caveats": [
     "Do not imply first-person is enabled in every Battle Royale playlist.",
     "Do not imply the limited-time mode is permanent.",
     "Do not describe weapon handling or give combat tactics.",
-    "All scenes use original illustrative landscapes and generic silhouettes, not Fortnite gameplay, screenshots, characters or logos."
+    "All scenes use original illustrative landscapes and generic silhouettes, not Fortnite gameplay, screenshots, characters or logos.",
+    "Keep the explanation to camera perspective and traversal; do not describe weapon handling or combat tactics."
   ],
   "rights": {
     "video_visuals": "Original procedural animation in render/animated_fortnite_infinite.py: original coastal landscape, map, generic non-identifiable silhouette, point-of-view comparison, traversal silhouettes, timer and two-choice ending. No gameplay capture, screenshots, logos, character likenesses or third-party images.",
