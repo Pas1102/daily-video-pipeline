@@ -1,0 +1,176 @@
+{
+  "title": "Brentford's 87:49 Double: Same Minute, Two Title Contenders",
+  "category": "FOOTBALL STATISTIC AND STORY",
+  "platform": "youtube",
+  "channel": "@prime_pas",
+  "visual_mode": "animated_football_story_v1",
+  "voice_speed": 0.8,
+  "narration": "Two Brentford goals. Two different opponents. The exact same timestamp: 87 minutes and 49 seconds. That is not a typo. First, Dango Ouattara rescued a point against Arsenal. Four days later, Igor Thiago did it again against Manchester City. Both late equaliser moments came at the Gtech Community Stadium, and both denied a title contender a win. Here is the bigger number: Brentford have scored nine Premier League goals from the 75th minute onwards this season. The league says that is at least six more than any other team. That pattern is not just luck on the clock. Brentford keep pushing late, and their substitutes have helped change games. Against Arsenal, Fabio Carvalho influenced the move. Against City, El Hadji Malick Diouf helped create the equaliser. Think about the pressure on the opponent: dominate the ball, approach the final minutes, then one late attack wipes out the lead. Brentford have made the closing minutes a real problem. So is this a repeatable Brentford strength, or a run of remarkable timing? Either way, teams cannot switch off at 87 minutes and 49 seconds.",
+  "scenes": [
+    {
+      "title": "Same timestamp, twice",
+      "visual_text": "87:49 • 87:49",
+      "narration": "Two Brentford goals. Two different opponents. The exact same timestamp: 87 minutes and 49 seconds. That is not a typo.",
+      "visual": {
+        "kind": "opening",
+        "headline": "THE 87:49 DOUBLE",
+        "footer": "TWICE IN FOUR DAYS",
+        "left_label": "ARSENAL",
+        "right_label": "MAN CITY"
+      },
+      "sources": [
+        "https://www.premierleague.com/en/news/4784751/key-talking-points-from-saturdays-premier-league-matches"
+      ],
+      "verified_at": "2026-12-08T06:24:00+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "Two late equaliser moments",
+      "visual_text": "BRENTFORD 1–1 ARSENAL • BRENTFORD 1–1 MAN CITY",
+      "narration": "First, Dango Ouattara rescued a point against Arsenal. Four days later, Igor Thiago did it again against Manchester City. Both late equaliser moments came at the Gtech Community Stadium, and both denied a title contender a win.",
+      "visual": {
+        "kind": "fixture",
+        "headline": "TWO LATE RESCUES",
+        "footer": "ARSENAL • THEN MAN CITY"
+      },
+      "sources": [
+        "https://www.premierleague.com/en/news/4784751/key-talking-points-from-saturdays-premier-league-matches"
+      ],
+      "verified_at": "2026-12-08T06:24:00+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "Nine late goals",
+      "visual_text": "9 GOALS AFTER 75 MINUTES",
+      "narration": "Here is the bigger number: Brentford have scored nine Premier League goals from the 75th minute onwards this season. The league says that is at least six more than any other team.",
+      "visual": {
+        "kind": "results",
+        "headline": "BRENTFORD'S LATE SURGE",
+        "footer": "PREMIER LEAGUE • 2026/27",
+        "results": [
+          {
+            "opponent": "AFTER 75'",
+            "score": "9 GOALS"
+          },
+          {
+            "opponent": "NEXT-BEST GAP",
+            "score": "+6"
+          },
+          {
+            "opponent": "MATCH WINDOW",
+            "score": "15 MIN"
+          }
+        ]
+      },
+      "sources": [
+        "https://www.premierleague.com/en/news/4784751/key-talking-points-from-saturdays-premier-league-matches"
+      ],
+      "verified_at": "2026-12-08T06:24:00+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "The bench makes a difference",
+      "visual_text": "SUBSTITUTES • LATE IMPACT",
+      "narration": "That pattern is not just luck on the clock. Brentford keep pushing late, and their substitutes have helped change games. Against Arsenal, Fabio Carvalho influenced the move. Against City, El Hadji Malick Diouf helped create the equaliser.",
+      "visual": {
+        "kind": "tactics",
+        "headline": "FRESH LEGS. LATE THREAT.",
+        "footer": "SUBSTITUTES CHANGE THE PICTURE"
+      },
+      "sources": [
+        "https://www.premierleague.com/en/news/4784751/key-talking-points-from-saturdays-premier-league-matches"
+      ],
+      "verified_at": "2026-12-08T06:24:00+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "Why the final minutes matter",
+      "visual_text": "A LEAD ISN'T SAFE AT 87:49",
+      "narration": "Think about the pressure on the opponent: dominate the ball, approach the final minutes, then one late attack wipes out the lead. Brentford have made the closing minutes a real problem.",
+      "visual": {
+        "kind": "debate",
+        "headline": "THE LATE-GAME PROBLEM",
+        "footer": "ONE MORE ATTACK CAN CHANGE EVERYTHING",
+        "left_label": "HOLD THE LEAD",
+        "right_label": "BRENTFORD PRESS"
+      },
+      "sources": [
+        "https://www.premierleague.com/en/news/4784751/key-talking-points-from-saturdays-premier-league-matches"
+      ],
+      "verified_at": "2026-12-08T06:24:00+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "Strength or coincidence?",
+      "visual_text": "REPEATABLE STRENGTH OR PERFECT TIMING?",
+      "narration": "So is this a repeatable Brentford strength, or a run of remarkable timing? Either way, teams cannot switch off at 87 minutes and 49 seconds.",
+      "visual": {
+        "kind": "closing",
+        "headline": "STRENGTH OR TIMING?",
+        "footer": "YOUR TAKE IN THE COMMENTS",
+        "left_label": "A REAL LATE THREAT",
+        "right_label": "A WILD COINCIDENCE"
+      },
+      "sources": [
+        "https://www.premierleague.com/en/news/4784751/key-talking-points-from-saturdays-premier-league-matches"
+      ],
+      "verified_at": "2026-12-08T06:24:00+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    }
+  ],
+  "story_angle": "A surprising statistical story: Brentford scored late equaliser moments at exactly 87:49 against Arsenal and Manchester City four days apart. The package explains the repeat timing, substitutes' impact, and Brentford's league-leading late-goal tally.",
+  "verified_at": "2026-12-08T06:24:00+00:00",
+  "verified_timezone": "Europe/London",
+  "sources": [
+    {
+      "role": "primary",
+      "name": "Premier League — Key talking points from Saturday's matches",
+      "url": "https://www.premierleague.com/en/news/4784751/key-talking-points-from-saturdays-premier-league-matches",
+      "published_at": "2026-12-05"
+    }
+  ],
+  "confirmed_facts": [
+    "Dango Ouattara equalised for Brentford against Arsenal at 87 minutes 49 seconds.",
+    "Igor Thiago equalised for Brentford against Manchester City at 87 minutes 49 seconds four days later.",
+    "Brentford have scored nine Premier League goals from the 75th minute onwards this season, at least six more than any other team.",
+    "Fabio Carvalho influenced the Arsenal equaliser and El Hadji Malick Diouf played a key role in the Manchester City equaliser."
+  ],
+  "editorial_caveats": [
+    "The timestamp repetition is presented as a striking coincidence, not proof of a deliberate tactic.",
+    "The video uses original animated diagrams and typography, not real match footage.",
+    "The explanation of late pressure is editorial analysis, not a claim that every late goal is planned."
+  ],
+  "rights": {
+    "video_visuals": "Original procedural motion graphics; no broadcast footage, club crests, player likenesses or third-party images.",
+    "music": "Original procedural synth bed generated by renderer.",
+    "narration": {
+      "model": "Kokoro-82M",
+      "voice": "bf_emma",
+      "license": "Apache-2.0"
+    }
+  },
+  "render_requirements": {
+    "target_duration_seconds": [
+      60,
+      75
+    ],
+    "minimum_duration_seconds": 60,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "scene_visuals": "Six distinct animated layouts: animated twin-timestamp hook; split match timeline; animated late-goal statistic; tactical pitch with substitute movement; opponent pressure/debate comparison; final strength-versus-coincidence choice. Keep lower caption band clear.",
+    "captions": "Word-timed lower-third ASS captions.",
+    "audio": "British-English Kokoro narration with original low-volume procedural synth bed.",
+    "editorial_review_required": true,
+    "publish_only_after_actual_mp4_inspection": true,
+    "caption_punctuation_spacing": "No spaces before punctuation; QA fails if found."
+  },
+  "production_note": "New original December 8 football story; checked against recent YouTube queue/history to avoid repeating recent Arsenal derby, Chelsea-Liverpool preview, Sunderland-Newcastle derby, Manchester City refereeing complaint, and other recent topics. No TikTok/Fortnite output.",
+  "render_revision": "brentford-8749-double-december-8-v1"
+}
