@@ -5,21 +5,21 @@
   "channel": "@prime_pas",
   "visual_mode": "animated_fortnite_outfit_detail_v1",
   "voice_speed": 0.86,
-  "narration": "Fortnite's latest update has a visual change that isn't about gameplay. Epic says this season's Battle Pass outfits have more detail. It's the first step in a wider plan to improve how outfits look. The change is meant to be visible across every platform, but Epic says it will be most noticeable on higher-end devices. So if you compare clips from different systems, the same outfit may not look exactly the same. Detail is more than extra lines. Fabric, seams, layered shapes and small finishes need to read clearly while a character is moving, not just in a still image. Epic says it wants to bring more detail to outfits while retaining the familiar Fortnite style. That's a balance: make designs look sharper without losing the bright, readable identity players recognise. The studio describes this as the first step, which suggests the visual direction may continue in future updates. For now, the official note doesn't promise a full redesign or a specific release date for further changes. So what's your preference: more detailed outfits, or the classic Fortnite look? And should future updates keep both styles side by side? Tell us what you think in the comments.",
+  "narration": "Fortnite has quietly changed how its Battle Pass outfits look — but there's a catch. The extra detail is most noticeable on higher-end devices, so not everyone will see the same upgrade. Epic says the new outfits have been built with more visual detail, and the change should be visible across every platform. The biggest difference comes down to the screen and hardware you're using. That means the same outfit can feel sharper on one device and more familiar on another. Epic wants more detail without losing Fortnite's bright, readable style. Think about the small things: fabric, seams, layered shapes and finishes. Those details only matter if they still read clearly while the outfit moves, not just in a still image. Epic calls this the first step in a wider direction for outfit visuals. It hasn't promised a full redesign or a date for the next change, so this is an early look at the approach. So here's the real question: do you want Fortnite outfits to become more detailed, or should Epic keep the classic look? Would you rather see both styles side by side? Tell us below.",
   "scenes": [
     {
       "title": "A visual change, not a gameplay change",
       "visual_text": "MORE DETAIL • SAME FORTNITE FEEL",
-      "narration": "Fortnite's latest update has a visual change that isn't about gameplay. Epic says this season's Battle Pass outfits have more detail. It's the first step in a wider plan to improve how outfits look.",
+      "narration": "Fortnite has quietly changed how its Battle Pass outfits look — but there's a catch. The extra detail is most noticeable on higher-end devices, so not everyone will see the same upgrade.",
       "visual": {
         "kind": "hook",
-        "headline": "A FRESH LOOK FOR FORTNITE OUTFITS"
+        "headline": "A VISUAL UPGRADE, QUIETLY"
       }
     },
     {
       "title": "A cross-platform visual upgrade",
       "visual_text": "VISIBLE ACROSS PLATFORMS",
-      "narration": "The change is meant to be visible across every platform, but Epic says it will be most noticeable on higher-end devices. So if you compare clips from different systems, the same outfit may not look exactly the same.",
+      "narration": "Epic says the new outfits have been built with more visual detail, and the change should be visible across every platform. The biggest difference comes down to the screen and hardware you're using.",
       "visual": {
         "kind": "lineup",
         "headline": "MORE DETAIL ACROSS THE PASS"
@@ -28,7 +28,7 @@
     {
       "title": "Detail that reads in motion",
       "visual_text": "FABRIC • SEAMS • LAYERED SHAPES",
-      "narration": "Detail is more than extra lines. Fabric, seams, layered shapes and small finishes need to read clearly while a character is moving, not just in a still image.",
+      "narration": "That means the same outfit can feel sharper on one device and more familiar on another. Epic wants more detail without losing Fortnite's bright, readable style.",
       "visual": {
         "kind": "texture",
         "headline": "LOOK CLOSER AT THE MATERIALS"
@@ -37,7 +37,7 @@
     {
       "title": "Keeping the familiar Fortnite style",
       "visual_text": "SHARPER DETAILS, FAMILIAR STYLE",
-      "narration": "Epic says it wants to bring more detail to outfits while retaining the familiar Fortnite style. That's a balance: make designs look sharper without losing the bright, readable identity players recognise.",
+      "narration": "Think about the small things: fabric, seams, layered shapes and finishes. Those details only matter if they still read clearly while the outfit moves, not just in a still image.",
       "visual": {
         "kind": "contrast",
         "headline": "HIGH DETAIL OR CLASSIC STYLE"
@@ -46,7 +46,7 @@
     {
       "title": "The first step in a longer plan",
       "visual_text": "MORE VISUAL UPDATES MAY FOLLOW",
-      "narration": "The studio describes this as the first step, which suggests the visual direction may continue in future updates. For now, the official note doesn't promise a full redesign or a specific release date for further changes.",
+      "narration": "Epic calls this the first step in a wider direction for outfit visuals. It hasn't promised a full redesign or a date for the next change, so this is an early look at the approach.",
       "visual": {
         "kind": "progress",
         "headline": "LOOKING AHEAD"
@@ -55,7 +55,7 @@
     {
       "title": "Which style should come next?",
       "visual_text": "HIGH DETAIL OR CLASSIC?",
-      "narration": "So what's your preference: more detailed outfits, or the classic Fortnite look? And should future updates keep both styles side by side? Tell us what you think in the comments.",
+      "narration": "So here's the real question: do you want Fortnite outfits to become more detailed, or should Epic keep the classic look? Would you rather see both styles side by side? Tell us below.",
       "visual": {
         "kind": "verdict",
         "headline": "STYLE POLL"
@@ -101,13 +101,13 @@
     "width": 1080,
     "height": 1920,
     "fps": 30,
-    "scene_visuals": "Six distinct moving cosmetic scenes with layered garment shading, fabric folds, texture closeups, a high-detail versus classic-style comparison, a future-step timeline and a final style poll. Keep decorative labels above the lower-third caption zone. No static-card sequence.",
+    "scene_visuals": "Six distinct original moving cosmetic scenes: cinematic studio reveal, orbiting outfit silhouettes, full-frame animated fabric study, open-stage high-detail versus classic comparison, future-step timeline and style poll. Keep decorative labels above the lower-third caption zone. No static-card sequence.",
     "captions": "Word-timed ASS captions in lower third; verify timing, readability, punctuation and safe margins.",
     "audio": "British-English Kokoro narration and original low-volume procedural synth bed.",
     "editorial_review_required": true,
     "publish_only_after_actual_mp4_inspection": true,
     "caption_punctuation_spacing": "No spaces before punctuation; QA fails if found."
   },
-  "production_note": "Polished fashion-editorial motion graphics with moving anonymous garments, material closeups, camera drift and a clear caption-safe lower third. Reject flat repeated compositions, mannequin rows, static cards or unreadable text.",
-  "render_revision": "battle-pass-outfit-detail-cinematic-motion-v4-caption-safe"
+  "production_note": "Polished fashion-editorial motion graphics with dark studio lighting, moving anonymous garments, full-frame fabric motion, camera drift and a clear caption-safe lower third. Reject flat repeated compositions, mannequin rows, static cards or unreadable text.",
+  "render_revision": "battle-pass-outfit-detail-cinematic-motion-v5"
 }
