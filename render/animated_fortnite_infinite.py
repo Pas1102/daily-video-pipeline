@@ -137,7 +137,7 @@ def make_animated_infinite_scene_video(scene,index,total,duration,out_path,categ
     cmd=["ffmpeg","-y","-hide_banner","-loglevel","error","-f","rawvideo","-pix_fmt","rgb24",
          "-s",f"{W}x{H}","-r",str(FPS),"-i","-","-an","-vf",
          "scale=1080:1920:flags=lanczos,fps=30,format=yuv420p","-t",f"{float(duration):.3f}",
-         "-c:v","libx264","-preset","veryfast","-crf","18","-r","30",
+         "-c:v","libx264","-preset","medium","-crf","15","-tune","animation","-r","30",
          "-video_track_timescale","90000","-movflags","+faststart",str(out_path)]
     proc=subprocess.Popen(cmd,stdin=subprocess.PIPE,stdout=subprocess.DEVNULL,stderr=subprocess.PIPE)
     try:
@@ -145,5 +145,9 @@ def make_animated_infinite_scene_video(scene,index,total,duration,out_path,categ
         proc.stdin.close(); err=proc.stderr.read().decode("utf-8","replace"); code=proc.wait()
     except Exception:
         proc.kill(); proc.wait(); raise
-    if code or not Path(out_path).is_file() or Path(out_path).stat().st_size<50000:
-        raise RuntimeError("Original Fortnite cosmetics animation export failed: "+err[-2500:])
+    exists=Path(out_path).is_file()
+    size=Path(out_path).stat().st_size if exists else 0
+    if code or not exists or size<50000:
+        raise RuntimeError("Original Fortnite cosmetics animation export failed: "
+                           + "ffmpeg_exit=" + str(code) + ", exists=" + str(exists)
+                           + ", bytes=" + str(size) + "; " + err[-2500:])
