@@ -108,6 +108,6 @@
     "publish_only_after_actual_mp4_inspection": true,
     "caption_punctuation_spacing": "No spaces before punctuation; QA fails if found."
   },
-  "production_note": "Cinematic SpriteDeck showcase with six distinct original parallax scenes. Lower-third scene callouts have been removed so they cannot collide with word-timed narration captions. Persistent @prime_pas watermark is present in every scene. Original illustrative visuals only; never present them as official Fortnite UI or recorded gameplay. Editorial review of the actual MP4 remains mandatory. Lower-third decorative labels removed so captions have an unobstructed safe area; persistent @prime_pas watermark retained.",
-  "render_revision": "spritedeck-collection-feature-showcase-v3-caption-safe-area"
+  "production_note": "Cinematic SpriteDeck showcase with six distinct original parallax scenes. Lower-third scene callouts have been removed so they cannot collide with word-timed narration captions. Persistent @prime_pas watermark is present in every scene. Original illustrative visuals only; never present them as official Fortnite UI or recorded gameplay. Editorial review of the actual MP4 remains mandatory. Lower-third decorative labels removed so captions have an unobstructed safe area; persistent @prime_pas watermark retained. Preview workflow uses a bundled free FFmpeg binary to avoid apt network stalls.",
+  "render_revision": "spritedeck-collection-feature-showcase-v4-caption-safe-bundled-ffmpeg"
 }
