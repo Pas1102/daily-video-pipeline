@@ -84,7 +84,7 @@
     "Use original abstract collectible designs only; no character likenesses, logos, screenshots or third-party assets."
   ],
   "rights": {
-    "video_visuals": "Original procedural animation in render/animated_fortnite_spritedeck.py: layered floating-island environment, animated rift and crystal, perspective collection wall, progress medallions, non-dated orbital vault calendar, connected wishlist panels and rotating filter constellation. No gameplay, character likenesses, weapons, logos, screenshots, official UI or third-party assets.",
+    "video_visuals": "Original procedural animation in render/animated_fortnite_spritedeck.py: layered floating-island environment, animated rift and crystal, perspective collection wall, progress medallions, non-dated orbital vault calendar, connected wishlist panels and rotating filter constellation. Persistent @prime_pas watermark is original channel branding. No gameplay, character likenesses, weapons, logos, screenshots, official UI or third-party assets.",
     "music": "Original procedural synth bed generated in render/render_video.py; no third-party recording or copyrighted track.",
     "narration": {
       "model": "Kokoro-82M",
@@ -101,13 +101,13 @@
     "width": 1080,
     "height": 1920,
     "fps": 30,
-    "scene_visuals": "Six distinct cinematic original scenes with continuous camera/parallax movement and scene-specific animation: floating-island rift reveal, perspective collection wall, progress medallions, orbiting non-dated vault calendar, connected wishlist panels and rotating filter constellation. No static-card sequence; no official UI or gameplay claims.",
+    "scene_visuals": "Six distinct cinematic original scenes with continuous camera/parallax movement and scene-specific animation: floating-island rift reveal, perspective collection wall, progress medallions, orbiting non-dated vault calendar, connected wishlist panels and rotating filter constellation. No static-card sequence; no bottom callouts in the caption-safe region; persistent @prime_pas watermark.",
     "captions": "Word-timed ASS captions in lower third; verify timing, readability, punctuation and safe margins.",
     "audio": "British-English Kokoro narration and original low-volume procedural synth bed.",
     "editorial_review_required": true,
     "publish_only_after_actual_mp4_inspection": true,
     "caption_punctuation_spacing": "No spaces before punctuation; QA fails if found."
   },
-  "production_note": "Final re-render of the rejected SpriteDeck story after replacing the flat collectible-card renderer with optimised cinematic parallax scenes. Scene sequence: floating-island rift reveal, perspective collection wall, animated progress medallions, orbiting non-dated vault calendar, connected wishlist panels and rotating filter constellation. Original illustrative visuals only; never present them as official Fortnite UI or recorded gameplay. Editorial review of the actual MP4 remains mandatory.",
-  "render_revision": "spritedeck-cinematic-parallax-v3"
+  "production_note": "Cinematic SpriteDeck showcase with six distinct original parallax scenes. Lower-third scene callouts have been removed so they cannot collide with word-timed narration captions. Persistent @prime_pas watermark is present in every scene. Original illustrative visuals only; never present them as official Fortnite UI or recorded gameplay. Editorial review of the actual MP4 remains mandatory.",
+  "render_revision": "spritedeck-cinematic-parallax-v4-caption-safe-watermark"
 }
