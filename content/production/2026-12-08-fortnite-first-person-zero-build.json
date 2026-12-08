@@ -5,7 +5,7 @@
   "channel": "@prime_pas",
   "visual_mode": "animated_fortnite_infinite_v1",
   "voice_speed": 0.86,
-  "narration": "Fortnite’s latest Battle Pass brings eight new outfits, but three names are leading the conversation. Epic has revealed a fresh lineup with very different styles, and there is more than one headline look. Doomsday Thor and Shakira are two of the headliners, bringing very different looks to the same pass. One has a comic-book-inspired theme, while the other adds a music-star feel to the lineup. Then there is Rosie, the customisable Sprite medic. Epic says she is part of the Battle Pass too, giving players another outfit to personalise rather than a fixed look. Epic also says some outfits have a new level of high-fidelity detail, while others keep a more classic style. The pass is mixing a newer finish with familiar Fortnite character design. And there is a bonus for gifting. If you gift the Battle Pass to a friend, Epic says both of you unlock the Wall Warden Peely outfit style. That makes the gift reward a two-player bonus. So which one would you pick: Doomsday Thor, Shakira, or Rosie? Are you here for the detailed looks, or do you prefer the classic style? Tell us which outfit stands out.",
+  "narration": "Fortnite’s latest Battle Pass brings eight new outfits, but three names are leading the conversation. Epic has revealed a fresh lineup with very different styles, and there is more than one headline look. Doomsday Thor and Shakira are two of the headliners, bringing very different looks to the same pass. One has a comic-book-inspired theme, while the other adds a music-star feel to the lineup. Then there is Rosie, the customisable Sprite medic. Epic says she is part of the Battle Pass too, giving players another outfit to personalise rather than a fixed look. Epic also says some outfits have a new level of high-fidelity detail, while others keep a more classic style. The pass is mixing a newer finish with familiar Fortnite character design. And there is a bonus for gifting. If you gift the Battle Pass to a friend, Epic says both of you unlock the Wall Warden Peely outfit style. The reward is shared by both players. So which one would you pick: Doomsday Thor, Shakira, or Rosie? Are you here for the detailed looks, or do you prefer the classic style? Tell us which outfit stands out.",
   "scenes": [
     {
       "title": "Eight outfits, three headliners",
@@ -45,11 +45,11 @@
     },
     {
       "title": "There is a gifting bonus",
-      "visual_text": "GIFT THE PASS • BOTH UNLOCK A STYLE",
-      "narration": "And there is a bonus for gifting. If you gift the Battle Pass to a friend, Epic says both of you unlock the Wall Warden Peely outfit style. That makes the gift reward a two-player bonus.",
+      "visual_text": "GIFTING BONUS • TWO-PLAYER REWARD",
+      "narration": "And there is a bonus for gifting. If you gift the Battle Pass to a friend, Epic says both of you unlock the Wall Warden Peely outfit style. The reward is shared by both players.",
       "visual": {
         "kind": "sprite",
-        "headline": "A BONUS FOR BOTH PLAYERS"
+        "headline": "A SHARED REWARD"
       }
     },
     {
@@ -115,6 +115,6 @@
     "publish_only_after_actual_mp4_inspection": true,
     "caption_punctuation_spacing": "No spaces before punctuation; QA fails if found."
   },
-  "production_note": "Entertainment-first pace with six original moving fashion-show scenes, richer visual detail, higher-quality encoding and clear scene changes. Reject any output that resembles static cards or repeats compositions.",
-  "render_revision": "fortnite-battle-pass-cosmetics-six-scene-original-animation-v2-high-quality-encoder"
+  "production_note": "Entertainment-first pace with six original moving fashion-show scenes. Scene durations are validated to remain between 4 and 18 seconds; reject repeated compositions or any static-card sequence.",
+  "render_revision": "fortnite-battle-pass-cosmetics-six-scene-original-animation-v3-balanced-scenes"
 }
