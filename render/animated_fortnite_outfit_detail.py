@@ -88,7 +88,7 @@ def frame(scene,t):
             garment(im,130+i*140,510+int(9*math.sin(t*1.8+i)),.82,PALETTE[i],i,t,True)
         d=ImageDraw.Draw(im,"RGBA"); particles(d,t,38)
         centre(d,112,"A NEW LEVEL OF OUTFIT DETAIL",21,(255,255,255))
-        centre(d,845,"SAME FORTNITE STYLE",17,PALETTE[0])
+        centre(d,195,"SAME FORTNITE STYLE",17,PALETTE[0])
     elif k=="lineup":
         im,d=bg((10,30,61),(68,64,112))
         d.ellipse((45,250,495,720),outline=(255,255,255,55),width=3)
@@ -100,7 +100,7 @@ def frame(scene,t):
             garment(im,x,y,sc,PALETTE[i%6],i,t,True)
         d=ImageDraw.Draw(im,"RGBA"); particles(d,t,28)
         centre(d,110,"A RANGE OF NEW LOOKS",24,(255,255,255))
-        centre(d,845,"DETAIL WITHOUT LOSING THE STYLE",15,PALETTE[4])
+        centre(d,195,"DETAIL WITHOUT LOSING THE STYLE",15,PALETTE[4])
     elif k=="texture":
         im,d=bg((20,22,66),(81,49,105))
         # Macro cloth swatches with layered folds and a moving light pass.
@@ -114,7 +114,7 @@ def frame(scene,t):
             d.polygon([(x+12,380),(x+65,335),(x+132,390),(x+145,620),(x+12,620)],fill=(*c,32))
         d=ImageDraw.Draw(im,"RGBA"); particles(d,t,30)
         centre(d,110,"MATERIALS • SEAMS • FINISH",20,(255,255,255))
-        centre(d,845,"DETAIL THAT READS IN MOTION",16,PALETTE[0])
+        centre(d,195,"DETAIL THAT READS IN MOTION",16,PALETTE[0])
     elif k=="contrast":
         im,d=bg((9,26,56),(70,58,105))
         d.rounded_rectangle((22,270,258,720),radius=24,fill=(7,17,36,235),outline=(*PALETTE[0],235),width=3)
@@ -125,7 +125,7 @@ def frame(scene,t):
         x=270+int(18*math.sin(t*1.4))
         d.line((x,300,x,690),fill=(255,255,255,210),width=4)
         centre(d,110,"MORE DETAIL, SAME IDENTITY",19,(255,255,255))
-        centre(d,735,"HIGH DETAIL",14,PALETTE[0]); centre(d,770,"CLASSIC LOOK",14,PALETTE[5])
+        centre(d,205,"HIGH DETAIL",14,PALETTE[0]); centre(d,240,"CLASSIC LOOK",14,PALETTE[5])
     elif k=="progress":
         im,d=bg((19,25,68),(87,57,112))
         d.rounded_rectangle((32,350,508,675),radius=28,fill=(6,18,40,225),outline=(255,255,255,90),width=2)
@@ -140,7 +140,7 @@ def frame(scene,t):
         garment(im,x,435,.58,PALETTE[4],1,t,True)
         d=ImageDraw.Draw(im,"RGBA"); particles(d,t,26)
         centre(d,110,"THE FIRST STEP",23,(255,255,255))
-        centre(d,845,"MORE DETAIL MAY FOLLOW",16,PALETTE[3])
+        centre(d,195,"MORE DETAIL MAY FOLLOW",16,PALETTE[3])
     else:
         im,d=bg((8,24,55),(74,57,112))
         spotlight(d,145,470,130,PALETTE[0],t); spotlight(d,395,470,130,PALETTE[5],t+2)
@@ -151,7 +151,7 @@ def frame(scene,t):
             x=70+i*40; h=20+int(18*(.5+.5*math.sin(t*2+i*.7)))
             d.rounded_rectangle((x,760-h,x+24,760),radius=6,fill=(255,255,255,95))
         centre(d,110,"WHICH LOOK DO YOU PREFER?",20,(255,255,255))
-        centre(d,840,"HIGH DETAIL OR CLASSIC?",16,PALETTE[5])
+        centre(d,195,"HIGH DETAIL OR CLASSIC?",16,PALETTE[5])
     d=ImageDraw.Draw(im,"RGBA"); particles(d,t,16)
     label=str(v.get("headline",""))[:42]
     if label: header(d,label)
