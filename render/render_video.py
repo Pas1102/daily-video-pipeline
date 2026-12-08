@@ -10,6 +10,7 @@ from animated_chapter_finale import make_animated_chapter_finale_scene_video
 from animated_uefn_outfits import make_animated_uefn_outfit_scene_video
 from animated_football import make_animated_football_scene_video
 from animated_fortnite_infinite import make_animated_infinite_scene_video
+from animated_fortnite_infinite_run import make_animated_infinite_run_scene_video
 
 W, H, FPS = 1080, 1920, 30
 ROOT = Path(__file__).resolve().parents[1]
@@ -498,6 +499,14 @@ def main():
         kinds = [str((scene.get("visual") or {}).get("kind", "")) for scene in scenes]
         if len(set(kinds)) != len(scenes) or any(kind not in allowed for kind in kinds):
             raise SystemExit("Fortnite Infinite story requires six distinct supported animated scenes.")
+    elif visual_mode == "animated_fortnite_infinite_run_v1":
+        rights = data.get("rights") or {}
+        if rights.get("video_visuals") is None or rights.get("music") is None:
+            raise SystemExit("Infinite Royale animation requires explicit original-visual and audio rights declarations.")
+        allowed = {"hook", "victory", "portal", "barrier_bay", "shockwave", "verdict"}
+        kinds = [str((scene.get("visual") or {}).get("kind", "")) for scene in scenes]
+        if len(set(kinds)) != len(scenes) or any(kind not in allowed for kind in kinds):
+            raise SystemExit("Infinite Royale story requires six distinct original moving scenes.")
     elif visual_mode == "animated_football_story_v1":
         rights = data.get("rights") or {}
         if rights.get("video_visuals") is None or rights.get("music") is None:
@@ -620,6 +629,8 @@ def main():
             make_animated_sprite_scene_video(scene, i, len(scenes), scene_duration, mp4, data["category"])
         elif visual_mode == "animated_fortnite_infinite_v1":
             make_animated_infinite_scene_video(scene, i, len(scenes), scene_duration, mp4, data["category"])
+        elif visual_mode == "animated_fortnite_infinite_run_v1":
+            make_animated_infinite_run_scene_video(scene, i, len(scenes), scene_duration, mp4, data["category"])
         elif visual_mode == "animated_football_story_v1":
             make_animated_football_scene_video(scene, i, len(scenes), scene_duration, mp4, data["category"])
         elif visual_mode == "animated_chapter_finale_v1":
@@ -702,6 +713,8 @@ def main():
         visual_description = "seven distinct original frame-by-frame UEFN custom-character explainer animations; abstract illustrative figures and diagrams, not Fortnite gameplay or official interface"
     elif visual_mode == "animated_fortnite_infinite_v1":
         visual_description = "six distinct original moving Fortnite Battle Pass cosmetics scenes: runway reveal, generic outfit lineup, abstract music stage, customisation palette, gift reward and style poll; no character likenesses or third-party assets"
+    elif visual_mode == "animated_fortnite_infinite_run_v1":
+        visual_description = "six distinct original cinematic animated environments: victory reveal, match-transition portal, layered Barrier Bay landscape, island-wide shockwave and repeat-run choice; no gameplay, weapon depictions, character likenesses, logos or third-party assets"
     else:
         visual_description = "legacy motion-graphic cards"
     report = {"category":str(data.get("category","")),"editorial_gate":"technical_pass_manual_review_required","file":str(final),"duration_seconds":round(duration,2),"dimensions":"1080x1920","video_codec":video.get("codec_name"),
