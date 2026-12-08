@@ -69,10 +69,10 @@ def frame(scene,t):
         im,d=bg((13,48,69),(69,121,127))
         d.rounded_rectangle((40,300,500,690),radius=28,fill=(10,29,48,235),outline=(123,231,184,240),width=4)
         centre(d,330,"SPRITE RELEASE CALENDAR",18,(255,255,255))
-        for i,(day,label) in enumerate([("05","SEASON LAUNCH"),("12","NEXT ROTATION"),("19","UPCOMING")]):
+        for i,(day,label) in enumerate([("NOW","ARRIVING"),("NEXT","LEAVING"),("SOON","UPCOMING")]):
             y=410+i*82
             d.rounded_rectangle((70,y,145,y+55),radius=12,fill=(*PALETTE[i],235))
-            centre(d,y+15,"DEC "+day,12,(10,25,45))
+            centre(d,y+15,day,12,(10,25,45))
             d.line((165,y+27,205,y+27),fill=(210,232,245,180),width=3)
             d.text((220,y+14),label,font=ft(14),fill=(245,250,255,255))
         centre(d,105,"SEE WHAT ARRIVES NEXT",22,(255,255,255))
