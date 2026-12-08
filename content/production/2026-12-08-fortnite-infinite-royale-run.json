@@ -1,0 +1,121 @@
+{
+  "title": "Fortnite Infinite: One Victory Starts Another Match",
+  "category": "FORTNITE INFINITE UPDATE",
+  "platform": "tiktok",
+  "channel": "@prime_pas",
+  "visual_mode": "animated_fortnite_infinite_run_v1",
+  "voice_speed": 0.86,
+  "narration": "Fortnite has changed what happens after a Victory Royale. In the new Fortnite Infinite season, winning a Battle Royale match is no longer necessarily the end of your run. Epic has introduced a system where one win can send you straight into another live match. Here is how it works. Epic says that after you win, you become an Infinite. Instead of simply returning to the lobby, you drop into the middle of a match that is already underway. Your winning loadout carries over, so the next round begins with the result of your previous victory still in play. That is the twist: this is not a normal fresh start. You are joining a live match, with other players already in the action, and trying to keep the run going. Epic's headline promise is simple: win again, and you move on to the next match. The chain can continue. The new setting is Barrier Bay. Epic describes farmland, seaside towns and Slurp-soaked terrain around a huge lake, with mountains in the distance. A giant wall stands at the edge of the island, giving the new season a striking landmark and a mystery beyond it. And your arrival is designed to be noticed. Epic says landing in the new match sends a shockwave across Barrier Bay. The Storm can also split the map into separate safe zones at random, with each zone having its own winner. So the next match may not unfold like the last. That is the big change: a Victory Royale can become the beginning of another challenge, not the final screen. It could make a long winning run feel even more rewarding, but it also means deciding when to stop. Would you keep chaining matches, or take the win and call it a day? Tell us below.",
+  "scenes": [
+    {
+      "title": "The win is only the beginning",
+      "visual_text": "ONE VICTORY OPENS THE NEXT MATCH",
+      "narration": "Fortnite has changed what happens after a Victory Royale. In the new Fortnite Infinite season, winning a Battle Royale match is no longer necessarily the end of your run. Epic has introduced a system where one win can send you straight into another live match.",
+      "visual": {
+        "kind": "hook",
+        "headline": "ONE WIN OPENS THE NEXT MATCH"
+      }
+    },
+    {
+      "title": "Become an Infinite",
+      "visual_text": "WIN A MATCH • BECOME AN INFINITE",
+      "narration": "Here is how it works. Epic says that after you win, you become an Infinite. Instead of simply returning to the lobby, you drop into the middle of a match that is already underway. Your winning loadout carries over, so the next round begins with the result of your previous victory still in play.",
+      "visual": {
+        "kind": "victory",
+        "headline": "BECOME AN INFINITE"
+      }
+    },
+    {
+      "title": "No fresh start",
+      "visual_text": "YOUR PREVIOUS WIN CARRIES FORWARD",
+      "narration": "That is the twist: this is not a normal fresh start. You are joining a live match, with other players already in the action, and trying to keep the run going. Epic's headline promise is simple: win again, and you move on to the next match. The chain can continue.",
+      "visual": {
+        "kind": "portal",
+        "headline": "NO LOBBY RESET BETWEEN WINS"
+      }
+    },
+    {
+      "title": "Meet Barrier Bay",
+      "visual_text": "FARMLAND • SEASIDE TOWNS • VAST LAKE",
+      "narration": "The new setting is Barrier Bay. Epic describes farmland, seaside towns and Slurp-soaked terrain around a huge lake, with mountains in the distance. A giant wall stands at the edge of the island, giving the new season a striking landmark and a mystery beyond it.",
+      "visual": {
+        "kind": "barrier_bay",
+        "headline": "WELCOME TO BARRIER BAY"
+      }
+    },
+    {
+      "title": "Every arrival changes the island",
+      "visual_text": "A SHOCKWAVE SPREADS ACROSS THE MAP",
+      "narration": "And your arrival is designed to be noticed. Epic says landing in the new match sends a shockwave across Barrier Bay. The Storm can also split the map into separate safe zones at random, with each zone having its own winner. So the next match may not unfold like the last.",
+      "visual": {
+        "kind": "shockwave",
+        "headline": "YOUR ARRIVAL MAKES WAVES"
+      }
+    },
+    {
+      "title": "Would you keep the run alive?",
+      "visual_text": "ONE WIN • ONE MORE MATCH • THEN ANOTHER",
+      "narration": "That is the big change: a Victory Royale can become the beginning of another challenge, not the final screen. It could make a long winning run feel even more rewarding, but it also means deciding when to stop. Would you keep chaining matches, or take the win and call it a day? Tell us below.",
+      "visual": {
+        "kind": "verdict",
+        "headline": "KEEP THE RUN GOING?"
+      }
+    }
+  ],
+  "story_angle": "Explain Epic's new Infinite Royale match-to-match win chain, with original cinematic map and portal visuals. Focus on the carry-forward loop and Barrier Bay setting, not combat or weapon details.",
+  "verified_at": "2026-12-08T18:40:00+00:00",
+  "verified_timezone": "Europe/London",
+  "sources": [
+    {
+      "role": "primary",
+      "name": "Epic Games — Fortnite Infinite: Victory Is Only the Beginning",
+      "url": "https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning",
+      "published_at": "2026-12-05"
+    },
+    {
+      "role": "corroboration",
+      "name": "Epic Games — Fortnite official Battle Royale update post",
+      "url": "https://www.fortnite.com/@epic/battle-royale",
+      "published_at": "2026-12-06"
+    }
+  ],
+  "confirmed_facts": [
+    "Epic says a Battle Royale winner becomes an Infinite and drops into the middle of a live match with the winning loadout from the previous match.",
+    "Epic says winning again sends the player into another match.",
+    "Epic says landing in the new match sends a shockwave across Barrier Bay.",
+    "Epic describes Barrier Bay as including farmland, seaside towns, Slurp-soaked terrain around a vast lake, distant mountains and a giant wall.",
+    "Epic says the Storm can split the map into separate safe zones at random, each with its own winner."
+  ],
+  "editorial_caveats": [
+    "Describe the Infinite match-to-match system without giving combat advice or describing specific weapons.",
+    "Do not present original procedural visuals as actual Fortnite gameplay or official in-game footage.",
+    "Keep the map imagery clearly illustrative and avoid character likenesses, logos, screenshots or third-party assets."
+  ],
+  "rights": {
+    "video_visuals": "Original procedural cinematic motion graphics in render/animated_fortnite_infinite_run.py: abstract victory reveal, match-transition portal, layered Barrier Bay landscape, island shockwave and repeat-run choice. No gameplay, character likenesses, logos, screenshots or third-party images.",
+    "music": "Original procedural synth bed generated in render/render_video.py; no third-party recording or copyrighted track.",
+    "narration": {
+      "model": "Kokoro-82M",
+      "voice": "bf_emma",
+      "license": "Apache-2.0"
+    }
+  },
+  "render_requirements": {
+    "target_duration_seconds": [
+      65,
+      75
+    ],
+    "minimum_duration_seconds": 60,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "scene_visuals": "Six distinct moving cinematic scenes: victory reveal, animated portal transition, anonymous avatar entering a new match, layered Barrier Bay landscape, spreading island shockwave and final repeat-run choice. No static-card sequence or gameplay footage.",
+    "captions": "Word-timed ASS captions in lower third; verify timing, readability, punctuation and safe margins.",
+    "audio": "British-English Kokoro narration and original low-volume procedural synth bed.",
+    "editorial_review_required": true,
+    "publish_only_after_actual_mp4_inspection": true,
+    "caption_punctuation_spacing": "No spaces before punctuation; QA fails if found."
+  },
+  "production_note": "Fast editorial pacing with six different cinematic environments and visible motion throughout. Reject if frames appear as repeated cards or any scene fails to match its narration.",
+  "render_revision": "infinite-royale-cinematic-motion-scenes-v1"
+}
