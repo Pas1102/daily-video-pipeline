@@ -1,0 +1,113 @@
+{
+  "title": "Fortnite First-Person Zero Build: A New View",
+  "category": "FORTNITE FIRST-PERSON ZERO BUILD",
+  "platform": "tiktok",
+  "channel": "@prime_pas",
+  "visual_mode": "animated_fortnite_first_person_v1",
+  "voice_speed": 0.86,
+  "narration": "Fortnite is trying something different: Battle Royale is getting a first-person Zero Build limited-time mode. And the camera change is the whole story. Instead of watching your character from behind, the view moves into the world from your character's perspective. Familiar places can feel completely different. Epic describes this as a Zero Build limited-time mode, so the no-building format stays in place. It is not a permanent switch for every playlist. The announcement highlights sliding into cover as one movement option. In first person, the camera drops closer to the ground, changing how that moment reads. It also mentions mantling over ledges. A familiar climb becomes a first-person camera move, with the horizon lifting as the player reaches the top. So this is a limited-time experiment in perspective, not a promise that all of Fortnite is changing. Would you choose first person, or keep the classic view?",
+  "scenes": [
+    {
+      "title": "Fortnite changes the camera",
+      "visual_text": "BATTLE ROYALE • FIRST PERSON",
+      "narration": "Fortnite is trying something different: Battle Royale is getting a first-person Zero Build limited-time mode. And the camera change is the whole story.",
+      "visual": {
+        "kind": "hook",
+        "headline": "FORTNITE GOES FIRST PERSON"
+      }
+    },
+    {
+      "title": "A new point of view",
+      "visual_text": "SEE THE ISLAND FROM YOUR POV",
+      "narration": "Instead of watching your character from behind, the view moves into the world from your character's perspective. Familiar places can feel completely different.",
+      "visual": {
+        "kind": "viewpoint",
+        "headline": "THE WORLD FROM YOUR POV"
+      }
+    },
+    {
+      "title": "Zero Build stays central",
+      "visual_text": "ZERO BUILD • LIMITED TIME MODE",
+      "narration": "Epic describes this as a Zero Build limited-time mode, so the no-building format stays in place. It is not a permanent switch for every playlist.",
+      "visual": {
+        "kind": "zero_build",
+        "headline": "ZERO BUILD • LIMITED TIME"
+      }
+    },
+    {
+      "title": "Movement looks different",
+      "visual_text": "SLIDING INTO COVER",
+      "narration": "The announcement highlights sliding into cover as one movement option. In first person, the camera drops closer to the ground, changing how that moment reads.",
+      "visual": {
+        "kind": "slide",
+        "headline": "A CLOSER VIEW OF MOVEMENT"
+      }
+    },
+    {
+      "title": "A new view over the ledge",
+      "visual_text": "MANTLING OVER LEDGES",
+      "narration": "It also mentions mantling over ledges. A familiar climb becomes a first-person camera move, with the horizon lifting as the player reaches the top.",
+      "visual": {
+        "kind": "mantle",
+        "headline": "MANTLE OVER THE EDGE"
+      }
+    },
+    {
+      "title": "Which perspective wins?",
+      "visual_text": "FIRST PERSON OR CLASSIC VIEW?",
+      "narration": "So this is a limited-time experiment in perspective, not a promise that all of Fortnite is changing. Would you choose first person, or keep the classic view?",
+      "visual": {
+        "kind": "verdict",
+        "headline": "WHICH VIEW WOULD YOU CHOOSE?"
+      }
+    }
+  ],
+  "story_angle": "A concise, original explainer about Epic's first-person Battle Royale Zero Build limited-time mode, focusing on the perspective shift and the movement details Epic highlighted. Avoid weapon handling or combat advice.",
+  "verified_at": "2026-12-08T18:38:00+00:00",
+  "verified_timezone": "Europe/London",
+  "sources": [
+    {
+      "role": "primary",
+      "name": "Epic Games — Fortnite Infinite: Victory Is Only the Beginning",
+      "url": "https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning",
+      "published_at": "2026-12-05"
+    }
+  ],
+  "confirmed_facts": [
+    "Epic announced a Battle Royale First-Person limited-time mode in Zero Build.",
+    "Epic describes the mode as a first-person Battle Royale experience.",
+    "Epic's announcement highlights sliding into cover and mantling over ledges."
+  ],
+  "editorial_caveats": [
+    "Describe the mode as a limited-time mode; do not imply first-person has replaced all Fortnite playlists.",
+    "Do not present original procedural scenes as real gameplay capture or official in-game footage.",
+    "Avoid weapon imagery, weapon handling, combat advice, character likenesses, logos, screenshots and third-party assets."
+  ],
+  "rights": {
+    "video_visuals": "Original procedural first-person viewpoint animation in render/animated_fortnite_first_person.py: abstract island camera movement, Zero Build framing, sliding, mantling and a perspective comparison. No gameplay capture, weapon imagery, character likenesses, logos, screenshots or third-party assets.",
+    "music": "Original procedural synth bed generated in render/render_video.py; no third-party recording or copyrighted track.",
+    "narration": {
+      "model": "Kokoro-82M",
+      "voice": "bf_emma",
+      "license": "Apache-2.0"
+    }
+  },
+  "render_requirements": {
+    "target_duration_seconds": [
+      65,
+      75
+    ],
+    "minimum_duration_seconds": 60,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "scene_visuals": "Six distinct continuously moving scenes: first-person hook, island viewpoint, Zero Build frame/grid, low-angle slide, ledge mantle and first-person-versus-classic-view comparison. Clearly label visuals as illustrative, not gameplay.",
+    "captions": "Word-timed ASS captions in lower third; verify timing, readability, punctuation and safe margins.",
+    "audio": "British-English Kokoro narration and original low-volume procedural synth bed.",
+    "editorial_review_required": true,
+    "publish_only_after_actual_mp4_inspection": true,
+    "caption_punctuation_spacing": "No spaces before punctuation; QA fails if found."
+  },
+  "production_note": "Premium showcase standard: scene-specific compositions, camera movement, parallax, clean transitions and a strong closing question. Reject repeated or static scenes, incorrect labels, clipping, poor pacing or captions that obscure the visual.",
+  "render_revision": "first-person-zero-build-cinematic-motion-v1"
+}
