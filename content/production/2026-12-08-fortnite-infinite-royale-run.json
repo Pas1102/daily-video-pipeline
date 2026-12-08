@@ -5,7 +5,7 @@
   "channel": "@prime_pas",
   "visual_mode": "animated_fortnite_infinite_run_v1",
   "voice_speed": 0.86,
-  "narration": "Fortnite has changed what happens after a Victory Royale. In Fortnite Infinite, winning a Battle Royale match can send you straight into another live match. Epic calls this becoming an Infinite. It turns one victory into a chance to keep going. After a win, you drop into a match already underway. Epic says your winning loadout carries over, so the next round begins with your previous victory still in play. You skip the usual return to the lobby. Win again in that live match, and you can move straight into another. Epic's idea is simple: keep the run alive for as long as you can. The new setting is Barrier Bay, with farmland, seaside towns, a huge lake, distant mountains and a giant wall at the island's edge. Your arrival sends a shockwave across the map. Epic also says the Storm can split the island into random safe zones, each with its own winner. So a Victory Royale could be the start, not the finish. Would you keep chaining matches, or take the win and call it a day? Tell us below. Is this a better way to reward a win and a new challenge?",
+  "narration": "Fortnite has changed what happens after a Victory Royale. In Fortnite Infinite, winning a Battle Royale match can send you straight into another live match. Epic calls this becoming an Infinite. It turns one victory into a chance to keep going. After a win, Epic says you become an Infinite and drop into a match already underway. It is a direct continuation of your run, not a return to the lobby, and the next victory can keep the chain alive. You skip the usual return to the lobby. Win again in that live match, and you can move straight into another. Epic's idea is simple: keep the run alive for as long as you can. The new setting is Barrier Bay, with farmland, seaside towns, a huge lake, distant mountains and a giant wall at the island's edge. Your arrival sends a shockwave across the map. Epic also says the Storm can split the island into random safe zones, each with its own winner. So a Victory Royale could be the start, not the finish. Would you keep chaining matches, or take the win and call it a day? Tell us below. Is this a better way to reward a win and a new challenge?",
   "scenes": [
     {
       "title": "The win is only the beginning",
@@ -19,7 +19,7 @@
     {
       "title": "Become an Infinite",
       "visual_text": "WIN A MATCH • BECOME AN INFINITE",
-      "narration": "After a win, you drop into a match already underway. Epic says your winning loadout carries over, so the next round begins with your previous victory still in play.",
+      "narration": "After a win, Epic says you become an Infinite and drop into a match already underway. It is a direct continuation of your run, not a return to the lobby, and the next victory can keep the chain alive.",
       "visual": {
         "kind": "victory",
         "headline": "BECOME AN INFINITE"
