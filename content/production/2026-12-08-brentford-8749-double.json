@@ -5,12 +5,12 @@
   "channel": "@prime_pas",
   "visual_mode": "animated_football_story_v1",
   "voice_speed": 0.8,
-  "narration": "Two Brentford goals. Two opponents. The same timestamp: 87 minutes and 49 seconds. Twice. Dango Ouattara rescued a point against Arsenal. Four days later, Igor Thiago did it against Manchester City. Both goals came at the Gtech Community Stadium, denying title contenders a win. Brentford have now scored nine Premier League goals after the 75th minute this season. That is at least six more than any other team. Late impact matters. Fabio Carvalho influenced the Arsenal equaliser. Against City, substitute El Hadji Malick Diouf helped create the chance for Igor Thiago. Imagine leading late, then facing one more Brentford attack. Their opponents have learned that the final minutes are not safe. Is this a repeatable Brentford strength, or extraordinary timing? Either way, 87:49 has become a number to remember.",
+  "narration": "Two Brentford goals. Two opponents. The same astonishing timestamp: 87 minutes and 49 seconds. Twice in four days. Dango Ouattara rescued a point against Arsenal. Four days later, Igor Thiago did it against Manchester City. Both goals came at the Gtech Community Stadium, denying two title contenders a win and turning late pressure into a signature. Brentford have now scored nine Premier League goals after the 75th minute this season. That is at least six more than any other team in the division. Late impact matters. Fabio Carvalho influenced the Arsenal equaliser. Against City, substitute El Hadji Malick Diouf helped create the chance for Igor Thiago, showing how fresh legs can change the finish. Imagine leading late, then facing one more Brentford attack. Their opponents have learned that the final minutes are not safe, even when the clock is almost out. Is this a repeatable Brentford strength, or extraordinary timing? Either way, 87:49 has become a number to remember. Would you trust a lead against them?",
   "scenes": [
     {
       "title": "Same timestamp, twice",
       "visual_text": "87:49 • 87:49",
-      "narration": "Two Brentford goals. Two opponents. The same timestamp: 87 minutes and 49 seconds. Twice.",
+      "narration": "Two Brentford goals. Two opponents. The same astonishing timestamp: 87 minutes and 49 seconds. Twice in four days.",
       "visual": {
         "kind": "opening",
         "headline": "THE 87:49 DOUBLE",
@@ -28,7 +28,7 @@
     {
       "title": "Two late equaliser moments",
       "visual_text": "BRENTFORD 1–1 ARSENAL • BRENTFORD 1–1 MAN CITY",
-      "narration": "Dango Ouattara rescued a point against Arsenal. Four days later, Igor Thiago did it against Manchester City. Both goals came at the Gtech Community Stadium, denying title contenders a win.",
+      "narration": "Dango Ouattara rescued a point against Arsenal. Four days later, Igor Thiago did it against Manchester City. Both goals came at the Gtech Community Stadium, denying two title contenders a win and turning late pressure into a signature.",
       "visual": {
         "kind": "fixture",
         "headline": "TWO LATE RESCUES",
@@ -44,7 +44,7 @@
     {
       "title": "Nine late goals",
       "visual_text": "9 GOALS AFTER 75 MINUTES",
-      "narration": "Brentford have now scored nine Premier League goals after the 75th minute this season. That is at least six more than any other team.",
+      "narration": "Brentford have now scored nine Premier League goals after the 75th minute this season. That is at least six more than any other team in the division.",
       "visual": {
         "kind": "results",
         "headline": "BRENTFORD'S LATE SURGE",
@@ -74,7 +74,7 @@
     {
       "title": "The bench makes a difference",
       "visual_text": "SUBSTITUTES • LATE IMPACT",
-      "narration": "Late impact matters. Fabio Carvalho influenced the Arsenal equaliser. Against City, substitute El Hadji Malick Diouf helped create the chance for Igor Thiago.",
+      "narration": "Late impact matters. Fabio Carvalho influenced the Arsenal equaliser. Against City, substitute El Hadji Malick Diouf helped create the chance for Igor Thiago, showing how fresh legs can change the finish.",
       "visual": {
         "kind": "tactics",
         "headline": "FRESH LEGS. LATE THREAT.",
@@ -90,7 +90,7 @@
     {
       "title": "Why the final minutes matter",
       "visual_text": "A LEAD ISN'T SAFE AT 87:49",
-      "narration": "Imagine leading late, then facing one more Brentford attack. Their opponents have learned that the final minutes are not safe.",
+      "narration": "Imagine leading late, then facing one more Brentford attack. Their opponents have learned that the final minutes are not safe, even when the clock is almost out.",
       "visual": {
         "kind": "debate",
         "headline": "THE LATE-GAME PROBLEM",
@@ -108,7 +108,7 @@
     {
       "title": "Strength or coincidence?",
       "visual_text": "REPEATABLE STRENGTH OR PERFECT TIMING?",
-      "narration": "Is this a repeatable Brentford strength, or extraordinary timing? Either way, 87:49 has become a number to remember.",
+      "narration": "Is this a repeatable Brentford strength, or extraordinary timing? Either way, 87:49 has become a number to remember. Would you trust a lead against them?",
       "visual": {
         "kind": "closing",
         "headline": "STRENGTH OR TIMING?",
@@ -171,6 +171,6 @@
     "publish_only_after_actual_mp4_inspection": true,
     "caption_punctuation_spacing": "No spaces before punctuation; QA fails if found."
   },
-  "production_note": "Revision 2 after actual MP4 inspection: reduced narration to meet the 60–75 second target and replaced the generic 15-minute chart row with the verified repeated 87:49 timestamp. Original motion graphics retained.",
-  "render_revision": "brentford-8749-double-december-8-v2-duration-and-stat-fix"
+  "production_note": "Revision 3 after actual MP4 inspection: narration length adjusted to fit the 60–75 second target, and the statistics card now displays the verified repeated 87:49 timestamp. Original motion graphics retained.",
+  "render_revision": "brentford-8749-double-december-8-v3-duration-and-stat-fix"
 }
