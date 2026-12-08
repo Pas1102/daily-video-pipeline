@@ -101,13 +101,13 @@
     "width": 1080,
     "height": 1920,
     "fps": 30,
-    "scene_visuals": "Six distinct moving cosmetic scenes with anonymous floating garments, fabric closeups, eight different outfit silhouettes, a visual-detail comparison, a gifting reveal and a final style poll. No static-card sequence.",
+    "scene_visuals": "Six distinct moving cosmetic scenes with layered garment shading, fabric folds, texture closeups, a high-detail versus classic-style comparison, a future-step timeline and a final style poll. Keep all decorative labels above the lower-third caption zone. No static-card sequence.",
     "captions": "Word-timed ASS captions in lower third; verify timing, readability, punctuation and safe margins.",
     "audio": "British-English Kokoro narration and original low-volume procedural synth bed.",
     "editorial_review_required": true,
     "publish_only_after_actual_mp4_inspection": true,
     "caption_punctuation_spacing": "No spaces before punctuation; QA fails if found."
   },
-  "production_note": "Fast, polished fashion-editorial pacing with distinct garment motion and material closeups. Reject mannequin rows, static cards, repeated compositions or unreadable text.",
-  "render_revision": "battle-pass-outfit-detail-cinematic-motion-v2"
+  "production_note": "Polished fashion-editorial motion graphics with moving anonymous garments, material closeups, camera drift and clear caption-safe lower third. Reject flat repeated compositions, mannequin rows, static cards or unreadable text.",
+  "render_revision": "battle-pass-outfit-detail-cinematic-motion-v3-caption-safe"
 }
