@@ -263,6 +263,9 @@ def frame(scene,t):
                         outline=(*colour,170),width=2)
     f=ft(14); b=d.textbbox((0,0),label,font=f)
     d.text(((W-(b[2]-b[0]))/2,41),label,font=f,fill=WHITE)
+    # Persistent channel watermark, placed below the caption-safe region.
+    d.rounded_rectangle((W-142,H-54,W-18,H-18),radius=11,fill=(4,12,27,190),outline=(255,255,255,90),width=1)
+    d.text((W-130,H-45),"@prime_pas",font=ft(12),fill=(245,249,255,235))
     return im
 
 def make_animated_spritedeck_scene_video(scene,index,total,duration,out_path,category):
