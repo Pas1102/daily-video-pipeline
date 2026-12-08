@@ -22,9 +22,9 @@ def bg(top,bottom):
         for x in range(W): p[x,y]=col
     return im,ImageDraw.Draw(im,"RGBA")
 def spotlight(d,x,y,r,c,t=0):
-    for j in range(12,0,-1):
-        rr=r+j*17+int(5*math.sin(t*1.3+j))
-        a=max(3,22-j)
+    for j in range(8,0,-1):
+        rr=r+j*12+int(3*math.sin(t*1.1+j))
+        a=max(2,10-j)
         d.ellipse((x-rr,y-rr,x+rr,y+rr),fill=(*c,a))
 def particles(d,t,amount=30):
     for i in range(amount):
@@ -79,16 +79,21 @@ def header(d,label):
     d.rounded_rectangle((22,24,518,82),radius=16,fill=(4,12,28,205),outline=(255,255,255,45),width=1)
     f=ft(15); b=d.textbbox((0,0),label,font=f)
     d.text(((W-(b[2]-b[0]))/2,44),label,font=f,fill=(245,249,255,255))
+def callout(d,y,label,c):
+    w=430; x=(W-w)//2
+    d.rounded_rectangle((x,y,x+w,y+42),radius=15,fill=(4,12,28,205),outline=(*c,170),width=2)
+    f=ft(14); b=d.textbbox((0,0),label,font=f)
+    d.text(((W-(b[2]-b[0]))/2,y+12),label,font=f,fill=(248,250,255,255))
 def frame(scene,t):
     v=scene.get("visual") or {}; k=v.get("kind","")
     if k=="hook":
         im,d=bg((6,16,42),(51,43,91))
-        for i in range(5): spotlight(d,70+i*105,330,90,PALETTE[i],t+i)
+        for i,c in enumerate((PALETTE[0],PALETTE[2],PALETTE[4])): spotlight(d,150+i*120,330,72,c,t+i)
         for i in range(3):
             garment(im,130+i*140,510+int(9*math.sin(t*1.8+i)),.82,PALETTE[i],i,t,True)
         d=ImageDraw.Draw(im,"RGBA"); particles(d,t,38)
         centre(d,112,"A NEW LEVEL OF OUTFIT DETAIL",21,(255,255,255))
-        centre(d,195,"SAME FORTNITE STYLE",17,PALETTE[0])
+        callout(d,188,"SAME FORTNITE STYLE",PALETTE[0])
     elif k=="lineup":
         im,d=bg((10,30,61),(68,64,112))
         d.ellipse((45,250,495,720),outline=(255,255,255,55),width=3)
@@ -100,7 +105,7 @@ def frame(scene,t):
             garment(im,x,y,sc,PALETTE[i%6],i,t,True)
         d=ImageDraw.Draw(im,"RGBA"); particles(d,t,28)
         centre(d,110,"A RANGE OF NEW LOOKS",24,(255,255,255))
-        centre(d,195,"DETAIL WITHOUT LOSING THE STYLE",15,PALETTE[4])
+        callout(d,188,"DETAIL WITHOUT LOSING THE STYLE",PALETTE[4])
     elif k=="texture":
         im,d=bg((20,22,66),(81,49,105))
         # Macro cloth swatches with layered folds and a moving light pass.
@@ -114,7 +119,7 @@ def frame(scene,t):
             d.polygon([(x+12,380),(x+65,335),(x+132,390),(x+145,620),(x+12,620)],fill=(*c,32))
         d=ImageDraw.Draw(im,"RGBA"); particles(d,t,30)
         centre(d,110,"MATERIALS • SEAMS • FINISH",20,(255,255,255))
-        centre(d,195,"DETAIL THAT READS IN MOTION",16,PALETTE[0])
+        callout(d,188,"DETAIL THAT READS IN MOTION",PALETTE[0])
     elif k=="contrast":
         im,d=bg((9,26,56),(70,58,105))
         d.rounded_rectangle((22,270,258,720),radius=24,fill=(7,17,36,235),outline=(*PALETTE[0],235),width=3)
@@ -125,7 +130,10 @@ def frame(scene,t):
         x=270+int(18*math.sin(t*1.4))
         d.line((x,300,x,690),fill=(255,255,255,210),width=4)
         centre(d,110,"MORE DETAIL, SAME IDENTITY",19,(255,255,255))
-        centre(d,205,"HIGH DETAIL",14,PALETTE[0]); centre(d,240,"CLASSIC LOOK",14,PALETTE[5])
+        d.rounded_rectangle((60,205,220,247),radius=14,fill=(4,12,28,205),outline=(*PALETTE[0],180),width=2)
+        d.rounded_rectangle((320,205,480,247),radius=14,fill=(4,12,28,205),outline=(*PALETTE[5],180),width=2)
+        for x,label in ((60,"HIGH DETAIL"),(320,"CLASSIC LOOK")):
+            f=ft(13); b=d.textbbox((0,0),label,font=f); d.text((x+(160-(b[2]-b[0]))/2,219),label,font=f,fill=(248,250,255,255))
     elif k=="progress":
         im,d=bg((19,25,68),(87,57,112))
         d.rounded_rectangle((32,350,508,675),radius=28,fill=(6,18,40,225),outline=(255,255,255,90),width=2)
@@ -140,18 +148,19 @@ def frame(scene,t):
         garment(im,x,435,.58,PALETTE[4],1,t,True)
         d=ImageDraw.Draw(im,"RGBA"); particles(d,t,26)
         centre(d,110,"THE FIRST STEP",23,(255,255,255))
-        centre(d,195,"MORE DETAIL MAY FOLLOW",16,PALETTE[3])
+        callout(d,188,"MORE DETAIL MAY FOLLOW",PALETTE[3])
     else:
-        im,d=bg((8,24,55),(74,57,112))
-        spotlight(d,145,470,130,PALETTE[0],t); spotlight(d,395,470,130,PALETTE[5],t+2)
-        garment(im,145,505,.9,PALETTE[0],0,t,True)
-        garment(im,395,505,.9,PALETTE[5],2,t,False)
+        im,d=bg((7,18,43),(43,39,83))
+        spotlight(d,145,450,88,PALETTE[0],t); spotlight(d,395,450,88,PALETTE[5],t+2)
+        d.line((270,300,270,700),fill=(255,255,255,65),width=2)
+        garment(im,145,490,.9,PALETTE[0],0,t,True)
+        garment(im,395,490,.9,PALETTE[5],2,t,False)
         d=ImageDraw.Draw(im,"RGBA")
-        for i in range(10):
-            x=70+i*40; h=20+int(18*(.5+.5*math.sin(t*2+i*.7)))
-            d.rounded_rectangle((x,760-h,x+24,760),radius=6,fill=(255,255,255,95))
+        d.rounded_rectangle((55,650,235,694),radius=14,fill=(4,12,28,210),outline=(*PALETTE[0],180),width=2)
+        d.rounded_rectangle((305,650,485,694),radius=14,fill=(4,12,28,210),outline=(*PALETTE[5],180),width=2)
+        for x,label in ((55,"MORE DETAIL"),(305,"CLASSIC")):
+            f=ft(13); b=d.textbbox((0,0),label,font=f); d.text((x+(180-(b[2]-b[0]))/2,664),label,font=f,fill=(248,250,255,255))
         centre(d,110,"WHICH LOOK DO YOU PREFER?",20,(255,255,255))
-        centre(d,195,"HIGH DETAIL OR CLASSIC?",16,PALETTE[5])
     d=ImageDraw.Draw(im,"RGBA"); particles(d,t,16)
     label=str(v.get("headline",""))[:42]
     if label: header(d,label)
