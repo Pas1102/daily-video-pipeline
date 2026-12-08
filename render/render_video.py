@@ -751,7 +751,7 @@ def main():
     elif visual_mode == "animated_fortnite_infinite_run_v1":
         visual_description = "six distinct original cinematic animated environments: victory reveal, match-transition portal, layered Barrier Bay landscape, island-wide shockwave and repeat-run choice; no gameplay, weapon depictions, character likenesses, logos or third-party assets"
     elif visual_mode == "animated_fortnite_spritedeck_v1":
-        visual_description = "six distinct original animated collection scenes: glowing abstract Sprites, collection cards, stamp badges, release calendar, shared wishlist and collection filters; no game screenshots, character likenesses, logos or third-party assets"
+        visual_description = "six distinct original cinematic parallax scenes: a floating-island rift reveal, perspective collection wall, animated progress medallions, orbiting non-dated vault calendar, connected shared wishlists and rotating collection filters; no game screenshots, character likenesses, logos or third-party assets"
     elif visual_mode == "animated_fortnite_outfit_detail_v1":
         visual_description = "six distinct original animated cosmetic scenes: floating anonymous garment silhouettes, fabric-detail closeups, outfit-style lineup, high-detail versus classic-style comparison, future-step timeline and style poll; no character likenesses, gameplay, screenshots, logos or third-party assets"
     else:
