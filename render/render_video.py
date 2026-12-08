@@ -606,6 +606,11 @@ def main():
     scene_asset_records = []
     if len(scene_durations) != len(scenes):
         raise SystemExit("Scene narration timing does not match the number of visual scenes.")
+    if str(data.get("category", "")).upper().startswith("FORTNITE"):
+        bad_scenes = [(i + 1, round(float(value), 3)) for i, value in enumerate(scene_durations)
+                      if float(value) < 4.0 or float(value) > 18.0]
+        if bad_scenes:
+            raise SystemExit("Fortnite scene pacing is outside 4–18 seconds per scene: " + str(bad_scenes))
     for i, scene in enumerate(scenes):
         scene_duration = scene_durations[i]
         mp4 = work / f"scene-{i+1:02d}.mp4"
