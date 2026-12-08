@@ -110,7 +110,7 @@ def frame(scene,t):
         for i,(label,c) in enumerate([("NOW",PALETTE[0]),("NEXT",PALETTE[2]),("FUTURE",PALETTE[3])]):
             x=110+i*160
             d.ellipse((x-24,511,x+24,559),fill=(*c,235),outline=(255,255,255,235),width=3)
-            centre(d,575+i*0,label,12,(245,249,255))
+            label_font=ft(12); label_box=d.textbbox((0,0),label,font=label_font); d.text((x-(label_box[2]-label_box[0])/2,575),label,font=label_font,fill=(245,249,255,255))
         garment(d,110+160*(.5+.5*math.sin(t*.65)),395,.55,PALETTE[5],1,t,True)
         for i in range(6):
             a=i*math.tau/6+t*.25; xx=270+math.cos(a)*205; yy=490+math.sin(a)*155
