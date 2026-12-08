@@ -696,7 +696,7 @@ def main():
     elif visual_mode == "animated_uefn_outfits_v1":
         visual_description = "seven distinct original frame-by-frame UEFN custom-character explainer animations; abstract illustrative figures and diagrams, not Fortnite gameplay or official interface"
     elif visual_mode == "animated_fortnite_infinite_v1":
-        visual_description = "six distinct original moving Fortnite explainer scenes: cinematic landscape POV, illustrated coastal map, camera comparison, traversal silhouettes, limited-time timer and audience-choice ending; no gameplay or third-party assets"
+        visual_description = "six distinct original moving Fortnite Battle Pass cosmetics scenes: runway reveal, generic outfit lineup, abstract music stage, customisation palette, gift reward and style poll; no character likenesses or third-party assets"
     else:
         visual_description = "legacy motion-graphic cards"
     report = {"category":str(data.get("category","")),"editorial_gate":"technical_pass_manual_review_required","file":str(final),"duration_seconds":round(duration,2),"dimensions":"1080x1920","video_codec":video.get("codec_name"),
