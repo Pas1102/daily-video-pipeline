@@ -5,89 +5,82 @@
   "channel": "@prime_pas",
   "visual_mode": "animated_fortnite_outfit_detail_v1",
   "voice_speed": 0.86,
-  "narration": "Fortnite's latest season has a visual change worth noticing: Epic says the new Battle Pass outfits have a higher level of detail. It is a cosmetic upgrade, but it could change how they look on screen. The pass features eight outfits, led by Doomsday Thor, Shakira and the customisable Sprite medic Rosie. Some designs lean into high-fidelity detail, while others keep a more classic Fortnite look. Epic says the extra detail should be visible across every platform, with the biggest difference on higher-end devices. That means the same outfit may look different from screen to screen. Epic calls this the first step towards more detailed outfits, while keeping Fortnite's familiar style. The challenge is balancing sharper materials and small details with the bright, readable look the game is known for. There's a gifting bonus too. Gift the Battle Pass to a friend and you both unlock the Wall Warden Peely outfit style. That's a shared reward alongside the eight headline outfits. The real test is seeing these designs in motion, not just in a menu. Do you prefer high detail or the classic Fortnite look? Which direction should Epic take next? Tell us below.",
+  "narration": "Fortnite's latest update has a visual change that isn't about gameplay. Epic says this season's Battle Pass outfits have been built with a higher level of detail. It's the first step in a wider plan to improve how outfits look. The change is meant to be visible across every platform, but Epic says it will be most noticeable on higher-end devices. So if you compare clips from different systems, the same outfit may not look exactly the same. That matters because detail is more than adding extra lines. Fabric, seams, layered shapes and small finishes need to read clearly while a character is moving, not just in a still image. Epic says it wants to bring more detail to outfits while retaining the familiar Fortnite style. That's a balance: make designs look sharper without losing the bright, readable identity players recognise. The studio describes this as the first step, which suggests the visual direction may continue in future updates. For now, the official note doesn't promise a full redesign or a specific release date for further changes. So what's your preference: more detailed outfits, or the classic Fortnite look? And should future updates keep both styles side by side? Tell us what you think in the comments.",
   "scenes": [
     {
-      "title": "A fresh look for the Battle Pass",
-      "visual_text": "EIGHT OUTFITS • MORE DETAIL",
-      "narration": "Fortnite's latest season has a visual change worth noticing: Epic says the new Battle Pass outfits have a higher level of detail. It is a cosmetic upgrade, but it could change how they look on screen.",
+      "title": "A visual change, not a gameplay change",
+      "visual_text": "MORE DETAIL • SAME FORTNITE FEEL",
+      "narration": "Fortnite's latest update has a visual change that isn't about gameplay. Epic says this season's Battle Pass outfits have been built with a higher level of detail. It's the first step in a wider plan to improve how outfits look.",
       "visual": {
         "kind": "hook",
-        "headline": "A FRESH LOOK FOR THE BATTLE PASS"
+        "headline": "A FRESH LOOK FOR FORTNITE OUTFITS"
       }
     },
     {
-      "title": "Eight outfits headline the pass",
-      "visual_text": "DOOMSDAY THOR • SHAKIRA • ROSIE",
-      "narration": "The pass features eight outfits, led by Doomsday Thor, Shakira and the customisable Sprite medic Rosie. Some designs lean into high-fidelity detail, while others keep a more classic Fortnite look.",
+      "title": "A cross-platform visual upgrade",
+      "visual_text": "VISIBLE ACROSS PLATFORMS",
+      "narration": "The change is meant to be visible across every platform, but Epic says it will be most noticeable on higher-end devices. So if you compare clips from different systems, the same outfit may not look exactly the same.",
       "visual": {
         "kind": "lineup",
-        "headline": "EIGHT OUTFITS, DIFFERENT STYLES"
+        "headline": "MORE DETAIL ACROSS THE PASS"
       }
     },
     {
-      "title": "Look closer at the details",
-      "visual_text": "MATERIAL • SHAPE • FINISH",
-      "narration": "Epic says the extra detail should be visible across every platform, with the biggest difference on higher-end devices. That means the same outfit may look different from screen to screen.",
+      "title": "Detail that reads in motion",
+      "visual_text": "FABRIC • SEAMS • LAYERED SHAPES",
+      "narration": "That matters because detail is more than adding extra lines. Fabric, seams, layered shapes and small finishes need to read clearly while a character is moving, not just in a still image.",
       "visual": {
         "kind": "texture",
-        "headline": "DETAILS THAT CHANGE BY SCREEN"
+        "headline": "LOOK CLOSER AT THE MATERIALS"
       }
     },
     {
-      "title": "High detail meets classic Fortnite",
-      "visual_text": "TWO STYLES • ONE FAMILIAR FEEL",
-      "narration": "Epic calls this the first step towards more detailed outfits, while keeping Fortnite's familiar style. The challenge is balancing sharper materials and small details with the bright, readable look the game is known for.",
+      "title": "Keeping the familiar Fortnite style",
+      "visual_text": "SHARPER DETAILS, FAMILIAR STYLE",
+      "narration": "Epic says it wants to bring more detail to outfits while retaining the familiar Fortnite style. That's a balance: make designs look sharper without losing the bright, readable identity players recognise.",
       "visual": {
         "kind": "contrast",
         "headline": "HIGH DETAIL OR CLASSIC STYLE"
       }
     },
     {
-      "title": "A shared gifting reward",
-      "visual_text": "GIFT THE PASS • UNLOCK A STYLE",
-      "narration": "There's a gifting bonus too. Gift the Battle Pass to a friend and you both unlock the Wall Warden Peely outfit style. That's a shared reward alongside the eight headline outfits.",
+      "title": "The first step in a longer plan",
+      "visual_text": "MORE VISUAL UPDATES MAY FOLLOW",
+      "narration": "The studio describes this as the first step, which suggests the visual direction may continue in future updates. For now, the official note doesn't promise a full redesign or a specific release date for further changes.",
       "visual": {
-        "kind": "gift",
-        "headline": "A BONUS WHEN YOU GIFT THE PASS"
+        "kind": "progress",
+        "headline": "THE FIRST STEP, NOT THE FINISH"
       }
     },
     {
-      "title": "Which style do you prefer?",
-      "visual_text": "HIGH DETAIL OR CLASSIC LOOK?",
-      "narration": "The real test is seeing these designs in motion, not just in a menu. Do you prefer high detail or the classic Fortnite look? Which direction should Epic take next? Tell us below.",
+      "title": "Which style should come next?",
+      "visual_text": "HIGH DETAIL OR CLASSIC?",
+      "narration": "So what's your preference: more detailed outfits, or the classic Fortnite look? And should future updates keep both styles side by side? Tell us what you think in the comments.",
       "visual": {
         "kind": "verdict",
-        "headline": "WHICH LOOK WINS?"
+        "headline": "WHICH LOOK DO YOU PREFER?"
       }
     }
   ],
-  "story_angle": "A cosmetic-only explainer about Epic's higher-detail Battle Pass outfits, the eight-outfit lineup, cross-platform visual differences and the gifting bonus. No gameplay or combat advice.",
-  "verified_at": "2026-12-08T18:51:16+00:00",
+  "story_angle": "A cosmetic-only explainer of Epic's Battle Pass outfit-detail update, its cross-platform visibility and the balance between higher detail and Fortnite's familiar visual identity. No gameplay or combat advice.",
+  "verified_at": "2026-12-08T18:53:29+00:00",
   "verified_timezone": "Europe/London",
   "sources": [
     {
       "role": "primary",
-      "name": "Epic Games — Fortnite Infinite: Victory Is Only the Beginning",
-      "url": "https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning",
-      "published_at": "2026-12-05"
-    },
-    {
-      "role": "corroboration",
-      "name": "Epic Games — v44.00 Fortnite Infinite Update Notes",
-      "url": "https://communities.epicgames.com/thread/v44-00-fortnite-infinite-update-notes/iN80",
-      "published_at": "2026-12-05"
+      "name": "Epic Games — Fixes and Improvements in v44.00 (Cosmetics)",
+      "url": "https://communities.epicgames.com/thread/fixes-and-improvements-in-v44-00/lJp5?lang=th",
+      "published_at": "2026-12-07"
     }
   ],
   "confirmed_facts": [
-    "Epic says eight outfits headline the Season 1 Battle Pass, led by Doomsday Thor, Shakira and the customisable Sprite medic Rosie.",
-    "Epic says many Battle Pass outfits feature a higher level of visual detail, while some keep a more classic look.",
-    "Epic says the visual difference is most noticeable on higher-end devices and describes this as the first step in bringing more detail to outfits.",
-    "Epic says gifting the Battle Pass to a friend unlocks the Wall Warden Peely outfit style for both players."
+    "Epic says this season's Battle Pass outfits have been built with a higher level of visual detail.",
+    "Epic says the difference is visible across every platform and most noticeable on higher-end devices.",
+    "Epic describes the visual change as the first step in bringing more detail to outfits while retaining Fortnite's familiar style."
   ],
   "editorial_caveats": [
     "Keep all visuals cosmetic and non-sexualised, with anonymous original garment silhouettes only.",
-    "Do not depict or imitate named characters or real people; names may appear in narration and captions only.",
+    "Do not depict or imitate named characters or real people.",
     "Do not imply the original illustrations are official in-game screenshots."
   ],
   "rights": {
@@ -116,5 +109,5 @@
     "caption_punctuation_spacing": "No spaces before punctuation; QA fails if found."
   },
   "production_note": "Fast, polished fashion-editorial pacing with distinct garment motion and material closeups. Reject mannequin rows, static cards, repeated compositions or unreadable text.",
-  "render_revision": "battle-pass-outfit-detail-cinematic-motion-v1"
+  "render_revision": "battle-pass-outfit-detail-cinematic-motion-v2"
 }
