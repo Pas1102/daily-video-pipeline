@@ -5,12 +5,12 @@
   "channel": "@prime_pas",
   "visual_mode": "animated_fortnite_infinite_run_v1",
   "voice_speed": 0.86,
-  "narration": "Fortnite has changed what happens after a Victory Royale. In the new Fortnite Infinite season, winning a Battle Royale match is no longer necessarily the end of your run. Epic has introduced a system where one win can send you straight into another live match. Here is how it works. Epic says that after you win, you become an Infinite. Instead of simply returning to the lobby, you drop into the middle of a match that is already underway. Your winning loadout carries over, so the next round begins with the result of your previous victory still in play. That is the twist: this is not a normal fresh start. You are joining a live match, with other players already in the action, and trying to keep the run going. Epic's headline promise is simple: win again, and you move on to the next match. The chain can continue. The new setting is Barrier Bay. Epic describes farmland, seaside towns and Slurp-soaked terrain around a huge lake, with mountains in the distance. A giant wall stands at the edge of the island, giving the new season a striking landmark and a mystery beyond it. And your arrival is designed to be noticed. Epic says landing in the new match sends a shockwave across Barrier Bay. The Storm can also split the map into separate safe zones at random, with each zone having its own winner. So the next match may not unfold like the last. That is the big change: a Victory Royale can become the beginning of another challenge, not the final screen. It could make a long winning run feel even more rewarding, but it also means deciding when to stop. Would you keep chaining matches, or take the win and call it a day? Tell us below.",
+  "narration": "Fortnite has changed what happens after a Victory Royale. In Fortnite Infinite, winning a Battle Royale match can now send you straight into another live match. Epic calls this new win-to-win system becoming an Infinite. Here is the big twist. Epic says a winner becomes an Infinite, then drops into a match already underway. Your winning loadout carries over, so the next round starts with the result of your previous victory still in play. You are not simply starting from the lobby again. You join a live match, with other players already there, and try to keep your run going. Win again, Epic says, and you move on to another match. The chain can continue. The new setting is Barrier Bay. Epic describes farmland, seaside towns and unusual terrain around a huge lake, with mountains in the distance. A giant wall stands at the island's edge, creating a landmark and a mystery beyond it. Your arrival is designed to be noticed. Epic says landing sends a shockwave across Barrier Bay. The Storm can also split the map into separate safe zones at random, each with its own winner. So no two runs need to feel the same. That is the change: a Victory Royale can become the beginning of another challenge, not the final screen. A long winning run could feel even more rewarding, but when would you stop? Would you keep going, or take the win and call it a day? Tell us below.",
   "scenes": [
     {
       "title": "The win is only the beginning",
       "visual_text": "ONE VICTORY OPENS THE NEXT MATCH",
-      "narration": "Fortnite has changed what happens after a Victory Royale. In the new Fortnite Infinite season, winning a Battle Royale match is no longer necessarily the end of your run. Epic has introduced a system where one win can send you straight into another live match.",
+      "narration": "Fortnite has changed what happens after a Victory Royale. In Fortnite Infinite, winning a Battle Royale match can now send you straight into another live match. Epic calls this new win-to-win system becoming an Infinite.",
       "visual": {
         "kind": "hook",
         "headline": "ONE WIN OPENS THE NEXT MATCH"
@@ -19,7 +19,7 @@
     {
       "title": "Become an Infinite",
       "visual_text": "WIN A MATCH • BECOME AN INFINITE",
-      "narration": "Here is how it works. Epic says that after you win, you become an Infinite. Instead of simply returning to the lobby, you drop into the middle of a match that is already underway. Your winning loadout carries over, so the next round begins with the result of your previous victory still in play.",
+      "narration": "Here is the big twist. Epic says a winner becomes an Infinite, then drops into a match already underway. Your winning loadout carries over, so the next round starts with the result of your previous victory still in play.",
       "visual": {
         "kind": "victory",
         "headline": "BECOME AN INFINITE"
@@ -28,7 +28,7 @@
     {
       "title": "No fresh start",
       "visual_text": "YOUR PREVIOUS WIN CARRIES FORWARD",
-      "narration": "That is the twist: this is not a normal fresh start. You are joining a live match, with other players already in the action, and trying to keep the run going. Epic's headline promise is simple: win again, and you move on to the next match. The chain can continue.",
+      "narration": "You are not simply starting from the lobby again. You join a live match, with other players already there, and try to keep your run going. Win again, Epic says, and you move on to another match. The chain can continue.",
       "visual": {
         "kind": "portal",
         "headline": "NO LOBBY RESET BETWEEN WINS"
@@ -37,7 +37,7 @@
     {
       "title": "Meet Barrier Bay",
       "visual_text": "FARMLAND • SEASIDE TOWNS • VAST LAKE",
-      "narration": "The new setting is Barrier Bay. Epic describes farmland, seaside towns and Slurp-soaked terrain around a huge lake, with mountains in the distance. A giant wall stands at the edge of the island, giving the new season a striking landmark and a mystery beyond it.",
+      "narration": "The new setting is Barrier Bay. Epic describes farmland, seaside towns and unusual terrain around a huge lake, with mountains in the distance. A giant wall stands at the island's edge, creating a landmark and a mystery beyond it.",
       "visual": {
         "kind": "barrier_bay",
         "headline": "WELCOME TO BARRIER BAY"
@@ -46,7 +46,7 @@
     {
       "title": "Every arrival changes the island",
       "visual_text": "A SHOCKWAVE SPREADS ACROSS THE MAP",
-      "narration": "And your arrival is designed to be noticed. Epic says landing in the new match sends a shockwave across Barrier Bay. The Storm can also split the map into separate safe zones at random, with each zone having its own winner. So the next match may not unfold like the last.",
+      "narration": "Your arrival is designed to be noticed. Epic says landing sends a shockwave across Barrier Bay. The Storm can also split the map into separate safe zones at random, each with its own winner. So no two runs need to feel the same.",
       "visual": {
         "kind": "shockwave",
         "headline": "YOUR ARRIVAL MAKES WAVES"
@@ -54,8 +54,8 @@
     },
     {
       "title": "Would you keep the run alive?",
-      "visual_text": "ONE WIN • ONE MORE MATCH • THEN ANOTHER",
-      "narration": "That is the big change: a Victory Royale can become the beginning of another challenge, not the final screen. It could make a long winning run feel even more rewarding, but it also means deciding when to stop. Would you keep chaining matches, or take the win and call it a day? Tell us below.",
+      "visual_text": "ONE WIN • ANOTHER MATCH • THEN ANOTHER",
+      "narration": "That is the change: a Victory Royale can become the beginning of another challenge, not the final screen. A long winning run could feel even more rewarding, but when would you stop? Would you keep going, or take the win and call it a day? Tell us below.",
       "visual": {
         "kind": "verdict",
         "headline": "KEEP THE RUN GOING?"
