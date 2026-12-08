@@ -9,7 +9,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 W,H,FPS=540,960,24
 FONT="/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
-KINDS={"hook","lineup","texture","contrast","gift","verdict"}
+KINDS={"hook","lineup","texture","contrast","progress","verdict"}
 PALETTE=[(101,205,255),(255,184,119),(184,151,255),(120,224,185),(255,139,174),(246,218,126)]
 def ft(n): return ImageFont.truetype(FONT,n)
 def centre(d,y,s,n,c):
@@ -103,20 +103,20 @@ def frame(scene,t):
         centre(d,310,"HIGH DETAIL",14,(255,255,255))
         centre(d,735,"CLASSIC LOOK",14,(255,255,255))
         centre(d,105,"TWO STYLES, SAME FORTNITE FEEL",18,(255,255,255))
-    elif k=="gift":
-        im,d=bg((34,23,70),(95,60,111))
-        x,y=270,555
-        d.rounded_rectangle((130,440,410,680),radius=22,fill=(18,42,73,245),outline=(255,205,122,245),width=5)
-        d.rectangle((247,440,293,680),fill=(255,205,122,245))
-        d.rectangle((130,520,410,565),fill=(255,205,122,245))
-        d.arc((205,350,270,465),180,350,fill=(255,205,122,255),width=10)
-        d.arc((270,350,335,465),190,360,fill=(255,205,122,255),width=10)
-        garment(d,270,365,.68,PALETTE[3],3,t,True)
+    elif k=="progress":
+        im,d=bg((24,29,72),(91,63,115))
+        d.rounded_rectangle((38,390,502,650),radius=28,fill=(8,20,42,235),outline=(255,255,255,95),width=3)
+        d.line((105,535,435,535),fill=(255,255,255,130),width=5)
+        for i,(label,c) in enumerate([("NOW",PALETTE[0]),("NEXT",PALETTE[2]),("FUTURE",PALETTE[3])]):
+            x=110+i*160
+            d.ellipse((x-24,511,x+24,559),fill=(*c,235),outline=(255,255,255,235),width=3)
+            centre(d,575+i*0,label,12,(245,249,255))
+        garment(d,110+160*(.5+.5*math.sin(t*.65)),395,.55,PALETTE[5],1,t,True)
         for i in range(6):
-            a=i*math.tau/6+t*.3; xx=270+math.cos(a)*190; yy=470+math.sin(a)*150
-            glow(d,int(xx),int(yy),7,PALETTE[i],t+i)
-        centre(d,105,"A GIFT FOR BOTH PLAYERS",21,(255,255,255))
-        centre(d,835,"A SHARED OUTFIT STYLE",16,PALETTE[5])
+            a=i*math.tau/6+t*.25; xx=270+math.cos(a)*205; yy=490+math.sin(a)*155
+            glow(d,int(xx),int(yy),6,PALETTE[i],t+i)
+        centre(d,105,"THE FIRST STEP",22,(255,255,255))
+        centre(d,835,"MORE OUTFIT DETAIL TO COME",16,PALETTE[3])
     else:
         im,d=bg((12,28,61),(78,62,117))
         d.rounded_rectangle((30,330,250,680),radius=24,fill=(8,20,42,230),outline=(*PALETTE[0],240),width=4)
