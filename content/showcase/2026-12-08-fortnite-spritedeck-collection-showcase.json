@@ -101,13 +101,13 @@
     "width": 1080,
     "height": 1920,
     "fps": 30,
-    "scene_visuals": "Six distinct cinematic original scenes with continuous camera/parallax movement and scene-specific animation: floating-island rift reveal, perspective collection wall, progress medallions, orbiting non-dated vault calendar, connected wishlist panels and rotating filter constellation. No static-card sequence; no bottom callouts in the caption-safe region; persistent @prime_pas watermark.",
+    "scene_visuals": "Six distinct continuously moving scenes: floating-island Sprite reveal, perspective collection wall, animated progress medallions, non-dated vault calendar, shared wishlist and rotating collection filters. Keep the lower third clear for word-timed captions; no decorative text behind captions.",
     "captions": "Word-timed ASS captions in lower third; verify timing, readability, punctuation and safe margins.",
     "audio": "British-English Kokoro narration and original low-volume procedural synth bed.",
     "editorial_review_required": true,
     "publish_only_after_actual_mp4_inspection": true,
     "caption_punctuation_spacing": "No spaces before punctuation; QA fails if found."
   },
-  "production_note": "Cinematic SpriteDeck showcase with six distinct original parallax scenes. Lower-third scene callouts have been removed so they cannot collide with word-timed narration captions. Persistent @prime_pas watermark is present in every scene. Original illustrative visuals only; never present them as official Fortnite UI or recorded gameplay. Editorial review of the actual MP4 remains mandatory.",
-  "render_revision": "spritedeck-cinematic-parallax-v4-caption-safe-watermark"
+  "production_note": "Cinematic SpriteDeck showcase with six distinct original parallax scenes. Lower-third scene callouts have been removed so they cannot collide with word-timed narration captions. Persistent @prime_pas watermark is present in every scene. Original illustrative visuals only; never present them as official Fortnite UI or recorded gameplay. Editorial review of the actual MP4 remains mandatory. Lower-third decorative labels removed so captions have an unobstructed safe area; persistent @prime_pas watermark retained.",
+  "render_revision": "spritedeck-collection-feature-showcase-v3-caption-safe-area"
 }
