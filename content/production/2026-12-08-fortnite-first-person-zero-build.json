@@ -115,6 +115,6 @@
     "publish_only_after_actual_mp4_inspection": true,
     "caption_punctuation_spacing": "No spaces before punctuation; QA fails if found."
   },
-  "production_note": "Entertainment-first pace with clear scene changes and original moving fashion-show illustration. Reject any output that resembles static cards or repeats compositions.",
-  "render_revision": "fortnite-battle-pass-cosmetics-six-scene-original-animation-v1"
+  "production_note": "Entertainment-first pace with six original moving fashion-show scenes, richer visual detail, higher-quality encoding and clear scene changes. Reject any output that resembles static cards or repeats compositions.",
+  "render_revision": "fortnite-battle-pass-cosmetics-six-scene-original-animation-v2-high-quality-encoder"
 }
