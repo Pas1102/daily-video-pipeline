@@ -740,7 +740,7 @@ def main():
     elif visual_mode == "animated_fortnite_spritedeck_v1":
         visual_description = "six distinct original animated collection scenes: glowing abstract Sprites, collection cards, stamp badges, release calendar, shared wishlist and collection filters; no game screenshots, character likenesses, logos or third-party assets"
     elif visual_mode == "animated_fortnite_outfit_detail_v1":
-        visual_description = "six distinct original animated cosmetic scenes: floating anonymous garment silhouettes, fabric-detail closeups, eight-outfit lineup, high-detail versus classic-style comparison, gifting reveal and style poll; no character likenesses, gameplay, screenshots, logos or third-party assets"
+        visual_description = "six distinct original animated cosmetic scenes: floating anonymous garment silhouettes, fabric-detail closeups, outfit-style lineup, high-detail versus classic-style comparison, future-step timeline and style poll; no character likenesses, gameplay, screenshots, logos or third-party assets"
     else:
         visual_description = "legacy motion-graphic cards"
     report = {"category":str(data.get("category","")),"editorial_gate":"technical_pass_manual_review_required","file":str(final),"duration_seconds":round(duration,2),"dimensions":"1080x1920","video_codec":video.get("codec_name"),
