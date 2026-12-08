@@ -5,7 +5,7 @@ gameplay, official screenshots, logos or third-party imagery.
 """
 import math, subprocess
 from pathlib import Path
-from PIL import Image, ImageDraw, ImageFont, ImageFilter
+from PIL import Image, ImageDraw, ImageFont
 
 W,H,FPS=540,960,24
 FONT="/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
@@ -50,43 +50,31 @@ def garment(im,x,y,s,c,style=0,t=0,detail=True):
         pts=[(x-30*s,y-75*s),(x-64*s,y-44*s),(x-79*s,y+18*s),(x-53*s,y+31*s),
              (x-38*s,y-1*s),(x-58*s,y+112*s),(x+58*s,y+112*s),(x+38*s,y-1*s),
              (x+53*s,y+31*s),(x+79*s,y+18*s),(x+64*s,y-44*s),(x+30*s,y-75*s)]
-    mask=Image.new("L",(W,H),0); md=ImageDraw.Draw(mask); md.polygon(pts,fill=255)
-    # A soft shadow gives the floating garment depth.
-    shadow=Image.new("RGBA",(W,H),(0,0,0,0)); sd=ImageDraw.Draw(shadow)
-    sd.polygon([(px+9*s,py+15*s) for px,py in pts],fill=(0,0,0,105))
-    shadow=shadow.filter(ImageFilter.GaussianBlur(max(2,int(8*s))))
-    im.alpha_composite(shadow)
-    # Build a shaded cloth surface and clip a fine weave pattern to the silhouette.
-    cloth=Image.new("RGBA",(W,H),(0,0,0,0)); cd=ImageDraw.Draw(cloth)
-    cd.polygon(pts,fill=(*c,255))
-    cd.polygon([(x-34*s,y-70*s),(x-2*s,y-25*s),(x-14*s,y+92*s),(x-43*s,y+92*s)],fill=(7,18,38,72))
-    cd.polygon([(x+34*s,y-70*s),(x+2*s,y-25*s),(x+14*s,y+92*s),(x+43*s,y+92*s)],fill=(255,255,255,62))
-    for j in range(15):
-        yy=y-60*s+j*12*s
-        cd.line((x-78*s,yy,x+78*s,yy+7*s),fill=(255,255,255,24),width=max(1,int(1.2*s)))
-    for j in range(13):
-        xx=x-78*s+j*13*s
-        cd.line((xx,y-68*s,xx+10*s,y+118*s),fill=(7,18,38,20),width=max(1,int(1*s)))
-    im.alpha_composite(Image.composite(cloth,Image.new("RGBA",(W,H),(0,0,0,0)),mask))
     d=ImageDraw.Draw(im,"RGBA")
-    d.line(pts+[pts[0]],fill=(244,249,255,235),width=max(2,int(2.4*s)),joint="curve")
-    # Tailored seams, collar, pockets, cuffs and a centre fastening.
-    d.polygon([(x-35*s,y-74*s),(x,y-31*s),(x-12*s,y-9*s),(x-51*s,y-48*s)],fill=(8,20,40,130),outline=(255,255,255,170))
-    d.polygon([(x+35*s,y-74*s),(x,y-31*s),(x+12*s,y-9*s),(x+51*s,y-48*s)],fill=(255,255,255,85),outline=(255,255,255,170))
-    d.line((x,y-30*s,x,y+96*s),fill=(255,240,190,235),width=max(2,int(3*s)))
+    for j in range(4):
+        d.ellipse((x-58*s-j*5,y+95*s+j*4,x+58*s+j*5,y+115*s+j*4),fill=(0,0,0,25))
+    d.polygon(pts,fill=(*c,245),outline=(244,249,255,245))
+    d.polygon([(x-34*s,y-70*s),(x-2*s,y-25*s),(x-14*s,y+92*s),(x-43*s,y+92*s)],fill=(7,18,38,88))
+    d.polygon([(x+34*s,y-70*s),(x+2*s,y-25*s),(x+14*s,y+92*s),(x+43*s,y+92*s)],fill=(255,255,255,75))
+    for j in range(7):
+        yy=y-39*s+j*19*s
+        d.line((x-27*s,yy,x+27*s,yy+4*s),fill=(255,255,255,82),width=max(1,int(1.5*s)))
+    for j in range(5):
+        yy=y-22*s+j*25*s
+        d.line((x-30*s,yy,x-12*s,yy+15*s),fill=(5,17,37,95),width=max(1,int(2*s)))
+        d.line((x+30*s,yy,x+12*s,yy+15*s),fill=(255,255,255,82),width=max(1,int(2*s)))
+    d.line((x,y-30*s,x,y+96*s),fill=(255,240,190,240),width=max(2,int(3*s)))
     d.line((x-43*s,y-2*s,x-34*s,y+92*s),fill=(10,22,42,190),width=max(1,int(2*s)))
-    d.line((x+43*s,y-2*s,x+34*s,y+92*s),fill=(255,255,255,135),width=max(1,int(2*s)))
-    d.rounded_rectangle((x-37*s,y+23*s,x-10*s,y+51*s),radius=max(2,int(4*s)),outline=(255,255,255,190),width=max(1,int(2*s)))
-    d.rounded_rectangle((x+10*s,y+23*s,x+37*s,y+51*s),radius=max(2,int(4*s)),outline=(10,22,42,150),width=max(1,int(2*s)))
-    d.line((x-50*s,y+88*s,x-34*s,y+91*s),fill=(255,255,255,180),width=max(2,int(3*s)))
-    d.line((x+50*s,y+88*s,x+34*s,y+91*s),fill=(255,255,255,180),width=max(2,int(3*s)))
-    # A travelling specular sweep animates the material surface.
+    d.line((x+43*s,y-2*s,x+34*s,y+92*s),fill=(255,255,255,150),width=max(1,int(2*s)))
+    d.polygon([(x-35*s,y-74*s),(x,y-31*s),(x-12*s,y-9*s),(x-51*s,y-48*s)],fill=(8,20,40,145),outline=(255,255,255,170))
+    d.polygon([(x+35*s,y-74*s),(x,y-31*s),(x+12*s,y-9*s),(x+51*s,y-48*s)],fill=(255,255,255,95),outline=(255,255,255,170))
+    d.rounded_rectangle((x-37*s,y+23*s,x-10*s,y+51*s),radius=max(2,int(4*s)),outline=(255,255,255,205),width=max(1,int(2*s)))
+    d.rounded_rectangle((x+10*s,y+23*s,x+37*s,y+51*s),radius=max(2,int(4*s)),outline=(10,22,42,180),width=max(1,int(2*s)))
+    d.line((x-50*s,y+88*s,x-34*s,y+91*s),fill=(255,255,255,190),width=max(2,int(3*s)))
+    d.line((x+50*s,y+88*s,x+34*s,y+91*s),fill=(255,255,255,190),width=max(2,int(3*s)))
     sweep=x+math.sin(t*1.2+style)*34*s
-    d.line((sweep-9*s,y-52*s,sweep+17*s,y+80*s),fill=(255,255,255,75),width=max(2,int(8*s)))
-    if detail:
-        for j in range(4):
-            yy=y-5*s+j*20*s
-            d.line((x-23*s,yy,x+23*s,yy+3*s),fill=(255,255,255,95),width=max(1,int(1.4*s)))
+    d.line((sweep-9*s,y-52*s,sweep+17*s,y+80*s),fill=(255,255,255,95),width=max(2,int(8*s)))
+
 def header(d,label):
     d.rounded_rectangle((22,24,518,82),radius=16,fill=(4,12,28,205),outline=(255,255,255,45),width=1)
     f=ft(15); b=d.textbbox((0,0),label,font=f)
