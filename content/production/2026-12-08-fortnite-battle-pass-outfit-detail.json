@@ -5,12 +5,12 @@
   "channel": "@prime_pas",
   "visual_mode": "animated_fortnite_outfit_detail_v1",
   "voice_speed": 0.86,
-  "narration": "Fortnite's latest update has a visual change that isn't about gameplay. Epic says this season's Battle Pass outfits have been built with a higher level of detail. It's the first step in a wider plan to improve how outfits look. The change is meant to be visible across every platform, but Epic says it will be most noticeable on higher-end devices. So if you compare clips from different systems, the same outfit may not look exactly the same. That matters because detail is more than adding extra lines. Fabric, seams, layered shapes and small finishes need to read clearly while a character is moving, not just in a still image. Epic says it wants to bring more detail to outfits while retaining the familiar Fortnite style. That's a balance: make designs look sharper without losing the bright, readable identity players recognise. The studio describes this as the first step, which suggests the visual direction may continue in future updates. For now, the official note doesn't promise a full redesign or a specific release date for further changes. So what's your preference: more detailed outfits, or the classic Fortnite look? And should future updates keep both styles side by side? Tell us what you think in the comments.",
+  "narration": "Fortnite's latest update has a visual change that isn't about gameplay. Epic says this season's Battle Pass outfits have more detail. It's the first step in a wider plan to improve how outfits look. The change is meant to be visible across every platform, but Epic says it will be most noticeable on higher-end devices. So if you compare clips from different systems, the same outfit may not look exactly the same. Detail is more than extra lines. Fabric, seams, layered shapes and small finishes need to read clearly while a character is moving, not just in a still image. Epic says it wants to bring more detail to outfits while retaining the familiar Fortnite style. That's a balance: make designs look sharper without losing the bright, readable identity players recognise. The studio describes this as the first step, which suggests the visual direction may continue in future updates. For now, the official note doesn't promise a full redesign or a specific release date for further changes. So what's your preference: more detailed outfits, or the classic Fortnite look? And should future updates keep both styles side by side? Tell us what you think in the comments.",
   "scenes": [
     {
       "title": "A visual change, not a gameplay change",
       "visual_text": "MORE DETAIL • SAME FORTNITE FEEL",
-      "narration": "Fortnite's latest update has a visual change that isn't about gameplay. Epic says this season's Battle Pass outfits have been built with a higher level of detail. It's the first step in a wider plan to improve how outfits look.",
+      "narration": "Fortnite's latest update has a visual change that isn't about gameplay. Epic says this season's Battle Pass outfits have more detail. It's the first step in a wider plan to improve how outfits look.",
       "visual": {
         "kind": "hook",
         "headline": "A FRESH LOOK FOR FORTNITE OUTFITS"
@@ -28,7 +28,7 @@
     {
       "title": "Detail that reads in motion",
       "visual_text": "FABRIC • SEAMS • LAYERED SHAPES",
-      "narration": "That matters because detail is more than adding extra lines. Fabric, seams, layered shapes and small finishes need to read clearly while a character is moving, not just in a still image.",
+      "narration": "Detail is more than extra lines. Fabric, seams, layered shapes and small finishes need to read clearly while a character is moving, not just in a still image.",
       "visual": {
         "kind": "texture",
         "headline": "LOOK CLOSER AT THE MATERIALS"
@@ -49,7 +49,7 @@
       "narration": "The studio describes this as the first step, which suggests the visual direction may continue in future updates. For now, the official note doesn't promise a full redesign or a specific release date for further changes.",
       "visual": {
         "kind": "progress",
-        "headline": "THE FIRST STEP, NOT THE FINISH"
+        "headline": "LOOKING AHEAD"
       }
     },
     {
@@ -58,7 +58,7 @@
       "narration": "So what's your preference: more detailed outfits, or the classic Fortnite look? And should future updates keep both styles side by side? Tell us what you think in the comments.",
       "visual": {
         "kind": "verdict",
-        "headline": "WHICH LOOK DO YOU PREFER?"
+        "headline": "STYLE POLL"
       }
     }
   ],
@@ -101,13 +101,13 @@
     "width": 1080,
     "height": 1920,
     "fps": 30,
-    "scene_visuals": "Six distinct moving cosmetic scenes with layered garment shading, fabric folds, texture closeups, a high-detail versus classic-style comparison, a future-step timeline and a final style poll. Keep all decorative labels above the lower-third caption zone. No static-card sequence.",
+    "scene_visuals": "Six distinct moving cosmetic scenes with layered garment shading, fabric folds, texture closeups, a high-detail versus classic-style comparison, a future-step timeline and a final style poll. Keep decorative labels above the lower-third caption zone. No static-card sequence.",
     "captions": "Word-timed ASS captions in lower third; verify timing, readability, punctuation and safe margins.",
     "audio": "British-English Kokoro narration and original low-volume procedural synth bed.",
     "editorial_review_required": true,
     "publish_only_after_actual_mp4_inspection": true,
     "caption_punctuation_spacing": "No spaces before punctuation; QA fails if found."
   },
-  "production_note": "Polished fashion-editorial motion graphics with moving anonymous garments, material closeups, camera drift and clear caption-safe lower third. Reject flat repeated compositions, mannequin rows, static cards or unreadable text.",
-  "render_revision": "battle-pass-outfit-detail-cinematic-motion-v3-caption-safe"
+  "production_note": "Polished fashion-editorial motion graphics with moving anonymous garments, material closeups, camera drift and a clear caption-safe lower third. Reject flat repeated compositions, mannequin rows, static cards or unreadable text.",
+  "render_revision": "battle-pass-outfit-detail-cinematic-motion-v4-caption-safe"
 }
