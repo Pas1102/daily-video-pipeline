@@ -1,69 +1,69 @@
 {
-  "title": "Fortnite First-Person Battle Royale: A New View, With One Catch",
-  "category": "FORTNITE BATTLE ROYALE UPDATE",
+  "title": "Fortnite Battle Pass: Eight Outfits, Three Headliners",
+  "category": "FORTNITE BATTLE PASS UPDATE",
   "platform": "tiktok",
   "channel": "@prime_pas",
   "visual_mode": "animated_fortnite_infinite_v1",
   "voice_speed": 0.86,
-  "narration": "Imagine dropping into Fortnite Battle Royale and seeing the island from your character’s own point of view. No pulled-back camera following behind. Epic has now made that a real option. Epic calls it Battle Royale First-Person. The catch is that it is a limited-time mode, and it is part of Zero Build. It is not a permanent camera switch for every playlist. Instead of watching your character from behind, the scenery is presented from their eyes. Buildings feel closer, the horizon fills the screen, and familiar places can look completely different. Epic highlights sliding and mantling over ledges. Those familiar movement moments now happen from a tighter viewpoint, giving players a different perspective on movement they already know. Because it is Zero Build, the mode keeps that no-building format. Think of it as a separate way to experience Battle Royale, not proof that every mode has switched to first person. So would you queue for the first-person view, or stick with the classic camera? Epic has opened the door. Now players get to decide whether this limited-time experiment deserves a longer run. Tell us below.",
+  "narration": "Fortnite’s latest Battle Pass brings eight new outfits, but three names are leading the conversation. Epic has revealed a fresh lineup with very different styles, and there is more than one headline look. Doomsday Thor and Shakira are two of the headliners, bringing very different looks to the same pass. One has a comic-book-inspired theme, while the other adds a music-star feel to the lineup. Then there is Rosie, the customisable Sprite medic. Epic says she is part of the Battle Pass too, giving players another outfit to personalise rather than a fixed look. Epic also says some outfits have a new level of high-fidelity detail, while others keep a more classic style. The pass is mixing a newer finish with familiar Fortnite character design. And there is a bonus for gifting. If you gift the Battle Pass to a friend, Epic says both of you unlock the Wall Warden Peely outfit style. That makes the gift reward a two-player bonus. So which one would you pick: Doomsday Thor, Shakira, or Rosie? Are you here for the detailed looks, or do you prefer the classic style? Tell us which outfit stands out.",
   "scenes": [
     {
-      "title": "Battle Royale, through your eyes",
-      "visual_text": "FORTNITE FIRST-PERSON HAS ARRIVED",
-      "narration": "Imagine dropping into Fortnite Battle Royale and seeing the island from your character’s own point of view. No pulled-back camera following behind. Epic has now made that a real option.",
+      "title": "Eight outfits, three headliners",
+      "visual_text": "THE NEW FORTNITE BATTLE PASS",
+      "narration": "Fortnite’s latest Battle Pass brings eight new outfits, but three names are leading the conversation. Epic has revealed a fresh lineup with very different styles, and there is more than one headline look.",
       "visual": {
         "kind": "hook",
-        "headline": "BATTLE ROYALE THROUGH YOUR EYES"
+        "headline": "EIGHT NEW OUTFITS"
       }
     },
     {
-      "title": "There is an important catch",
-      "visual_text": "LIMITED-TIME • ZERO BUILD",
-      "narration": "Epic calls it Battle Royale First-Person. The catch is that it is a limited-time mode, and it is part of Zero Build. It is not a permanent camera switch for every playlist.",
+      "title": "Two very different headliners",
+      "visual_text": "DOOMSDAY THOR • SHAKIRA",
+      "narration": "Doomsday Thor and Shakira are two of the headliners, bringing very different looks to the same pass. One has a comic-book-inspired theme, while the other adds a music-star feel to the lineup.",
       "visual": {
         "kind": "continent",
-        "headline": "A LIMITED-TIME ZERO BUILD MODE"
+        "headline": "TWO VERY DIFFERENT STYLES"
       }
     },
     {
-      "title": "The whole view changes",
-      "visual_text": "YOUR CHARACTER'S POINT OF VIEW",
-      "narration": "Instead of watching your character from behind, the scenery is presented from their eyes. Buildings feel closer, the horizon fills the screen, and familiar places can look completely different.",
+      "title": "Meet Rosie",
+      "visual_text": "CUSTOMISABLE SPRITE MEDIC",
+      "narration": "Then there is Rosie, the customisable Sprite medic. Epic says she is part of the Battle Pass too, giving players another outfit to personalise rather than a fixed look.",
       "visual": {
         "kind": "victory",
-        "headline": "THE CAMERA IS THE BIG CHANGE"
+        "headline": "ROSIE JOINS THE LINEUP"
       }
     },
     {
-      "title": "Movement feels closer",
-      "visual_text": "SLIDE • MANTLE • EXPLORE",
-      "narration": "Epic highlights sliding and mantling over ledges. Those familiar movement moments now happen from a tighter viewpoint, giving players a different perspective on movement they already know.",
+      "title": "Detailed or classic?",
+      "visual_text": "HIGH-FIDELITY DETAIL • CLASSIC STYLE",
+      "narration": "Epic also says some outfits have a new level of high-fidelity detail, while others keep a more classic style. The pass is mixing a newer finish with familiar Fortnite character design.",
       "visual": {
         "kind": "transfer",
-        "headline": "CLOSER TO EVERY MOVE"
+        "headline": "TWO DIFFERENT DESIGN DIRECTIONS"
       }
     },
     {
-      "title": "It is an experiment, not a takeover",
-      "visual_text": "ZERO BUILD • LIMITED TIME",
-      "narration": "Because it is Zero Build, the mode keeps that no-building format. Think of it as a separate way to experience Battle Royale, not proof that every mode has switched to first person.",
+      "title": "There is a gifting bonus",
+      "visual_text": "GIFT THE PASS • BOTH UNLOCK A STYLE",
+      "narration": "And there is a bonus for gifting. If you gift the Battle Pass to a friend, Epic says both of you unlock the Wall Warden Peely outfit style. That makes the gift reward a two-player bonus.",
       "visual": {
         "kind": "sprite",
-        "headline": "A SEPARATE MODE FOR NOW"
+        "headline": "A BONUS FOR BOTH PLAYERS"
       }
     },
     {
-      "title": "Would you keep it?",
-      "visual_text": "FIRST PERSON OR CLASSIC VIEW?",
-      "narration": "So would you queue for the first-person view, or stick with the classic camera? Epic has opened the door. Now players get to decide whether this limited-time experiment deserves a longer run. Tell us below.",
+      "title": "Which outfit wins?",
+      "visual_text": "DOOMSDAY THOR • SHAKIRA • ROSIE",
+      "narration": "So which one would you pick: Doomsday Thor, Shakira, or Rosie? Are you here for the detailed looks, or do you prefer the classic style? Tell us which outfit stands out.",
       "visual": {
         "kind": "verdict",
-        "headline": "KEEP IT OR BRING BACK CLASSIC?"
+        "headline": "WHICH STYLE IS YOUR FAVOURITE?"
       }
     }
   ],
-  "story_angle": "A fresh, entertainment-first explainer of Fortnite's newly launched first-person Battle Royale limited-time mode, focusing on the Zero Build restriction and what the camera change means; distinct from recent Storm-split, Infinite win-loop, UEFN and Crew posts.",
-  "verified_at": "2026-12-08T06:38:00+00:00",
+  "story_angle": "A fresh cosmetics-only showcase of the new Battle Pass outfit lineup: the eight-outfit reveal, Doomsday Thor and Shakira as headliners, customisable Rosie, the mix of detailed and classic designs, and the gifting bonus. No combat or gameplay advice.",
+  "verified_at": "2026-12-08T06:41:00+00:00",
   "verified_timezone": "Europe/London",
   "sources": [
     {
@@ -80,19 +80,18 @@
     }
   ],
   "confirmed_facts": [
-    "Epic announced Battle Royale First-Person as a limited-time Zero Build mode in its December 5, 2026 Fortnite Infinite launch article.",
-    "Epic describes the mode as the first time Battle Royale is playable fully in first person.",
-    "The first-person mode is a limited-time mode and is not described by Epic as a permanent camera change to every Battle Royale playlist."
+    "Epic's December 5, 2026 Battle Pass announcement says eight new outfits headline the pass.",
+    "Epic names Doomsday Thor, Shakira and the customisable Sprite medic Rosie as headline outfits.",
+    "Epic says some outfits have high-fidelity detail while others have a more classic look.",
+    "Epic says gifting the Battle Pass to a friend unlocks the Wall Warden Peely Outfit style for both people."
   ],
   "editorial_caveats": [
-    "Do not imply first-person is enabled in every Battle Royale playlist.",
-    "Do not imply the limited-time mode is permanent.",
-    "Do not describe weapon handling or give combat tactics.",
-    "All scenes use original illustrative landscapes and generic silhouettes, not Fortnite gameplay, screenshots, characters or logos.",
-    "Keep the explanation to camera perspective and traversal; do not describe weapon handling or combat tactics."
+    "Use only generic original mannequins and abstract fashion-show visuals; do not imitate character likenesses or use screenshots.",
+    "Do not imply every outfit has the same visual style or customisation options.",
+    "Keep the story focused on cosmetics and gifting."
   ],
   "rights": {
-    "video_visuals": "Original procedural animation in render/animated_fortnite_infinite.py: original coastal landscape, map, generic non-identifiable silhouette, point-of-view comparison, traversal silhouettes, timer and two-choice ending. No gameplay capture, screenshots, logos, character likenesses or third-party images.",
+    "video_visuals": "Original procedural animation in render/animated_fortnite_infinite.py: abstract runway, generic non-identifiable outfit mannequins, concert-inspired lighting, customisation palette, gift reveal and style poll. No gameplay, character likenesses, logos, screenshots or third-party images.",
     "music": "Original procedural synth bed generated in render/render_video.py; no third-party recording or copyrighted track.",
     "narration": {
       "model": "Kokoro-82M",
@@ -109,13 +108,13 @@
     "width": 1080,
     "height": 1920,
     "fps": 30,
-    "scene_visuals": "Six distinct moving original scenes: cinematic scenic POV reveal; illustrated coast/farmland/lake map; side-by-side camera perspective; generic sliding and ledge traversal silhouettes; limited-time timer scene; two-choice ending. No repeated portal/ring motifs or static-card sequence.",
+    "scene_visuals": "Six distinct moving original cosmetics scenes: spotlight runway, three-outfit lineup, abstract music-stage reveal, Rosie-inspired customisation palette using a generic mannequin, gifting reward reveal and a two-style audience poll. No character likenesses or static-card sequence.",
     "captions": "Word-timed ASS captions in lower third; verify timing, readability, punctuation and safe margins.",
     "audio": "British-English Kokoro narration and original low-volume procedural synth bed.",
     "editorial_review_required": true,
     "publish_only_after_actual_mp4_inspection": true,
     "caption_punctuation_spacing": "No spaces before punctuation; QA fails if found."
   },
-  "production_note": "Use scene-specific moving artwork, strong visual changes between cuts and readable lower-third captions. Reject if the MP4 looks like a slideshow, repeats compositions, or contains inaccurate mode availability claims.",
-  "render_revision": "fortnite-first-person-six-distinct-original-scenes-v2"
+  "production_note": "Entertainment-first pace with clear scene changes and original moving fashion-show illustration. Reject any output that resembles static cards or repeats compositions.",
+  "render_revision": "fortnite-battle-pass-cosmetics-six-scene-original-animation-v1"
 }
