@@ -52,7 +52,7 @@ def background(kind):
 def centre(d, y, text, size, colour=WHITE):
     f = font(size)
     box = d.textbbox((0, 0), text, font=f)
-    d.text(((W - (box[2]-box[0]))/2, y), text, font=f, fill=colour)
+    d.text(((W - (box[2]-box[0]))/2, y), text, font=f, fill=(*colour, 255))
 
 def landscape(d, t, horizon=500):
     # Layered, abstract island silhouettes with gentle lateral parallax.
@@ -66,13 +66,13 @@ def landscape(d, t, horizon=500):
             y = base + int(amp*math.sin(x/67 + t*speed/90 + layer) +
                            amp*.35*math.sin(x/29 - t*speed/110))
             pts.append((x, y))
-        d.polygon([(0, H), *pts, (W, H)], fill=colour)
+        d.polygon([(0, H), *pts, (W, H)], fill=(*colour, 255))
     # Perspective floor lines imply forward camera movement, not a real map.
     for i in range(7):
         y = horizon + 145 + i*49
-        d.line((0, y, W, y), fill=(73, 128, 139), width=1)
+        d.line((0, y, W, y), fill=(73, 128, 139, 255), width=1)
     for x in range(-160, W+161, 70):
-        d.line((W//2, horizon+120, x, H), fill=(61, 113, 133), width=1)
+        d.line((W//2, horizon+120, x, H), fill=(61, 113, 133, 255), width=1)
 
 def hud_frame(d, pulse=0.0, colour=(190, 235, 255)):
     # Camera-frame corner marks only; deliberately no weapon reticle or sights.
@@ -189,10 +189,10 @@ def scene_frame(scene, t):
     d.rounded_rectangle((18, 18, 352, 58), radius=13,
                         fill=(5,13,29,220), outline=(*c,150), width=2)
     d.text((30, 29), "FORTNITE • FIRST-PERSON LTM",
-           font=font(13), fill=WHITE)
-    d.text((405, 31), "@prime_pas", font=font(14), fill=WHITE)
+           font=font(13), fill=(*WHITE, 255))
+    d.text((405, 31), "@prime_pas", font=font(14), fill=(*WHITE, 255))
     d.text((20, 76), "ILLUSTRATIVE VISUALS • NOT GAMEPLAY",
-           font=font(10), fill=MUTED)
+           font=font(10), fill=(*MUTED, 255))
     label = str(v.get("headline", ""))[:48]
     if label:
         centre(d, 830, label, 15, WHITE)
