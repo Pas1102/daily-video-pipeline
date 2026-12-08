@@ -169,8 +169,6 @@ def scene_stamps(im,d,t):
     d.ellipse((145,365,395,615),outline=(255,255,255,45),width=15)
     d.arc((145,365,395,615),-90,-90+360*progress,fill=(*c,245),width=15)
     crystal(d,270,490,55,c,t)
-    panel(d,(110,690,430,770),c,20,230)
-    centre(d,714,"COLLECTION PROGRESS",17)
     centre(d,105,"EVERY FIND COUNTS",22)
 
 def scene_calendar(im,d,t):
