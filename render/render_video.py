@@ -11,6 +11,7 @@ from animated_uefn_outfits import make_animated_uefn_outfit_scene_video
 from animated_football import make_animated_football_scene_video
 from animated_fortnite_infinite import make_animated_infinite_scene_video
 from animated_fortnite_infinite_run import make_animated_infinite_run_scene_video
+from animated_fortnite_first_person import make_animated_first_person_scene_video
 from animated_fortnite_spritedeck import make_animated_spritedeck_scene_video
 from animated_fortnite_outfit_detail import make_animated_outfit_detail_scene_video
 
@@ -466,6 +467,14 @@ def main():
             raise SystemExit("A football scene uses an unverified footage licence.")
         if len({str(visual.get("asset_id")) for visual in visuals}) != len(scenes):
             raise SystemExit("Football scenes must use distinct source videos; repeated stock clips are not allowed.")
+    elif visual_mode == "animated_fortnite_first_person_v1":
+        rights = data.get("rights") or {}
+        if rights.get("video_visuals") is None or rights.get("music") is None:
+            raise SystemExit("First-person Fortnite animation requires explicit original-visual and audio rights declarations.")
+        allowed = {"hook", "viewpoint", "zero_build", "slide", "mantle", "verdict"}
+        kinds = [str((scene.get("visual") or {}).get("kind", "")) for scene in scenes]
+        if len(set(kinds)) != len(scenes) or any(kind not in allowed for kind in kinds):
+            raise SystemExit("First-person Fortnite story requires six distinct original animated scenes.")
     elif visual_mode == "animated_fortnite_perception_v1":
         # Original procedural UEFN animation is approved only with explicit rights
         # declarations and the known scene types used by this renderer.
@@ -641,7 +650,9 @@ def main():
     for i, scene in enumerate(scenes):
         scene_duration = scene_durations[i]
         mp4 = work / f"scene-{i+1:02d}.mp4"
-        if visual_mode == "animated_fortnite_perception_v1":
+        if visual_mode == "animated_fortnite_first_person_v1":
+            make_animated_first_person_scene_video(scene, i, len(scenes), scene_duration, mp4, data["category"])
+        elif visual_mode == "animated_fortnite_perception_v1":
             make_animated_scene_video(scene, i, len(scenes), scene_duration, mp4, data["category"])
         elif visual_mode == "animated_sprite_boosts_v1":
             make_animated_sprite_scene_video(scene, i, len(scenes), scene_duration, mp4, data["category"])
@@ -723,6 +734,8 @@ def main():
     if final.stat().st_size < 150_000: raise SystemExit("QA FAIL: export file is unexpectedly small.")
     if visual_mode == "licensed_pexels_football_v1":
         visual_description = "six distinct licensed Pexels moving-video clips with story-specific overlays; explicitly illustrative, not Manchester United footage"
+    elif visual_mode == "animated_fortnite_first_person_v1":
+        visual_description = "six distinct original first-person viewpoint motion scenes: camera movement through an abstract island, Zero Build framing, sliding, mantling and a perspective comparison; no gameplay capture, weapons, character likenesses or third-party assets"
     elif visual_mode == "animated_fortnite_perception_v1":
         visual_description = "distinct original frame-by-frame animated UEFN explainer scenes; not gameplay"
     elif visual_mode == "animated_sprite_boosts_v1":
