@@ -133,7 +133,7 @@ def frame(scene,t):
     if label:
         d.rounded_rectangle((22,24,518,78),radius=14,fill=(5,13,29,225))
         f=ft(15); b=d.textbbox((0,0),label,font=f)
-        d.text(((W-(b[2]-b[0])/2),43),label,font=f,fill=(245,249,255))
+        d.text(((W-(b[2]-b[0]))/2,43),label,font=f,fill=(245,249,255))
     return im
 def make_animated_outfit_detail_scene_video(scene,index,total,duration,out_path,category):
     kind=(scene.get("visual") or {}).get("kind","")
