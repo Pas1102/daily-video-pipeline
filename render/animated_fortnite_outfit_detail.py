@@ -22,10 +22,9 @@ def bg(top,bottom):
         for x in range(W): p[x,y]=col
     return im,ImageDraw.Draw(im,"RGBA")
 def spotlight(d,x,y,r,c,t=0):
-    for j in range(8,0,-1):
-        rr=r+j*12+int(3*math.sin(t*1.1+j))
-        a=max(2,10-j)
-        d.ellipse((x-rr,y-rr,x+rr,y+rr),fill=(*c,a))
+    drift=int(7*math.sin(t*.6))
+    d.polygon([(x-r*.42+drift,y),(x+r*.42+drift,y),(x+r*.95+drift,H),(x-r*.95+drift,H)],fill=(*c,10))
+    d.ellipse((x-r*.28+drift,y-r*.28,x+r*.28+drift,y+r*.28),fill=(*c,13))
 def particles(d,t,amount=30):
     for i in range(amount):
         x=(i*67+int(t*(13+i%5)))%W
@@ -87,13 +86,13 @@ def callout(d,y,label,c):
 def frame(scene,t):
     v=scene.get("visual") or {}; k=v.get("kind","")
     if k=="hook":
-        im,d=bg((6,16,42),(51,43,91))
-        for i,c in enumerate((PALETTE[0],PALETTE[2],PALETTE[4])): spotlight(d,150+i*120,330,72,c,t+i)
+        im,d=bg((4,12,32),(25,31,64))
+        spotlight(d,270,170,160,PALETTE[0],t)
         for i in range(3):
-            garment(im,130+i*140,510+int(9*math.sin(t*1.8+i)),.82,PALETTE[i],i,t,True)
+            garment(im,130+i*140,510+int(12*math.sin(t*1.8+i)),.86,PALETTE[(i*2)%6],i,t,True)
         d=ImageDraw.Draw(im,"RGBA"); particles(d,t,38)
-        centre(d,112,"A NEW LEVEL OF OUTFIT DETAIL",21,(255,255,255))
-        callout(d,188,"SAME FORTNITE STYLE",PALETTE[0])
+        centre(d,112,"A QUIET VISUAL UPGRADE",21,(255,255,255))
+        callout(d,188,"MORE DETAIL, SAME FORTNITE STYLE",PALETTE[0])
     elif k=="lineup":
         im,d=bg((10,30,61),(68,64,112))
         d.ellipse((45,250,495,720),outline=(255,255,255,55),width=3)
@@ -107,28 +106,32 @@ def frame(scene,t):
         centre(d,110,"A RANGE OF NEW LOOKS",24,(255,255,255))
         callout(d,188,"DETAIL WITHOUT LOSING THE STYLE",PALETTE[4])
     elif k=="texture":
-        im,d=bg((20,22,66),(81,49,105))
-        # Macro cloth swatches with layered folds and a moving light pass.
-        for i,c in enumerate((PALETTE[0],PALETTE[2],PALETTE[5])):
-            x=28+i*170
-            d.rounded_rectangle((x,280,x+150,690),radius=24,fill=(8,18,40,225),outline=(*c,230),width=3)
-            for j in range(14):
-                yy=310+j*25+int(9*math.sin(t*1.5+j+i))
-                d.arc((x+8,yy-25,x+142,yy+55),190,350,fill=(*c,150),width=4)
-                d.line((x+12,yy,x+136,yy-9),fill=(255,255,255,65),width=2)
-            d.polygon([(x+12,380),(x+65,335),(x+132,390),(x+145,620),(x+12,620)],fill=(*c,32))
+        im,d=bg((7,18,46),(42,33,80))
+        # Full-frame macro fabric study: moving folds, weave lines and a sweeping highlight.
+        for band,c in enumerate((PALETTE[0],PALETTE[2],PALETTE[5])):
+            base=300+band*125
+            for j in range(6):
+                pts=[]
+                for xx in range(-10,W+20,18):
+                    yy=base+j*17+int(22*math.sin(xx/72+t*1.4+band+j*.4))
+                    pts.append((xx,yy))
+                d.line(pts,fill=(*c,105-j*8),width=8-j//2)
+        sweep=int((t*65)%(W+180))-90
+        d.polygon([(sweep,260),(sweep+42,260),(sweep-90,720),(sweep-132,720)],fill=(255,255,255,28))
+        for i in range(24):
+            xx=(i*29+int(t*24))%W
+            d.line((xx,310,xx+12,660),fill=(255,255,255,30),width=2)
         d=ImageDraw.Draw(im,"RGBA"); particles(d,t,30)
         centre(d,110,"MATERIALS • SEAMS • FINISH",20,(255,255,255))
         callout(d,188,"DETAIL THAT READS IN MOTION",PALETTE[0])
     elif k=="contrast":
-        im,d=bg((9,26,56),(70,58,105))
-        d.rounded_rectangle((22,270,258,720),radius=24,fill=(7,17,36,235),outline=(*PALETTE[0],235),width=3)
-        d.rounded_rectangle((282,270,518,720),radius=24,fill=(7,17,36,235),outline=(*PALETTE[5],235),width=3)
+        im,d=bg((5,18,42),(28,31,64))
+        spotlight(d,145,300,105,PALETTE[0],t); spotlight(d,395,300,105,PALETTE[5],t+2)
         garment(im,140,495,.98,PALETTE[0],0,t,True)
         garment(im,400,495,.98,PALETTE[5],2,t,False)
         d=ImageDraw.Draw(im,"RGBA")
         x=270+int(18*math.sin(t*1.4))
-        d.line((x,300,x,690),fill=(255,255,255,210),width=4)
+        d.line((x,290,x,690),fill=(255,255,255,105),width=2)
         centre(d,110,"MORE DETAIL, SAME IDENTITY",19,(255,255,255))
         d.rounded_rectangle((60,205,220,247),radius=14,fill=(4,12,28,205),outline=(*PALETTE[0],180),width=2)
         d.rounded_rectangle((320,205,480,247),radius=14,fill=(4,12,28,205),outline=(*PALETTE[5],180),width=2)
@@ -150,9 +153,9 @@ def frame(scene,t):
         centre(d,110,"THE FIRST STEP",23,(255,255,255))
         callout(d,188,"MORE DETAIL MAY FOLLOW",PALETTE[3])
     else:
-        im,d=bg((7,18,43),(43,39,83))
-        spotlight(d,145,450,88,PALETTE[0],t); spotlight(d,395,450,88,PALETTE[5],t+2)
-        d.line((270,300,270,700),fill=(255,255,255,65),width=2)
+        im,d=bg((4,13,34),(24,28,62))
+        spotlight(d,145,310,95,PALETTE[0],t); spotlight(d,395,310,95,PALETTE[5],t+2)
+        d.line((270,290,270,700),fill=(255,255,255,65),width=2)
         garment(im,145,490,.9,PALETTE[0],0,t,True)
         garment(im,395,490,.9,PALETTE[5],2,t,False)
         d=ImageDraw.Draw(im,"RGBA")
