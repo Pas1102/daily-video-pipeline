@@ -64,7 +64,6 @@ def frame(scene,t):
             x=90+i*90; y=760+int(8*math.sin(t*2+i))
             d.ellipse((x-18,y-18,x+18,y+18),outline=(230,244,255,220),width=4)
         centre(d,105,"STRAIGHT INTO THE NEXT MATCH",18,(255,255,255))
-        centre(d,760,"YOUR PREVIOUS WIN CARRIES FORWARD",14,c)
     elif k=="barrier_bay":
         im,d=bg((35,105,145),(190,202,168))
         d.ellipse((340,150,510,320),fill=(255,225,155,190))
