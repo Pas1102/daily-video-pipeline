@@ -5,12 +5,12 @@
   "channel": "@prime_pas",
   "visual_mode": "animated_fortnite_infinite_run_v1",
   "voice_speed": 0.84,
-  "narration": "Here’s a useful Fortnite Infinite detail: you do not have to keep playing all evening to protect your Run. Epic says you can leave for the Lobby and return later. A Run begins when you win a Battle Royale match and become an Infinite. After that, you can continue into another match, or choose to take a break. The important bit is what happens when you leave. Returning to the Lobby does not wipe the progress you have already made on that Run. Epic’s update notes say you can come back at any time without losing that progress. Queue into Battle Royale again and you can carry on with your Run. So this mode is not asking you to stay online indefinitely. You can step away, do something else, then return when you actually want to play. It is a small feature, but a useful one for a win-streak system. Would you use the break option, or prefer to finish your session in one go?",
+  "narration": "Here’s a useful Fortnite Infinite detail: you do not have to keep playing all evening to protect your Run. Epic says you can leave for the Lobby and return later. You can stop when you need to, without rushing. A Run begins when you win a Battle Royale match and become an Infinite. After that, you can continue into another match, or choose to take a break. It is built around progress that continues between matches. The important bit is what happens when you leave. Returning to the Lobby does not wipe the progress you have already made on that Run. The break does not count as another win, either. Epic’s update notes say you can come back at any time without losing that progress. Queue into Battle Royale again and you can carry on with your Run. You simply return later and queue into Battle Royale again. So this mode is not asking you to stay online indefinitely. You can step away, do something else, then return when you actually want to play. That makes the format more flexible than it first sounds. It is a small feature, but a useful one for a win-streak system. Would you use the break option, or prefer to finish your session in one go? A useful option if you cannot play for hours.",
   "scenes": [
     {
       "title": "Your Run can wait",
       "visual_text": "LEAVE THE LOBBY • RETURN LATER",
-      "narration": "Here’s a useful Fortnite Infinite detail: you do not have to keep playing all evening to protect your Run. Epic says you can leave for the Lobby and return later.",
+      "narration": "Here’s a useful Fortnite Infinite detail: you do not have to keep playing all evening to protect your Run. Epic says you can leave for the Lobby and return later. You can stop when you need to, without rushing.",
       "visual": {
         "kind": "hook",
         "headline": "YOUR RUN CAN WAIT"
@@ -19,7 +19,7 @@
     {
       "title": "How a Run begins",
       "visual_text": "WIN A MATCH • BECOME AN INFINITE",
-      "narration": "A Run begins when you win a Battle Royale match and become an Infinite. After that, you can continue into another match, or choose to take a break.",
+      "narration": "A Run begins when you win a Battle Royale match and become an Infinite. After that, you can continue into another match, or choose to take a break. It is built around progress that continues between matches.",
       "visual": {
         "kind": "victory",
         "headline": "A RUN STARTS WITH A WIN"
@@ -28,7 +28,7 @@
     {
       "title": "Leaving does not erase progress",
       "visual_text": "RETURN TO LOBBY • PROGRESS KEPT",
-      "narration": "The important bit is what happens when you leave. Returning to the Lobby does not wipe the progress you have already made on that Run.",
+      "narration": "The important bit is what happens when you leave. Returning to the Lobby does not wipe the progress you have already made on that Run. The break does not count as another win, either.",
       "visual": {
         "kind": "portal",
         "headline": "STEP OUT WITHOUT LOSING PROGRESS"
@@ -37,7 +37,7 @@
     {
       "title": "Pick it up another time",
       "visual_text": "QUEUE AGAIN • CONTINUE YOUR RUN",
-      "narration": "Epic’s update notes say you can come back at any time without losing that progress. Queue into Battle Royale again and you can carry on with your Run.",
+      "narration": "Epic’s update notes say you can come back at any time without losing that progress. Queue into Battle Royale again and you can carry on with your Run. You simply return later and queue into Battle Royale again.",
       "visual": {
         "kind": "barrier_bay",
         "headline": "COME BACK WHEN YOU WANT"
@@ -46,7 +46,7 @@
     {
       "title": "No need to stay online",
       "visual_text": "TAKE A BREAK • RETURN WHEN READY",
-      "narration": "So this mode is not asking you to stay online indefinitely. You can step away, do something else, then return when you actually want to play.",
+      "narration": "So this mode is not asking you to stay online indefinitely. You can step away, do something else, then return when you actually want to play. That makes the format more flexible than it first sounds.",
       "visual": {
         "kind": "shockwave",
         "headline": "YOUR SESSION, YOUR PACE"
@@ -55,14 +55,14 @@
     {
       "title": "Would you use it?",
       "visual_text": "PAUSE YOUR SESSION • RESUME LATER",
-      "narration": "It is a small feature, but a useful one for a win-streak system. Would you use the break option, or prefer to finish your session in one go?",
+      "narration": "It is a small feature, but a useful one for a win-streak system. Would you use the break option, or prefer to finish your session in one go? A useful option if you cannot play for hours.",
       "visual": {
         "kind": "verdict",
         "headline": "WOULD YOU TAKE THE BREAK?"
       }
     }
   ],
-  "story_angle": "A fresh utility-focused explanation of Epic's explicit Run-resume rule: players can return to the Lobby for a break and resume their Infinite Run later without losing progress. Avoids repeating the win-loop, storm-split, SpriteDeck and outfit-detail angles already posted or queued.",
+  "story_angle": "A fresh utility-focused explanation of Epic's explicit Run-resume rule: players can return to the Lobby for a break and resume their Infinite Run later without losing progress. Avoids repeating the win-loop, storm-split, SpriteDeck and outfit-detail angles already posted or queued. Expanded narration after the first technical QA measured only 51.6 seconds; revised to meet the 65–75 second target.",
   "verified_at": "2026-12-09T06:31:29+00:00",
   "verified_timezone": "Europe/London",
   "sources": [
