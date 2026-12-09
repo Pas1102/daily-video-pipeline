@@ -47,7 +47,7 @@ def frame(scene,t):
         ridge(d,610,75,.4,(20,43,79,255)); ridge(d,720,105,1.8,(14,31,60,255))
         portal(d,270,420,t,1.1); avatar(d,270+int(12*math.sin(t)),640,1.25,(113,215,255))
         centre(d,100,"THE WIN DOESN'T END HERE",21,(255,255,255))
-        centre(d,840,"FORTNITE INFINITE",22,c)
+        centre(d,760,"FORTNITE INFINITE",22,c)
     elif k=="victory":
         im,d=bg((26,25,68),(106,65,111))
         for i in range(8):
@@ -55,7 +55,7 @@ def frame(scene,t):
             d.rounded_rectangle((x,660-h,x+35,660),radius=12,fill=(55+i*9,92,170+i*7,220))
         r=125+int(8*math.sin(t*3)); d.ellipse((270-r,400-r,270+r,400+r),outline=(255,218,134,235),width=9)
         d.polygon([(210,370),(240,300),(270,360),(300,300),(330,370),(315,440),(225,440)],fill=(255,205,105,255))
-        centre(d,105,"VICTORY ROYALE",29,(255,255,255)); centre(d,820,"BECOME AN INFINITE",20,c)
+        centre(d,105,"VICTORY ROYALE",29,(255,255,255)); centre(d,760,"BECOME AN INFINITE",20,c)
     elif k=="portal":
         im,d=bg((8,30,64),(45,104,130))
         ridge(d,650,60,.3,(28,70,92,255)); ridge(d,740,90,2.1,(13,43,68,255))
@@ -64,7 +64,7 @@ def frame(scene,t):
             x=90+i*90; y=760+int(8*math.sin(t*2+i))
             d.ellipse((x-18,y-18,x+18,y+18),outline=(230,244,255,220),width=4)
         centre(d,105,"STRAIGHT INTO THE NEXT MATCH",18,(255,255,255))
-        centre(d,835,"YOUR PREVIOUS WIN CARRIES FORWARD",14,c)
+        centre(d,760,"YOUR PREVIOUS WIN CARRIES FORWARD",14,c)
     elif k=="barrier_bay":
         im,d=bg((35,105,145),(190,202,168))
         d.ellipse((340,150,510,320),fill=(255,225,155,190))
@@ -75,7 +75,7 @@ def frame(scene,t):
         d.polygon([(20,560),(520,560),(520,625),(20,625)],fill=(69,85,91,255))
         for x in range(40,520,58): d.line((x,560,x,625),fill=(143,167,162,255),width=3)
         centre(d,100,"WELCOME TO BARRIER BAY",20,(255,255,255))
-        centre(d,840,"FARMLAND • COAST • GIANT WALL",15,c)
+        centre(d,760,"FARMLAND • COAST • GIANT WALL",15,c)
     elif k=="shockwave":
         im,d=bg((12,25,61),(67,54,112))
         ridge(d,650,80,.7,(28,57,91,255)); ridge(d,760,90,2.3,(18,38,75,255))
@@ -87,14 +87,14 @@ def frame(scene,t):
             a=i*math.tau/24; x=cx+math.cos(a)*230; y=cy+math.sin(a)*130
             star(d,int(x),int(y),6,(245,237,190,220))
         centre(d,110,"YOUR ARRIVAL MAKES WAVES",20,(255,255,255))
-        centre(d,840,"A SHOCKWAVE CROSSES THE ISLAND",15,c)
+        centre(d,760,"A SHOCKWAVE CROSSES THE ISLAND",15,c)
     else:
         im,d=bg((15,30,61),(94,68,116))
         d.rounded_rectangle((30,280,250,700),radius=25,fill=(14,29,54,245),outline=(105,211,255,255),width=4)
         d.rounded_rectangle((290,280,510,700),radius=25,fill=(14,29,54,245),outline=(255,195,120,255),width=4)
         portal(d,140,470,t,.48); avatar(d,400,540,1.2,(255,194,117))
         centre(d,100,"ONE WIN. ANOTHER MATCH.",20,(255,255,255))
-        centre(d,805,"KEEP THE RUN GOING?",20,c)
+        centre(d,760,"KEEP THE RUN GOING?",20,c)
     # Subtle animated grain-like stars and scene title ribbon.
     for i in range(16):
         x=(i*79+int(t*17*(1+i%3)))%W; y=(i*131+int(t*9))%H
