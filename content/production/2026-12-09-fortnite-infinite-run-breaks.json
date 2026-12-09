@@ -112,6 +112,6 @@
     "publish_only_after_actual_mp4_inspection": true,
     "caption_punctuation_spacing": "No spaces before punctuation; QA fails if found."
   },
-  "production_note": "Practical quality-of-life angle, separate from the recently used win-loop, storm-split, SpriteDeck and Battle Pass outfit stories. Keep the pacing conversational and visually varied. Reject if the output feels like repeated cards or if the pause/resume claim is overstated. Final source records identify the official Epic publications by name and date without embedding direct links.",
+  "production_note": "Practical quality-of-life angle, separate from the recently used win-loop, storm-split, SpriteDeck and Battle Pass outfit stories. Keep the pacing conversational and visually varied. Reject if the output feels like repeated cards or if the pause/resume claim is overstated. Final source records identify the official Epic publications by name and date without embedding direct links. Portal-scene footer removed after frame inspection to keep lower-third captions clear; only original abstract motion visuals remain.",
   "render_revision": "fortnite-infinite-run-breaks-original-motion-v1"
 }
