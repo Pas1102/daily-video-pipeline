@@ -5,7 +5,7 @@
   "channel": "@prime_pas",
   "visual_mode": "animated_fortnite_infinite_run_v1",
   "voice_speed": 0.84,
-  "narration": "Here’s a useful Fortnite Infinite detail: you do not have to keep playing all evening to protect your Run. Epic says you can leave for the Lobby and return later. You can stop when you need to, without rushing. A Run begins when you win a Battle Royale match and become an Infinite. After that, you can continue into another match, or choose to take a break. It is built around progress that continues between matches. The important bit is what happens when you leave. Returning to the Lobby does not wipe the progress you have already made on that Run. The break does not count as another win, either. Epic’s update notes say you can come back at any time without losing that progress. Queue into Battle Royale again and you can carry on with your Run. You simply return later and queue into Battle Royale again. So this mode is not asking you to stay online indefinitely. You can step away, do something else, then return when you actually want to play. That makes the format more flexible than it first sounds. It is a small feature, but a useful one for a win-streak system. Would you use the break option, or prefer to finish your session in one go? A useful option if you cannot play for hours.",
+  "narration": "Here’s a useful Fortnite Infinite detail: you do not have to keep playing all evening to protect your Run. Epic says you can leave for the Lobby and return later. You can stop when you need to, without rushing. A Run begins when you win a Battle Royale match and become an Infinite. After that, you can continue into another match, or choose to take a break. It is built around progress that continues between matches. The important bit is what happens when you leave. Returning to the Lobby does not wipe the progress you have already made on that Run. The break does not count as another win, either. Epic’s update notes say you can come back at any time without losing that progress. Queue into Battle Royale again and you can carry on with your Run. Your progress is waiting when you return. So this mode is not asking you to stay online indefinitely. You can step away, do something else, then return when you actually want to play. It makes the format more flexible. It is a small feature, but a useful one for a win-streak system. Would you use the break option, or prefer to finish your session in one go? A useful option if you cannot play for hours.",
   "scenes": [
     {
       "title": "Your Run can wait",
@@ -37,7 +37,7 @@
     {
       "title": "Pick it up another time",
       "visual_text": "QUEUE AGAIN • CONTINUE YOUR RUN",
-      "narration": "Epic’s update notes say you can come back at any time without losing that progress. Queue into Battle Royale again and you can carry on with your Run. You simply return later and queue into Battle Royale again.",
+      "narration": "Epic’s update notes say you can come back at any time without losing that progress. Queue into Battle Royale again and you can carry on with your Run. Your progress is waiting when you return.",
       "visual": {
         "kind": "barrier_bay",
         "headline": "COME BACK WHEN YOU WANT"
@@ -46,7 +46,7 @@
     {
       "title": "No need to stay online",
       "visual_text": "TAKE A BREAK • RETURN WHEN READY",
-      "narration": "So this mode is not asking you to stay online indefinitely. You can step away, do something else, then return when you actually want to play. That makes the format more flexible than it first sounds.",
+      "narration": "So this mode is not asking you to stay online indefinitely. You can step away, do something else, then return when you actually want to play. It makes the format more flexible.",
       "visual": {
         "kind": "shockwave",
         "headline": "YOUR SESSION, YOUR PACE"
