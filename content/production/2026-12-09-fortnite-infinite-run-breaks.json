@@ -69,13 +69,11 @@
     {
       "role": "primary",
       "name": "Epic Games — Fortnite Infinite: Victory Is Only the Beginning",
-      "url": "https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning",
       "published_at": "2026-12-05"
     },
     {
       "role": "corroboration",
       "name": "Epic Games — v44.00 Fortnite Infinite Update Notes",
-      "url": "https://communities.epicgames.com/thread/v44-00-fortnite-infinite-update-notes/iN80/",
       "published_at": "2026-12-06"
     }
   ],
@@ -114,6 +112,6 @@
     "publish_only_after_actual_mp4_inspection": true,
     "caption_punctuation_spacing": "No spaces before punctuation; QA fails if found."
   },
-  "production_note": "Practical quality-of-life angle, separate from the recently used win-loop, storm-split, SpriteDeck and Battle Pass outfit stories. Keep the pacing conversational and visually varied. Reject if the output feels like repeated cards or if the pause/resume claim is overstated.",
+  "production_note": "Practical quality-of-life angle, separate from the recently used win-loop, storm-split, SpriteDeck and Battle Pass outfit stories. Keep the pacing conversational and visually varied. Reject if the output feels like repeated cards or if the pause/resume claim is overstated. Final source records identify the official Epic publications by name and date without embedding direct links.",
   "render_revision": "fortnite-infinite-run-breaks-original-motion-v1"
 }
