@@ -197,6 +197,6 @@
     "publish_only_after_actual_mp4_inspection": true,
     "caption_punctuation_spacing": "No spaces before punctuation; QA fails if found."
   },
-  "production_note": "December 9 Champions League preview. Inspect actual MP4 and QA report before Buffer scheduling.",
-  "render_revision": "liverpool-porto-head-to-head-v1"
+  "production_note": "December 9 Champions League preview. Re-render requested after the first queued push was superseded by a concurrent repository update. Inspect actual MP4 and QA report before Buffer scheduling.",
+  "render_revision": "liverpool-porto-head-to-head-v2"
 }
