@@ -1,0 +1,113 @@
+{
+  "title": "Fortnite Infinite: You Can Leave Your Run and Resume Later",
+  "category": "FORTNITE BATTLE ROYALE UPDATE",
+  "platform": "tiktok",
+  "channel": "@prime_pas",
+  "visual_mode": "animated_fortnite_infinite_run_v1",
+  "voice_speed": 0.84,
+  "narration": "Here’s a useful Fortnite Infinite detail: you do not have to keep playing all evening to protect your Run. Epic says you can leave for the Lobby and return later. You can stop when you need to, without rushing. A Run begins when you win a Battle Royale match and become an Infinite. After that, you can continue into another match, or choose to take a break. It is built around progress that continues between matches. The important bit is what happens when you leave. Returning to the Lobby does not wipe the progress you have already made on that Run. The break does not count as another win, either. Epic’s update notes say you can come back at any time without losing that progress. Queue into Battle Royale again and you can carry on with your Run. Your progress is waiting when you return. So this mode is not asking you to stay online indefinitely. You can step away, do something else, then return when you actually want to play. It makes the format more flexible. It is a small feature, but a useful one for a win-streak system. Would you use the break option, or prefer to finish your session in one go? A useful option if you cannot play for hours.",
+  "scenes": [
+    {
+      "title": "Your Run can wait",
+      "visual_text": "LEAVE THE LOBBY • RETURN LATER",
+      "narration": "Here’s a useful Fortnite Infinite detail: you do not have to keep playing all evening to protect your Run. Epic says you can leave for the Lobby and return later. You can stop when you need to, without rushing.",
+      "visual": {
+        "kind": "hook",
+        "headline": "YOUR RUN CAN WAIT"
+      }
+    },
+    {
+      "title": "How a Run begins",
+      "visual_text": "WIN A MATCH • BECOME AN INFINITE",
+      "narration": "A Run begins when you win a Battle Royale match and become an Infinite. After that, you can continue into another match, or choose to take a break. It is built around progress that continues between matches.",
+      "visual": {
+        "kind": "victory",
+        "headline": "A RUN STARTS WITH A WIN"
+      }
+    },
+    {
+      "title": "Leaving does not erase progress",
+      "visual_text": "RETURN TO LOBBY • PROGRESS KEPT",
+      "narration": "The important bit is what happens when you leave. Returning to the Lobby does not wipe the progress you have already made on that Run. The break does not count as another win, either.",
+      "visual": {
+        "kind": "portal",
+        "headline": "STEP OUT WITHOUT LOSING PROGRESS"
+      }
+    },
+    {
+      "title": "Pick it up another time",
+      "visual_text": "QUEUE AGAIN • CONTINUE YOUR RUN",
+      "narration": "Epic’s update notes say you can come back at any time without losing that progress. Queue into Battle Royale again and you can carry on with your Run. Your progress is waiting when you return.",
+      "visual": {
+        "kind": "barrier_bay",
+        "headline": "COME BACK WHEN YOU WANT"
+      }
+    },
+    {
+      "title": "No need to stay online",
+      "visual_text": "TAKE A BREAK • RETURN WHEN READY",
+      "narration": "So this mode is not asking you to stay online indefinitely. You can step away, do something else, then return when you actually want to play. It makes the format more flexible.",
+      "visual": {
+        "kind": "shockwave",
+        "headline": "YOUR SESSION, YOUR PACE"
+      }
+    },
+    {
+      "title": "Would you use it?",
+      "visual_text": "PAUSE YOUR SESSION • RESUME LATER",
+      "narration": "It is a small feature, but a useful one for a win-streak system. Would you use the break option, or prefer to finish your session in one go? A useful option if you cannot play for hours.",
+      "visual": {
+        "kind": "verdict",
+        "headline": "WOULD YOU TAKE THE BREAK?"
+      }
+    }
+  ],
+  "story_angle": "A practical feature explanation focused on Epic's official statement that players can exit to the Lobby for a break and pick up their Run from where they left off. Re-render only; no second publication.",
+  "verified_at": "2026-12-09T16:20:00+00:00",
+  "verified_timezone": "Europe/London",
+  "sources": [
+    {
+      "role": "primary",
+      "name": "Epic Games — Fortnite Infinite: Victory Is Only the Beginning",
+      "published_at": "2026-12-05",
+      "url": "https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning?lang=en-US"
+    }
+  ],
+  "confirmed_facts": [
+    "A Run starts after winning a Battle Royale match and becoming an Infinite.",
+    "After a win, the player can continue into an ongoing match or return to the Lobby for a break.",
+    "Epic's v44.00 notes state that returning to the Lobby does not lose Run progress and the player can continue the Run later when queueing into Battle Royale."
+  ],
+  "editorial_caveats": [
+    "Do not imply the player remains in the current match while away; the feature preserves Run progress between sessions.",
+    "Do not imply the feature guarantees future match wins.",
+    "All visuals are original abstract motion graphics, not actual Fortnite gameplay or screenshots."
+  ],
+  "rights": {
+    "video_visuals": "Original procedural animation rendered by render/animated_fortnite_infinite_run.py. Abstract landscapes, portals, generic silhouettes and motion effects only; no gameplay, screenshots, logos, character likenesses or third-party images.",
+    "music": "Original procedural synth bed generated in render/render_video.py; no third-party recording or copyrighted track.",
+    "narration": {
+      "model": "Kokoro-82M",
+      "voice": "bf_emma",
+      "license": "Apache-2.0"
+    }
+  },
+  "render_requirements": {
+    "target_duration_seconds": [
+      65,
+      75
+    ],
+    "minimum_duration_seconds": 60,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "scene_visuals": "Six distinct animated scenes using the approved Infinite Run visual system: moving portal, victory motif, island environment, animated transition effects and separate closing composition. No static-card sequence.",
+    "captions": "Word-timed ASS captions in lower third; verify timing, readability, punctuation and safe margins.",
+    "audio": "British-English Kokoro narration and original low-volume procedural synth bed.",
+    "editorial_review_required": true,
+    "publish_only_after_actual_mp4_inspection": true,
+    "caption_punctuation_spacing": "No spaces before punctuation; QA fails if found."
+  },
+  "production_note": "Visual rebuild of the Dec 9 story after editorial rejection. Six different scene compositions: moving island route, victory crest, lobby-to-match bridge, Barrier Bay coast and wall, top-down shockwave map, and pause/resume choice. Captions are protected by a dedicated lower-third safe zone. This is a re-render of the same editorial story, not a second post.",
+  "render_revision": "fortnite-infinite-run-scene-rebuild-v2"
+}
