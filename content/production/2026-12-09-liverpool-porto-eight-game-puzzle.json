@@ -1,0 +1,202 @@
+{
+  "title": "Liverpool vs Porto: The Eight-Game Puzzle",
+  "category": "FOOTBALL CHAMPIONS LEAGUE MATCH PREVIEW",
+  "platform": "youtube",
+  "channel": "@prime_pas",
+  "visual_mode": "animated_football_story_v1",
+  "voice_speed": 0.8,
+  "narration": "Liverpool and Porto have met eight times in Europe. Porto have never won. And they meet again at Anfield tonight. That record reads six Liverpool wins, two draws and zero Porto wins. The goals tell the same story: twenty-three for Liverpool, just four for Porto. But history is not a result. In this Champions League league phase, Liverpool have twelve points from five matches. Porto have six. Both still have something to play for. Liverpool's latest team news adds a twist. Cody Gakpo trained before the game and could be available. Jeremie Frimpong also returned to training. Ryan Gravenberch remains out with a heel problem. Porto arrive with a strong recent European run of their own: three wins and a draw in their last four league-phase matches, according to the form listed by UEFA. So this is not a free pass for the hosts. The question is whether Anfield's history becomes another advantage, or whether Porto finally change the pattern. Liverpool versus Porto, eight o'clock tonight. Can Porto finally beat them?",
+  "scenes": [
+    {
+      "title": "Eight meetings, no Porto win",
+      "visual_text": "8 EUROPEAN MEETINGS • 0 PORTO WINS",
+      "narration": "Liverpool and Porto have met eight times in Europe. Porto have never won. And they meet again at Anfield tonight.",
+      "visual": {
+        "kind": "opening",
+        "headline": "PORTO'S ANFIELD PUZZLE",
+        "footer": "CHAMPIONS LEAGUE • TONIGHT",
+        "left_label": "LIVERPOOL",
+        "right_label": "PORTO"
+      },
+      "sources": [
+        "https://www.uefa.com/uefachampionsleague/match/2049652--liverpool-vs-porto/"
+      ],
+      "verified_at": "2026-12-09T06:43:00+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "The head-to-head numbers",
+      "visual_text": "LIVERPOOL 6 WINS • 2 DRAWS • PORTO 0",
+      "narration": "That record reads six Liverpool wins, two draws and zero Porto wins. The goals tell the same story: twenty-three for Liverpool, just four for Porto.",
+      "visual": {
+        "kind": "results",
+        "headline": "THE HEAD-TO-HEAD",
+        "footer": "UEFA COMPETITION MEETINGS",
+        "results": [
+          {
+            "opponent": "LIVERPOOL WINS",
+            "score": "6"
+          },
+          {
+            "opponent": "DRAWS",
+            "score": "2"
+          },
+          {
+            "opponent": "PORTO WINS",
+            "score": "0"
+          }
+        ]
+      },
+      "sources": [
+        "https://www.uefa.com/uefachampionsleague/match/2049652--liverpool-vs-porto/"
+      ],
+      "verified_at": "2026-12-09T06:43:00+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "The league-phase gap",
+      "visual_text": "LIVERPOOL 12 PTS • PORTO 6 PTS",
+      "narration": "But history is not a result. In this Champions League league phase, Liverpool have twelve points from five matches. Porto have six. Both still have something to play for.",
+      "visual": {
+        "kind": "fixture",
+        "headline": "12 POINTS v 6 POINTS",
+        "footer": "FIVE MATCHES PLAYED • MATCHDAY 6"
+      },
+      "sources": [
+        "https://www.uefa.com/uefachampionsleague/match/2049652--liverpool-vs-porto/",
+        "https://www.uefa.com/uefachampionsleague/matchday-live/36603--md-6/"
+      ],
+      "verified_at": "2026-12-09T06:43:00+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "Liverpool team news",
+      "visual_text": "GAKPO COULD RETURN • GRAVENBERCH OUT",
+      "narration": "Liverpool's latest team news adds a twist. Cody Gakpo trained before the game and could be available. Jeremie Frimpong also returned to training. Ryan Gravenberch remains out with a heel problem.",
+      "visual": {
+        "kind": "tactics",
+        "headline": "LIVERPOOL'S SELECTION TWIST",
+        "footer": "GAKPO • FRIMPONG • GRAVENBERCH"
+      },
+      "sources": [
+        "https://www.liverpoolfc.com/news/liverpool-v-fc-porto-team-news-champions-league",
+        "https://lfcbeta.liverpoolfc.com/news/liverpool-v-fc-porto-team-news-champions-league"
+      ],
+      "verified_at": "2026-12-09T06:43:00+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "Porto are not arriving cold",
+      "visual_text": "PORTO: 3 WINS • 1 DRAW IN FOUR",
+      "narration": "Porto arrive with a strong recent European run of their own: three wins and a draw in their last four league-phase matches, according to the form listed by UEFA. So this is not a free pass for the hosts.",
+      "visual": {
+        "kind": "formline",
+        "headline": "PORTO'S RECENT EUROPEAN FORM",
+        "footer": "LAST FOUR LEAGUE-PHASE MATCHES",
+        "form": [
+          {
+            "opponent": "MATCH 1",
+            "result": "W"
+          },
+          {
+            "opponent": "MATCH 2",
+            "result": "D"
+          },
+          {
+            "opponent": "MATCH 3",
+            "result": "W"
+          },
+          {
+            "opponent": "MATCH 4",
+            "result": "W"
+          }
+        ]
+      },
+      "sources": [
+        "https://www.uefa.com/uefachampionsleague/match/2049652--liverpool-vs-porto/"
+      ],
+      "verified_at": "2026-12-09T06:43:00+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "Can Porto change the pattern?",
+      "visual_text": "HISTORY v TONIGHT",
+      "narration": "The question is whether Anfield's history becomes another advantage, or whether Porto finally change the pattern. Liverpool versus Porto, eight o'clock tonight. Can Porto finally beat them?",
+      "visual": {
+        "kind": "closing",
+        "headline": "CAN PORTO BREAK THE PATTERN?",
+        "footer": "KICK-OFF • 20:00 GMT",
+        "left_label": "LIVERPOOL'S RECORD",
+        "right_label": "PORTO'S CHANCE"
+      },
+      "sources": [
+        "https://www.uefa.com/uefachampionsleague/match/2049652--liverpool-vs-porto/"
+      ],
+      "verified_at": "2026-12-09T06:43:00+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    }
+  ],
+  "story_angle": "A match preview built around UEFA's head-to-head record: Liverpool have six wins and two draws from eight European meetings with Porto, who have yet to win. Adds current league-phase points and Liverpool's latest official team news, while clearly stating history does not decide tonight's match.",
+  "verified_at": "2026-12-09T06:43:00+00:00",
+  "verified_timezone": "Europe/London",
+  "sources": [
+    {
+      "role": "primary",
+      "name": "UEFA — Liverpool v Porto match facts, standings, form and match information",
+      "url": "https://www.uefa.com/uefachampionsleague/match/2049652--liverpool-vs-porto/",
+      "published_at": "Live match page checked 2026-12-09"
+    },
+    {
+      "role": "primary",
+      "name": "Liverpool FC — Champions League: Liverpool v FC Porto team news",
+      "url": "https://www.liverpoolfc.com/news/liverpool-v-fc-porto-team-news-champions-league",
+      "published_at": "2026-12-08"
+    }
+  ],
+  "confirmed_facts": [
+    "UEFA lists eight previous UEFA competition meetings: six Liverpool wins, two draws, zero Porto wins, and a 23-4 aggregate goals record.",
+    "UEFA lists Liverpool on 12 points and Porto on 6 points after five league-phase matches.",
+    "UEFA lists Liverpool v Porto at Anfield on Wednesday 9 December 2026 at 20:00 GMT.",
+    "Liverpool FC reported on 8 December that Cody Gakpo trained and could be available, Jeremie Frimpong returned to training, and Ryan Gravenberch remained unavailable with a heel problem.",
+    "UEFA's match page form guide lists Porto's last four league-phase results as W-D-W-W."
+  ],
+  "editorial_caveats": [
+    "Historical head-to-head is context, not a prediction or guarantee.",
+    "Gakpo availability is possible, not confirmed selection.",
+    "The visual form strip shows sequence only; no claim that opponents or scores are represented.",
+    "All visuals are original illustrative animation, not match footage."
+  ],
+  "rights": {
+    "video_visuals": "Original procedural football motion graphics; no broadcast footage, club crests, player likenesses or third-party images.",
+    "music": "Original procedural synth bed generated by renderer.",
+    "narration": {
+      "model": "Kokoro-82M",
+      "voice": "bf_emma",
+      "license": "Apache-2.0"
+    }
+  },
+  "render_requirements": {
+    "target_duration_seconds": [
+      60,
+      75
+    ],
+    "minimum_duration_seconds": 60,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "scene_visuals": "Six distinct animated layouts: split club head-to-head opener, animated results timeline, fixture clock and points comparison, moving tactical pitch for team-news beat, animated form strip, final two-lane debate reveal. Keep lower caption band clear.",
+    "captions": "Word-timed lower-third ASS captions.",
+    "audio": "British-English Kokoro narration with original low-volume procedural synth bed.",
+    "editorial_review_required": true,
+    "publish_only_after_actual_mp4_inspection": true,
+    "caption_punctuation_spacing": "No spaces before punctuation; QA fails if found."
+  },
+  "production_note": "December 9 Champions League preview. Inspect actual MP4 and QA report before Buffer scheduling.",
+  "render_revision": "liverpool-porto-head-to-head-v1"
+}
