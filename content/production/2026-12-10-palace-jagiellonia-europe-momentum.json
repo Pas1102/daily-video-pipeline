@@ -1,0 +1,201 @@
+{
+  "title": "Crystal Palace Back in Poland: Can Europe Momentum Travel?",
+  "category": "FOOTBALL EUROPA LEAGUE MATCH PREVIEW",
+  "platform": "youtube",
+  "channel": "@prime_pas",
+  "visual_mode": "animated_football_story_v1",
+  "voice_speed": 0.8,
+  "narration": "Crystal Palace are back in Poland with a European point to prove. Their last Europa League game brought a 2-1 win over Real Sociedad. Now comes Jagiellonia away, and the bigger question is whether that momentum travels. UEFA says Palace are chasing a move back into the league phase's top eight. Thomas Frank called the Real Sociedad win important for the group, and that confidence now faces a different test. There is a useful piece of recent history too: Palace returned to Poland after winning twice there on the way to last season's Conference League title. But history does not win tonight's match. Jagiellonia are the hosts, the crowd is behind them, and Palace must earn control away from home. The tactical battle is simple to watch: can Palace keep their shape, win the second balls and turn pressure into chances? Kick-off is 5:45 tonight. Is this another step forward in Europe, or a difficult away night?",
+  "scenes": [
+    {
+      "title": "Palace return to Poland",
+      "visual_text": "EUROPEAN MOMENTUM • AWAY TEST",
+      "narration": "Crystal Palace are back in Poland with a European point to prove. Their last Europa League game brought a 2-1 win over Real Sociedad.",
+      "visual": {
+        "kind": "opening",
+        "headline": "PALACE BACK IN POLAND",
+        "footer": "EUROPA LEAGUE • MATCHDAY 6",
+        "left_label": "CRYSTAL PALACE",
+        "right_label": "JAGIELLONIA"
+      },
+      "sources": [
+        "https://www.uefa.com/uefaeuropaleague/news/02ac-223772d7b3e2-6d6a2851cd2c-1000--europa-league-matchday-6-briefing-milan-and-palace-resurge/"
+      ],
+      "verified_at": "2026-12-10T06:37:00+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "The last European result",
+      "visual_text": "PALACE 2–1 REAL SOCIEDAD",
+      "narration": "Now comes Jagiellonia away, and the bigger question is whether that momentum travels. UEFA says Palace are chasing a move back into the league phase's top eight.",
+      "visual": {
+        "kind": "results",
+        "headline": "THE LAST EUROPEAN STEP",
+        "footer": "MATCHDAY 5 • 26 NOVEMBER",
+        "results": [
+          {
+            "opponent": "PALACE",
+            "score": "2"
+          },
+          {
+            "opponent": "REAL SOCIEDAD",
+            "score": "1"
+          },
+          {
+            "opponent": "NEXT",
+            "score": "AWAY"
+          }
+        ]
+      },
+      "sources": [
+        "https://www.uefa.com/uefaeuropaleague/news/02ac-223772d7b3e2-6d6a2851cd2c-1000--europa-league-matchday-6-briefing-milan-and-palace-resurge/",
+        "https://www.uefa.com/uefaeuropaleague/news/02a8-2174cafa5bb6-82bbc20c9b92-1000--2026-27-uefa-europa-league-all-the-league-phase-fixtures-and-results/"
+      ],
+      "verified_at": "2026-12-10T06:37:00+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "Confidence meets the away test",
+      "visual_text": "A WIN • A NEW AWAY TEST",
+      "narration": "Thomas Frank called the Real Sociedad win important for the group, and that confidence now faces a different test.",
+      "visual": {
+        "kind": "fixture",
+        "headline": "CONFIDENCE ON THE ROAD",
+        "footer": "CAN PALACE CARRY IT AWAY?"
+      },
+      "sources": [
+        "https://www.uefa.com/uefaeuropaleague/news/02ac-223772d7b3e2-6d6a2851cd2c-1000--europa-league-matchday-6-briefing-milan-and-palace-resurge/",
+        "https://www.cpfc.co.uk/news/first-team/team-news-thomas-frank-ahead-of-jagiellonia/"
+      ],
+      "verified_at": "2026-12-10T06:37:00+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "A return to familiar territory",
+      "visual_text": "TWO POLISH WINS ON LAST SEASON'S EUROPEAN RUN",
+      "narration": "There is a useful piece of recent history too: Palace returned to Poland after winning twice there on the way to last season's Conference League title.",
+      "visual": {
+        "kind": "formline",
+        "headline": "POLAND HAS BEEN KIND BEFORE",
+        "footer": "TWO WINS ON THE 2025/26 TITLE RUN",
+        "form": [
+          {
+            "opponent": "POLAND 1",
+            "result": "W"
+          },
+          {
+            "opponent": "POLAND 2",
+            "result": "W"
+          }
+        ]
+      },
+      "sources": [
+        "https://www.uefa.com/uefaeuropaleague/news/02ac-223772d7b3e2-6d6a2851cd2c-1000--europa-league-matchday-6-briefing-milan-and-palace-resurge/",
+        "https://www.uefa.com/uefaconferenceleague/news/029c-1e9ad66c8169-aaecb38941a7-1000--2025-26-conference-league-all-the-results/"
+      ],
+      "verified_at": "2026-12-10T06:37:00+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "The tactical question",
+      "visual_text": "SHAPE • SECOND BALLS • CHANCES",
+      "narration": "But history does not win tonight's match. Jagiellonia are the hosts, the crowd is behind them, and Palace must earn control away from home. The tactical battle is simple to watch: can Palace keep their shape, win the second balls and turn pressure into chances?",
+      "visual": {
+        "kind": "tactics",
+        "headline": "WIN THE MIDDLE. CONTROL THE GAME.",
+        "footer": "ILLUSTRATIVE TACTICAL DIAGRAM • NOT A TEAM SHEET"
+      },
+      "sources": [
+        "https://www.uefa.com/uefaeuropaleague/match/2050160--jagiellonia-vs-crystal-palace/matchinfo/",
+        "https://www.cpfc.co.uk/match/2685609/men/uefa-europa-league/2026-27/jagiellonia-bia-ystok-vs-crystal-palace-2026-12-10/"
+      ],
+      "verified_at": "2026-12-10T06:37:00+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "The away-night verdict",
+      "visual_text": "ANOTHER STEP FORWARD OR A TOUGH AWAY NIGHT?",
+      "narration": "Kick-off is 5:45 tonight. Is this another step forward in Europe, or a difficult away night?",
+      "visual": {
+        "kind": "closing",
+        "headline": "CAN PALACE TAKE THE NEXT STEP?",
+        "footer": "KICK-OFF • 17:45 GMT",
+        "left_label": "EUROPEAN PROGRESS",
+        "right_label": "AWAY-DAY TEST"
+      },
+      "sources": [
+        "https://www.uefa.com/uefaeuropaleague/match/2050160--jagiellonia-vs-crystal-palace/matchinfo/",
+        "https://www.cpfc.co.uk/match/2685609/men/uefa-europa-league/2026-27/jagiellonia-bia-ystok-vs-crystal-palace-2026-12-10/"
+      ],
+      "verified_at": "2026-12-10T06:37:00+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    }
+  ],
+  "story_angle": "A timely match preview centred on Crystal Palace returning to Poland after a 2-1 Matchday 5 win over Real Sociedad and two Polish wins during their previous season's Conference League title run. The hook is European momentum versus a fresh away test, with a simple tactical lens rather than a prediction.",
+  "verified_at": "2026-12-10T06:37:00+00:00",
+  "verified_timezone": "Europe/London",
+  "sources": [
+    {
+      "role": "primary",
+      "name": "UEFA — Europa League Matchday 6 briefing",
+      "url": "https://www.uefa.com/uefaeuropaleague/news/02ac-223772d7b3e2-6d6a2851cd2c-1000--europa-league-matchday-6-briefing-milan-and-palace-resurge/",
+      "published_at": "2026-12-09"
+    },
+    {
+      "role": "primary",
+      "name": "UEFA — 2026/27 Europa League league phase fixtures and results",
+      "url": "https://www.uefa.com/uefaeuropaleague/news/02a8-2174cafa5bb6-82bbc20c9b92-1000--2026-27-uefa-europa-league-all-the-league-phase-fixtures-and-results/",
+      "published_at": "2026-12-09"
+    },
+    {
+      "role": "primary",
+      "name": "Crystal Palace — Jagiellonia match centre",
+      "url": "https://www.cpfc.co.uk/match/2685609/men/uefa-europa-league/2026-27/jagiellonia-bia-ystok-vs-crystal-palace-2026-12-10/",
+      "published_at": "Fixture listing checked 2026-12-10"
+    }
+  ],
+  "confirmed_facts": [
+    "UEFA reports Crystal Palace beat Real Sociedad 2-1 on Matchday 5.",
+    "UEFA says Palace are seeking to move back into the Europa League league phase top-eight positions.",
+    "UEFA states Palace return to Poland, where they won twice on the way to 2025/26 Conference League success.",
+    "Jagiellonia vs Crystal Palace is scheduled for Thursday 10 December 2026 at 17:45 GMT."
+  ],
+  "editorial_caveats": [
+    "The tactical sequence is an illustrative viewing lens, not a claim about the confirmed starting XI or Thomas Frank's exact instructions.",
+    "Prior results in Poland are context, not a prediction.",
+    "All visual scenes are original procedural motion graphics; no match footage, club crests or player likenesses are used."
+  ],
+  "rights": {
+    "video_visuals": "Original procedural football motion graphics; no broadcast footage, club crests, player likenesses or third-party images.",
+    "music": "Original procedural synth bed generated by renderer.",
+    "narration": {
+      "model": "Kokoro-82M",
+      "voice": "bf_emma",
+      "license": "Apache-2.0"
+    }
+  },
+  "render_requirements": {
+    "target_duration_seconds": [
+      60,
+      75
+    ],
+    "minimum_duration_seconds": 60,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "scene_visuals": "Six distinct animated layouts: split-team match hook, recent-result sequence, matchday clock/timeline, two-win form strip, moving tactical pitch and final debate reveal. Keep the lower caption band clear.",
+    "captions": "Word-timed lower-third ASS captions.",
+    "audio": "British-English Kokoro narration with original low-volume procedural synth bed.",
+    "editorial_review_required": true,
+    "publish_only_after_actual_mp4_inspection": true,
+    "caption_punctuation_spacing": "No spaces before punctuation; QA fails if found."
+  },
+  "production_note": "December 10 Europa League preview. Verified against UEFA and Crystal Palace primary sources at 06:37 Europe/London. Must inspect actual MP4 and QA report before Buffer scheduling.",
+  "render_revision": "palace-jagiellonia-europe-momentum-december-10-v1"
+}
