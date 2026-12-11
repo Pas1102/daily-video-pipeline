@@ -76,8 +76,6 @@ def scene_frame(scene,t):
    y=365+i*115; d.rounded_rectangle((95,y,445,y+78),radius=18,fill=(23,65,82),outline=c,width=3); f=ft(17); b=d.textbbox((0,0),s,font=f); d.text(((W-(b[2]-b[0]))/2,y+27),s,font=f,fill=(255,255,255))
   centre(d,735,"YOU DECIDE",20)
  d.rounded_rectangle((22,24,310,62),radius=12,fill=(5,13,28),outline=c,width=2); d.text((34,34),"FORTNITE MOBILE • v44.00",font=ft(13),fill=(245,250,255)); d.text((385,35),"@prime_pas",font=ft(13),fill=(245,250,255))
- label=str(v.get("headline",""))[:42]
- if label: centre(d,835,label,14)
  return im
 def make_animated_mobile_scene_video(scene,index,total,duration,out_path,category):
  k=str((scene.get("visual") or {}).get("kind",""))
