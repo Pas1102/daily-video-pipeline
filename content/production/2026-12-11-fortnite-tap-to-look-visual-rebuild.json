@@ -1,0 +1,128 @@
+{
+  "title": "Fortnite Mobile: Tap to Look — visual rebuild",
+  "category": "FORTNITE MOBILE UPDATE",
+  "platform": "tiktok",
+  "channel": "@prime_pas",
+  "visual_mode": "animated_fortnite_mobile_tap_v1",
+  "voice_speed": 0.88,
+  "narration": "Mobile Fortnite players, Epic has added a small control change that could make finding important markers much easier. It is called Tap to Look, and it arrived with the v44.00 update. When a ping or world marker sits just outside your view, tap that marker at the edge of your screen. You do not need to drag the camera around first. Your camera turns straight towards the marker. Think of it as a shortcut for looking, not a new ping system: the marker is already there, and the tap changes your view. Epic specifically lists squad pings as one example. So if your team marks a place, the camera can turn towards that point when you tap its edge marker. The nearest Reboot Van and Extraction Sites are also named in the notes. That means the feature is not limited to one kind of marker or one part of the map. It is a mobile feature, listed in the Mobile section of Epic's v44.00 notes. Do not assume the same tap behaviour applies to console or PC. The idea is simple: spend less time searching for a marker and more time looking where your team is pointing. Would you use Tap to Look, or keep moving the camera yourself?",
+  "scenes": [
+    {
+      "title": "A SMALL MOBILE CHANGE",
+      "visual_text": "TAP TO LOOK",
+      "narration": "Mobile Fortnite players, Epic has added a small control change that could make finding important markers much easier. It is called Tap to Look, and it arrived with the v44.00 update.",
+      "visual": {
+        "kind": "hook",
+        "headline": "A SMALL MOBILE CHANGE"
+      }
+    },
+    {
+      "title": "TAP THE EDGE MARKER",
+      "visual_text": "PING OR WORLD MARKER",
+      "narration": "When a ping or world marker sits just outside your view, tap that marker at the edge of your screen. You do not need to drag the camera around first.",
+      "visual": {
+        "kind": "ping",
+        "headline": "TAP THE EDGE MARKER"
+      }
+    },
+    {
+      "title": "CAMERA TURNS TOWARDS IT",
+      "visual_text": "NO MANUAL SEARCH",
+      "narration": "Your camera turns straight towards the marker. Think of it as a shortcut for looking, not a new ping system: the marker is already there, and the tap changes your view.",
+      "visual": {
+        "kind": "camera_turn",
+        "headline": "CAMERA TURNS TOWARDS IT"
+      }
+    },
+    {
+      "title": "SQUAD PINGS",
+      "visual_text": "YOUR TEAM'S MARKER",
+      "narration": "Epic specifically lists squad pings as one example. So if your team marks a place, the camera can turn towards that point when you tap its edge marker.",
+      "visual": {
+        "kind": "reboot",
+        "headline": "SQUAD PINGS"
+      }
+    },
+    {
+      "title": "REBOOT VAN & EXTRACTION SITES",
+      "visual_text": "TWO MORE EXAMPLES",
+      "narration": "The nearest Reboot Van and Extraction Sites are also named in the notes. That means the feature is not limited to one kind of marker or one part of the map.",
+      "visual": {
+        "kind": "extraction",
+        "headline": "REBOOT VAN & EXTRACTION SITES"
+      }
+    },
+    {
+      "title": "MOBILE-ONLY CONTROL",
+      "visual_text": "TAP TO CHANGE YOUR VIEW",
+      "narration": "It is a mobile feature, listed in the Mobile section of Epic's v44.00 notes. Do not assume the same tap behaviour applies to console or PC.",
+      "visual": {
+        "kind": "mobile_only",
+        "headline": "MOBILE-ONLY CONTROL"
+      }
+    },
+    {
+      "title": "WOULD YOU USE IT?",
+      "visual_text": "YOU DECIDE",
+      "narration": "The idea is simple: spend less time searching for a marker and more time looking where your team is pointing. Would you use Tap to Look, or keep moving the camera yourself?",
+      "visual": {
+        "kind": "verdict",
+        "headline": "WOULD YOU USE IT?"
+      }
+    }
+  ],
+  "story_angle": "A concise mobile-first explanation of Tap to Look, illustrated through seven visibly different original compositions: aerial map, edge-marker close-up, landscape camera sweep, Reboot Van scene, extraction-site overview, touch-control close-up and split-screen choice.",
+  "verified_at": "2026-12-11T16:27:00+00:00",
+  "verified_timezone": "Europe/London",
+  "sources": [
+    {
+      "role": "primary",
+      "name": "Epic Games — v44.00 Fortnite Infinite Update Notes, Mobile section",
+      "url": "https://communities.epicgames.com/thread/v44-00-fortnite-infinite-update-notes/iN80",
+      "published_at": "2026-12-06"
+    },
+    {
+      "role": "corroboration",
+      "name": "Epic Games — Battle Royale by Epic",
+      "url": "https://www.fortnite.com/@epic/battle-royale",
+      "published_at": "2026-12-05"
+    }
+  ],
+  "confirmed_facts": [
+    "Tap to Look lets a mobile player tap a ping or world marker at the edge of the screen to turn the camera towards it.",
+    "Epic lists squad pings, the nearest Reboot Van and Extraction Sites as examples.",
+    "Tap to Look is documented in the Mobile section of Epic's v44.00 update notes."
+  ],
+  "editorial_caveats": [
+    "Keep the story focused on the mobile camera-control feature.",
+    "Do not imply Tap to Look is available on every platform.",
+    "Do not describe it as a new ping system; it changes the camera direction towards an existing marker.",
+    "All visuals are original procedural mobile-interface illustrations, not Fortnite gameplay or screenshots."
+  ],
+  "rights": {
+    "video_visuals": "Original procedural animation in render/animated_fortnite_mobile.py. Seven distinct compositions: abstract aerial map, edge-marker close-up with touch indicator, stylised landscape camera sweep, original rescue-van illustration, extraction-site map, mobile touch-control close-up and split-screen control comparison. No gameplay capture, screenshots, Fortnite logos, character likenesses, maps or third-party images.",
+    "music": "Original procedural synth bed generated by render/render_video.py; no third-party recording or copyrighted track.",
+    "narration": {
+      "model": "Kokoro-82M",
+      "voice": "bf_emma",
+      "license": "Apache-2.0"
+    }
+  },
+  "render_requirements": {
+    "target_duration_seconds": [
+      65,
+      75
+    ],
+    "minimum_duration_seconds": 60,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "scene_visuals": "Seven scene-specific animated compositions with clearly different layouts and subject matter. Continuous purposeful motion in every scene. Do not reuse a phone frame or the same map background across scenes. Lower third remains clear for word-timed captions.",
+    "captions": "Word-timed ASS captions in lower third; verify timing, readability, punctuation and safe margins. Keep all decorative scene labels out of the caption area.",
+    "audio": "British-English Kokoro narration and original low-volume procedural synth bed.",
+    "editorial_review_required": true,
+    "publish_only_after_actual_mp4_inspection": true
+  },
+  "production_note": "Visual rebuild: each scene must use a different composition and visual metaphor. No repeated phone/map panel template. Keep lower caption-safe area empty. All graphics are original procedural illustrations.",
+  "render_revision": "mobile-tap-to-look-distinct-scene-rebuild-v1"
+}
