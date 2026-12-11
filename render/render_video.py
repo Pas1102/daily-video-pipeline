@@ -480,7 +480,7 @@ def main():
         rights = data.get("rights") or {}
         if rights.get("video_visuals") is None or rights.get("music") is None:
             raise SystemExit("Mobile Fortnite animation requires explicit original-visual and audio rights declarations.")
-        allowed = {"hook", "ping", "camera_turn", "reboot", "extraction", "auto_actions", "verdict"}
+        allowed = {"hook", "ping", "camera_turn", "reboot", "extraction", "auto_actions", "settings", "verdict"}
         kinds = [str((scene.get("visual") or {}).get("kind", "")) for scene in scenes]
         if len(set(kinds)) != len(scenes) or any(kind not in allowed for kind in kinds):
             raise SystemExit("Mobile Fortnite story requires distinct original animated interface scenes.")
