@@ -5,12 +5,12 @@
   "channel": "@prime_pas",
   "visual_mode": "animated_fortnite_mobile_tap_v1",
   "voice_speed": 0.88,
-  "narration": "Mobile Fortnite players, Epic has added a small control change that could save you camera searching. It is called Tap to Look in v44.00. When an important marker is just outside your view, tap its ping or world marker at the edge of the screen. Your camera turns straight towards it, instead of you dragging around to find the direction. Epic lists squad pings, the nearest Reboot Van and Extraction Sites as examples. So it can help you face the location your team is calling out. There is another mobile change, separate from Tap to Look. In Ranked and tournaments, automatic interactions with nearby containers, ziplines and ascenders are now available, along with auto-reviving knocked teammates. You can turn these automatic actions on or off in Settings, under Touch and Motion. These are two quality-of-life changes, not a new game mode. Would you use Tap to Look, or keep turning the camera yourself?",
+  "narration": "Mobile Fortnite players, Epic has added a small control change that could save you camera searching. It is called Tap to Look, and it arrives in the v44.00 update. When an important marker is just outside your view, tap its ping or world marker at the edge of the screen. The marker stays put; the tap tells your camera which way to face. Your camera turns straight towards it, instead of you dragging around to find the direction. It is a shortcut for looking, not a new ping system. Epic lists squad pings, the nearest Reboot Van and Extraction Sites as examples. So it can help you face the location your team is calling out. There is another mobile change, separate from Tap to Look. Epic lists both under Mobile. In Ranked and tournaments, automatic interactions with nearby containers, ziplines and ascenders are now available, along with auto-reviving knocked teammates. You can turn these automatic actions on or off in Settings, under Touch and Motion. These are two quality-of-life changes, not a new game mode. Remember, the automatic-actions setting is separate from Tap to Look, so changing one does not switch the other. Would you use Tap to Look, or keep turning the camera yourself?",
   "scenes": [
     {
       "title": "A SMALL MOBILE CHANGE",
       "visual_text": "TAP TO LOOK",
-      "narration": "Mobile Fortnite players, Epic has added a small control change that could save you camera searching. It is called Tap to Look in v44.00.",
+      "narration": "Mobile Fortnite players, Epic has added a small control change that could save you camera searching. It is called Tap to Look, and it arrives in the v44.00 update.",
       "visual": {
         "kind": "hook",
         "headline": "A SMALL MOBILE CHANGE"
@@ -19,7 +19,7 @@
     {
       "title": "TAP THE EDGE MARKER",
       "visual_text": "PING OR WORLD MARKER",
-      "narration": "When an important marker is just outside your view, tap its ping or world marker at the edge of the screen.",
+      "narration": "When an important marker is just outside your view, tap its ping or world marker at the edge of the screen. The marker stays put; the tap tells your camera which way to face.",
       "visual": {
         "kind": "ping",
         "headline": "TAP THE EDGE MARKER"
@@ -28,7 +28,7 @@
     {
       "title": "CAMERA TURNS TOWARDS IT",
       "visual_text": "NO MANUAL SEARCH",
-      "narration": "Your camera turns straight towards it, instead of you dragging around to find the direction.",
+      "narration": "Your camera turns straight towards it, instead of you dragging around to find the direction. It is a shortcut for looking, not a new ping system.",
       "visual": {
         "kind": "camera_turn",
         "headline": "CAMERA TURNS TOWARDS IT"
@@ -46,7 +46,7 @@
     {
       "title": "EXTRACTION SITES",
       "visual_text": "MARKERS AT THE EDGE",
-      "narration": "There is another mobile change, separate from Tap to Look.",
+      "narration": "There is another mobile change, separate from Tap to Look. Epic lists both under Mobile.",
       "visual": {
         "kind": "extraction",
         "headline": "EXTRACTION SITES"
@@ -64,7 +64,7 @@
     {
       "title": "WOULD YOU USE IT?",
       "visual_text": "YOU DECIDE",
-      "narration": "These are two quality-of-life changes, not a new game mode. Would you use Tap to Look, or keep turning the camera yourself?",
+      "narration": "These are two quality-of-life changes, not a new game mode. Remember, the automatic-actions setting is separate from Tap to Look, so changing one does not switch the other. Would you use Tap to Look, or keep turning the camera yourself?",
       "visual": {
         "kind": "verdict",
         "headline": "WOULD YOU USE IT?"
@@ -125,5 +125,5 @@
     "publish_only_after_actual_mp4_inspection": true
   },
   "production_note": "Use an original phone/map UI explainer. Keep the camera-direction change visually clear, separate the additional Ranked/tournament settings update, and make no claim that these controls apply outside mobile.",
-  "render_revision": "mobile-tap-to-look-seven-distinct-scenes-v1"
+  "render_revision": "mobile-tap-to-look-seven-distinct-scenes-v2-duration-correction"
 }
