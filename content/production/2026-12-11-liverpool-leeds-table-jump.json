@@ -5,7 +5,7 @@
   "channel": "@prime_pas",
   "visual_mode": "animated_football_story_v1",
   "voice_speed": 0.8,
-  "narration": "Liverpool are third. Leeds are fifth. And one result could flip them. Leeds arrive at Anfield with four wins in their last five Premier League matches. Liverpool have twenty-five points; Leeds have twenty-three. So a Leeds win would take them to twenty-six and above Liverpool, if the table remains unchanged before kick-off. That is the opportunity. But Liverpool are at home, and their match centre lists seven league wins from fourteen. Leeds have six. The gap is small, and the pressure is real. Watch the midfield battle: can Leeds turn their recent momentum into territory, or can Liverpool control the tempo and keep the visitors away from dangerous areas? This is not a prediction. It is a direct test of whether Leeds can turn a strong run into a top-four statement. Saturday, three o'clock, Anfield. Can Leeds jump above Liverpool?",
+  "narration": "Liverpool are third. Leeds are fifth. And one result could flip them. Leeds arrive at Anfield with four wins in their last five Premier League matches. Liverpool have twenty-five points; Leeds have twenty-three. So a Leeds win would take them to twenty-six and above Liverpool, if the table remains unchanged before kick-off. That is the opportunity. But Liverpool are at home, and their match centre lists seven league wins from fourteen. Leeds have six. The gap is small, and the pressure is real. Their last five listed league results include wins over Manchester United and Sunderland, alongside a draw and a defeat. Watch the midfield battle: can Leeds turn their recent momentum into territory, or can Liverpool control the tempo and keep the visitors away from dangerous areas? This is not a prediction. It is a direct test of whether Leeds can turn a strong run into a top-four statement. Saturday, three o'clock, Anfield. Can Leeds jump above Liverpool?",
   "scenes": [
     {
       "title": "One result could flip them",
@@ -21,7 +21,7 @@
         "https://www.liverpoolfc.com/matches/mens-team/liverpool-v-leeds-united-english-premier-league-20261212",
         "https://www.premierleague.com/en/news/4790209/ten-key-questions-for-matchweek-15s-fixtures"
       ],
-      "verified_at": "2026-12-11T06:50:53+00:00",
+      "verified_at": "2026-12-11T06:54:30+00:00",
       "verified_timezone": "Europe/London",
       "visual_mode": "animated_football_story_v1"
     },
@@ -59,7 +59,7 @@
         "https://www.premierleague.com/en/news/4790209/ten-key-questions-for-matchweek-15s-fixtures",
         "https://www.liverpoolfc.com/matches/mens-team/liverpool-v-leeds-united-english-premier-league-20261212"
       ],
-      "verified_at": "2026-12-11T06:50:53+00:00",
+      "verified_at": "2026-12-11T06:54:30+00:00",
       "verified_timezone": "Europe/London",
       "visual_mode": "animated_football_story_v1"
     },
@@ -89,14 +89,14 @@
         "https://www.liverpoolfc.com/matches/mens-team/liverpool-v-leeds-united-english-premier-league-20261212",
         "https://www.premierleague.com/en/news/4790209/ten-key-questions-for-matchweek-15s-fixtures"
       ],
-      "verified_at": "2026-12-11T06:50:53+00:00",
+      "verified_at": "2026-12-11T06:54:30+00:00",
       "verified_timezone": "Europe/London",
       "visual_mode": "animated_football_story_v1"
     },
     {
       "title": "Home side, narrow gap",
       "visual_text": "LIVERPOOL 7 WINS • LEEDS 6",
-      "narration": "That is the opportunity. But Liverpool are at home, and their match centre lists seven league wins from fourteen. Leeds have six. The gap is small, and the pressure is real.",
+      "narration": "That is the opportunity. But Liverpool are at home, and their match centre lists seven league wins from fourteen. Leeds have six. The gap is small, and the pressure is real. Their last five listed league results include wins over Manchester United and Sunderland, alongside a draw and a defeat.",
       "visual": {
         "kind": "fixture",
         "headline": "SEVEN WINS v SIX",
@@ -105,7 +105,7 @@
       "sources": [
         "https://www.liverpoolfc.com/matches/mens-team/liverpool-v-leeds-united-english-premier-league-20261212"
       ],
-      "verified_at": "2026-12-11T06:50:53+00:00",
+      "verified_at": "2026-12-11T06:54:30+00:00",
       "verified_timezone": "Europe/London",
       "visual_mode": "animated_football_story_v1"
     },
@@ -121,7 +121,7 @@
         "https://www.liverpoolfc.com/matches/mens-team/liverpool-v-leeds-united-english-premier-league-20261212",
         "https://www.premierleague.com/en/news/4790209/ten-key-questions-for-matchweek-15s-fixtures"
       ],
-      "verified_at": "2026-12-11T06:50:53+00:00",
+      "verified_at": "2026-12-11T06:54:30+00:00",
       "verified_timezone": "Europe/London",
       "visual_mode": "animated_football_story_v1"
     },
@@ -139,13 +139,13 @@
         "https://www.liverpoolfc.com/matches/mens-team/liverpool-v-leeds-united-english-premier-league-20261212",
         "https://www.premierleague.com/en/news/4790209/ten-key-questions-for-matchweek-15s-fixtures"
       ],
-      "verified_at": "2026-12-11T06:50:53+00:00",
+      "verified_at": "2026-12-11T06:54:30+00:00",
       "verified_timezone": "Europe/London",
       "visual_mode": "animated_football_story_v1"
     }
   ],
   "story_angle": "A table-pressure preview: Leeds are fifth, two points behind third-placed Liverpool, and the Premier League's own Matchweek 15 preview says Leeds have won four of their last five league matches. A Leeds win would move them above Liverpool on the listed points, assuming no intervening table change.",
-  "verified_at": "2026-12-11T06:50:53+00:00",
+  "verified_at": "2026-12-11T06:54:30+00:00",
   "verified_timezone": "Europe/London",
   "sources": [
     {
