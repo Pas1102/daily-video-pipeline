@@ -133,6 +133,6 @@
     "editorial_review_required": true,
     "publish_only_after_actual_mp4_inspection": true
   },
-  "production_note": "Use an original phone/map UI explainer. Keep the camera-direction change visually clear, separate the additional Ranked/tournament settings update, and make no claim that these controls apply outside mobile.",
-  "render_revision": "mobile-tap-to-look-eight-scenes-duration-balanced-v3"
+  "production_note": "Use an original phone/map UI explainer. Keep the camera-direction change visually clear, separate the additional Ranked/tournament settings update, make no claim that these controls apply outside mobile, and keep the lower caption area clear by omitting scene footer labels.",
+  "render_revision": "mobile-tap-to-look-eight-scenes-caption-safe-v4"
 }
