@@ -746,7 +746,7 @@ def main():
     if visual_mode == "licensed_pexels_football_v1":
         visual_description = "six distinct licensed Pexels moving-video clips with story-specific overlays; explicitly illustrative, not Manchester United footage"
     elif visual_mode == "animated_fortnite_mobile_tap_v1":
-        visual_description = "seven distinct original animated mobile map/interface scenes illustrating edge pings, camera focus, Reboot Van, Extraction Sites and ranked automatic-actions settings; no gameplay, screenshots or third-party assets"
+        visual_description = "eight distinct original animated mobile map/interface scenes illustrating edge pings, camera focus, Reboot Van, Extraction Sites, ranked automatic-actions and a dedicated Touch and Motion settings panel; no gameplay, screenshots or third-party assets"
     elif visual_mode == "animated_fortnite_first_person_v1":
         visual_description = "six distinct original first-person viewpoint motion scenes: camera movement through an abstract island, Zero Build framing, sliding, mantling and a perspective comparison; no gameplay capture, weapons, character likenesses or third-party assets"
     elif visual_mode == "animated_fortnite_perception_v1":
