@@ -7,8 +7,8 @@ import math, subprocess
 from PIL import Image, ImageDraw, ImageFont
 W,H,FPS=540,960,24
 FONT="/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
-KINDS={"hook","ping","camera_turn","reboot","extraction","auto_actions","verdict"}
-COLOURS={"hook":(95,210,255),"ping":(107,225,190),"camera_turn":(255,195,105),"reboot":(182,150,255),"extraction":(255,140,180),"auto_actions":(125,205,255),"verdict":(255,195,105)}
+KINDS={"hook","ping","camera_turn","reboot","extraction","auto_actions","settings","verdict"}
+COLOURS={"hook":(95,210,255),"ping":(107,225,190),"camera_turn":(255,195,105),"reboot":(182,150,255),"extraction":(255,140,180),"auto_actions":(125,205,255),"settings":(145,220,185),"verdict":(255,195,105)}
 def ft(n): return ImageFont.truetype(FONT,n)
 def bg():
  im=Image.new("RGB",(W,H)); d=ImageDraw.Draw(im)
@@ -59,6 +59,16 @@ def scene_frame(scene,t):
   for i,s in enumerate(["Containers","Ziplines","Ascenders","Auto-revive"]):
    y=315+i*78; d.rounded_rectangle((95,y,445,y+54),radius=14,fill=(18,57,72),outline=c,width=2); d.text((118,y+15),s,font=ft(17),fill=(245,250,255)); d.ellipse((390,y+14,422,y+46),fill=c)
   centre(d,700,"RANKED & TOURNAMENTS",18)
+ elif k=="settings":
+  phone(d)
+  centre(d,105,"TOUCH AND MOTION",22)
+  for i,s in enumerate(["Automatic Actions","Containers","Ziplines","Ascenders","Auto-revive"]):
+   y=285+i*70
+   d.rounded_rectangle((86,y,454,y+50),radius=12,fill=(18,57,72),outline=c,width=2)
+   d.text((104,y+14),s,font=ft(15),fill=(245,250,255))
+   d.rounded_rectangle((380,y+10,430,y+40),radius=15,fill=c if i%2 else (65,105,112))
+   d.ellipse((400+(i%2)*17,y+13,424+(i%2)*17,y+37),fill=(255,255,255))
+  centre(d,700,"OPTIONS CAN BE TOGGLED",18)
  elif k=="verdict":
   phone(d)
   centre(d,110,"WOULD YOU USE IT?",24)
