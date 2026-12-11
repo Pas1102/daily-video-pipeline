@@ -7,8 +7,8 @@ import math, subprocess
 from PIL import Image, ImageDraw, ImageFont
 W,H,FPS=540,960,24
 FONT="/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
-KINDS={"hook","ping","camera_turn","reboot","extraction","auto_actions","settings","verdict"}
-COLOURS={"hook":(95,210,255),"ping":(107,225,190),"camera_turn":(255,195,105),"reboot":(182,150,255),"extraction":(255,140,180),"auto_actions":(125,205,255),"settings":(145,220,185),"verdict":(255,195,105)}
+KINDS={"hook","ping","camera_turn","reboot","extraction","mobile_only","verdict"}
+COLOURS={"hook":(95,210,255),"ping":(107,225,190),"camera_turn":(255,195,105),"reboot":(182,150,255),"extraction":(255,140,180),"mobile_only":(145,220,185),"verdict":(255,195,105)}
 def ft(n): return ImageFont.truetype(FONT,n)
 def bg():
  im=Image.new("RGB",(W,H)); d=ImageDraw.Draw(im)
@@ -54,21 +54,15 @@ def scene_frame(scene,t):
   for i in range(3):
    x=160+i*110; y=420+int(14*math.sin(t*2+i)); d.rounded_rectangle((x-30,y-30,x+30,y+30),radius=10,outline=(255,255,255),width=4); d.polygon([(x,y-20),(x-14,y+12),(x+14,y+12)],fill=c)
   marker(d,430,590,c,19); centre(d,700,"SQUAD PINGS TOO",18)
- elif k=="auto_actions":
-  centre(d,105,"ANOTHER MOBILE CHANGE",21)
-  for i,s in enumerate(["Containers","Ziplines","Ascenders","Auto-revive"]):
-   y=315+i*78; d.rounded_rectangle((95,y,445,y+54),radius=14,fill=(18,57,72),outline=c,width=2); d.text((118,y+15),s,font=ft(17),fill=(245,250,255)); d.ellipse((390,y+14,422,y+46),fill=c)
-  centre(d,700,"RANKED & TOURNAMENTS",18)
- elif k=="settings":
+ elif k=="mobile_only":
   phone(d)
-  centre(d,105,"TOUCH AND MOTION",22)
-  for i,s in enumerate(["Automatic Actions","Containers","Ziplines","Ascenders","Auto-revive"]):
-   y=285+i*70
-   d.rounded_rectangle((86,y,454,y+50),radius=12,fill=(18,57,72),outline=c,width=2)
-   d.text((104,y+14),s,font=ft(15),fill=(245,250,255))
-   d.rounded_rectangle((380,y+10,430,y+40),radius=15,fill=c if i%2 else (65,105,112))
-   d.ellipse((400+(i%2)*17,y+13,424+(i%2)*17,y+37),fill=(255,255,255))
-  centre(d,700,"OPTIONS CAN BE TOGGLED",18)
+  centre(d,105,"MOBILE-ONLY CONTROL",21)
+  for i,s in enumerate(["Tap to Look","Edge marker","Camera focus"]):
+   y=350+i*105
+   d.rounded_rectangle((92,y,448,y+70),radius=15,fill=(18,57,72),outline=c,width=3)
+   d.text((118,y+24),s,font=ft(17),fill=(245,250,255))
+   marker(d,405,y+35,c,12)
+  centre(d,735,"TAP TO CHANGE YOUR VIEW",17)
  elif k=="verdict":
   phone(d)
   centre(d,110,"WOULD YOU USE IT?",24)
