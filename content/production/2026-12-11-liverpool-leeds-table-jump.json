@@ -1,0 +1,203 @@
+{
+  "title": "Liverpool vs Leeds: One Win Could Flip the Table",
+  "category": "FOOTBALL PREMIER LEAGUE MATCH PREVIEW",
+  "platform": "youtube",
+  "channel": "@prime_pas",
+  "visual_mode": "animated_football_story_v1",
+  "voice_speed": 0.8,
+  "narration": "Liverpool are third. Leeds are fifth. And one result could flip them. Leeds arrive at Anfield with four wins in their last five Premier League matches. Liverpool have twenty-five points; Leeds have twenty-three. So a Leeds win would take them to twenty-six and above Liverpool, if the table remains unchanged before kick-off. That is the opportunity. But Liverpool are at home, and their match centre lists seven league wins from fourteen. Leeds have six. The gap is small, and the pressure is real. Watch the midfield battle: can Leeds turn their recent momentum into territory, or can Liverpool control the tempo and keep the visitors away from dangerous areas? This is not a prediction. It is a direct test of whether Leeds can turn a strong run into a top-four statement. Saturday, three o'clock, Anfield. Can Leeds jump above Liverpool?",
+  "scenes": [
+    {
+      "title": "One result could flip them",
+      "visual_text": "LIVERPOOL 3RD • LEEDS 5TH",
+      "narration": "Liverpool are third. Leeds are fifth. And one result could flip them.",
+      "visual": {
+        "kind": "opening",
+        "headline": "ONE RESULT COULD FLIP THEM",
+        "left_label": "LIVERPOOL",
+        "right_label": "LEEDS"
+      },
+      "sources": [
+        "https://www.liverpoolfc.com/matches/mens-team/liverpool-v-leeds-united-english-premier-league-20261212",
+        "https://www.premierleague.com/en/news/4790209/ten-key-questions-for-matchweek-15s-fixtures"
+      ],
+      "verified_at": "2026-12-11T06:50:53+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "Leeds' momentum",
+      "visual_text": "4 WINS IN THE LAST 5 LEAGUE MATCHES",
+      "narration": "Leeds arrive at Anfield with four wins in their last five Premier League matches.",
+      "visual": {
+        "kind": "formline",
+        "headline": "LEEDS' LAST FIVE",
+        "form": [
+          {
+            "opponent": "GAME 1",
+            "result": "W"
+          },
+          {
+            "opponent": "GAME 2",
+            "result": "W"
+          },
+          {
+            "opponent": "GAME 3",
+            "result": "W"
+          },
+          {
+            "opponent": "GAME 4",
+            "result": "L"
+          },
+          {
+            "opponent": "GAME 5",
+            "result": "W"
+          }
+        ]
+      },
+      "sources": [
+        "https://www.premierleague.com/en/news/4790209/ten-key-questions-for-matchweek-15s-fixtures",
+        "https://www.liverpoolfc.com/matches/mens-team/liverpool-v-leeds-united-english-premier-league-20261212"
+      ],
+      "verified_at": "2026-12-11T06:50:53+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "The two-point gap",
+      "visual_text": "LIVERPOOL 25 PTS • LEEDS 23 PTS",
+      "narration": "Liverpool have twenty-five points; Leeds have twenty-three. So a Leeds win would take them to twenty-six and above Liverpool, if the table remains unchanged before kick-off.",
+      "visual": {
+        "kind": "results",
+        "headline": "THE TABLE PRESSURE",
+        "results": [
+          {
+            "opponent": "LIVERPOOL",
+            "score": "25 PTS"
+          },
+          {
+            "opponent": "LEEDS NOW",
+            "score": "23 PTS"
+          },
+          {
+            "opponent": "LEEDS IF WIN",
+            "score": "26 PTS"
+          }
+        ]
+      },
+      "sources": [
+        "https://www.liverpoolfc.com/matches/mens-team/liverpool-v-leeds-united-english-premier-league-20261212",
+        "https://www.premierleague.com/en/news/4790209/ten-key-questions-for-matchweek-15s-fixtures"
+      ],
+      "verified_at": "2026-12-11T06:50:53+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "Home side, narrow gap",
+      "visual_text": "LIVERPOOL 7 WINS • LEEDS 6",
+      "narration": "That is the opportunity. But Liverpool are at home, and their match centre lists seven league wins from fourteen. Leeds have six. The gap is small, and the pressure is real.",
+      "visual": {
+        "kind": "fixture",
+        "headline": "SEVEN WINS v SIX",
+        "footer": "14 LEAGUE MATCHES PLAYED"
+      },
+      "sources": [
+        "https://www.liverpoolfc.com/matches/mens-team/liverpool-v-leeds-united-english-premier-league-20261212"
+      ],
+      "verified_at": "2026-12-11T06:50:53+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "The midfield test",
+      "visual_text": "TERRITORY • TEMPO • CONTROL",
+      "narration": "Watch the midfield battle: can Leeds turn their recent momentum into territory, or can Liverpool control the tempo and keep the visitors away from dangerous areas?",
+      "visual": {
+        "kind": "tactics",
+        "headline": "WHO CONTROLS MIDFIELD?"
+      },
+      "sources": [
+        "https://www.liverpoolfc.com/matches/mens-team/liverpool-v-leeds-united-english-premier-league-20261212",
+        "https://www.premierleague.com/en/news/4790209/ten-key-questions-for-matchweek-15s-fixtures"
+      ],
+      "verified_at": "2026-12-11T06:50:53+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "A top-four statement?",
+      "visual_text": "SATURDAY • 15:00 • ANFIELD",
+      "narration": "This is not a prediction. It is a direct test of whether Leeds can turn a strong run into a top-four statement. Saturday, three o'clock, Anfield. Can Leeds jump above Liverpool?",
+      "visual": {
+        "kind": "closing",
+        "headline": "CAN LEEDS JUMP ABOVE LIVERPOOL?",
+        "left_label": "LEEDS: 26 PTS",
+        "right_label": "LIVERPOOL: 25"
+      },
+      "sources": [
+        "https://www.liverpoolfc.com/matches/mens-team/liverpool-v-leeds-united-english-premier-league-20261212",
+        "https://www.premierleague.com/en/news/4790209/ten-key-questions-for-matchweek-15s-fixtures"
+      ],
+      "verified_at": "2026-12-11T06:50:53+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    }
+  ],
+  "story_angle": "A table-pressure preview: Leeds are fifth, two points behind third-placed Liverpool, and the Premier League's own Matchweek 15 preview says Leeds have won four of their last five league matches. A Leeds win would move them above Liverpool on the listed points, assuming no intervening table change.",
+  "verified_at": "2026-12-11T06:50:53+00:00",
+  "verified_timezone": "Europe/London",
+  "sources": [
+    {
+      "role": "primary",
+      "name": "Liverpool FC — Liverpool v Leeds United match centre",
+      "url": "https://www.liverpoolfc.com/matches/mens-team/liverpool-v-leeds-united-english-premier-league-20261212",
+      "published_at": "Live match centre checked 2026-12-11"
+    },
+    {
+      "role": "primary",
+      "name": "Premier League — Ten key questions for Matchweek 15",
+      "url": "https://www.premierleague.com/en/news/4790209/ten-key-questions-for-matchweek-15s-fixtures",
+      "published_at": "2026-12-10"
+    }
+  ],
+  "confirmed_facts": [
+    "Liverpool are third on 25 points after 14 matches; Leeds are fifth on 23 points after 14 matches, according to Liverpool FC's match centre table last updated 9 December 2026.",
+    "The Premier League's Matchweek 15 preview says Leeds have won four of their last five Premier League matches.",
+    "Liverpool v Leeds is scheduled for Saturday 12 December 2026 at 15:00 UK time at Anfield.",
+    "A Leeds win would give them 26 points, above Liverpool's listed 25, assuming no intervening results change the table."
+  ],
+  "editorial_caveats": [
+    "The 25 and 23 point table is timestamped 9 December; the points comparison is conditional on no intervening table change before kick-off.",
+    "The visual form strip shows the W-W-W-L-W sequence from the match centre; no opponent identities or scorelines are inferred.",
+    "The midfield sequence is an illustrative viewing question, not a claim about confirmed tactics or line-ups.",
+    "All visuals are original animated motion graphics, not match footage."
+  ],
+  "rights": {
+    "video_visuals": "Original procedural football motion graphics; no broadcast footage, club crests, player likenesses or third-party images.",
+    "music": "Original procedural synth bed generated by renderer.",
+    "narration": {
+      "model": "Kokoro-82M",
+      "voice": "bf_emma",
+      "license": "Apache-2.0"
+    }
+  },
+  "render_requirements": {
+    "target_duration_seconds": [
+      60,
+      75
+    ],
+    "minimum_duration_seconds": 60,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "scene_visuals": "Six distinct animated layouts: split-team hook, five-match form strip, points ladder/results, animated match clock, moving tactical pitch, two-lane table-jump payoff. Keep caption band clear.",
+    "captions": "Word-timed lower-third ASS captions; verify timing, readability and punctuation.",
+    "audio": "British-English Kokoro narration with original low-volume procedural synth bed.",
+    "editorial_review_required": true,
+    "publish_only_after_actual_mp4_inspection": true,
+    "caption_punctuation_spacing": "No spaces before punctuation; QA fails if found."
+  },
+  "production_note": "December 12 Premier League preview. Fresh facts checked 2026-12-11 06:50 Europe/London. Inspect actual MP4 and QA report before Buffer scheduling.",
+  "render_revision": "liverpool-leeds-table-jump-six-scene-v1"
+}
