@@ -1,0 +1,129 @@
+{
+  "title": "Fortnite Mobile: Tap to Look and Automatic Actions",
+  "category": "FORTNITE MOBILE UPDATE",
+  "platform": "tiktok",
+  "channel": "@prime_pas",
+  "visual_mode": "animated_fortnite_mobile_tap_v1",
+  "voice_speed": 0.88,
+  "narration": "Mobile Fortnite players, Epic has added a small control change that could save you camera searching. It is called Tap to Look in v44.00. When an important marker is just outside your view, tap its ping or world marker at the edge of the screen. Your camera turns straight towards it, instead of you dragging around to find the direction. Epic lists squad pings, the nearest Reboot Van and Extraction Sites as examples. So it can help you face the location your team is calling out. There is another mobile change, separate from Tap to Look. In Ranked and tournaments, automatic interactions with nearby containers, ziplines and ascenders are now available, along with auto-reviving knocked teammates. You can turn these automatic actions on or off in Settings, under Touch and Motion. These are two quality-of-life changes, not a new game mode. Would you use Tap to Look, or keep turning the camera yourself?",
+  "scenes": [
+    {
+      "title": "A SMALL MOBILE CHANGE",
+      "visual_text": "TAP TO LOOK",
+      "narration": "Mobile Fortnite players, Epic has added a small control change that could save you camera searching. It is called Tap to Look in v44.00.",
+      "visual": {
+        "kind": "hook",
+        "headline": "A SMALL MOBILE CHANGE"
+      }
+    },
+    {
+      "title": "TAP THE EDGE MARKER",
+      "visual_text": "PING OR WORLD MARKER",
+      "narration": "When an important marker is just outside your view, tap its ping or world marker at the edge of the screen.",
+      "visual": {
+        "kind": "ping",
+        "headline": "TAP THE EDGE MARKER"
+      }
+    },
+    {
+      "title": "CAMERA TURNS TOWARDS IT",
+      "visual_text": "NO MANUAL SEARCH",
+      "narration": "Your camera turns straight towards it, instead of you dragging around to find the direction.",
+      "visual": {
+        "kind": "camera_turn",
+        "headline": "CAMERA TURNS TOWARDS IT"
+      }
+    },
+    {
+      "title": "NEAREST REBOOT VAN",
+      "visual_text": "SQUAD PINGS",
+      "narration": "Epic lists squad pings, the nearest Reboot Van and Extraction Sites as examples. So it can help you face the location your team is calling out.",
+      "visual": {
+        "kind": "reboot",
+        "headline": "NEAREST REBOOT VAN"
+      }
+    },
+    {
+      "title": "EXTRACTION SITES",
+      "visual_text": "MARKERS AT THE EDGE",
+      "narration": "There is another mobile change, separate from Tap to Look.",
+      "visual": {
+        "kind": "extraction",
+        "headline": "EXTRACTION SITES"
+      }
+    },
+    {
+      "title": "AUTOMATIC ACTIONS",
+      "visual_text": "RANKED & TOURNAMENTS",
+      "narration": "In Ranked and tournaments, automatic interactions with nearby containers, ziplines and ascenders are now available, along with auto-reviving knocked teammates. You can turn these automatic actions on or off in Settings, under Touch and Motion.",
+      "visual": {
+        "kind": "auto_actions",
+        "headline": "AUTOMATIC ACTIONS"
+      }
+    },
+    {
+      "title": "WOULD YOU USE IT?",
+      "visual_text": "YOU DECIDE",
+      "narration": "These are two quality-of-life changes, not a new game mode. Would you use Tap to Look, or keep turning the camera yourself?",
+      "visual": {
+        "kind": "verdict",
+        "headline": "WOULD YOU USE IT?"
+      }
+    }
+  ],
+  "story_angle": "A mobile-first quality-of-life explainer focused on Tap to Look, with the separate Ranked and tournament automatic-actions options as a secondary update. Not another Infinite Royale or SpriteDeck story.",
+  "verified_at": "2026-12-11T06:18:18+00:00",
+  "verified_timezone": "Europe/London",
+  "sources": [
+    {
+      "role": "primary",
+      "name": "Epic Games — v44.00 Fortnite Infinite Update Notes, Mobile section",
+      "url": "https://communities.epicgames.com/thread/v44-00-fortnite-infinite-update-notes/iN80",
+      "published_at": "2026-12-06"
+    },
+    {
+      "role": "corroboration",
+      "name": "Epic Games — Battle Royale by Epic",
+      "url": "https://www.fortnite.com/@epic/battle-royale",
+      "published_at": "2026-12-05"
+    }
+  ],
+  "confirmed_facts": [
+    "Tap to Look lets a mobile player tap a ping or world marker at the edge of the screen to turn the camera towards it.",
+    "Epic lists squad pings, the nearest Reboot Van and Extraction Sites as examples.",
+    "Automatic interactions with nearby containers, ziplines and ascenders, plus auto-reviving knocked teammates, are available in Ranked and tournaments on mobile.",
+    "The automatic-actions options can be toggled in Settings > Touch and Motion."
+  ],
+  "editorial_caveats": [
+    "Keep the story focused on the mobile interface and quality-of-life controls.",
+    "Do not imply Tap to Look is available on every platform.",
+    "Do not imply automatic actions are enabled by default; Epic says they can be toggled.",
+    "All visuals are original procedural mobile-interface illustrations, not Fortnite gameplay or screenshots."
+  ],
+  "rights": {
+    "video_visuals": "Original procedural animation created in render/animated_fortnite_mobile.py. Abstract mobile map diagrams, markers and settings panels only. No gameplay capture, screenshots, logos, character likenesses or third-party images.",
+    "music": "Original procedural synth bed generated by render/render_video.py; no third-party recording or copyrighted track.",
+    "narration": {
+      "model": "Kokoro-82M",
+      "voice": "bf_emma",
+      "license": "Apache-2.0"
+    }
+  },
+  "render_requirements": {
+    "target_duration_seconds": [
+      65,
+      75
+    ],
+    "minimum_duration_seconds": 60,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "scene_visuals": "Seven distinct animated mobile-interface scenes: mobile map overview, edge marker pulse, camera direction sweep, Reboot Van marker illustration, Extraction Site marker illustration, automatic-actions settings list and final choice poll. Each scene has continuous movement and a different composition.",
+    "captions": "Word-timed ASS captions in lower third; verify timing, readability, punctuation and safe margins.",
+    "audio": "British-English Kokoro narration and original low-volume procedural synth bed.",
+    "editorial_review_required": true,
+    "publish_only_after_actual_mp4_inspection": true
+  },
+  "production_note": "Use an original phone/map UI explainer. Keep the camera-direction change visually clear, separate the additional Ranked/tournament settings update, and make no claim that these controls apply outside mobile.",
+  "render_revision": "mobile-tap-to-look-seven-distinct-scenes-v1"
+}
