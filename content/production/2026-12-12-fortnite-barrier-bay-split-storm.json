@@ -1,0 +1,121 @@
+{
+  "title": "Fortnite Infinite: Why Barrier Bay Can Have More Than One Winner",
+  "category": "FORTNITE BATTLE ROYALE UPDATE",
+  "platform": "tiktok",
+  "channel": "@prime_pas",
+  "visual_mode": "animated_fortnite_infinite_run_v1",
+  "voice_speed": 0.84,
+  "narration": "Fortnite’s new map has a twist that could change the endgame: the Storm can split Barrier Bay into separate safe zones, with a winner in each. One map, multiple winners? That is the idea behind Fortnite Infinite. Barrier Bay is not one flat arena. Epic describes farmland, seaside towns and Slurp-soaked terrain around a vast lake, with mountains in the distance. Here is the unusual part: the Storm can split the map into separate safe zones at random. So the final stages are not guaranteed to revolve around one shared circle. Each safe zone has its own winner, according to Epic. That changes the shape of the endgame, because different parts of the same map can reach their own conclusion. At the edge of the island stands a giant wall. Epic says what lies beyond it is still a mystery, leaving a big unanswered question hanging over the new map. So Barrier Bay brings more than a new landscape: its Storm can create separate winning zones. Would you prefer one final showdown, or several zones with their own winner?",
+  "scenes": [
+    {
+      "title": "ONE MAP. MORE THAN ONE WINNER?",
+      "visual_text": "BARRIER BAY • FORTNITE INFINITE",
+      "narration": "Fortnite’s new map has a twist that could change the endgame: the Storm can split Barrier Bay into separate safe zones, with a winner in each. One map, multiple winners? That is the idea behind Fortnite Infinite.",
+      "visual": {
+        "kind": "hook",
+        "headline": "ONE MAP. MORE THAN ONE WINNER?"
+      }
+    },
+    {
+      "title": "WELCOME TO BARRIER BAY",
+      "visual_text": "FARMLAND • COAST • LAKE",
+      "narration": "Barrier Bay is not one flat arena. Epic describes farmland, seaside towns and Slurp-soaked terrain around a vast lake, with mountains in the distance.",
+      "visual": {
+        "kind": "barrier_bay",
+        "headline": "A NEW ISLAND WITH VARIETY"
+      }
+    },
+    {
+      "title": "THE STORM CAN SPLIT THE MAP",
+      "visual_text": "SEPARATE SAFE ZONES • RANDOMLY",
+      "narration": "Here is the unusual part: the Storm can split the map into separate safe zones at random. So the final stages are not guaranteed to revolve around one shared circle.",
+      "visual": {
+        "kind": "shockwave",
+        "headline": "THE STORM CAN SPLIT THE MAP"
+      }
+    },
+    {
+      "title": "EACH ZONE HAS ITS OWN WINNER",
+      "visual_text": "MORE THAN ONE ENDING",
+      "narration": "Each safe zone has its own winner, according to Epic. That changes the shape of the endgame, because different parts of the same map can reach their own conclusion.",
+      "visual": {
+        "kind": "portal",
+        "headline": "EACH ZONE HAS ITS OWN WINNER"
+      }
+    },
+    {
+      "title": "THE WALL HIDES A MYSTERY",
+      "visual_text": "WHAT IS BEYOND IT?",
+      "narration": "At the edge of the island stands a giant wall. Epic says what lies beyond it is still a mystery, leaving a big unanswered question hanging over the new map.",
+      "visual": {
+        "kind": "victory",
+        "headline": "WHAT IS BEYOND THE WALL?"
+      }
+    },
+    {
+      "title": "ONE FINAL SHOWDOWN OR SEVERAL?",
+      "visual_text": "WHICH ENDGAME WOULD YOU CHOOSE?",
+      "narration": "So Barrier Bay brings more than a new landscape: its Storm can create separate winning zones. Would you prefer one final showdown, or several zones with their own winner?",
+      "visual": {
+        "kind": "verdict",
+        "headline": "ONE WINNER OR SEVERAL?"
+      }
+    }
+  ],
+  "story_angle": "Map-mechanics explainer focused on Barrier Bay's random Storm split into separate safe zones and the official statement that each zone has its own winner. Distinct from recent mobile controls, SpriteDeck, cosmetics, Run breaks, and general Infinite launch coverage.",
+  "verified_at": "2026-12-12T06:02:00+00:00",
+  "verified_timezone": "Europe/London",
+  "sources": [
+    {
+      "role": "primary",
+      "name": "Epic Games — Fortnite Infinite: Victory Is Only the Beginning",
+      "published_at": "2026-12-05",
+      "url": "https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning"
+    },
+    {
+      "role": "corroboration",
+      "name": "Epic Games — Fortnite News",
+      "published_at": "2026-12-05",
+      "url": "https://www.fortnite.com/news"
+    }
+  ],
+  "confirmed_facts": [
+    "Barrier Bay includes farmland, seaside towns and Slurp-soaked terrain along a vast lake, with mountains in the distance.",
+    "The Storm can split the map into separate safe zones at random.",
+    "Each separate safe zone has its own winner.",
+    "A giant wall stands at the edge of the map and Epic says what lies beyond it is currently a mystery."
+  ],
+  "editorial_caveats": [
+    "Do not claim the number or size of safe zones; Epic's announcement does not specify either.",
+    "Do not imply that every match will split into the same layout; the Storm split is described as random.",
+    "Keep the story on map geography and endgame structure; omit weapon and combat-equipment details.",
+    "All visuals are original procedural motion graphics, not gameplay capture, screenshots, logos, character likenesses or third-party images."
+  ],
+  "rights": {
+    "video_visuals": "Original procedural animation rendered by render/animated_fortnite_infinite_run.py: abstract island terrain, coastline, lake, wall, map shockwave, generic geometric transitions and non-identifiable silhouettes only. No gameplay, screenshots, logos, character likenesses or third-party images.",
+    "music": "Original procedural synth bed generated in render/render_video.py; no third-party recording or copyrighted track.",
+    "narration": {
+      "model": "Kokoro-82M",
+      "voice": "bf_emma",
+      "license": "Apache-2.0"
+    }
+  },
+  "render_requirements": {
+    "target_duration_seconds": [
+      65,
+      75
+    ],
+    "minimum_duration_seconds": 60,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "scene_visuals": "Six distinct animated scenes: moving island route hook, Barrier Bay coastal landscape, top-down map shockwave, separate-zone bridge composition, wall mystery reveal and closing choice. Continuous motion with different compositions; no static-card sequence.",
+    "captions": "Word-timed ASS captions in lower third; verify timing, readability, punctuation and safe margins.",
+    "audio": "British-English Kokoro narration and original low-volume procedural synth bed.",
+    "editorial_review_required": true,
+    "publish_only_after_actual_mp4_inspection": true,
+    "caption_punctuation_spacing": "No spaces before punctuation; QA fails if found."
+  },
+  "production_note": "New December 12 story, not a re-render of prior coverage. Six different procedural animation scenes; lower third reserved for captions.",
+  "render_revision": "barrier-bay-split-storm-six-scene-original-v1"
+}
