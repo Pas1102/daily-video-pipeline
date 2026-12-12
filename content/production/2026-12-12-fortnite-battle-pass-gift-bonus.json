@@ -108,13 +108,13 @@
     "width": 1080,
     "height": 1920,
     "fps": 30,
-    "scene_visuals": "Six distinct original animated scenes: Battle Pass gift hook, three-style lineup, Rosie customisation panel, animated gift reveal, shared reward celebration and closing choice. Continuous movement, different compositions, no static-card sequence.",
+    "scene_visuals": "Six distinct original animated scenes: Battle Pass gift hook, three-style lineup, Rosie customisation panel, animated gift reveal, shared reward celebration and closing choice. Continuous movement, different compositions, no static-card sequence. Lower third is reserved exclusively for captions; no bottom callout overlays.",
     "captions": "Word-timed ASS captions in lower third; verify timing, readability, punctuation and safe margins.",
     "audio": "British-English Kokoro narration and original low-volume procedural synth bed.",
     "editorial_review_required": true,
     "publish_only_after_actual_mp4_inspection": true,
     "caption_punctuation_spacing": "No spaces before punctuation; QA fails if found."
   },
-  "production_note": "December 12 replacement editorial package focused on the non-combat Battle Pass gift reward. Do not publish the separate Barrier Bay draft package.",
-  "render_revision": "battle-pass-gift-shared-peely-six-scene-v2-duration"
+  "production_note": "December 12 package focused on the non-combat Battle Pass gift reward. Renderer revision clears all lower-third callouts so word-timed captions have an unobstructed safe area.",
+  "render_revision": "battle-pass-gift-shared-peely-six-scene-v3-caption-safe"
 }
