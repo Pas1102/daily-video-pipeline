@@ -1,0 +1,213 @@
+{
+  "title": "City v Chelsea: Two Attacks, One Defensive Test",
+  "category": "FOOTBALL PREMIER LEAGUE MATCH PREVIEW",
+  "platform": "youtube",
+  "channel": "@prime_pas",
+  "visual_mode": "animated_football_story_v1",
+  "voice_speed": 0.8,
+  "narration": "Twenty-seven goals each. But this City versus Chelsea story is not just about who scores next. Both clubs have scored twenty-seven Premier League goals in fourteen matches, making them the division's joint top scorers going into this weekend. City are second on twenty-seven points; Chelsea are seventh on twenty-two. Chelsea arrive after back-to-back league wins over Crystal Palace and Liverpool. City boss Enzo Maresca says that momentum makes them a tougher opponent. But the numbers reveal a fascinating contrast. City's own analysis says Chelsea have scored twenty-seven from an expected-goals figure of twenty point four, and lead the league for shot accuracy at forty point three per cent. They have also scored four breakaway goals, more than any other side. Yet Chelsea have faced seventy-one shots on target and conceded sixteen league goals. So here is the tactical question: can Chelsea turn transitions into chances before City settle into their passing rhythm? Or will City's control pin them back? Saturday, half past five, at the Etihad. Two of the league's most productive attacks. One huge test of defensive control.",
+  "scenes": [
+    {
+      "title": "27 goals each",
+      "visual_text": "CITY 27 • CHELSEA 27",
+      "narration": "Twenty-seven goals each. But this City versus Chelsea story is not just about who scores next.",
+      "visual": {
+        "kind": "opening",
+        "headline": "27 GOALS EACH",
+        "left_label": "MAN CITY",
+        "right_label": "CHELSEA"
+      },
+      "sources": [
+        "https://www.mancity.com/news/mens/chelsea-opta-analysis-december-2026-63932497"
+      ],
+      "verified_at": "2026-12-12T06:44:41+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "The table picture",
+      "visual_text": "CITY 2ND • 27 PTS | CHELSEA 7TH • 22 PTS",
+      "narration": "Both clubs have scored twenty-seven Premier League goals in fourteen matches, making them the division's joint top scorers going into this weekend. City are second on twenty-seven points; Chelsea are seventh on twenty-two.",
+      "visual": {
+        "kind": "results",
+        "headline": "THE TABLE GAP",
+        "results": [
+          {
+            "opponent": "MAN CITY",
+            "score": "2ND • 27 PTS"
+          },
+          {
+            "opponent": "CHELSEA",
+            "score": "7TH • 22 PTS"
+          },
+          {
+            "opponent": "GOALS SCORED",
+            "score": "27 EACH"
+          }
+        ]
+      },
+      "sources": [
+        "https://www.mancity.com/news/mens/chelsea-opta-analysis-december-2026-63932497",
+        "https://www.mancity.com/news/mens/city-v-chelsea-match-preview-pl-12-dec-63932350"
+      ],
+      "verified_at": "2026-12-12T06:44:41+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "Chelsea's momentum",
+      "visual_text": "PALACE WIN • LIVERPOOL WIN",
+      "narration": "Chelsea arrive after back-to-back league wins over Crystal Palace and Liverpool. City boss Enzo Maresca says that momentum makes them a tougher opponent.",
+      "visual": {
+        "kind": "formline",
+        "headline": "CHELSEA'S LAST TWO",
+        "form": [
+          {
+            "opponent": "CRYSTAL PALACE",
+            "result": "W"
+          },
+          {
+            "opponent": "LIVERPOOL",
+            "result": "W"
+          }
+        ]
+      },
+      "sources": [
+        "https://www.mancity.com/news/mens/enzo-maresca-chelsea-preview-december-2026-63932576"
+      ],
+      "verified_at": "2026-12-12T06:44:41+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "Chelsea's attacking edge",
+      "visual_text": "40.3% SHOT ACCURACY • 4 BREAKAWAY GOALS",
+      "narration": "But the numbers reveal a fascinating contrast. City's own analysis says Chelsea have scored twenty-seven from an expected-goals figure of twenty point four, and lead the league for shot accuracy at forty point three per cent. They have also scored four breakaway goals, more than any other side.",
+      "visual": {
+        "kind": "results",
+        "headline": "THE TRANSITION THREAT",
+        "results": [
+          {
+            "opponent": "GOALS",
+            "score": "27"
+          },
+          {
+            "opponent": "EXPECTED GOALS",
+            "score": "20.4"
+          },
+          {
+            "opponent": "SHOT ACCURACY",
+            "score": "40.3%"
+          },
+          {
+            "opponent": "BREAKAWAY GOALS",
+            "score": "4 • LEAGUE HIGH"
+          }
+        ]
+      },
+      "sources": [
+        "https://www.mancity.com/news/mens/chelsea-opta-analysis-december-2026-63932497"
+      ],
+      "verified_at": "2026-12-12T06:44:41+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "The defensive question",
+      "visual_text": "71 SHOTS ON TARGET FACED • 16 CONCEDED",
+      "narration": "Yet Chelsea have faced seventy-one shots on target and conceded sixteen league goals. So here is the tactical question: can Chelsea turn transitions into chances before City settle into their passing rhythm?",
+      "visual": {
+        "kind": "tactics",
+        "headline": "TRANSITION BEFORE CITY RESET?",
+        "footer": "ILLUSTRATIVE TACTICAL QUESTION"
+      },
+      "sources": [
+        "https://www.mancity.com/news/mens/chelsea-opta-analysis-december-2026-63932497"
+      ],
+      "verified_at": "2026-12-12T06:44:41+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "One test of control",
+      "visual_text": "SATURDAY • 17:30 • ETIHAD",
+      "narration": "Or will City's control pin them back? Saturday, half past five, at the Etihad. Two of the league's most productive attacks. One huge test of defensive control.",
+      "visual": {
+        "kind": "closing",
+        "headline": "WHO CONTROLS THE GAME?",
+        "left_label": "CITY: POSSESSION",
+        "right_label": "CHELSEA: TRANSITIONS"
+      },
+      "sources": [
+        "https://www.mancity.com/news/mens/city-v-chelsea-match-preview-pl-12-dec-63932350",
+        "https://www.chelseafc.com/en/news/article/man-city-vs-chelsea-preview-tv-channel-kick-off-time-and-how-to-watch"
+      ],
+      "verified_at": "2026-12-12T06:44:41+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    }
+  ],
+  "story_angle": "A tactical match preview contrasting Chelsea's league-leading transition threat and shot accuracy with their defensive workload against Manchester City, who are also one of the league's top scoring sides.",
+  "verified_at": "2026-12-12T06:44:41+00:00",
+  "verified_timezone": "Europe/London",
+  "sources": [
+    {
+      "role": "primary",
+      "name": "Manchester City — Analysing Chelsea ahead of Saturday's meeting",
+      "url": "https://www.mancity.com/news/mens/chelsea-opta-analysis-december-2026-63932497",
+      "published_at": "2026-12-11"
+    },
+    {
+      "role": "primary",
+      "name": "Manchester City — Maresca: Chelsea have momentum after recent results",
+      "url": "https://www.mancity.com/news/mens/enzo-maresca-chelsea-preview-december-2026-63932576",
+      "published_at": "2026-12-12"
+    },
+    {
+      "role": "primary",
+      "name": "Chelsea FC — Man City vs Chelsea preview",
+      "url": "https://www.chelseafc.com/en/news/article/man-city-vs-chelsea-preview-tv-channel-kick-off-time-and-how-to-watch",
+      "published_at": "2026-12-10"
+    }
+  ],
+  "confirmed_facts": [
+    "Manchester City are second with 27 points from 14 matches; Chelsea are seventh with 22 points, according to Manchester City's official Opta-based preview.",
+    "Both clubs have scored 27 league goals after 14 matches.",
+    "Chelsea have won their last two league matches against Crystal Palace and Liverpool.",
+    "Chelsea's official opponent preview reports 27 goals from 20.4 expected goals, 40.3 per cent shot accuracy and four breakaway goals.",
+    "Chelsea have faced 71 shots on target and conceded 16 league goals.",
+    "Manchester City v Chelsea is scheduled for Saturday 12 December 2026 at 17:30 UK time at the Etihad Stadium."
+  ],
+  "editorial_caveats": [
+    "Statistics are attributed to Manchester City's Opta-based preview and are a pre-match snapshot.",
+    "The tactical diagram is an illustrative viewing question, not a claim about confirmed formations or starting line-ups.",
+    "All visuals are original motion graphics, not match footage."
+  ],
+  "rights": {
+    "video_visuals": "Original procedural football motion graphics; no broadcast footage, club crests, player likenesses or third-party images.",
+    "music": "Original procedural synth bed generated by renderer.",
+    "narration": {
+      "model": "Kokoro-82M",
+      "voice": "bf_emma",
+      "license": "Apache-2.0"
+    }
+  },
+  "render_requirements": {
+    "target_duration_seconds": [
+      60,
+      75
+    ],
+    "minimum_duration_seconds": 60,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "scene_visuals": "Six distinct animated layouts: split-team goal-count hook, table comparison, two-result momentum timeline, attacking metric dashboard, animated transition tactical pitch, final possession-versus-transition payoff.",
+    "captions": "Word-timed lower-third ASS captions; verify timing, readability and punctuation.",
+    "audio": "British-English Kokoro narration with original low-volume procedural synth bed.",
+    "editorial_review_required": true,
+    "publish_only_after_actual_mp4_inspection": true,
+    "caption_punctuation_spacing": "No spaces before punctuation; QA fails if found."
+  },
+  "production_note": "December 12 Manchester City v Chelsea tactical preview. Facts checked 2026-12-12 06:44 Europe/London. Inspect actual MP4 and QA report before Buffer scheduling.",
+  "render_revision": "city-chelsea-attacking-output-vs-transition-defence-v1"
+}
