@@ -5,12 +5,12 @@
   "channel": "@prime_pas",
   "visual_mode": "animated_fortnite_infinite_v1",
   "voice_speed": 0.84,
-  "narration": "Here is the Fortnite Infinite Battle Pass detail that is easy to miss: gift it to a friend and Epic says both of you unlock the bonus Wall Warden Peely outfit. The new pass features eight outfits. Epic names Doomsday Thor, Shakira and Rosie among the headliners, giving the lineup a mix of very different styles. Rosie is the customisable Sprite medic. Epic also says many outfits have a higher level of visual detail, while some keep a more classic look. The unusual part is the shared gift reward. Wall Warden Peely is not just for the person receiving the pass; the person sending it unlocks the style too. That makes the gifting detail the headline here, rather than another outfit reveal. The bonus is simply something to know about if you were already considering a gift. The Battle Pass launched with Fortnite Infinite on December fifth. Which stands out more to you: the eight-outfit lineup, or the shared Peely reward?",
+  "narration": "Here is the Fortnite Infinite Battle Pass detail that is easy to miss: gift it to a friend and Epic says both of you unlock the bonus Wall Warden Peely outfit. The offer is tied to gifting the pass itself, not a reward only the recipient receives. The new pass features eight outfits. Epic names Doomsday Thor, Shakira and Rosie among the headliners, giving the lineup a mix of very different styles. Rosie is the customisable Sprite medic. Epic also says many outfits have a higher level of visual detail, while some keep a more classic look. The unusual part is the shared gift reward. Wall Warden Peely is not just for the person receiving the pass; the person sending it unlocks the style too. That makes the gifting detail the headline here, rather than another outfit reveal. The bonus is simply something to know about if you were already considering a gift. The Battle Pass launched with Fortnite Infinite on December fifth. Which stands out more to you: the eight-outfit lineup, or the shared Peely reward? The bonus is a cosmetic style, separate from the eight main outfits.",
   "scenes": [
     {
       "title": "A GIFT WITH A BONUS",
       "visual_text": "BOTH PLAYERS GET A STYLE",
-      "narration": "Here is the Fortnite Infinite Battle Pass detail that is easy to miss: gift it to a friend and Epic says both of you unlock the bonus Wall Warden Peely outfit.",
+      "narration": "Here is the Fortnite Infinite Battle Pass detail that is easy to miss: gift it to a friend and Epic says both of you unlock the bonus Wall Warden Peely outfit. The offer is tied to gifting the pass itself, not a reward only the recipient receives.",
       "visual": {
         "kind": "hook",
         "headline": "A GIFT WITH A BONUS"
@@ -55,7 +55,7 @@
     {
       "title": "WHICH DETAIL WINS?",
       "visual_text": "EIGHT OUTFITS OR PEELY BONUS?",
-      "narration": "The Battle Pass launched with Fortnite Infinite on December fifth. Which stands out more to you: the eight-outfit lineup, or the shared Peely reward?",
+      "narration": "The Battle Pass launched with Fortnite Infinite on December fifth. Which stands out more to you: the eight-outfit lineup, or the shared Peely reward? The bonus is a cosmetic style, separate from the eight main outfits.",
       "visual": {
         "kind": "verdict",
         "headline": "WHICH WOULD YOU PICK?"
@@ -116,5 +116,5 @@
     "caption_punctuation_spacing": "No spaces before punctuation; QA fails if found."
   },
   "production_note": "December 12 replacement editorial package focused on the non-combat Battle Pass gift reward. Do not publish the separate Barrier Bay draft package.",
-  "render_revision": "battle-pass-gift-shared-peely-six-scene-v1"
+  "render_revision": "battle-pass-gift-shared-peely-six-scene-v2-duration"
 }
