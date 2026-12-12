@@ -49,6 +49,7 @@ def mannequin(d,x,y,scale,accent,style=0):
     d.line((x-18*scale,y-48*scale,x-32*scale,y-7*scale),fill=(20,31,48),width=max(3,int(8*scale)))
     d.line((x+18*scale,y-48*scale,x+32*scale,y-7*scale),fill=(20,31,48),width=max(3,int(8*scale)))
 def render_frame(scene,t):
+    # Keep the lower third clear for word-timed narration captions; no extra bottom callouts.
     v=scene.get("visual") or {}; kind=v.get("kind",""); c=PALETTE[kind]
     if kind=="hook":
         im,d=background((13,22,55),(104,78,139))
@@ -63,7 +64,6 @@ def render_frame(scene,t):
         for i in range(12):
             sparkle(d,(i*53+int(t*12))%540,210+(i%4)*72,7,(242,222,255))
         centre(d,105,"THE NEW BATTLE PASS",25,(255,255,255))
-        centre(d,825,"EIGHT OUTFITS. THREE HEADLINERS.",17,c)
     elif kind=="continent":
         im,d=background((20,53,83),(94,150,151))
         # Three distinct generic silhouettes on a rotating showcase platform.
@@ -73,7 +73,6 @@ def render_frame(scene,t):
             mannequin(d,x,510+bob,1.05,col,i)
             d.ellipse((x-48,750,x+48,775),outline=col,width=4)
         centre(d,110,"THREE VERY DIFFERENT STYLES",22,(255,255,255))
-        centre(d,860,"DOOMSDAY THOR • SHAKIRA • ROSIE",15,c)
     elif kind=="victory":
         im,d=background((30,18,57),(126,59,106))
         # Abstract concert lights and equaliser; no likeness of the named artist.
@@ -86,7 +85,6 @@ def render_frame(scene,t):
             sparkle(d,x,550+int(12*math.sin(t*2+i)),10,(255,231,190))
         mannequin(d,270,510,1.8,(246,178,213),2)
         centre(d,110,"MUSIC MEETS THE BATTLE PASS",20,(255,255,255))
-        centre(d,840,"SHAKIRA HEADLINES THE LINEUP",17,c)
     elif kind=="transfer":
         im,d=background((21,56,75),(102,131,116))
         # Customisation palette with a generic medic-themed mannequin.
@@ -99,7 +97,6 @@ def render_frame(scene,t):
         d.rounded_rectangle((305,630,475,651),radius=10,fill=(67,91,112))
         d.rounded_rectangle((305,630,390+int(20*math.sin(t*2)),651),radius=10,fill=(*c,255))
         centre(d,115,"ROSIE CAN BE CUSTOMISED",20,(255,255,255))
-        centre(d,840,"MAKE THE LOOK YOUR OWN",18,c)
     elif kind=="sprite":
         im,d=background((26,38,76),(104,94,139))
         # Gift reveal and paired reward silhouettes.
@@ -113,7 +110,6 @@ def render_frame(scene,t):
         for i in range(8):
             sparkle(d,(i*73+int(t*18))%540,230+(i%3)*40,7,(255,240,202))
         centre(d,110,"GIFT THE PASS",24,(255,255,255))
-        centre(d,835,"A BONUS STYLE FOR BOTH",18,c)
     elif kind=="verdict":
         im,d=background((17,37,67),(111,76,116))
         d.rounded_rectangle((25,310,255,700),radius=24,fill=(14,31,50),outline=(92,205,255),width=4)
@@ -121,7 +117,6 @@ def render_frame(scene,t):
         mannequin(d,140,480,1.35,(92,205,255),0)
         mannequin(d,400,480,1.35,(255,181,115),2)
         centre(d,110,"BOLD OR CLASSIC?",25,(255,255,255))
-        centre(d,790,"WHICH STYLE WINS?",23,c)
         for i in range(5):
             sparkle(d,90+i*90,870+int(5*math.sin(t*2+i)),7,(242,248,255))
     headline=v.get("headline","")
