@@ -1,0 +1,120 @@
+{
+  "title": "Fortnite Infinite Battle Pass: The Gift Reward Both Players Get",
+  "category": "FORTNITE BATTLE PASS UPDATE",
+  "platform": "tiktok",
+  "channel": "@prime_pas",
+  "visual_mode": "animated_fortnite_infinite_v1",
+  "voice_speed": 0.84,
+  "narration": "Here is the Fortnite Infinite Battle Pass detail that is easy to miss: gift it to a friend and Epic says both of you unlock the bonus Wall Warden Peely outfit. The new pass features eight outfits. Epic names Doomsday Thor, Shakira and Rosie among the headliners, giving the lineup a mix of very different styles. Rosie is the customisable Sprite medic. Epic also says many outfits have a higher level of visual detail, while some keep a more classic look. The unusual part is the shared gift reward. Wall Warden Peely is not just for the person receiving the pass; the person sending it unlocks the style too. That makes the gifting detail the headline here, rather than another outfit reveal. The bonus is simply something to know about if you were already considering a gift. The Battle Pass launched with Fortnite Infinite on December fifth. Which stands out more to you: the eight-outfit lineup, or the shared Peely reward?",
+  "scenes": [
+    {
+      "title": "A GIFT WITH A BONUS",
+      "visual_text": "BOTH PLAYERS GET A STYLE",
+      "narration": "Here is the Fortnite Infinite Battle Pass detail that is easy to miss: gift it to a friend and Epic says both of you unlock the bonus Wall Warden Peely outfit.",
+      "visual": {
+        "kind": "hook",
+        "headline": "A GIFT WITH A BONUS"
+      }
+    },
+    {
+      "title": "EIGHT NEW OUTFITS",
+      "visual_text": "THREE HEADLINERS",
+      "narration": "The new pass features eight outfits. Epic names Doomsday Thor, Shakira and Rosie among the headliners, giving the lineup a mix of very different styles.",
+      "visual": {
+        "kind": "continent",
+        "headline": "EIGHT OUTFITS IN THE PASS"
+      }
+    },
+    {
+      "title": "MEET ROSIE",
+      "visual_text": "CUSTOMISABLE SPRITE MEDIC",
+      "narration": "Rosie is the customisable Sprite medic. Epic also says many outfits have a higher level of visual detail, while some keep a more classic look.",
+      "visual": {
+        "kind": "transfer",
+        "headline": "ROSIE HAS A CUSTOM LOOK"
+      }
+    },
+    {
+      "title": "THE SHARED REWARD",
+      "visual_text": "WALL WARDEN PEELY",
+      "narration": "The unusual part is the shared gift reward. Wall Warden Peely is not just for the person receiving the pass; the person sending it unlocks the style too.",
+      "visual": {
+        "kind": "sprite",
+        "headline": "THE GIFT REWARD IS SHARED"
+      }
+    },
+    {
+      "title": "NOT JUST ANOTHER OUTFIT",
+      "visual_text": "A BONUS FOR GIVER AND FRIEND",
+      "narration": "That makes the gifting detail the headline here, rather than another outfit reveal. The bonus is simply something to know about if you were already considering a gift.",
+      "visual": {
+        "kind": "victory",
+        "headline": "BOTH UNLOCK THE STYLE"
+      }
+    },
+    {
+      "title": "WHICH DETAIL WINS?",
+      "visual_text": "EIGHT OUTFITS OR PEELY BONUS?",
+      "narration": "The Battle Pass launched with Fortnite Infinite on December fifth. Which stands out more to you: the eight-outfit lineup, or the shared Peely reward?",
+      "visual": {
+        "kind": "verdict",
+        "headline": "WHICH WOULD YOU PICK?"
+      }
+    }
+  ],
+  "story_angle": "Gift-reward explainer focused on Epic's confirmation that gifting the Fortnite Infinite Battle Pass unlocks the Wall Warden Peely Outfit style for both giver and recipient. Distinct from recent posts about outfit detail, UEFN character creation, mobile controls, SpriteDeck, and Infinite Run breaks.",
+  "verified_at": "2026-12-12T06:10:00+00:00",
+  "verified_timezone": "Europe/London",
+  "sources": [
+    {
+      "role": "primary",
+      "name": "Epic Games — Fortnite Infinite: Victory Is Only the Beginning",
+      "published_at": "2026-12-05",
+      "url": "https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning"
+    },
+    {
+      "role": "corroboration",
+      "name": "Epic Games — Fortnite News",
+      "published_at": "2026-12-05",
+      "url": "https://www.fortnite.com/news"
+    }
+  ],
+  "confirmed_facts": [
+    "The Fortnite Infinite Battle Pass includes eight new outfits.",
+    "Doomsday Thor, Shakira and the customisable Sprite medic Rosie are named among the headliners.",
+    "Gifting the Battle Pass to a friend unlocks the Wall Warden Peely Outfit style for both the giver and recipient.",
+    "Epic says many of the Battle Pass outfits feature a higher level of visual detail, while some retain a more classic look."
+  ],
+  "editorial_caveats": [
+    "Do not imply that gifting is free; do not encourage spending or present the bonus as a reason to buy the pass.",
+    "Describe Wall Warden Peely as a bonus style unlocked for both people when the pass is gifted.",
+    "All visuals are original procedural illustrations with generic, non-identifiable mannequins; no gameplay, screenshots, character likenesses, logos or third-party images."
+  ],
+  "rights": {
+    "video_visuals": "Original procedural animation rendered by render/animated_fortnite_infinite.py. Generic non-identifiable mannequins, abstract gift reveal, colour palettes and concert-style light effects only; no gameplay, screenshots, character likenesses, logos or third-party images.",
+    "music": "Original procedural synth bed generated in render/render_video.py; no third-party recording or copyrighted track.",
+    "narration": {
+      "model": "Kokoro-82M",
+      "voice": "bf_emma",
+      "license": "Apache-2.0"
+    }
+  },
+  "render_requirements": {
+    "target_duration_seconds": [
+      65,
+      75
+    ],
+    "minimum_duration_seconds": 60,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "scene_visuals": "Six distinct original animated scenes: Battle Pass gift hook, three-style lineup, Rosie customisation panel, animated gift reveal, shared reward celebration and closing choice. Continuous movement, different compositions, no static-card sequence.",
+    "captions": "Word-timed ASS captions in lower third; verify timing, readability, punctuation and safe margins.",
+    "audio": "British-English Kokoro narration and original low-volume procedural synth bed.",
+    "editorial_review_required": true,
+    "publish_only_after_actual_mp4_inspection": true,
+    "caption_punctuation_spacing": "No spaces before punctuation; QA fails if found."
+  },
+  "production_note": "December 12 replacement editorial package focused on the non-combat Battle Pass gift reward. Do not publish the separate Barrier Bay draft package.",
+  "render_revision": "battle-pass-gift-shared-peely-six-scene-v1"
+}
