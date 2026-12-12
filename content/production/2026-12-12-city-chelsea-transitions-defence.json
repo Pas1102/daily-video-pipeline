@@ -84,8 +84,8 @@
       "visual_text": "40.3% SHOT ACCURACY • 4 BREAKAWAY GOALS",
       "narration": "But the numbers reveal a fascinating contrast. City's own analysis says Chelsea have scored twenty-seven from an expected-goals figure of twenty point four, and lead the league for shot accuracy at forty point three per cent. They have also scored four breakaway goals, more than any other side.",
       "visual": {
-        "kind": "results",
-        "headline": "THE TRANSITION THREAT",
+        "kind": "debate",
+        "headline": "CHELSEA'S ATTACKING OUTPUT",
         "results": [
           {
             "opponent": "GOALS",
@@ -103,7 +103,9 @@
             "opponent": "BREAKAWAY GOALS",
             "score": "4 • LEAGUE HIGH"
           }
-        ]
+        ],
+        "left_label": "27 GOALS",
+        "right_label": "20.4 XG"
       },
       "sources": [
         "https://www.mancity.com/news/mens/chelsea-opta-analysis-december-2026-63932497"
