@@ -1,0 +1,226 @@
+{
+  "title": "Aston Villa's Six-Goal Statement: Jackson Hat-Trick at Coventry",
+  "category": "FOOTBALL PREMIER LEAGUE MATCH ANALYSIS",
+  "platform": "youtube",
+  "channel": "@prime_pas",
+  "visual_mode": "animated_football_story_v1",
+  "voice_speed": 0.8,
+  "narration": "Aston Villa have just sent a message to the Premier League. Six goals away from home, none conceded, and an unbeaten league run now stretching to eleven matches. Coventry started brightly, but Villa took control quickly. John McGinn released Nicolas Jackson for the opener, then Johan Manzambi volleyed in from a corner just five minutes later. Villa thought they had a third before the break, but VAR ruled it out for offside interference. After half-time, Jackson tapped in his second, with Manzambi involved again. Substitute Alysson then changed the scoreline dramatically, scoring twice in quick succession. Jackson completed his hat-trick late on to make it six-nil. The result also marked one of Villa's biggest away wins in Premier League history, according to the club, and lifted them to eighth. The bigger story is the consistency: eleven league games without defeat under Unai Emery. Is Villa becoming a genuine top-four contender, or is it too early to make that call?",
+  "scenes": [
+    {
+      "title": "Six goals, no reply",
+      "visual_text": "COVENTRY 0–6 ASTON VILLA",
+      "narration": "Aston Villa have just sent a message to the Premier League. Six goals away from home, none conceded, and an unbeaten league run now stretching to eleven matches. ",
+      "visual": {
+        "kind": "opening",
+        "headline": "SIX GOALS. ZERO CONCEDED.",
+        "left_label": "COVENTRY 0",
+        "right_label": "VILLA 6"
+      },
+      "sources": [
+        "https://www.avfc.co.uk/news/2026/december/13/report-coventry-city-0-6-aston-villa/"
+      ],
+      "verified_at": "2026-12-13T19:55:00+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "Villa strike twice",
+      "visual_text": "13' JACKSON • 18' MANZAMBI",
+      "narration": "Coventry started brightly, but Villa took control quickly. John McGinn released Nicolas Jackson for the opener, then Johan Manzambi volleyed in from a corner just five minutes later. ",
+      "visual": {
+        "kind": "results",
+        "headline": "TWO GOALS IN FIVE MINUTES",
+        "results": [
+          {
+            "opponent": "13' MCGINN → JACKSON",
+            "score": "0–1"
+          },
+          {
+            "opponent": "18' CORNER → MANZAMBI",
+            "score": "0–2"
+          }
+        ]
+      },
+      "sources": [
+        "https://www.avfc.co.uk/news/2026/december/13/report-coventry-city-0-6-aston-villa/"
+      ],
+      "verified_at": "2026-12-13T19:55:00+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "VAR denies a third",
+      "visual_text": "FIRST-HALF GOAL RULED OUT",
+      "narration": "Villa thought they had a third before the break, but VAR ruled it out for offside interference. ",
+      "visual": {
+        "kind": "tactics",
+        "headline": "THE THIRD DOESN'T COUNT",
+        "footer": "OFFSIDE INTERFERENCE • VAR REVIEW"
+      },
+      "sources": [
+        "https://www.avfc.co.uk/news/2026/december/13/report-coventry-city-0-6-aston-villa/"
+      ],
+      "verified_at": "2026-12-13T19:55:00+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "Jackson doubles up",
+      "visual_text": "49' JACKSON • 0–3",
+      "narration": "After half-time, Jackson tapped in his second, with Manzambi involved again. ",
+      "visual": {
+        "kind": "formline",
+        "headline": "VILLA RESTART AT FULL SPEED",
+        "form": [
+          {
+            "opponent": "49' COV",
+            "result": "W"
+          },
+          {
+            "opponent": "11 UNBEATEN",
+            "result": "W"
+          }
+        ]
+      },
+      "sources": [
+        "https://www.avfc.co.uk/news/2026/december/13/report-coventry-city-0-6-aston-villa/"
+      ],
+      "verified_at": "2026-12-13T19:55:00+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "Alysson changes the game",
+      "visual_text": "LATE DOUBLE • 0–5",
+      "narration": "Substitute Alysson then changed the scoreline dramatically, scoring twice in quick succession. ",
+      "visual": {
+        "kind": "results",
+        "headline": "IMPACT FROM THE BENCH",
+        "results": [
+          {
+            "opponent": "ALYSSON",
+            "score": "0–4"
+          },
+          {
+            "opponent": "ALYSSON",
+            "score": "0–5"
+          }
+        ]
+      },
+      "sources": [
+        "https://www.avfc.co.uk/news/2026/december/13/report-coventry-city-0-6-aston-villa/"
+      ],
+      "verified_at": "2026-12-13T19:55:00+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "Jackson completes the treble",
+      "visual_text": "LATE GOAL • JACKSON HAT-TRICK",
+      "narration": "Jackson completed his hat-trick late on to make it six-nil. ",
+      "visual": {
+        "kind": "closing",
+        "headline": "JACKSON'S FIRST VILLA HAT-TRICK",
+        "left_label": "JACKSON ×3",
+        "right_label": "FINAL 0–6"
+      },
+      "sources": [
+        "https://www.avfc.co.uk/news/2026/december/13/report-coventry-city-0-6-aston-villa/"
+      ],
+      "verified_at": "2026-12-13T19:55:00+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "A statement in the table",
+      "visual_text": "11 LEAGUE GAMES UNBEATEN • 8TH PLACE",
+      "narration": "The result also marked one of Villa's biggest away wins in Premier League history, according to the club, and lifted them to eighth. ",
+      "visual": {
+        "kind": "form",
+        "headline": "THE RUN KEEPS GROWING",
+        "footer": "11 PREMIER LEAGUE MATCHES UNBEATEN • 8TH"
+      },
+      "sources": [
+        "https://www.avfc.co.uk/news/2026/december/13/report-coventry-city-0-6-aston-villa/"
+      ],
+      "verified_at": "2026-12-13T19:55:00+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "Can Villa challenge the top four?",
+      "visual_text": "ELEVEN UNBEATEN • WHAT NEXT?",
+      "narration": "The bigger story is the consistency: eleven league games without defeat under Unai Emery. Is Villa becoming a genuine top-four contender, or is it too early to make that call?",
+      "visual": {
+        "kind": "debate",
+        "headline": "ARE VILLA TOP-FOUR CONTENDERS?",
+        "left_label": "REAL CHALLENGE",
+        "right_label": "TOO EARLY"
+      },
+      "sources": [
+        "https://www.avfc.co.uk/news/2026/december/13/report-coventry-city-0-6-aston-villa/",
+        "https://www.premierleague.com/en/clubs/7/aston-villa/overview"
+      ],
+      "verified_at": "2026-12-13T19:55:00+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    }
+  ],
+  "story_angle": "Aston Villa's 6-0 win at Coventry, Nicolas Jackson's hat-trick, and an 11-match unbeaten Premier League run raise the question of whether Villa can push for the top four.",
+  "verified_at": "2026-12-13T19:55:00+00:00",
+  "verified_timezone": "Europe/London",
+  "sources": [
+    {
+      "role": "primary",
+      "name": "Aston Villa — Coventry City 0-6 Aston Villa match report",
+      "url": "https://www.avfc.co.uk/news/2026/december/13/report-coventry-city-0-6-aston-villa/",
+      "published_at": "2026-12-13"
+    },
+    {
+      "role": "primary",
+      "name": "Premier League — Aston Villa club overview",
+      "url": "https://www.premierleague.com/en/clubs/7/aston-villa/overview",
+      "published_at": "2026-12-13"
+    }
+  ],
+  "confirmed_facts": [
+    "Aston Villa beat Coventry City 6-0 on 13 December 2026.",
+    "Nicolas Jackson scored a hat-trick.",
+    "Johan Manzambi scored once and Alysson scored twice.",
+    "Aston Villa's official match report states the club had an 11-match unbeaten Premier League run after the result.",
+    "Aston Villa's official match report states the result lifted the club to eighth place."
+  ],
+  "editorial_caveats": [
+    "This is post-match analysis based on Aston Villa's official match report.",
+    "The top-four question is an editorial debate, not a prediction or confirmed outcome.",
+    "All visuals are original animated motion graphics and illustrative diagrams, not match footage."
+  ],
+  "rights": {
+    "video_visuals": "Original procedural football motion graphics; no broadcast footage, club crests, player likenesses or third-party images.",
+    "music": "Original procedural synth bed generated by renderer.",
+    "narration": {
+      "model": "Kokoro-82M",
+      "voice": "bf_emma",
+      "license": "Apache-2.0"
+    }
+  },
+  "render_requirements": {
+    "target_duration_seconds": [
+      60,
+      75
+    ],
+    "minimum_duration_seconds": 60,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "scene_visuals": "Eight distinct original animated layouts: score reveal, scoring timeline, VAR/tactical diagram, second-half restart, substitute impact timeline, hat-trick payoff, unbeaten-run graphic and top-four debate.",
+    "captions": "Word-timed lower-third ASS captions; verify timing, readability and punctuation.",
+    "audio": "British-English Kokoro narration with original low-volume procedural synth bed.",
+    "editorial_review_required": true,
+    "publish_only_after_actual_mp4_inspection": true,
+    "caption_punctuation_spacing": "No spaces before punctuation; QA fails if found."
+  },
+  "production_note": "Post-match analysis of Coventry City 0-6 Aston Villa on 13 December 2026. Facts verified against Aston Villa's official match report; inspect actual MP4 and QA report before Metricool scheduling.",
+  "render_revision": "villa-six-goal-statement-jackson-hat-trick-v1"
+}
