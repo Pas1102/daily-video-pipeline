@@ -5,12 +5,12 @@
   "channel": "@prime_pas",
   "visual_mode": "animated_fortnite_winterfest_v1",
   "voice_speed": 0.84,
-  "narration": "Fortnite Winterfest has a confirmed start date, and it is closer than you might think. Epic says the seasonal event begins on Thursday, December seventeenth, with gifts to unwrap running through January eighth. That gives this year's Winterfest a clear window, but there is an important detail to keep separate: the announcement confirms the dates, not the full reward list. The dates are the headline. Winterfest begins on December seventeenth and the gift period continues through January eighth. That is three weeks of seasonal content on the calendar, rather than a one-day celebration. If you are planning around the event, those are the two dates worth remembering. Epic's wording also gives us a clue about the theme. Its announcement says to expect spirited Sprites as part of the festive season. That connects Winterfest to the Sprite side of the current Fortnite Infinite season, rather than presenting it as a completely separate game mode. The post promises gifts to unwrap, but it does not list every item or explain the full unlock process. So be careful with posts claiming they already know the complete reward lineup. Until Epic publishes those details, exact gift contents and conditions remain unconfirmed. Here is the reliable takeaway: December seventeenth is the start, January eighth is the end of the announced gift window, and Sprites are part of the seasonal theme. Anything beyond that needs a separate official confirmation. We would rather give you the accurate dates than dress rumours up as facts. So, Winterfest is on the way, but the full present list is still to be revealed. Which matters more to you: seeing the gifts, or finding out how the Sprite theme changes the island? Keep the dates handy, and watch for Epic's next official announcement.",
+  "narration": "Fortnite Winterfest has a confirmed start date. Epic says the seasonal event begins on Thursday, December seventeenth, with gifts to unwrap through January eighth. But the full reward list is not out yet. That gives the announced gift window three weeks. December seventeenth is the start, and January eighth is the final date. Those are the two dates worth saving for now. Epic's teaser also mentions spirited Sprites. That links the seasonal event to the Sprite theme in Fortnite Infinite, rather than announcing a completely separate mode. The announcement promises gifts, but does not list every item or explain the unlock process. Exact contents and conditions remain unconfirmed, so treat detailed reward claims cautiously. Here is the reliable takeaway: Winterfest starts December seventeenth, gifts run through January eighth, and Sprites feature in the theme. Anything more needs official confirmation. So the dates are set, but the present list is still to come. Which are you more curious about: the gifts, or how Sprites fit into Winterfest?",
   "scenes": [
     {
       "title": "WINTERFEST HAS A DATE",
       "visual_text": "STARTS 17 DECEMBER",
-      "narration": "Fortnite Winterfest has a confirmed start date, and it is closer than you might think. Epic says the seasonal event begins on Thursday, December seventeenth, with gifts to unwrap running through January eighth. That gives this year's Winterfest a clear window, but there is an important detail to keep separate: the announcement confirms the dates, not the full reward list.",
+      "narration": "Fortnite Winterfest has a confirmed start date. Epic says the seasonal event begins on Thursday, December seventeenth, with gifts to unwrap through January eighth. But the full reward list is not out yet.",
       "visual": {
         "kind": "hook",
         "headline": "WINTERFEST STARTS 17 DEC"
@@ -19,7 +19,7 @@
     {
       "title": "THE CALENDAR",
       "visual_text": "17 DECEMBER → 8 JANUARY",
-      "narration": "The dates are the headline. Winterfest begins on December seventeenth and the gift period continues through January eighth. That is three weeks of seasonal content on the calendar, rather than a one-day celebration. If you are planning around the event, those are the two dates worth remembering.",
+      "narration": "That gives the announced gift window three weeks. December seventeenth is the start, and January eighth is the final date. Those are the two dates worth saving for now.",
       "visual": {
         "kind": "calendar",
         "headline": "THE CONFIRMED EVENT WINDOW"
@@ -27,8 +27,8 @@
     },
     {
       "title": "A WINTER ISLAND",
-      "visual_text": "SEASONAL SPRITES ARE TEASED",
-      "narration": "Epic's wording also gives us a clue about the theme. Its announcement says to expect spirited Sprites as part of the festive season. That connects Winterfest to the Sprite side of the current Fortnite Infinite season, rather than presenting it as a completely separate game mode.",
+      "visual_text": "SPRITES ARE PART OF THE THEME",
+      "narration": "Epic's teaser also mentions spirited Sprites. That links the seasonal event to the Sprite theme in Fortnite Infinite, rather than announcing a completely separate mode.",
       "visual": {
         "kind": "island",
         "headline": "SPIRITED SPRITES ARE TEASED"
@@ -36,17 +36,17 @@
     },
     {
       "title": "GIFTS TO UNWRAP",
-      "visual_text": "DETAILS STILL TO COME",
-      "narration": "The post promises gifts to unwrap, but it does not list every item or explain the full unlock process. So be careful with posts claiming they already know the complete reward lineup. Until Epic publishes those details, exact gift contents and conditions remain unconfirmed.",
+      "visual_text": "NO FULL REWARD LIST YET",
+      "narration": "The announcement promises gifts, but does not list every item or explain the unlock process. Exact contents and conditions remain unconfirmed, so treat detailed reward claims cautiously.",
       "visual": {
         "kind": "gifts",
-        "headline": "NO FULL REWARD LIST YET"
+        "headline": "DETAILS STILL TO COME"
       }
     },
     {
       "title": "WHAT WE KNOW",
       "visual_text": "DATES CONFIRMED — REWARDS PENDING",
-      "narration": "Here is the reliable takeaway: December seventeenth is the start, January eighth is the end of the announced gift window, and Sprites are part of the seasonal theme. Anything beyond that needs a separate official confirmation. We would rather give you the accurate dates than dress rumours up as facts.",
+      "narration": "Here is the reliable takeaway: Winterfest starts December seventeenth, gifts run through January eighth, and Sprites feature in the theme. Anything more needs official confirmation.",
       "visual": {
         "kind": "unwrap",
         "headline": "FACTS FIRST, RUMOURS LATER"
@@ -55,7 +55,7 @@
     {
       "title": "SAVE THE DATES",
       "visual_text": "17 DEC → 8 JAN",
-      "narration": "So, Winterfest is on the way, but the full present list is still to be revealed. Which matters more to you: seeing the gifts, or finding out how the Sprite theme changes the island? Keep the dates handy, and watch for Epic's next official announcement.",
+      "narration": "So the dates are set, but the present list is still to come. Which are you more curious about: the gifts, or how Sprites fit into Winterfest?",
       "visual": {
         "kind": "closing",
         "headline": "WHAT ARE YOU MOST CURIOUS ABOUT?"
