@@ -1,0 +1,119 @@
+{
+  "title": "Fortnite Winterfest 2026: Confirmed Dates and What We Know",
+  "category": "FORTNITE WINTERFEST UPDATE",
+  "platform": "tiktok",
+  "channel": "@prime_pas",
+  "visual_mode": "animated_fortnite_winterfest_v1",
+  "voice_speed": 0.84,
+  "narration": "Fortnite Winterfest has a confirmed start date, and it is closer than you might think. Epic says the seasonal event begins on Thursday, December seventeenth, with gifts to unwrap running through January eighth. That gives this year's Winterfest a clear window, but there is an important detail to keep separate: the announcement confirms the dates, not the full reward list. The dates are the headline. Winterfest begins on December seventeenth and the gift period continues through January eighth. That is three weeks of seasonal content on the calendar, rather than a one-day celebration. If you are planning around the event, those are the two dates worth remembering. Epic's wording also gives us a clue about the theme. Its announcement says to expect spirited Sprites as part of the festive season. That connects Winterfest to the Sprite side of the current Fortnite Infinite season, rather than presenting it as a completely separate game mode. The post promises gifts to unwrap, but it does not list every item or explain the full unlock process. So be careful with posts claiming they already know the complete reward lineup. Until Epic publishes those details, exact gift contents and conditions remain unconfirmed. Here is the reliable takeaway: December seventeenth is the start, January eighth is the end of the announced gift window, and Sprites are part of the seasonal theme. Anything beyond that needs a separate official confirmation. We would rather give you the accurate dates than dress rumours up as facts. So, Winterfest is on the way, but the full present list is still to be revealed. Which matters more to you: seeing the gifts, or finding out how the Sprite theme changes the island? Keep the dates handy, and watch for Epic's next official announcement.",
+  "scenes": [
+    {
+      "title": "WINTERFEST HAS A DATE",
+      "visual_text": "STARTS 17 DECEMBER",
+      "narration": "Fortnite Winterfest has a confirmed start date, and it is closer than you might think. Epic says the seasonal event begins on Thursday, December seventeenth, with gifts to unwrap running through January eighth. That gives this year's Winterfest a clear window, but there is an important detail to keep separate: the announcement confirms the dates, not the full reward list.",
+      "visual": {
+        "kind": "hook",
+        "headline": "WINTERFEST STARTS 17 DEC"
+      }
+    },
+    {
+      "title": "THE CALENDAR",
+      "visual_text": "17 DECEMBER → 8 JANUARY",
+      "narration": "The dates are the headline. Winterfest begins on December seventeenth and the gift period continues through January eighth. That is three weeks of seasonal content on the calendar, rather than a one-day celebration. If you are planning around the event, those are the two dates worth remembering.",
+      "visual": {
+        "kind": "calendar",
+        "headline": "THE CONFIRMED EVENT WINDOW"
+      }
+    },
+    {
+      "title": "A WINTER ISLAND",
+      "visual_text": "SEASONAL SPRITES ARE TEASED",
+      "narration": "Epic's wording also gives us a clue about the theme. Its announcement says to expect spirited Sprites as part of the festive season. That connects Winterfest to the Sprite side of the current Fortnite Infinite season, rather than presenting it as a completely separate game mode.",
+      "visual": {
+        "kind": "island",
+        "headline": "SPIRITED SPRITES ARE TEASED"
+      }
+    },
+    {
+      "title": "GIFTS TO UNWRAP",
+      "visual_text": "DETAILS STILL TO COME",
+      "narration": "The post promises gifts to unwrap, but it does not list every item or explain the full unlock process. So be careful with posts claiming they already know the complete reward lineup. Until Epic publishes those details, exact gift contents and conditions remain unconfirmed.",
+      "visual": {
+        "kind": "gifts",
+        "headline": "NO FULL REWARD LIST YET"
+      }
+    },
+    {
+      "title": "WHAT WE KNOW",
+      "visual_text": "DATES CONFIRMED — REWARDS PENDING",
+      "narration": "Here is the reliable takeaway: December seventeenth is the start, January eighth is the end of the announced gift window, and Sprites are part of the seasonal theme. Anything beyond that needs a separate official confirmation. We would rather give you the accurate dates than dress rumours up as facts.",
+      "visual": {
+        "kind": "unwrap",
+        "headline": "FACTS FIRST, RUMOURS LATER"
+      }
+    },
+    {
+      "title": "SAVE THE DATES",
+      "visual_text": "17 DEC → 8 JAN",
+      "narration": "So, Winterfest is on the way, but the full present list is still to be revealed. Which matters more to you: seeing the gifts, or finding out how the Sprite theme changes the island? Keep the dates handy, and watch for Epic's next official announcement.",
+      "visual": {
+        "kind": "closing",
+        "headline": "WHAT ARE YOU MOST CURIOUS ABOUT?"
+      }
+    }
+  ],
+  "story_angle": "A dates-first explainer about Epic's December 12 Winterfest announcement: start date December 17 and gifts to unwrap through January 8. Clearly separates confirmed facts from unrevealed reward details; avoids repeating Battle Pass gifts, SpriteDeck, Infinite Hours or prior map mechanic explainers.",
+  "verified_at": "2026-12-13T06:54:00+00:00",
+  "verified_timezone": "Europe/London",
+  "sources": [
+    {
+      "role": "primary",
+      "name": "Epic Games — Fortnite Battle Royale official community feed",
+      "published_at": "2026-12-12",
+      "url": "https://www.fortnite.com/@epic/battle-royale"
+    },
+    {
+      "role": "corroboration",
+      "name": "Fortnite.GG — Fortnite News feed (reproduces Epic's Winterfest announcement)",
+      "published_at": "2026-12-12",
+      "url": "https://fortnite.gg/news/9"
+    }
+  ],
+  "confirmed_facts": [
+    "Epic's Fortnite Battle Royale announcement dated December 12 says Winterfest begins December 17.",
+    "The announcement says gifts will be available to unwrap through January 8.",
+    "The announcement uses the phrase spirited Sprites as part of the seasonal theme."
+  ],
+  "editorial_caveats": [
+    "Do not invent the number or contents of gifts, exact unlock conditions, or additional event mechanics.",
+    "Do not claim all rewards are free unless Epic explicitly confirms that.",
+    "Treat rumours about the reward lineup as unconfirmed until Epic publishes details."
+  ],
+  "rights": {
+    "video_visuals": "Original procedural winter animation authored in render/animated_fortnite_winterfest.py: snowy skyline, calendar, winter island and cabin, wrapped gift compositions, animated gift reveal and date timeline. No gameplay, screenshots, Fortnite character likenesses, logos, third-party images or stock footage.",
+    "music": "Original procedural synth bed generated in render/render_video.py; no third-party recording or copyrighted track.",
+    "narration": {
+      "model": "Kokoro-82M",
+      "voice": "bf_emma",
+      "license": "Apache-2.0"
+    }
+  },
+  "render_requirements": {
+    "target_duration_seconds": [
+      65,
+      75
+    ],
+    "minimum_duration_seconds": 60,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "scene_visuals": "Six distinct original animated winter scenes, with continuous snowfall, parallax, moving aurora, animated gift elements and date reveal. No static-card sequence. Lower third reserved exclusively for word-timed captions.",
+    "captions": "Word-timed ASS captions in lower third; verify timing, readability, punctuation and safe margins.",
+    "audio": "British-English Kokoro narration and original low-volume procedural synth bed.",
+    "editorial_review_required": true,
+    "publish_only_after_actual_mp4_inspection": true,
+    "caption_punctuation_spacing": "No spaces before punctuation; QA fails if found."
+  },
+  "production_note": "December 13 package. Fresh Winterfest date announcement; not a repeat of the recent Battle Pass gift reward, SpriteDeck, Infinite Hours, outfit detail or season-launch topics.",
+  "render_revision": "winterfest-original-six-scene-procedural-animation-v1"
+}
