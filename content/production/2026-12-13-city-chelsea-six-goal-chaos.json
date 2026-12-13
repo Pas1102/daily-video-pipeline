@@ -5,7 +5,7 @@
   "channel": "@prime_pas",
   "visual_mode": "animated_football_story_v1",
   "voice_speed": 0.8,
-  "narration": "Three goals each. And neither side could hold the lead. Chelsea struck first through Levi Colwill's clever set-piece finish, taking a one-nil lead into half-time. Then City flipped the match. Erling Haaland levelled after the break, and Iliman Ndiaye put the hosts ahead. But Chelsea hit back immediately. Morgan Rogers headed in, then Cole Palmer finished after a VAR check confirmed he was onside. City's equaliser brought another long VAR review: Colwill's own goal made it three-three. Haaland then missed a late chance to win it. The numbers explain the strange balance. City had sixty-eight per cent possession, 673 completed passes to Chelsea's 323, and 15 shots to seven. Their expected goals were 3.27 to 1.53. But that territorial advantage still produced only a draw. Was this City's missed opportunity, or Chelsea's resilience? ",
+  "narration": "Three goals each. And neither side could hold the lead. Chelsea struck first through Levi Colwill's clever set-piece finish, taking a one-nil lead into half-time. Then City flipped the match. Erling Haaland levelled after the break, and Iliman Ndiaye put the hosts ahead. But Chelsea hit back immediately. Morgan Rogers headed in, then Cole Palmer finished after a VAR check confirmed he was onside. City's equaliser brought another long VAR review: Colwill's own goal made it three-three. Haaland then missed a late chance to win it. The numbers explain the strange balance. City had sixty-eight per cent possession, 673 completed passes to Chelsea's 323, and 15 shots to seven. Their expected goals were 3.27 to 1.53. Chelsea's goals came from a rehearsed set piece, a corner, and a quick attack after the game opened up. City had the territory; Chelsea kept finding decisive moments. But that territorial advantage still produced only a draw. Was this City's missed opportunity, or Chelsea's resilience? ",
   "scenes": [
     {
       "title": "Six goals, no winner",
@@ -129,7 +129,7 @@
     {
       "title": "Possession versus outcome",
       "visual_text": "68% POSSESSION • 673–323 PASSES • 3.27–1.53 XG",
-      "narration": "The numbers explain the strange balance. City had sixty-eight per cent possession, 673 completed passes to Chelsea's 323, and 15 shots to seven. Their expected goals were 3.27 to 1.53. But that territorial advantage still produced only a draw. Was this City's missed opportunity, or Chelsea's resilience? ",
+      "narration": "The numbers explain the strange balance. City had sixty-eight per cent possession, 673 completed passes to Chelsea's 323, and 15 shots to seven. Their expected goals were 3.27 to 1.53. Chelsea's goals came from a rehearsed set piece, a corner, and a quick attack after the game opened up. City had the territory; Chelsea kept finding decisive moments. But that territorial advantage still produced only a draw. Was this City's missed opportunity, or Chelsea's resilience? ",
       "visual": {
         "kind": "closing",
         "headline": "CONTROL ≠ THE RESULT",
