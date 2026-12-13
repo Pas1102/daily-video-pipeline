@@ -1,0 +1,216 @@
+{
+  "title": "Man City 3–3 Chelsea: Six Goals, One Wild Swing",
+  "category": "FOOTBALL PREMIER LEAGUE MATCH ANALYSIS",
+  "platform": "youtube",
+  "channel": "@prime_pas",
+  "visual_mode": "animated_football_story_v1",
+  "voice_speed": 0.8,
+  "narration": "Three goals each. And neither side could hold the lead. Chelsea struck first through Levi Colwill's clever set-piece finish, taking a one-nil lead into half-time. Then City flipped the match. Erling Haaland levelled after the break, and Iliman Ndiaye put the hosts ahead. But Chelsea hit back immediately. Morgan Rogers headed in, then Cole Palmer finished after a VAR check confirmed he was onside. City's equaliser brought another long VAR review: Colwill's own goal made it three-three. Haaland then missed a late chance to win it. The numbers explain the strange balance: City had sixty-eight per cent possession and more than twice Chelsea's completed passes, but Chelsea still created a route back into the game. Control did not mean control of the result. ",
+  "scenes": [
+    {
+      "title": "Six goals, no winner",
+      "visual_text": "MAN CITY 3–3 CHELSEA",
+      "narration": "Three goals each. And neither side could hold the lead. ",
+      "visual": {
+        "kind": "opening",
+        "headline": "3–3. NO ONE COULD HOLD IT",
+        "left_label": "MAN CITY",
+        "right_label": "CHELSEA"
+      },
+      "sources": [
+        "https://www.mancity.com/news/mens/manchester-city-v-chelsea-match-report-12-december-2026-63932691",
+        "https://www.premierleague.com/en/news/4792504/match-report-manchester-city-3-3-chelsea"
+      ],
+      "verified_at": "2026-12-13T06:15:48+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "Chelsea's set-piece opener",
+      "visual_text": "20' • COLWILL • 0–1",
+      "narration": "Chelsea struck first through Levi Colwill's clever set-piece finish, taking a one-nil lead into half-time. ",
+      "visual": {
+        "kind": "results",
+        "headline": "A ROUTINE, PERFECTLY TIMED",
+        "results": [
+          {
+            "opponent": "20'",
+            "score": "COLWILL"
+          },
+          {
+            "opponent": "HALF-TIME",
+            "score": "CITY 0–1 CHELSEA"
+          }
+        ]
+      },
+      "sources": [
+        "https://www.chelseafc.com/en/news/article/match-report-manchester-city-3-3-chelsea",
+        "https://www.mancity.com/news/mens/manchester-city-v-chelsea-match-report-12-december-2026-63932691"
+      ],
+      "verified_at": "2026-12-13T06:15:48+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "City turn it around",
+      "visual_text": "52' HAALAND • 62' NDIAYE",
+      "narration": "Then City flipped the match. Erling Haaland levelled after the break, and Iliman Ndiaye put the hosts ahead. ",
+      "visual": {
+        "kind": "formline",
+        "headline": "TWO GOALS IN TEN MINUTES",
+        "form": [
+          {
+            "opponent": "52' HAALAND",
+            "result": "1–1"
+          },
+          {
+            "opponent": "62' NDIAYE",
+            "result": "2–1"
+          }
+        ]
+      },
+      "sources": [
+        "https://www.mancity.com/news/mens/manchester-city-v-chelsea-match-report-12-december-2026-63932691",
+        "https://www.mancity.com/matchday/fixtures/mens/2026/premier-league/man-city-v-chelsea-12-dec-2026"
+      ],
+      "verified_at": "2026-12-13T06:15:48+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "Chelsea's four-minute response",
+      "visual_text": "74' ROGERS • 78' PALMER",
+      "narration": "But Chelsea hit back immediately. Morgan Rogers headed in, then Cole Palmer finished after a VAR check confirmed he was onside. ",
+      "visual": {
+        "kind": "debate",
+        "headline": "CHELSEA TAKE THE LEAD AGAIN",
+        "results": [
+          {
+            "opponent": "74'",
+            "score": "ROGERS 2–2"
+          },
+          {
+            "opponent": "78'",
+            "score": "PALMER 2–3"
+          },
+          {
+            "opponent": "VAR",
+            "score": "ONSIDE • GOAL STANDS"
+          }
+        ],
+        "left_label": "TWO QUICK GOALS",
+        "right_label": "ONE HUGE SWING"
+      },
+      "sources": [
+        "https://www.chelseafc.com/en/news/article/match-report-manchester-city-3-3-chelsea",
+        "https://www.mancity.com/news/mens/manchester-city-v-chelsea-match-report-12-december-2026-63932691"
+      ],
+      "verified_at": "2026-12-13T06:15:48+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "VAR and the final twist",
+      "visual_text": "84' COLWILL OG • 3–3",
+      "narration": "City's equaliser brought another long VAR review: Colwill's own goal made it three-three. Haaland then missed a late chance to win it. ",
+      "visual": {
+        "kind": "tactics",
+        "headline": "THE LAST TWO SWINGS",
+        "footer": "ILLUSTRATIVE MATCH TIMELINE • NOT MATCH FOOTAGE"
+      },
+      "sources": [
+        "https://www.mancity.com/news/mens/manchester-city-v-chelsea-match-report-12-december-2026-63932691",
+        "https://www.premierleague.com/en/news/4792504/match-report-manchester-city-3-3-chelsea"
+      ],
+      "verified_at": "2026-12-13T06:15:48+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "Possession versus outcome",
+      "visual_text": "68% POSSESSION • 673 PASSES • 3–3",
+      "narration": "The numbers explain the strange balance: City had sixty-eight per cent possession and more than twice Chelsea's completed passes, but Chelsea still created a route back into the game. Control did not mean control of the result. ",
+      "visual": {
+        "kind": "closing",
+        "headline": "CONTROL ≠ THE RESULT",
+        "left_label": "CITY 68% POSSESSION",
+        "right_label": "CHELSEA 3 GOALS"
+      },
+      "sources": [
+        "https://www.mancity.com/matchday/fixtures/mens/2026/premier-league/man-city-v-chelsea-12-dec-2026",
+        "https://www.premierleague.com/en/news/4790953/key-talking-points-from-saturdays-matches"
+      ],
+      "verified_at": "2026-12-13T06:15:48+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    }
+  ],
+  "story_angle": "A match analysis of the 3-3 draw showing how City dominated possession and territory while Chelsea repeatedly exploited transitions and set-piece moments to stay in the game.",
+  "verified_at": "2026-12-13T06:15:48+00:00",
+  "verified_timezone": "Europe/London",
+  "sources": [
+    {
+      "role": "primary",
+      "name": "Manchester City — City show fight in six-goal thriller",
+      "url": "https://www.mancity.com/news/mens/manchester-city-v-chelsea-match-report-12-december-2026-63932691",
+      "published_at": "2026-12-12"
+    },
+    {
+      "role": "primary",
+      "name": "Chelsea FC — Match report: Manchester City 3-3 Chelsea",
+      "url": "https://www.chelseafc.com/en/news/article/match-report-manchester-city-3-3-chelsea",
+      "published_at": "2026-12-12"
+    },
+    {
+      "role": "primary",
+      "name": "Manchester City — Official match statistics",
+      "url": "https://www.mancity.com/matchday/fixtures/mens/2026/premier-league/man-city-v-chelsea-12-dec-2026",
+      "published_at": "2026-12-12"
+    },
+    {
+      "role": "primary",
+      "name": "Premier League — Key talking points from Saturday's matches",
+      "url": "https://www.premierleague.com/en/news/4790953/key-talking-points-from-saturdays-matches",
+      "published_at": "2026-12-12"
+    }
+  ],
+  "confirmed_facts": [
+    "Manchester City and Chelsea drew 3-3 at the Etihad Stadium on 12 December 2026.",
+    "Levi Colwill scored for Chelsea in the first half.",
+    "Erling Haaland and Iliman Ndiaye put City 2-1 ahead after half-time.",
+    "Morgan Rogers and Cole Palmer scored for Chelsea before Colwill's own goal made it 3-3.",
+    "Manchester City's official match page records 68 per cent possession, 673 completed passes for City and 323 for Chelsea."
+  ],
+  "editorial_caveats": [
+    "This is a post-match analysis, not a live update or match preview.",
+    "Match visuals are original motion graphics and illustrative diagrams, not broadcast footage.",
+    "VAR is described only as the official reports describe it; no independent claim is made about the correctness of either decision."
+  ],
+  "rights": {
+    "video_visuals": "Original procedural football motion graphics; no broadcast footage, club crests, player likenesses or third-party images.",
+    "music": "Original procedural synth bed generated by renderer.",
+    "narration": {
+      "model": "Kokoro-82M",
+      "voice": "bf_emma",
+      "license": "Apache-2.0"
+    }
+  },
+  "render_requirements": {
+    "target_duration_seconds": [
+      60,
+      75
+    ],
+    "minimum_duration_seconds": 60,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "scene_visuals": "Six distinct animated layouts: split-score opening, set-piece sequence diagram, two-goal timeline, Chelsea comeback timeline, VAR/equaliser timeline, possession-versus-outcome statistical payoff.",
+    "captions": "Word-timed lower-third ASS captions; verify timing, readability and punctuation.",
+    "audio": "British-English Kokoro narration with original low-volume procedural synth bed.",
+    "editorial_review_required": true,
+    "publish_only_after_actual_mp4_inspection": true,
+    "caption_punctuation_spacing": "No spaces before punctuation; QA fails if found."
+  },
+  "production_note": "Post-match analysis of Manchester City 3-3 Chelsea, played 12 December 2026. Facts checked 13 December 2026 06:15 Europe/London. Inspect actual MP4 and QA report before Buffer scheduling.",
+  "render_revision": "city-chelsea-six-goal-possession-vs-outcome-v1"
+}
