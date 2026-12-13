@@ -5,7 +5,7 @@
   "channel": "@prime_pas",
   "visual_mode": "animated_football_story_v1",
   "voice_speed": 0.8,
-  "narration": "Three goals each. And neither side could hold the lead. Chelsea struck first through Levi Colwill's clever set-piece finish, taking a one-nil lead into half-time. Then City flipped the match. Erling Haaland levelled after the break, and Iliman Ndiaye put the hosts ahead. But Chelsea hit back immediately. Morgan Rogers headed in, then Cole Palmer finished after a VAR check confirmed he was onside. City's equaliser brought another long VAR review: Colwill's own goal made it three-three. Haaland then missed a late chance to win it. The numbers explain the strange balance: City had sixty-eight per cent possession and more than twice Chelsea's completed passes, but Chelsea still created a route back into the game. Control did not mean control of the result. ",
+  "narration": "Three goals each. And neither side could hold the lead. Chelsea struck first through Levi Colwill's clever set-piece finish, taking a one-nil lead into half-time. Then City flipped the match. Erling Haaland levelled after the break, and Iliman Ndiaye put the hosts ahead. But Chelsea hit back immediately. Morgan Rogers headed in, then Cole Palmer finished after a VAR check confirmed he was onside. City's equaliser brought another long VAR review: Colwill's own goal made it three-three. Haaland then missed a late chance to win it. The numbers explain the strange balance. City had sixty-eight per cent possession, 673 completed passes to Chelsea's 323, and 15 shots to seven. Their expected goals were 3.27 to 1.53. But that territorial advantage still produced only a draw. Was this City's missed opportunity, or Chelsea's resilience? ",
   "scenes": [
     {
       "title": "Six goals, no winner",
@@ -128,13 +128,13 @@
     },
     {
       "title": "Possession versus outcome",
-      "visual_text": "68% POSSESSION • 673 PASSES • 3–3",
-      "narration": "The numbers explain the strange balance: City had sixty-eight per cent possession and more than twice Chelsea's completed passes, but Chelsea still created a route back into the game. Control did not mean control of the result. ",
+      "visual_text": "68% POSSESSION • 673–323 PASSES • 3.27–1.53 XG",
+      "narration": "The numbers explain the strange balance. City had sixty-eight per cent possession, 673 completed passes to Chelsea's 323, and 15 shots to seven. Their expected goals were 3.27 to 1.53. But that territorial advantage still produced only a draw. Was this City's missed opportunity, or Chelsea's resilience? ",
       "visual": {
         "kind": "closing",
         "headline": "CONTROL ≠ THE RESULT",
-        "left_label": "CITY 68% POSSESSION",
-        "right_label": "CHELSEA 3 GOALS"
+        "left_label": "CITY: 68% • 3.27 XG",
+        "right_label": "CHELSEA: 3 GOALS"
       },
       "sources": [
         "https://www.mancity.com/matchday/fixtures/mens/2026/premier-league/man-city-v-chelsea-12-dec-2026",
@@ -179,7 +179,8 @@
     "Levi Colwill scored for Chelsea in the first half.",
     "Erling Haaland and Iliman Ndiaye put City 2-1 ahead after half-time.",
     "Morgan Rogers and Cole Palmer scored for Chelsea before Colwill's own goal made it 3-3.",
-    "Manchester City's official match page records 68 per cent possession, 673 completed passes for City and 323 for Chelsea."
+    "Manchester City's official match page records 68 per cent possession, 673 completed passes for City and 323 for Chelsea.",
+    "Manchester City's official match statistics record 15 shots to Chelsea's 7 and expected goals of 3.27 to 1.53."
   ],
   "editorial_caveats": [
     "This is a post-match analysis, not a live update or match preview.",
