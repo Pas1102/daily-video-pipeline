@@ -127,9 +127,43 @@
       "visual_mode": "animated_football_story_v1"
     },
     {
-      "title": "Possession versus outcome",
-      "visual_text": "68% POSSESSION • 673–323 PASSES • 3.27–1.53 XG",
-      "narration": "The numbers explain the strange balance. City had sixty-eight per cent possession, 673 completed passes to Chelsea's 323, and 15 shots to seven. Their expected goals were 3.27 to 1.53. Chelsea's goals came from a rehearsed set piece, a corner, and a quick attack after the game opened up. City had the territory; Chelsea kept finding decisive moments. But that territorial advantage still produced only a draw. Was this City's missed opportunity, or Chelsea's resilience? ",
+      "title": "City's territorial edge",
+      "visual_text": "68% POSSESSION • 673–323 PASSES • 15–7 SHOTS • 3.27–1.53 XG",
+      "narration": "The numbers explain the strange balance. City had sixty-eight per cent possession, 673 completed passes to Chelsea's 323, and 15 shots to seven. Their expected goals were 3.27 to 1.53. ",
+      "visual": {
+        "kind": "form",
+        "headline": "CITY HAD THE TERRITORY",
+        "footer": "POSSESSION • PASSES • SHOTS • EXPECTED GOALS"
+      },
+      "sources": [
+        "https://www.mancity.com/matchday/fixtures/mens/2026/premier-league/man-city-v-chelsea-12-dec-2026",
+        "https://www.premierleague.com/en/news/4790953/key-talking-points-from-saturdays-matches"
+      ],
+      "verified_at": "2026-12-13T06:15:48+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "Three different routes",
+      "visual_text": "SET PIECE • CORNER • QUICK ATTACK",
+      "narration": "Chelsea's goals came from a rehearsed set piece, a corner, and a quick attack after the game opened up. ",
+      "visual": {
+        "kind": "fixture",
+        "headline": "THREE DIFFERENT ROUTES TO GOAL",
+        "footer": "SET PIECE • CORNER • TRANSITION"
+      },
+      "sources": [
+        "https://www.mancity.com/matchday/fixtures/mens/2026/premier-league/man-city-v-chelsea-12-dec-2026",
+        "https://www.premierleague.com/en/news/4790953/key-talking-points-from-saturdays-matches"
+      ],
+      "verified_at": "2026-12-13T06:15:48+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "Control versus the result",
+      "visual_text": "CITY'S MISSED OPPORTUNITY OR CHELSEA'S RESILIENCE?",
+      "narration": "City had the territory; Chelsea kept finding decisive moments. But that territorial advantage still produced only a draw. Was this City's missed opportunity, or Chelsea's resilience? ",
       "visual": {
         "kind": "closing",
         "headline": "CONTROL ≠ THE RESULT",
