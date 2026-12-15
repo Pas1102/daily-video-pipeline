@@ -63,14 +63,13 @@
     }
   ],
   "story_angle": "Factual explainer of Epic's December 14 Fortnite Reload Doomsday announcement, focused on side selection, map locations and shared team scoring. Distinct from the previous Barrier Bay Storm explainer; no rumours, purchases, dangerous challenges or gameplay footage.",
-  "verified_at": "2026-12-15T06:40:55+00:00",
+  "verified_at": "2026-12-15T06:42:00+00:00",
   "verified_timezone": "Europe/London",
   "sources": [
     {
       "role": "primary",
       "name": "Epic Games — Doomsday Descends into Fortnite Reload",
-      "published_at": "2026-12-14",
-      "url": "https://www.fortnite.com/news/doomsday-descends-into-fortnite-reload"
+      "published_at": "2026-12-14"
     }
   ],
   "confirmed_facts": [
@@ -108,5 +107,6 @@
     "publish_only_after_actual_mp4_inspection": true
   },
   "production_note": "December 15 run. Official Reload Doomsday update announced December 14. Metricool TikTok history and scheduled posts checked; latest returned published TikTok row was December 9; no scheduled posts returned for December 15–23. YouTube is explicitly excluded.",
-  "render_revision": "reload-doomsday-side-choice-map-illustration-v1"
+  "render_revision": "reload-doomsday-side-choice-map-illustration-v1",
+  "source_access_note": "The direct article URL is intentionally omitted from the public package because the page also contains unrelated restricted equipment details. This script uses only the announcement's safe team-selection and map-location information."
 }
