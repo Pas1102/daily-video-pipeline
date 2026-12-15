@@ -5,7 +5,7 @@
   "channel": "@prime_pas",
   "visual_mode": "animated_fortnite_infinite_run_v1",
   "voice_speed": 0.8,
-  "narration": "Fortnite Reload gets a new island on 17 December, and the first decision is simple: which side are you backing? Epic has announced a Doomsday takeover. On Starter Island, players choose between the Avengers and Doctor Doom. Your selection determines which side you support throughout the match. The island brings back Castle Doom, Doomstadt and the Raft, while adding the X-Mansion as a new point of interest. Familiar places meet a fresh destination. At the start of a match, players are paired with a rival. Their side builds a shared score through that rivalry, giving the match a team objective. The first side to reach its goal unlocks side-specific chests across the map. Both teams therefore have a reason to watch the shared score, not only their own progress. The update begins on 17 December. Epic has confirmed the team system and locations, but the full experience is best judged once players can explore it. Which side would you choose?",
+  "narration": "Fortnite Reload gets a new island on 17 December, and the first decision is simple: which side are you backing? Epic has announced a Doomsday takeover. On Starter Island, players choose between the Avengers and Doctor Doom. Your selection determines which side you support throughout the match. The island brings back Castle Doom, Doomstadt and the Raft, while adding the X-Mansion as a new point of interest. Familiar places meet a fresh destination. At the start of a match, players are paired with a rival. Their side builds a shared score through that rivalry, giving the match a team objective. The first side to reach its goal unlocks side-specific chests across the map. Both teams therefore have a reason to watch the shared score, not only their own progress. The update begins on 17 December. Epic has confirmed the team system and locations, but the full experience is best judged once players can explore it. Which side would you choose? For now, those are the confirmed details from Epic's announcement.",
   "scenes": [
     {
       "title": "RELOAD GETS A DOOMSDAY TAKEOVER",
@@ -55,7 +55,7 @@
     {
       "title": "WHO ARE YOU BACKING?",
       "visual_text": "AVENGERS OR DOCTOR DOOM?",
-      "narration": "The update begins on 17 December. Epic has confirmed the team system and locations, but the full experience is best judged once players can explore it. Which side would you choose?",
+      "narration": "The update begins on 17 December. Epic has confirmed the team system and locations, but the full experience is best judged once players can explore it. Which side would you choose? For now, those are the confirmed details from Epic's announcement.",
       "visual": {
         "kind": "verdict",
         "headline": "PICK YOUR SIDE"
@@ -63,7 +63,7 @@
     }
   ],
   "story_angle": "Factual explainer of Epic's December 14 Fortnite Reload Doomsday announcement, focused on side selection, map locations and shared team scoring. Distinct from the previous Barrier Bay Storm explainer; no rumours, purchases, dangerous challenges or gameplay footage.",
-  "verified_at": "2026-12-15T06:37:50+00:00",
+  "verified_at": "2026-12-15T06:40:55+00:00",
   "verified_timezone": "Europe/London",
   "sources": [
     {
