@@ -1,0 +1,198 @@
+{
+  "title": "Crystal Palace 2–1 Manchester United: Possession Wasn't Control",
+  "category": "FOOTBALL PREMIER LEAGUE TACTICAL STORY",
+  "platform": "youtube",
+  "channel": "@prime_pas",
+  "visual_mode": "animated_football_story_v1",
+  "voice_speed": 0.9,
+  "narration": "Crystal Palace had just 36 per cent of the ball. Manchester United had 25 shots. Yet Palace won 2–1 at Selhurst Park. That is the story: possession did not equal control of the danger. Jean-Philippe Mateta opened the scoring on 35 minutes after a quick move involving Yéremy Pino and Darío Osorio. Palace doubled the lead on 59, with Osorio again creating the chance for Mateta. The tactical contrast is clear: Palace broke quickly when they won the ball, while United’s possession produced plenty of attempts but not enough clear finishes. United pushed back and Bryan Mbeumo pulled one back on 81. Dean Henderson then made important saves as Palace survived a tense finish. The contrast is striking: United had 64 per cent possession and ten corners, but Palace were more clinical, scoring twice from their limited opportunities. It was Palace’s first Premier League win under Thomas Frank, and it moved them level on points with United. So what mattered more: Palace’s counter-attacks, or United’s failure to turn possession into goals?",
+  "scenes": [
+    {
+      "title": "Possession versus result",
+      "visual_text": "PALACE 2–1 UNITED",
+      "narration": "Crystal Palace had just 36 per cent of the ball. Manchester United had 25 shots. Yet Palace won 2–1 at Selhurst Park. That is the story: possession did not equal control of the danger. ",
+      "visual": {
+        "kind": "opening",
+        "headline": "36% OF THE BALL. THREE POINTS.",
+        "left_label": "PALACE 2",
+        "right_label": "UNITED 1"
+      },
+      "sources": [
+        "https://www.cpfc.co.uk/news/match-reports/report-highlights-crystal-palace-manchester-united-december-2026/",
+        "https://www.premierleague.com/en/news/4794059/key-talking-points-from-sundays-premier-league-matches"
+      ],
+      "verified_at": "2026-12-15T06:24:05+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "Mateta strikes twice",
+      "visual_text": "35' MATETA • 59' MATETA",
+      "narration": "Jean-Philippe Mateta opened the scoring on 35 minutes after a quick move involving Yéremy Pino and Darío Osorio. Palace doubled the lead on 59, with Osorio again creating the chance for Mateta. ",
+      "visual": {
+        "kind": "fixture",
+        "headline": "ONE STRIKER. TWO FINISHES.",
+        "results": [
+          {
+            "opponent": "35' PINO → OSORIO → MATETA",
+            "score": "1–0"
+          },
+          {
+            "opponent": "59' OSORIO → MATETA",
+            "score": "2–0"
+          }
+        ]
+      },
+      "sources": [
+        "https://www.cpfc.co.uk/news/match-reports/report-highlights-crystal-palace-manchester-united-december-2026/"
+      ],
+      "verified_at": "2026-12-15T06:24:05+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "The counter-attacking threat",
+      "visual_text": "36% POSSESSION • FAST BREAKS",
+      "narration": "The tactical contrast is clear: Palace broke quickly when they won the ball, while United’s possession produced plenty of attempts but not enough clear finishes. ",
+      "visual": {
+        "kind": "tactics",
+        "headline": "WIN IT. BREAK QUICKLY.",
+        "footer": "PALACE HURT UNITED IN TRANSITION"
+      },
+      "sources": [
+        "https://www.cpfc.co.uk/news/match-reports/report-highlights-crystal-palace-manchester-united-december-2026/",
+        "https://www.premierleague.com/en/news/4794059/key-talking-points-from-sundays-premier-league-matches"
+      ],
+      "verified_at": "2026-12-15T06:24:05+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "United fight back",
+      "visual_text": "81' MBEUMO • 2–1",
+      "narration": "United pushed back and Bryan Mbeumo pulled one back on 81. Dean Henderson then made important saves as Palace survived a tense finish. ",
+      "visual": {
+        "kind": "formline",
+        "headline": "LATE PRESSURE. PALACE HOLD.",
+        "form": [
+          {
+            "opponent": "81' MBEUMO",
+            "result": "1"
+          },
+          {
+            "opponent": "FULL TIME",
+            "result": "2–1"
+          }
+        ]
+      },
+      "sources": [
+        "https://www.cpfc.co.uk/news/match-reports/report-highlights-crystal-palace-manchester-united-december-2026/"
+      ],
+      "verified_at": "2026-12-15T06:24:05+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "The numbers tell the story",
+      "visual_text": "64% POSSESSION • 25 SHOTS • 10 CORNERS",
+      "narration": "The contrast is striking: United had 64 per cent possession and ten corners, but Palace were more clinical, scoring twice from their limited opportunities. ",
+      "visual": {
+        "kind": "results",
+        "headline": "MORE BALL. NO WIN.",
+        "results": [
+          {
+            "opponent": "MAN UNITED POSSESSION",
+            "score": "64%"
+          },
+          {
+            "opponent": "MAN UNITED SHOTS",
+            "score": "25"
+          },
+          {
+            "opponent": "PALACE GOALS",
+            "score": "2"
+          }
+        ]
+      },
+      "sources": [
+        "https://www.cpfc.co.uk/news/match-reports/report-highlights-crystal-palace-manchester-united-december-2026/"
+      ],
+      "verified_at": "2026-12-15T06:24:05+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "A first win under Frank",
+      "visual_text": "FIRST LEAGUE WIN • LEVEL ON POINTS",
+      "narration": "It was Palace’s first Premier League win under Thomas Frank, and it moved them level on points with United. So what mattered more: Palace’s counter-attacks, or United’s failure to turn possession into goals?",
+      "visual": {
+        "kind": "debate",
+        "headline": "WHAT DECIDED IT?",
+        "left_label": "PALACE'S TRANSITIONS",
+        "right_label": "UNITED'S WASTE"
+      },
+      "sources": [
+        "https://www.cpfc.co.uk/news/match-reports/report-highlights-crystal-palace-manchester-united-december-2026/",
+        "https://www.premierleague.com/en/news/4794059/key-talking-points-from-sundays-premier-league-matches"
+      ],
+      "verified_at": "2026-12-15T06:24:05+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    }
+  ],
+  "story_angle": "Crystal Palace beat Manchester United despite having only 36 per cent possession; Mateta's brace, Osorio's transitions and Henderson's late saves explain the upset.",
+  "verified_at": "2026-12-15T06:24:05+00:00",
+  "verified_timezone": "Europe/London",
+  "sources": [
+    {
+      "role": "primary",
+      "name": "Crystal Palace — Match report: Palace earn precious win over Manchester United",
+      "url": "https://www.cpfc.co.uk/news/match-reports/report-highlights-crystal-palace-manchester-united-december-2026/",
+      "published_at": "2026-12-13"
+    },
+    {
+      "role": "primary",
+      "name": "Premier League — Key talking points from Sunday's matches",
+      "url": "https://www.premierleague.com/en/news/4794059/key-talking-points-from-sundays-premier-league-matches",
+      "published_at": "2026-12-13"
+    }
+  ],
+  "confirmed_facts": [
+    "Crystal Palace beat Manchester United 2–1 on 13 December 2026.",
+    "Jean-Philippe Mateta scored twice, in the 35th and 59th minutes.",
+    "Bryan Mbeumo scored Manchester United's goal in the 81st minute.",
+    "Crystal Palace recorded 36 per cent possession; Manchester United recorded 64 per cent, 25 shots and ten corners.",
+    "The win was Crystal Palace's first Premier League victory under Thomas Frank and moved them level on points with Manchester United."
+  ],
+  "editorial_caveats": [
+    "Tactical interpretation is analysis, not a measured tracking-data claim.",
+    "All visuals are original animated motion graphics, illustrative and not match footage."
+  ],
+  "rights": {
+    "video_visuals": "Original procedural football motion graphics; no broadcast footage, club crests, player likenesses or third-party images.",
+    "music": "Original procedural synth bed generated by renderer.",
+    "narration": {
+      "model": "Kokoro-82M",
+      "voice": "bf_emma",
+      "license": "Apache-2.0"
+    }
+  },
+  "render_requirements": {
+    "target_duration_seconds": [
+      60,
+      75
+    ],
+    "minimum_duration_seconds": 60,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "scene_visuals": "Six distinct original animated layouts: opening possession-v-result contrast, goal timeline, transition pitch diagram, late-pressure timeline, statistical comparison, debate payoff.",
+    "captions": "Word-timed lower-third ASS captions; inspect timing and readability.",
+    "audio": "British-English Kokoro narration with original low-volume procedural synth bed.",
+    "editorial_review_required": true,
+    "publish_only_after_actual_mp4_inspection": true,
+    "caption_punctuation_spacing": "No spaces before punctuation."
+  },
+  "production_note": "Timely tactical story about Palace's 2–1 win over Manchester United on 13 December 2026. Facts checked against the club match report and Premier League analysis; inspect the actual MP4 before scheduling.",
+  "render_revision": "palace-united-possession-control-v1"
+}
