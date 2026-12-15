@@ -1,0 +1,112 @@
+{
+  "title": "Fortnite Reload Doomsday: Two Sides, One Island",
+  "category": "FORTNITE RELOAD UPDATE",
+  "platform": "tiktok",
+  "channel": "@prime_pas",
+  "visual_mode": "animated_fortnite_infinite_run_v1",
+  "voice_speed": 0.8,
+  "narration": "Fortnite Reload gets a new island on 17 December, and the first decision is simple: which side are you backing? Epic has announced a Doomsday takeover. On Starter Island, players choose between the Avengers and Doctor Doom. Your selection determines which side you support throughout the match. The island brings back Castle Doom, Doomstadt and the Raft, while adding the X-Mansion as a new point of interest. Familiar places meet a fresh destination. At the start of a match, players are paired with a rival. Their side builds a shared score through that rivalry, giving the match a team objective. The first side to reach its goal unlocks side-specific chests across the map. Both teams therefore have a reason to watch the shared score, not only their own progress. The update begins on 17 December. Epic has confirmed the team system and locations, but the full experience is best judged once players can explore it. Which side would you choose?",
+  "scenes": [
+    {
+      "title": "RELOAD GETS A DOOMSDAY TAKEOVER",
+      "visual_text": "A NEW MARVEL-THEMED ISLAND ARRIVES 17 DECEMBER",
+      "narration": "Fortnite Reload gets a new island on 17 December, and the first decision is simple: which side are you backing? Epic has announced a Doomsday takeover.",
+      "visual": {
+        "kind": "hook",
+        "headline": "DOOMSDAY ARRIVES 17 DECEMBER"
+      }
+    },
+    {
+      "title": "CHOOSE YOUR SIDE",
+      "visual_text": "AVENGERS OR DOCTOR DOOM",
+      "narration": "On Starter Island, players choose between the Avengers and Doctor Doom. Your selection determines which side you support throughout the match.",
+      "visual": {
+        "kind": "portal",
+        "headline": "TWO SIDES. ONE MATCH."
+      }
+    },
+    {
+      "title": "FOUR LOCATIONS TO KNOW",
+      "visual_text": "CASTLE DOOM • DOOMSTADT • THE RAFT • X-MANSION",
+      "narration": "The island brings back Castle Doom, Doomstadt and the Raft, while adding the X-Mansion as a new point of interest. Familiar places meet a fresh destination.",
+      "visual": {
+        "kind": "barrier_bay",
+        "headline": "A FAMILIAR MAP WITH A NEW POI"
+      }
+    },
+    {
+      "title": "YOUR RIVAL MATTERS",
+      "visual_text": "PLAYERS ARE PAIRED WITH A RIVAL",
+      "narration": "At the start of a match, players are paired with a rival. Their side builds a shared score through that rivalry, giving the match a team objective.",
+      "visual": {
+        "kind": "shockwave",
+        "headline": "A TEAM SCORE SHAPES THE MATCH"
+      }
+    },
+    {
+      "title": "SIDE-SPECIFIC REWARDS",
+      "visual_text": "REACH THE GOAL TO UNLOCK YOUR SIDE'S CHESTS",
+      "narration": "The first side to reach its goal unlocks side-specific chests across the map. Both teams therefore have a reason to watch the shared score, not only their own progress.",
+      "visual": {
+        "kind": "victory",
+        "headline": "THE FIRST SIDE TO THE GOAL UNLOCKS CHESTS"
+      }
+    },
+    {
+      "title": "WHO ARE YOU BACKING?",
+      "visual_text": "AVENGERS OR DOCTOR DOOM?",
+      "narration": "The update begins on 17 December. Epic has confirmed the team system and locations, but the full experience is best judged once players can explore it. Which side would you choose?",
+      "visual": {
+        "kind": "verdict",
+        "headline": "PICK YOUR SIDE"
+      }
+    }
+  ],
+  "story_angle": "Factual explainer of Epic's December 14 Fortnite Reload Doomsday announcement, focused on side selection, map locations and shared team scoring. Distinct from the previous Barrier Bay Storm explainer; no rumours, purchases, dangerous challenges or gameplay footage.",
+  "verified_at": "2026-12-15T06:37:50+00:00",
+  "verified_timezone": "Europe/London",
+  "sources": [
+    {
+      "role": "primary",
+      "name": "Epic Games — Doomsday Descends into Fortnite Reload",
+      "published_at": "2026-12-14",
+      "url": "https://www.fortnite.com/news/doomsday-descends-into-fortnite-reload"
+    }
+  ],
+  "confirmed_facts": [
+    "Epic says the Doomsday Reload update begins December 17, 2026.",
+    "Players choose to support the Avengers or Doctor Doom when entering Starter Island.",
+    "Players are paired with a rival and contribute to their side's score; the first side to reach its goal unlocks side-specific chests.",
+    "The island includes Castle Doom, Doomstadt, the Raft and the new X-Mansion POI."
+  ],
+  "editorial_caveats": [
+    "Do not describe combat equipment or gear.",
+    "Do not claim exact scoring values, match duration or balancing details; Epic's announcement does not specify them.",
+    "Procedural visuals are illustrative diagrams, not actual gameplay or an accurate in-game map."
+  ],
+  "rights": {
+    "video_visuals": "Original procedural animation from render/animated_fortnite_infinite_run.py. Abstract map-route, side-selection portal, stylised landscape, top-down island radar, victory crest and choice scenes. No gameplay capture, screenshots, character likenesses, logos or third-party images.",
+    "music": "Original procedural ambient synth bed generated in render/render_video.py; no third-party recording or copyrighted track.",
+    "narration": {
+      "model": "Kokoro-82M",
+      "voice": "bf_emma",
+      "license": "Apache-2.0"
+    }
+  },
+  "render_requirements": {
+    "target_duration_seconds": [
+      65,
+      75
+    ],
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "scene_visuals": "Six distinct animated illustrative scenes with motion relevant to narration; not gameplay. Reject if generic or misleading.",
+    "captions": "Word-timed ASS lower-third captions; inspect timing, readability, punctuation and safe margins.",
+    "audio": "British-English narration with original low-volume procedural synth bed.",
+    "editorial_review_required": true,
+    "publish_only_after_actual_mp4_inspection": true
+  },
+  "production_note": "December 15 run. Official Reload Doomsday update announced December 14. Metricool TikTok history and scheduled posts checked; latest returned published TikTok row was December 9; no scheduled posts returned for December 15–23. YouTube is explicitly excluded.",
+  "render_revision": "reload-doomsday-side-choice-map-illustration-v1"
+}
