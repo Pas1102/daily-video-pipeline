@@ -1,0 +1,207 @@
+{
+  "title": "Crystal Palace v Sunderland: The Midfield Problem Before a Semi-Final Place",
+  "category": "FOOTBALL CARABAO CUP MATCH PREVIEW",
+  "platform": "youtube",
+  "channel": "@prime_pas",
+  "visual_mode": "animated_football_story_v1",
+  "voice_speed": 0.9,
+  "narration": "One place in the Carabao Cup semi-finals is on the line tonight. Crystal Palace host Sunderland at Selhurst Park, with kick-off at half past seven. Palace arrive after beating Manchester United in the league, while Sunderland come off a draw with Nottingham Forest. The recent form is close: Palace's last five reads draw, win, draw, win, win. Sunderland's reads draw, defeat, draw, win, win. But the team news gives this tie a clear subplot. Sunderland boss Régis Le Bris has confirmed Granit Xhaka and Enzo Le Fée are unavailable, and Alan Browne is also out after an ankle injury in training. That leaves Sunderland with fewer midfield options, although Le Bris says he will keep a strong core and use players outside the Europa League squad. Palace have home advantage, but cup ties can turn on one moment. Watch the midfield battle: can Sunderland cope without those options, or can Palace turn home momentum into a semi-final place?",
+  "scenes": [
+    {
+      "title": "A semi-final place at stake",
+      "visual_text": "PALACE v SUNDERLAND • 19:30",
+      "narration": "One place in the Carabao Cup semi-finals is on the line tonight. Crystal Palace host Sunderland at Selhurst Park, with kick-off at half past seven. ",
+      "visual": {
+        "kind": "opening",
+        "headline": "ONE STEP FROM WEMBLEY?",
+        "left_label": "CRYSTAL PALACE",
+        "right_label": "SUNDERLAND"
+      },
+      "sources": [
+        "https://www.cpfc.co.uk/match/2699433/men/league-cup/2026-27/crystal-palace-vs-sunderland-2026-12-16/"
+      ],
+      "verified_at": "2026-12-16T06:43:15+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "The recent momentum",
+      "visual_text": "PALACE W W • SUNDERLAND W W",
+      "narration": "Palace arrive after beating Manchester United in the league, while Sunderland come off a draw with Nottingham Forest. The recent form is close: Palace's last five reads draw, win, draw, win, win. ",
+      "visual": {
+        "kind": "formline",
+        "headline": "TWO SIDES WITH MOMENTUM",
+        "form": [
+          {
+            "opponent": "PALACE",
+            "result": "D"
+          },
+          {
+            "opponent": "PALACE",
+            "result": "W"
+          },
+          {
+            "opponent": "PALACE",
+            "result": "D"
+          },
+          {
+            "opponent": "PALACE",
+            "result": "W"
+          },
+          {
+            "opponent": "PALACE",
+            "result": "W"
+          }
+        ]
+      },
+      "sources": [
+        "https://www.cpfc.co.uk/match/2699433/men/league-cup/2026-27/crystal-palace-vs-sunderland-2026-12-16/",
+        "https://www.cpfc.co.uk/news/match-reports/report-highlights-crystal-palace-manchester-united-december-2026/"
+      ],
+      "verified_at": "2026-12-16T06:43:15+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "Sunderland's form",
+      "visual_text": "SUNDERLAND: D L D W W",
+      "narration": "Sunderland's reads draw, defeat, draw, win, win. ",
+      "visual": {
+        "kind": "fixture",
+        "headline": "SUNDERLAND'S LAST FIVE",
+        "left_label": "D L D W W",
+        "right_label": "CUP TEST"
+      },
+      "sources": [
+        "https://www.cpfc.co.uk/match/2699433/men/league-cup/2026-27/crystal-palace-vs-sunderland-2026-12-16/"
+      ],
+      "verified_at": "2026-12-16T06:43:15+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "Midfield absences",
+      "visual_text": "XHAKA • LE FÉE • BROWNE OUT",
+      "narration": "But the team news gives this tie a clear subplot. Sunderland boss Régis Le Bris has confirmed Granit Xhaka and Enzo Le Fée are unavailable, and Alan Browne is also out after an ankle injury in training. ",
+      "visual": {
+        "kind": "results",
+        "headline": "THREE MIDFIELD OPTIONS OUT",
+        "results": [
+          {
+            "opponent": "GRANIT XHAKA",
+            "score": "OUT"
+          },
+          {
+            "opponent": "ENZO LE FÉE",
+            "score": "OUT"
+          },
+          {
+            "opponent": "ALAN BROWNE",
+            "score": "OUT"
+          }
+        ]
+      },
+      "sources": [
+        "https://www.premierleague.com/en/news/4796618/le-bris-injury-update-and-carabao-cup-quarter-final-preview"
+      ],
+      "verified_at": "2026-12-16T06:43:15+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "Le Bris's selection challenge",
+      "visual_text": "FEWER MIDFIELD OPTIONS",
+      "narration": "That leaves Sunderland with fewer midfield options, although Le Bris says he will keep a strong core and use players outside the Europa League squad. ",
+      "visual": {
+        "kind": "tactics",
+        "headline": "HOW DOES SUNDERLAND ADAPT?"
+      },
+      "sources": [
+        "https://www.premierleague.com/en/news/4796618/le-bris-injury-update-and-carabao-cup-quarter-final-preview"
+      ],
+      "verified_at": "2026-12-16T06:43:15+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "The key battle",
+      "visual_text": "MIDFIELD BATTLE • SEMI-FINAL PLACE",
+      "narration": "Palace have home advantage, but cup ties can turn on one moment. Watch the midfield battle: can Sunderland cope without those options, or can Palace turn home momentum into a semi-final place?",
+      "visual": {
+        "kind": "closing",
+        "headline": "WHO TAKES THE NEXT STEP?",
+        "left_label": "PALACE AT HOME",
+        "right_label": "SUNDERLAND'S RESPONSE"
+      },
+      "sources": [
+        "https://www.cpfc.co.uk/match/2699433/men/league-cup/2026-27/crystal-palace-vs-sunderland-2026-12-16/",
+        "https://www.premierleague.com/en/news/4796618/le-bris-injury-update-and-carabao-cup-quarter-final-preview"
+      ],
+      "verified_at": "2026-12-16T06:43:15+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    }
+  ],
+  "story_angle": "A matchday preview built around Sunderland's confirmed midfield absences and the selection challenge for Régis Le Bris, without predicting the result.",
+  "verified_at": "2026-12-16T06:43:15+00:00",
+  "verified_timezone": "Europe/London",
+  "sources": [
+    {
+      "role": "primary",
+      "name": "Crystal Palace — official match page",
+      "url": "https://www.cpfc.co.uk/match/2699433/men/league-cup/2026-27/crystal-palace-vs-sunderland-2026-12-16/",
+      "published_at": "2026-12-16"
+    },
+    {
+      "role": "primary",
+      "name": "Premier League — Le Bris injury update and Carabao Cup quarter-final preview",
+      "url": "https://www.premierleague.com/en/news/4796618/le-bris-injury-update-and-carabao-cup-quarter-final-preview",
+      "published_at": "2026-12-15"
+    },
+    {
+      "role": "primary",
+      "name": "Crystal Palace — report: win over Manchester United",
+      "url": "https://www.cpfc.co.uk/news/match-reports/report-highlights-crystal-palace-manchester-united-december-2026/",
+      "published_at": "2026-12-13"
+    }
+  ],
+  "confirmed_facts": [
+    "Crystal Palace host Sunderland at Selhurst Park in the Carabao Cup quarter-final on 16 December 2026, kick-off 19:30 GMT.",
+    "Palace's displayed recent form is D-W-D-W-W; Sunderland's is D-L-D-W-W.",
+    "Sunderland manager Régis Le Bris confirmed Granit Xhaka and Enzo Le Fée are unavailable for the quarter-final.",
+    "Le Bris also confirmed Alan Browne is unavailable after an ankle injury in training.",
+    "Le Bris said some first-team players not included in the Europa League squad would get minutes."
+  ],
+  "editorial_caveats": [
+    "The midfield-battle angle is analysis, not a claim that Sunderland cannot compete.",
+    "No predicted score or confirmed Palace line-up is stated.",
+    "All visuals are original illustrative motion graphics, not match footage."
+  ],
+  "rights": {
+    "video_visuals": "Original procedural motion graphics; no broadcast footage, club crests, player likenesses or third-party images.",
+    "music": "Original procedural synth bed generated by renderer.",
+    "narration": {
+      "model": "Kokoro-82M",
+      "voice": "bf_emma",
+      "license": "Apache-2.0"
+    }
+  },
+  "render_requirements": {
+    "target_duration_seconds": [
+      60,
+      75
+    ],
+    "minimum_duration_seconds": 60,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "scene_visuals": "Six distinct animated layouts: split fixture opener, recent form strip, fixture clock, confirmed absences statistic stack, tactical midfield diagram, two-lane closing question.",
+    "captions": "Word-timed lower-third ASS captions; inspect timing, contrast and readability.",
+    "audio": "British-English Kokoro narration with original low-volume procedural synth bed.",
+    "editorial_review_required": true,
+    "publish_only_after_actual_mp4_inspection": true,
+    "caption_punctuation_spacing": "No spaces before punctuation."
+  },
+  "production_note": "Matchday Carabao Cup quarter-final preview. Team news checked against the Premier League's published update quoting Sunderland head coach Régis Le Bris; fixture and recent form checked against Crystal Palace's official match page. Verify all visuals and audio before scheduling.",
+  "render_revision": "palace-sunderland-midfield-preview-v1"
+}
