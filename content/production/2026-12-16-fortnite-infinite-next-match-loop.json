@@ -108,6 +108,6 @@
     "editorial_review_required": true,
     "publish_only_after_actual_mp4_inspection": true
   },
-  "production_note": "December 16 Fortnite-only production. Epic's official Fortnite Infinite update used as primary source. Recent packages on Dec 14 and Dec 15 were checked; this is a different mechanic/story angle. Metricool scheduled TikTok posts checked for Dec 16–24; no scheduled posts were returned. YouTube and football packages are excluded.",
+  "production_note": "December 16 Fortnite-only production. Epic's official Fortnite Infinite update used as primary source. Recent packages on Dec 14 and Dec 15 were checked; this is a different mechanic/story angle. Metricool scheduled TikTok posts checked for Dec 16–24; no scheduled posts were returned. YouTube and football packages are excluded. Renderer dependency repair: cloud workflow now pins PyTorch 2.5.1+cpu for Kokoro compatibility; rerender triggered after this fix.",
   "render_revision": "infinite-win-to-next-match-loop-v1"
 }
