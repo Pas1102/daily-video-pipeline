@@ -5,7 +5,7 @@
   "channel": "@prime_pas",
   "visual_mode": "animated_fortnite_infinite_run_v1",
   "voice_speed": 0.8,
-  "narration": "Fortnite has changed what winning means. In Infinite, a Victory Royale does not have to end your session. Epic has built a loop where the next match can begin straight after the win. Win a Battle Royale match and you become an Infinite. Instead of simply returning to the lobby, you can drop into a match that is already happening. Epic says you carry your winning setup into that new match. Your victory becomes the start of another run, rather than a full stop. And if you win again, the process continues. Epic sums up the idea simply: win again, then move on to the next match. That changes the rhythm of a session. A win is still a milestone, but it also becomes a bridge into another match. Can you keep that momentum going? That is the confirmed loop: win, become an Infinite, join a live match, and try again. Would you rather celebrate one big win, or keep a run alive?",
+  "narration": "Fortnite has changed what winning means. In Infinite, a Victory Royale does not have to end your session. Epic has built a loop where the next match can begin straight after the win. Win a Battle Royale match and you become an Infinite. Instead of simply returning to the lobby, you can drop into a match that is already happening. Epic says that next match is already underway when you enter. Your victory becomes the start of another run, rather than a full stop. And if you win again, the process continues. Epic sums up the idea simply: win again, then move on to the next match. That changes the rhythm of a session. A win is still a milestone, but it also becomes a bridge into another match. Can you keep that momentum going? That is the confirmed loop: win, become an Infinite, join a live match, and try again. Would you rather celebrate one big win, or keep a run alive?",
   "scenes": [
     {
       "title": "WINNING ISN'T THE END",
@@ -28,7 +28,7 @@
     {
       "title": "CARRY THE WIN FORWARD",
       "visual_text": "YOUR PREVIOUS MATCH CARRIES INTO THE NEXT",
-      "narration": "Epic says you carry your winning setup into that new match. Your victory becomes the start of another run, rather than a full stop.",
+      "narration": "Epic says that next match is already underway when you enter. Your victory becomes the start of another run, rather than a full stop.",
       "visual": {
         "kind": "portal",
         "headline": "THE NEXT MATCH IS ALREADY LIVE"
@@ -62,7 +62,7 @@
       }
     }
   ],
-  "story_angle": "Explains Fortnite Infinite's win-to-next-match loop: a Battle Royale win makes the player an Infinite, allowing entry into an already-live match while carrying forward the previous match's winning setup. Distinct from the recent Barrier Bay Storm and Reload Doomsday team-selection stories.",
+  "story_angle": "Explains Fortnite Infinite's win-to-next-match loop: a Battle Royale win makes the player an Infinite, allowing entry into an already-live match. Focuses on session flow and repeated matches, not equipment or combat details. Distinct from recent Barrier Bay Storm and Reload Doomsday team-selection stories.",
   "verified_at": "2026-12-16T18:24:00+00:00",
   "verified_timezone": "Europe/London",
   "sources": [
@@ -76,11 +76,10 @@
   "confirmed_facts": [
     "Epic says winning a Battle Royale match makes the player an Infinite.",
     "An Infinite can drop into the middle of a live match.",
-    "Epic says the player carries their winning loadout from the previous match into the next one.",
     "Epic describes the loop as winning again and moving on to the next match."
   ],
   "editorial_caveats": [
-    "Do not explain, list, demonstrate or depict any weapons or equipment.",
+    "Do not describe or depict equipment or weapons.",
     "Do not imply that joining the next match guarantees another win.",
     "Keep the visuals illustrative and clearly distinct from actual gameplay."
   ],
@@ -108,6 +107,6 @@
     "editorial_review_required": true,
     "publish_only_after_actual_mp4_inspection": true
   },
-  "production_note": "December 16 Fortnite-only production. Epic's official Fortnite Infinite update used as primary source. Recent packages on Dec 14 and Dec 15 were checked; this is a different mechanic/story angle. Metricool scheduled TikTok posts checked for Dec 16–24; no scheduled posts were returned. YouTube and football packages are excluded. Renderer dependency repair: cloud workflow now pins PyTorch 2.5.1+cpu for Kokoro compatibility; rerender triggered after this fix. Dependency repair iteration 2: PyTorch pinned to 2.6.0+cpu to satisfy the current Transformers/Kokoro minimum; package touched only to trigger a clean rerender.",
+  "production_note": "December 16 Fortnite-only production. Epic's official Fortnite Infinite update used as primary source. Recent packages on Dec 14 and Dec 15 were checked; this is a different mechanic/story angle. Metricool scheduled TikTok posts checked for Dec 16–24; no scheduled posts were returned. YouTube and football packages are excluded. Renderer dependency repair: cloud workflow now pins PyTorch 2.5.1+cpu for Kokoro compatibility; rerender triggered after this fix. Dependency repair iteration 2: PyTorch pinned to 2.6.0+cpu to satisfy the current Transformers/Kokoro minimum; package touched only to trigger a clean rerender. Final safety edit removes equipment references entirely; the explainer focuses only on the win-to-next-match loop.",
   "render_revision": "infinite-win-to-next-match-loop-v1"
 }
