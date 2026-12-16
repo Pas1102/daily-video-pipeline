@@ -1,0 +1,113 @@
+{
+  "title": "Fortnite Infinite: Winning Is Now the Start of Your Next Match",
+  "category": "FORTNITE INFINITE SEASON UPDATE",
+  "platform": "tiktok",
+  "channel": "@prime_pas",
+  "visual_mode": "animated_fortnite_infinite_run_v1",
+  "voice_speed": 0.8,
+  "narration": "Fortnite has changed what winning means. In the new Infinite season, a Victory Royale does not have to be the end of your session. Epic has built a loop where the next match can begin straight after the win. Here is the key mechanic. Win a Battle Royale match and you become an Infinite. Instead of simply returning to the lobby, you can drop into a match that is already happening. Epic says you carry the winning setup from your previous match into that new one. So the victory becomes the start of another run, rather than a full stop. And if you win again, the process continues. Epic describes it as win again, then move on to the next match. That is the central idea behind the season's name. This changes the rhythm of a session. A win is still a milestone, but it also becomes a bridge into another match. The challenge is whether you can keep that momentum going. That is the confirmed Infinite loop: win, become an Infinite, join a live match, and try again. Would you rather celebrate one big win, or keep a winning run alive?",
+  "scenes": [
+    {
+      "title": "WINNING ISN'T THE END",
+      "visual_text": "A VICTORY CAN START ANOTHER RUN",
+      "narration": "Fortnite has changed what winning means. In the new Infinite season, a Victory Royale does not have to be the end of your session. Epic has built a loop where the next match can begin straight after the win.",
+      "visual": {
+        "kind": "hook",
+        "headline": "WHAT IF THE WIN IS ONLY THE BEGINNING?"
+      }
+    },
+    {
+      "title": "BECOME AN INFINITE",
+      "visual_text": "WIN A MATCH • ENTER THE NEXT",
+      "narration": "Here is the key mechanic. Win a Battle Royale match and you become an Infinite. Instead of simply returning to the lobby, you can drop into a match that is already happening.",
+      "visual": {
+        "kind": "victory",
+        "headline": "A WIN TURNS YOU INTO AN INFINITE"
+      }
+    },
+    {
+      "title": "CARRY THE WIN FORWARD",
+      "visual_text": "YOUR PREVIOUS MATCH CARRIES INTO THE NEXT",
+      "narration": "Epic says you carry the winning setup from your previous match into that new one. So the victory becomes the start of another run, rather than a full stop.",
+      "visual": {
+        "kind": "portal",
+        "headline": "THE NEXT MATCH IS ALREADY LIVE"
+      }
+    },
+    {
+      "title": "THE LOOP CONTINUES",
+      "visual_text": "WIN AGAIN • MOVE ON AGAIN",
+      "narration": "And if you win again, the process continues. Epic describes it as win again, then move on to the next match. That is the central idea behind the season's name.",
+      "visual": {
+        "kind": "barrier_bay",
+        "headline": "THERE IS ALWAYS ANOTHER MATCH"
+      }
+    },
+    {
+      "title": "A DIFFERENT SESSION RHYTHM",
+      "visual_text": "ONE WIN BECOMES THE NEXT CHALLENGE",
+      "narration": "This changes the rhythm of a session. A win is still a milestone, but it also becomes a bridge into another match. The challenge is whether you can keep that momentum going.",
+      "visual": {
+        "kind": "shockwave",
+        "headline": "CAN YOU KEEP THE RUN GOING?"
+      }
+    },
+    {
+      "title": "WOULD YOU KEEP PLAYING?",
+      "visual_text": "ONE BIG WIN OR A WINNING RUN?",
+      "narration": "That is the confirmed Infinite loop: win, become an Infinite, join a live match, and try again. Would you rather celebrate one big win, or keep a winning run alive?",
+      "visual": {
+        "kind": "verdict",
+        "headline": "HOW LONG WOULD YOUR RUN LAST?"
+      }
+    }
+  ],
+  "story_angle": "Explains Fortnite Infinite's win-to-next-match loop: a Battle Royale win makes the player an Infinite, allowing entry into an already-live match while carrying forward the previous match's winning setup. Distinct from the recent Barrier Bay Storm and Reload Doomsday team-selection stories.",
+  "verified_at": "2026-12-16T18:24:00+00:00",
+  "verified_timezone": "Europe/London",
+  "sources": [
+    {
+      "role": "primary",
+      "name": "Epic Games — Fortnite Infinite: Victory Is Only the Beginning",
+      "published_at": "2026-12-05",
+      "url": "https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning"
+    }
+  ],
+  "confirmed_facts": [
+    "Epic says winning a Battle Royale match makes the player an Infinite.",
+    "An Infinite can drop into the middle of a live match.",
+    "Epic says the player carries their winning loadout from the previous match into the next one.",
+    "Epic describes the loop as winning again and moving on to the next match."
+  ],
+  "editorial_caveats": [
+    "Do not explain, list, demonstrate or depict any weapons or equipment.",
+    "Do not imply that joining the next match guarantees another win.",
+    "Keep the visuals illustrative and clearly distinct from actual gameplay."
+  ],
+  "rights": {
+    "video_visuals": "Original procedural animation authored in render/animated_fortnite_infinite_run.py. Six distinct moving scenes using abstract victory, transition portal, island environment, shockwave and choice compositions. No gameplay capture, screenshots, character likenesses, logos or third-party images.",
+    "music": "Original procedural synth bed generated in render/render_video.py; no third-party recording or copyrighted track.",
+    "narration": {
+      "model": "Kokoro-82M",
+      "voice": "bf_emma",
+      "license": "Apache-2.0"
+    }
+  },
+  "render_requirements": {
+    "target_duration_seconds": [
+      65,
+      75
+    ],
+    "minimum_duration_seconds": 60,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "scene_visuals": "Six distinct original moving scenes with scene-specific motion, transitions and parallax; no static-card sequence. No weapon or equipment depictions.",
+    "captions": "Word-timed ASS captions in lower third; inspect timing, readability, punctuation and safe margins.",
+    "audio": "British-English Kokoro narration and original low-volume procedural synth bed.",
+    "editorial_review_required": true,
+    "publish_only_after_actual_mp4_inspection": true
+  },
+  "production_note": "December 16 Fortnite-only production. Epic's official Fortnite Infinite update used as primary source. Recent packages on Dec 14 and Dec 15 were checked; this is a different mechanic/story angle. Metricool scheduled TikTok posts checked for Dec 16–24; no scheduled posts were returned. YouTube and football packages are excluded.",
+  "render_revision": "infinite-win-to-next-match-loop-v1"
+}
