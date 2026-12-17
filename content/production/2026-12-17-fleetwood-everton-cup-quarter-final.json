@@ -184,6 +184,6 @@
     "publish_only_after_actual_mp4_inspection": true,
     "caption_punctuation_spacing": "No spaces before punctuation."
   },
-  "production_note": "Second-pass edit after actual MP4 review: cup-route comparison is attributed by team, Moyes touchline-ban scene now includes the official uncertainty over whether Alan Irvine or Billy McKinlay will take the touchline role, and the final question is shortened for more even scene pacing. Re-render and inspect the actual MP4 before scheduling.",
-  "render_revision": "fleetwood-everton-preview-v4-balanced-scene-pacing"
+  "production_note": "Final production candidate after QA: the first MP4 exposed an ambiguous cup-route graphic and uneven scene timing; the v4 package corrected those. The shared renderer now lazily imports platform-specific animation modules so unrelated Fortnite syntax faults cannot block the YouTube renderer. Re-render this YouTube package and inspect the new MP4 and QA report before scheduling.",
+  "render_revision": "fleetwood-everton-preview-v5-youtube-import-isolation"
 }

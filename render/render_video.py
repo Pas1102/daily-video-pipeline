@@ -4,19 +4,7 @@ import argparse, json, math, os, re, shutil, subprocess, sys, urllib.request
 from pathlib import Path
 from urllib.parse import urlparse
 from PIL import Image, ImageDraw, ImageFont
-from animated_fortnite import make_animated_scene_video
-from animated_sprite_boosts import make_animated_sprite_scene_video
-from animated_chapter_finale import make_animated_chapter_finale_scene_video
-from animated_uefn_outfits import make_animated_uefn_outfit_scene_video
 from animated_football import make_animated_football_scene_video
-from animated_fortnite_infinite import make_animated_infinite_scene_video
-from animated_fortnite_infinite_run import make_animated_infinite_run_scene_video
-from animated_fortnite_first_person import make_animated_first_person_scene_video
-from animated_fortnite_spritedeck import make_animated_spritedeck_scene_video
-from animated_fortnite_outfit_detail import make_animated_outfit_detail_scene_video
-from animated_fortnite_mobile import make_animated_mobile_scene_video
-from animated_fortnite_winterfest import make_animated_winterfest_scene_video
-from animated_fortnite_update_window import make_animated_update_window_scene_video
 
 W, H, FPS = 1080, 1920, 30
 ROOT = Path(__file__).resolve().parents[1]
@@ -678,30 +666,42 @@ def main():
         scene_duration = scene_durations[i]
         mp4 = work / f"scene-{i+1:02d}.mp4"
         if visual_mode == "animated_fortnite_mobile_tap_v1":
+            from animated_fortnite_mobile import make_animated_mobile_scene_video
             make_animated_mobile_scene_video(scene, i, len(scenes), scene_duration, mp4, data["category"])
         elif visual_mode == "animated_fortnite_first_person_v1":
+            from animated_fortnite_first_person import make_animated_first_person_scene_video
             make_animated_first_person_scene_video(scene, i, len(scenes), scene_duration, mp4, data["category"])
         elif visual_mode == "animated_fortnite_perception_v1":
+            from animated_fortnite import make_animated_scene_video
             make_animated_scene_video(scene, i, len(scenes), scene_duration, mp4, data["category"])
         elif visual_mode == "animated_sprite_boosts_v1":
+            from animated_sprite_boosts import make_animated_sprite_scene_video
             make_animated_sprite_scene_video(scene, i, len(scenes), scene_duration, mp4, data["category"])
         elif visual_mode == "animated_fortnite_infinite_v1":
+            from animated_fortnite_infinite import make_animated_infinite_scene_video
             make_animated_infinite_scene_video(scene, i, len(scenes), scene_duration, mp4, data["category"])
         elif visual_mode == "animated_fortnite_infinite_run_v1":
+            from animated_fortnite_infinite_run import make_animated_infinite_run_scene_video
             make_animated_infinite_run_scene_video(scene, i, len(scenes), scene_duration, mp4, data["category"])
         elif visual_mode == "animated_fortnite_spritedeck_v1":
+            from animated_fortnite_spritedeck import make_animated_spritedeck_scene_video
             make_animated_spritedeck_scene_video(scene, i, len(scenes), scene_duration, mp4, data["category"])
         elif visual_mode == "animated_fortnite_outfit_detail_v1":
+            from animated_fortnite_outfit_detail import make_animated_outfit_detail_scene_video
             make_animated_outfit_detail_scene_video(scene, i, len(scenes), scene_duration, mp4, data["category"])
         elif visual_mode == "animated_football_story_v1":
             make_animated_football_scene_video(scene, i, len(scenes), scene_duration, mp4, data["category"])
         elif visual_mode == "animated_fortnite_winterfest_v1":
+            from animated_fortnite_winterfest import make_animated_winterfest_scene_video
             make_animated_winterfest_scene_video(scene, i, len(scenes), scene_duration, mp4, data["category"])
         elif visual_mode == "animated_fortnite_update_window_v1":
+            from animated_fortnite_update_window import make_animated_update_window_scene_video
             make_animated_update_window_scene_video(scene, i, len(scenes), scene_duration, mp4, data["category"])
         elif visual_mode == "animated_chapter_finale_v1":
+            from animated_chapter_finale import make_animated_chapter_finale_scene_video
             make_animated_chapter_finale_scene_video(scene, i, len(scenes), scene_duration, mp4, data["category"])
         elif visual_mode == "animated_uefn_outfits_v1":
+            from animated_uefn_outfits import make_animated_uefn_outfit_scene_video
             make_animated_uefn_outfit_scene_video(scene, i, len(scenes), scene_duration, mp4, data["category"])
         elif visual_mode == "licensed_pexels_football_v1":
             scene_asset_records.append(make_pexels_footage_scene_video(scene, i, len(scenes), scene_duration, mp4, work))
