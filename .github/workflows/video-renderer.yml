@@ -97,7 +97,7 @@ jobs:
               echo "- Python syntax and dependency checks: passed."
               echo "- Unapproved visual-mode safety check: passed."
               echo "- **No production video was rendered in this run.**"
-              echo "- No MP4, QA report, release asset, or Buffer handoff was created."
+              echo "- No MP4, QA report, release asset, or Metricool handoff was created."
               echo ""
               echo "A production package change or explicit workflow dispatch is required for a real render."
             } >> "$GITHUB_STEP_SUMMARY"
