@@ -5,7 +5,7 @@
   "channel": "@prime_pas",
   "visual_mode": "animated_football_story_v1",
   "voice_speed": 0.82,
-  "narration": "Fleetwood have already knocked out last season's Carabao Cup finalists. Can they do it again? Their reward is a home quarter-final under the lights. Tonight, the League Two side host Everton at Highbury Stadium, with kick-off at eight and a semi-final place at stake. The winners reach the last four. Fleetwood's route includes a dramatic penalty shoot-out win over Arsenal after a one-all draw. Everton arrive after beating Preston North End, Wolves and Newcastle. This is more than a routine away tie. Everton assistant manager Alan Irvine says the club will name a strong team. Christian Nørgaard is their only absentee after Achilles surgery, leaving the rest of the squad fit. David Moyes is set to serve a one-match touchline ban tonight. The key question is whether Fleetwood can turn home energy into another giant-killing, or whether Everton's depth and cup focus will carry them through. The semi-final draw follows this tie, so both clubs know exactly what's waiting: one more step towards Wembley.",
+  "narration": "Fleetwood have already knocked out last season's Carabao Cup finalists. Can they do it again? Their reward is a home quarter-final under the lights. Tonight, the League Two side host Everton at Highbury Stadium, with kick-off at eight and a semi-final place at stake. The winners reach the last four. Fleetwood's route includes a dramatic penalty shoot-out win over Arsenal after a one-all draw. Everton arrive after beating Preston North End, Wolves and Newcastle. This is more than a routine away tie. Everton assistant manager Alan Irvine says the club will name a strong team. Christian Nørgaard is their only absentee after Achilles surgery, leaving the rest of the squad fit. David Moyes is set to serve a one-match touchline ban tonight. Irvine said he or Billy McKinlay could take the touchline role. The question is simple: can Fleetwood turn home energy into another giant-killing, or will Everton's depth and cup focus carry them through? The winners move into the semi-finals, with the draw to follow.",
   "scenes": [
     {
       "title": "Fleetwood's next giant test",
@@ -88,10 +88,10 @@
     {
       "title": "A touchline change for Everton",
       "visual_text": "DAVID MOYES • ONE-MATCH TOUCHLINE BAN",
-      "narration": "David Moyes is set to serve a one-match touchline ban tonight.",
+      "narration": "David Moyes is set to serve a one-match touchline ban tonight. Irvine said he or Billy McKinlay could take the touchline role.",
       "visual": {
         "kind": "tactics",
-        "headline": "EVERTON WITHOUT MOYES ON THE TOUCHLINE"
+        "headline": "WHO TAKES THE TOUCHLINE ROLE?"
       },
       "sources": [
         "https://www.evertonfc.com/news/2026/december/16/everton-team-news-carabao-cup-fleetwood/"
@@ -103,7 +103,7 @@
     {
       "title": "Can Fleetwood make it happen again?",
       "visual_text": "GIANT-KILLING OR EVERTON'S CUP QUALITY?",
-      "narration": "The key question is whether Fleetwood can turn home energy into another giant-killing, or whether Everton's depth and cup focus will carry them through. The semi-final draw follows this tie, so both clubs know exactly what's waiting: one more step towards Wembley.",
+      "narration": "The question is simple: can Fleetwood turn home energy into another giant-killing, or will Everton's depth and cup focus carry them through? The winners move into the semi-finals, with the draw to follow.",
       "visual": {
         "kind": "closing",
         "headline": "WHO TAKES THE NEXT STEP?",
@@ -184,6 +184,6 @@
     "publish_only_after_actual_mp4_inspection": true,
     "caption_punctuation_spacing": "No spaces before punctuation."
   },
-  "production_note": "Revised after first MP4 inspection: the cup-route comparison now uses clearly attributed two-team labels, the narration is redistributed across scenes for better pacing, and the touchline-ban segment is concise. Fresh team news is sourced from Everton's 16 December update; fixture and cup progression are sourced from the EFL. Inspect the new MP4 before any scheduling.",
-  "render_revision": "fleetwood-everton-preview-v3-platform-isolated"
+  "production_note": "Second-pass edit after actual MP4 review: cup-route comparison is attributed by team, Moyes touchline-ban scene now includes the official uncertainty over whether Alan Irvine or Billy McKinlay will take the touchline role, and the final question is shortened for more even scene pacing. Re-render and inspect the actual MP4 before scheduling.",
+  "render_revision": "fleetwood-everton-preview-v4-balanced-scene-pacing"
 }
