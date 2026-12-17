@@ -16,6 +16,7 @@ from animated_fortnite_spritedeck import make_animated_spritedeck_scene_video
 from animated_fortnite_outfit_detail import make_animated_outfit_detail_scene_video
 from animated_fortnite_mobile import make_animated_mobile_scene_video
 from animated_fortnite_winterfest import make_animated_winterfest_scene_video
+from animated_fortnite_update_window import make_animated_update_window_scene_video
 
 W, H, FPS = 1080, 1920, 30
 ROOT = Path(__file__).resolve().parents[1]
@@ -560,6 +561,14 @@ def main():
         kinds = [str((scene.get("visual") or {}).get("kind", "")) for scene in scenes]
         if len(set(kinds)) != len(scenes) or any(kind not in allowed for kind in kinds):
             raise SystemExit("Winterfest story requires six distinct original animated scenes.")
+    elif visual_mode == "animated_fortnite_update_window_v1":
+        rights = data.get("rights") or {}
+        if rights.get("video_visuals") is None or rights.get("music") is None:
+            raise SystemExit("Update-window animation requires explicit original-visual and audio rights declarations.")
+        allowed = {"hook", "status", "timeline", "island", "landmarks", "closing"}
+        kinds = [str((scene.get("visual") or {}).get("kind", "")) for scene in scenes]
+        if len(kinds) != 6 or len(set(kinds)) != 6 or any(kind not in allowed for kind in kinds):
+            raise SystemExit("Update-window story requires six distinct original animated scenes.")
     elif visual_mode == "animated_chapter_finale_v1":
         rights = data.get("rights") or {}
         if rights.get("video_visuals") is None or rights.get("music") is None:
@@ -688,6 +697,8 @@ def main():
             make_animated_football_scene_video(scene, i, len(scenes), scene_duration, mp4, data["category"])
         elif visual_mode == "animated_fortnite_winterfest_v1":
             make_animated_winterfest_scene_video(scene, i, len(scenes), scene_duration, mp4, data["category"])
+        elif visual_mode == "animated_fortnite_update_window_v1":
+            make_animated_update_window_scene_video(scene, i, len(scenes), scene_duration, mp4, data["category"])
         elif visual_mode == "animated_chapter_finale_v1":
             make_animated_chapter_finale_scene_video(scene, i, len(scenes), scene_duration, mp4, data["category"])
         elif visual_mode == "animated_uefn_outfits_v1":
@@ -768,6 +779,8 @@ def main():
         visual_description = "distinct original frame-by-frame football motion-graphic scenes with animated pitch, tactics, form bars and debate layouts; illustrative, not match footage"
     elif visual_mode == "animated_fortnite_winterfest_v1":
         visual_description = "six distinct original animated Winterfest scenes: winter-night hook, December calendar reveal, snowy island and cabin, orbiting wrapped gifts, animated gift opening and closing date timeline; no gameplay, character likenesses, logos or third-party assets"
+    elif visual_mode == "animated_fortnite_update_window_v1":
+        visual_description = "six distinct original moving scenes: update-day calendar, status dashboard, maintenance timeline, abstract island panorama, four landmark silhouettes and check-before-queue reminder; no gameplay, logos, character likenesses or third-party assets"
     elif visual_mode == "animated_chapter_finale_v1":
         visual_description = "six distinct original cinematic animated environments: island rift, opening mega vault, anonymous masked captain, concert stage, reward lineup and event countdown; not gameplay"
     elif visual_mode == "animated_uefn_outfits_v1":
