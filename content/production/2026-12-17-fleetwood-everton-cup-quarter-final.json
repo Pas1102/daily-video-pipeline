@@ -184,6 +184,6 @@
     "publish_only_after_actual_mp4_inspection": true,
     "caption_punctuation_spacing": "No spaces before punctuation."
   },
-  "production_note": "Same-day Carabao Cup quarter-final preview. Fresh team news checked against Everton's 16 December update; tie details and Fleetwood's route checked against EFL and Premier League sources. Recheck match status before scheduling; do not publish after kick-off or if the tie has started.",
-  "render_revision": "fleetwood-everton-preview-v2"
+  "production_note": "Revised after first MP4 inspection: the cup-route comparison now uses clearly attributed two-team labels, the narration is redistributed across scenes for better pacing, and the touchline-ban segment is concise. Fresh team news is sourced from Everton's 16 December update; fixture and cup progression are sourced from the EFL. Inspect the new MP4 before any scheduling.",
+  "render_revision": "fleetwood-everton-preview-v3-platform-isolated"
 }
