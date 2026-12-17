@@ -34,7 +34,7 @@ def frame(scene,t):
     elif k=="status":
         d.rounded_rectangle((65,250,475,665),radius=28,fill=(9,27,43,245),outline=(*c,235),width=5)
         centre(d,290,"FORTNITE STATUS",23,(245,250,255))
-        d.ellipse((112,385,160,433),fill=(*c,255)); d.text((185,382),"OPERATIONAL",font=f(24),fill=(235,250,245))
+        d.ellipse((112,385,160,433),fill=(*c,255)); d.text((185,382),"SCHEDULED",font=f(24),fill=(255,226,173))
         d.line((105,485,435,485),fill=(120,160,174,120),width=3)
         d.text((110,520),"PLANNED MAINTENANCE",font=f(18),fill=(255,219,153))
         x=95+int((t*72)%350); d.line((x,565,x+40,565),fill=(*c,230),width=6)
