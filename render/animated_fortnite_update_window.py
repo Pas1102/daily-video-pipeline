@@ -51,30 +51,40 @@ def frame(scene,t):
         yy=290+((t*.55)%1)*390; d.ellipse((258,yy-10,282,yy+10),fill=(255,255,255,255))
         centre(d,100,"EPIC'S PLANNED WINDOW",21,(255,255,255))
     elif k=="island":
+        # A maintenance pause shown as an original server-status environment.
+        d.rounded_rectangle((145,255,395,700),radius=28,fill=(10,31,48,255),outline=(*c,235),width=5)
+        d.rounded_rectangle((180,305,360,650),radius=18,fill=(18,47,67,255),outline=(160,205,225,130),width=2)
         for i in range(4):
-            x=(i*170+int(t*(11+i*3)))%700-80; y=210+i%2*65
-            d.ellipse((x,y,x+180,y+48),fill=(180,213,245,24))
-        d.polygon([(0,630),(80,510),(165,560),(250,430),(345,535),(440,455),(540,560),(540,960),(0,960)],fill=(31,78,96,255))
-        d.polygon([(0,730),(130,620),(235,700),(350,585),(455,680),(540,620),(540,960),(0,960)],fill=(16,55,75,255))
-        d.arc((80,390,460,720),190,350,fill=(*c,220),width=7)
-        for i in range(5):
-            x=80+i*92+int(8*math.sin(t+i)); y=670+(i%2)*45
-            d.rounded_rectangle((x-22,y-60,x+22,y+5),radius=7,fill=(58+i*8,80+i*7,111+i*5,255),outline=(206,226,255,150),width=2)
-        centre(d,110,"A NEW RELOAD ISLAND",22,(255,255,255))
+            y=365+i*62
+            d.rounded_rectangle((205,y,335,y+30),radius=10,fill=(8,22,38,255),outline=(*c,100),width=2)
+            d.ellipse((220,y+8,238,y+26),fill=(*c,220 if i<int((t*.8)%5) else 65))
+            d.line((255,y+16,315,y+16),fill=(185,213,231,150),width=4)
+        phase=(t*.55)%1
+        x=int(85+370*phase)
+        d.line((85,745,455,745),fill=(110,160,185,120),width=5)
+        d.ellipse((x-12,733,x+12,757),fill=(255,255,255,255),outline=(*c,255),width=3)
+        centre(d,110,"MAINTENANCE PAUSE",22,(255,255,255))
     elif k=="landmarks":
-        names=["ISLAND","MAP","RELOAD","UPDATE"]
-        cols=[(105,143,192,255),(173,115,101,255),(87,137,145,255),(141,119,183,255)]
-        for i in range(4):
-            x=22+i*130; y=635; col=cols[i]
-            if i==0:
-                d.rectangle((x+28,y-150,x+91,y),fill=col); d.polygon([(x+22,y-150),(x+59,y-205),(x+97,y-150)],fill=col)
+        # Four animated status-check steps, not map locations.
+        labels=["CHECK","WAIT","VERIFY","JOIN"]
+        for i,label in enumerate(labels):
+            x=24+i*130; y=390+int(7*math.sin(t*2+i))
+            d.rounded_rectangle((x,y,x+112,y+185),radius=18,fill=(16,35,57,245),outline=(*c,190),width=3)
+            d.ellipse((x+37,y+25,x+75,y+63),outline=(*c,230),width=4)
+            if i==0: d.line((x+46,y+45,x+56,y+55,x+70,y+34),fill=(255,255,255,255),width=4)
             elif i==1:
-                d.rectangle((x+20,y-110,x+105,y),fill=col)
-                for xx in range(x+28,x+102,24): d.rectangle((xx,y-90,xx+12,y-55),fill=(255,220,165,220))
+                d.line((x+49,y+36,x+49,y+52),fill=(255,255,255,255),width=4)
+                d.line((x+63,y+36,x+63,y+52),fill=(255,255,255,255),width=4)
             elif i==2:
-                d.rectangle((x+18,y-90,x+110,y),fill=col)
-                for xx in (x+28,x+60,x+90): d.line((xx,y-90,xx+12,y-165),fill=col,width=9)
+                d.arc((x+45,y+33,x+67,y+55),190,350,fill=(255,255,255,255),width=4)
             else:
+                d.polygon([(x+47,y+34),(x+47,y+56),(x+68,y+45)],fill=(255,255,255,255))
+            ff=f(16); bb=d.textbbox((0,0),label,font=ff); d.text((x+56-(bb[2]-bb[0])/2,y+112),label,font=ff,fill=(245,248,255))
+        q=(t*.35)%1; px=int(24+q*390)
+        d.line((24,625,516,625),fill=(205,225,245,90),width=3)
+        d.ellipse((px-7,618,px+7,632),fill=(255,255,255,255))
+        centre(d,105,"CHECK • WAIT • VERIFY • JOIN",18,(255,255,255))
+    else:
                 d.rectangle((x+18,y-130,x+108,y),fill=col); d.polygon([(x+12,y-130),(x+63,y-185),(x+114,y-130)],fill=col)
             ff=f(11); b=d.textbbox((0,0),names[i],font=ff); d.text((x+65-(b[2]-b[0])/2,y+24),names[i],font=ff,fill=(245,248,255))
         d.line((35,670,505,670),fill=(225,235,250,100),width=3); centre(d,105,"FOUR PLACES TO RECOGNISE",20,(255,255,255))
