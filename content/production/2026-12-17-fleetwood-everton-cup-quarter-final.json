@@ -5,12 +5,12 @@
   "channel": "@prime_pas",
   "visual_mode": "animated_football_story_v1",
   "voice_speed": 0.82,
-  "narration": "Fleetwood have already knocked out last season's Carabao Cup finalists. Can they do it again? Tonight, the League Two side host Everton at Highbury Stadium, with a semi-final place at stake. Everton arrive after beating Preston North End, Wolves and Newcastle to reach the last eight. Fleetwood's route includes a dramatic penalty shoot-out win over Arsenal after a one-all draw. That result makes this more than a routine away tie. Everton assistant manager Alan Irvine says the club will name a strong team, and says Christian Nørgaard is their only absentee after Achilles surgery. There is another twist: David Moyes is set to serve a one-match touchline ban, so Everton will need to manage the game without their manager on the touchline. The key question is whether Fleetwood can turn home energy into another giant-killing, or whether Everton's depth and cup focus will carry them through. The semi-final draw follows this tie, so both clubs know exactly what's waiting: one more step towards Wembley.",
+  "narration": "Fleetwood have already knocked out last season's Carabao Cup finalists. Can they do it again? Their reward is a home quarter-final under the lights. Tonight, the League Two side host Everton at Highbury Stadium, with kick-off at eight and a semi-final place at stake. The winners reach the last four. Fleetwood's route includes a dramatic penalty shoot-out win over Arsenal after a one-all draw. Everton arrive after beating Preston North End, Wolves and Newcastle. This is more than a routine away tie. Everton assistant manager Alan Irvine says the club will name a strong team. Christian Nørgaard is their only absentee after Achilles surgery, leaving the rest of the squad fit. David Moyes is set to serve a one-match touchline ban tonight. The key question is whether Fleetwood can turn home energy into another giant-killing, or whether Everton's depth and cup focus will carry them through. The semi-final draw follows this tie, so both clubs know exactly what's waiting: one more step towards Wembley.",
   "scenes": [
     {
       "title": "Fleetwood's next giant test",
       "visual_text": "FLEETWOOD v EVERTON • 20:00",
-      "narration": "Fleetwood have already knocked out last season's Carabao Cup finalists. Can they do it again?",
+      "narration": "Fleetwood have already knocked out last season's Carabao Cup finalists. Can they do it again? Their reward is a home quarter-final under the lights.",
       "visual": {
         "kind": "opening",
         "headline": "ARSENAL WERE NOT THE END OF THE STORY",
@@ -27,48 +27,10 @@
     {
       "title": "A place in the last four",
       "visual_text": "HIGHBURY STADIUM • 20:00 GMT",
-      "narration": "Tonight, the League Two side host Everton at Highbury Stadium, with a semi-final place at stake. Everton arrive after beating Preston North End, Wolves and Newcastle to reach the last eight.",
+      "narration": "Tonight, the League Two side host Everton at Highbury Stadium, with kick-off at eight and a semi-final place at stake. The winners reach the last four.",
       "visual": {
         "kind": "fixture",
         "headline": "90 MINUTES FROM A SEMI-FINAL"
-      },
-      "sources": [
-        "https://www.efl.com/news/2026/november/04/carabao-cup-quarter-final-schedule-confirmed/",
-        "https://www.evertonfc.com/news/2026/december/16/everton-team-news-carabao-cup-fleetwood/"
-      ],
-      "verified_at": "2026-12-17T06:44:07+00:00",
-      "verified_timezone": "Europe/London",
-      "visual_mode": "animated_football_story_v1"
-    },
-    {
-      "title": "Two very different cup routes",
-      "visual_text": "FLEETWOOD: ARSENAL ON PENALTIES • EVERTON: THREE WINS",
-      "narration": "Fleetwood's route includes a dramatic penalty shoot-out win over Arsenal after a one-all draw. That result makes this more than a routine away tie.",
-      "visual": {
-        "kind": "formline",
-        "headline": "THE CUP RUNS COLLIDE",
-        "form": [
-          {
-            "opponent": "FLEETWOOD",
-            "result": "W"
-          },
-          {
-            "opponent": "ARSENAL",
-            "result": "W"
-          },
-          {
-            "opponent": "EVERTON",
-            "result": "W"
-          },
-          {
-            "opponent": "NEWCASTLE",
-            "result": "W"
-          },
-          {
-            "opponent": "PRESTON",
-            "result": "W"
-          }
-        ]
       },
       "sources": [
         "https://www.efl.com/news/2026/december/15/how-to-watch-every-carabao-cup-quarter-final-game-on-sky-sports-this-week/"
@@ -78,9 +40,26 @@
       "visual_mode": "animated_football_story_v1"
     },
     {
-      "title": "Everton say they will be strong",
-      "visual_text": "ONE CONFIRMED ABSENT • CHRISTIAN NØRGAARD",
-      "narration": "Everton assistant manager Alan Irvine says the club will name a strong team, and says Christian Nørgaard is their only absentee after Achilles surgery.",
+      "title": "Two very different cup routes",
+      "visual_text": "FLEETWOOD'S ARSENAL UPSET • EVERTON'S THREE WINS",
+      "narration": "Fleetwood's route includes a dramatic penalty shoot-out win over Arsenal after a one-all draw. Everton arrive after beating Preston North End, Wolves and Newcastle. This is more than a routine away tie.",
+      "visual": {
+        "kind": "debate",
+        "headline": "TWO ROUTES. ONE SEMI-FINAL PLACE.",
+        "left_label": "FLEETWOOD: ARSENAL",
+        "right_label": "EVERTON: THREE WINS"
+      },
+      "sources": [
+        "https://www.efl.com/news/2026/december/15/how-to-watch-every-carabao-cup-quarter-final-game-on-sky-sports-this-week/"
+      ],
+      "verified_at": "2026-12-17T06:44:07+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "Everton's team-news update",
+      "visual_text": "ONE ABSENT • CHRISTIAN NØRGAARD",
+      "narration": "Everton assistant manager Alan Irvine says the club will name a strong team. Christian Nørgaard is their only absentee after Achilles surgery, leaving the rest of the squad fit.",
       "visual": {
         "kind": "results",
         "headline": "EVERTON'S TEAM-NEWS UPDATE",
@@ -94,7 +73,7 @@
             "score": "OUT"
           },
           {
-            "opponent": "OTHER PLAYERS",
+            "opponent": "REST OF SQUAD",
             "score": "FIT"
           }
         ]
@@ -109,10 +88,10 @@
     {
       "title": "A touchline change for Everton",
       "visual_text": "DAVID MOYES • ONE-MATCH TOUCHLINE BAN",
-      "narration": "There is another twist: David Moyes is set to serve a one-match touchline ban, so Everton will need to manage the game without their manager on the touchline.",
+      "narration": "David Moyes is set to serve a one-match touchline ban tonight.",
       "visual": {
         "kind": "tactics",
-        "headline": "WHO DIRECTS FROM THE TOUCHLINE?"
+        "headline": "EVERTON WITHOUT MOYES ON THE TOUCHLINE"
       },
       "sources": [
         "https://www.evertonfc.com/news/2026/december/16/everton-team-news-carabao-cup-fleetwood/"
@@ -133,7 +112,7 @@
       },
       "sources": [
         "https://www.evertonfc.com/news/2026/december/16/everton-team-news-carabao-cup-fleetwood/",
-        "https://www.efl.com/news/2026/december/15/how-to-watch-every-carabao-cup-quarter-final-game-on-sky-sports-this-week/"
+        "https://www.efl.com/news/2026/december/15/carabao-cup-semi-final-draw-details/"
       ],
       "verified_at": "2026-12-17T06:44:07+00:00",
       "verified_timezone": "Europe/London",
@@ -152,21 +131,15 @@
     },
     {
       "role": "primary",
-      "name": "EFL — Carabao Cup quarter-final schedule confirmed",
-      "url": "https://www.efl.com/news/2026/november/04/carabao-cup-quarter-final-schedule-confirmed/",
-      "published_at": "2026-11-04"
-    },
-    {
-      "role": "primary",
       "name": "EFL — How to watch every Carabao Cup quarter-final",
       "url": "https://www.efl.com/news/2026/december/15/how-to-watch-every-carabao-cup-quarter-final-game-on-sky-sports-this-week/",
       "published_at": "2026-12-15"
     },
     {
       "role": "primary",
-      "name": "Premier League — Date for Fleetwood cup tie confirmed",
-      "url": "https://www.premierleague.com/en/news/4756433/date-for-fleetwood-cup-tie-confirmed-as-forest-clash-moved",
-      "published_at": "2026-11-04"
+      "name": "EFL — Carabao Cup semi-final draw details",
+      "url": "https://www.efl.com/news/2026/december/15/carabao-cup-semi-final-draw-details/",
+      "published_at": "2026-12-15"
     }
   ],
   "confirmed_facts": [
@@ -175,7 +148,8 @@
     "Everton reached the quarter-final after wins over Preston North End, Wolves and Newcastle United.",
     "Everton assistant manager Alan Irvine said Everton would name a strong team.",
     "Everton said Christian Nørgaard is their only absentee for the tie following Achilles surgery.",
-    "David Moyes is set to serve a one-match touchline ban."
+    "David Moyes is set to serve a one-match touchline ban.",
+    "The Carabao Cup semi-final draw is scheduled to follow the conclusion of the Fleetwood v Everton quarter-final."
   ],
   "editorial_caveats": [
     "No score prediction is made.",
@@ -211,5 +185,5 @@
     "caption_punctuation_spacing": "No spaces before punctuation."
   },
   "production_note": "Same-day Carabao Cup quarter-final preview. Fresh team news checked against Everton's 16 December update; tie details and Fleetwood's route checked against EFL and Premier League sources. Recheck match status before scheduling; do not publish after kick-off or if the tie has started.",
-  "render_revision": "fleetwood-everton-preview-v1"
+  "render_revision": "fleetwood-everton-preview-v2"
 }
