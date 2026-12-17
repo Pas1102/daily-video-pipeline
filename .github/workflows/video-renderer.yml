@@ -9,16 +9,18 @@ on:
   workflow_dispatch:
     inputs:
       production_packages:
-        description: 'Comma-separated production JSON files to render'
+        description: 'Explicit comma-separated production JSON package paths to render; no platform default is selected.'
         required: true
-        default: 'content/production/2026-12-02-fortnite-uefn-perception.json'
+        default: ''
         type: string
 
 permissions:
   contents: write
 
 concurrency:
-  group: daily-video-production
+  # Keep YouTube and Fortnite production queues independent. A newer push on one
+  # platform must not cancel the other platform's pending render.
+  group: daily-video-production-${{ ((github.event_name == 'workflow_dispatch' && contains(inputs.production_packages, 'fortnite')) || (github.event_name == 'push' && contains(toJSON(github.event.commits), 'fortnite'))) && 'fortnite' || 'youtube' }}
   cancel-in-progress: false
 
 jobs:
@@ -125,7 +127,7 @@ jobs:
             echo "- Rendered packages: $rendered"
             echo "- MP4 and QA report files: verified present."
             echo "- Release publishing runs only after this step succeeds."
-            echo "- Editorial review is still required before Buffer scheduling."
+            echo "- Editorial review is still required before Metricool scheduling."
           } >> "$GITHUB_STEP_SUMMARY"
       - name: Upload rendered MP4s and QA reports
         if: steps.render.outputs.has_output == 'true'
@@ -137,7 +139,7 @@ jobs:
             output/*/qa-report.json
           retention-days: 7
           if-no-files-found: error
-      - name: Publish MP4s to a public release for Buffer ingestion
+      - name: Publish MP4s to a public release for Metricool import
         if: steps.render.outputs.production_changed == 'true' && steps.render.outputs.has_output == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
