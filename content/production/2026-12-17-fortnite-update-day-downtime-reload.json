@@ -5,12 +5,12 @@
   "channel": "@prime_pas",
   "visual_mode": "animated_fortnite_update_window_v1",
   "voice_speed": 0.8,
-  "narration": "Fortnite has scheduled maintenance today, and the important part is the timing. Epic has published when matchmaking stops, when downtime begins, and the planned end of the window. The official status page lists v44.10 maintenance for nine am UTC on Thursday, 17 December. Matchmaking is scheduled to be disabled 30 minutes before the downtime begins. The planned window runs until half past ten UTC. That is a schedule, not a guaranteed restart time. If work takes longer, check Epic's live status page for changes. A scheduled maintenance notice is different from an unexpected outage. It tells you when services are planned to go offline, not the exact minute everything will be ready again. Before you open the game, check the status page for the latest service updates. If a service still shows maintenance, wait for Epic's confirmation instead of trusting old countdowns. So the key times are half past eight UTC for matchmaking to stop, nine for maintenance to begin, and half past ten for the planned window to end. Check Epic before you queue.",
+  "narration": "Fortnite has scheduled maintenance today. The key detail is the timing: Epic has published when matchmaking stops, when downtime begins, and the planned end of the window. Epic lists v44.10 maintenance for nine am UTC on Thursday, 17 December. Matchmaking is scheduled to stop 30 minutes earlier. The planned window ends at half past ten UTC. That is a schedule, not a guaranteed restart time. If work takes longer, check Epic's live status page. A planned maintenance notice is not an unexpected outage. It tells you when services are due to pause, not the exact minute they will be ready again. Before opening the game, check Epic's status page. If a service still shows maintenance, wait for the official update instead of trusting old countdowns. So remember: matchmaking is due to stop at half past eight UTC, downtime begins at nine, and the planned window ends at half past ten. Check Epic before you queue.",
   "scenes": [
     {
       "title": "FORTNITE MAINTENANCE TODAY",
       "visual_text": "EPIC HAS PUBLISHED THE SERVICE WINDOW",
-      "narration": "Fortnite has scheduled maintenance today, and the important part is the timing. Epic has published when matchmaking stops, when downtime begins, and the planned end of the window.",
+      "narration": "Fortnite has scheduled maintenance today. The key detail is the timing: Epic has published when matchmaking stops, when downtime begins, and the planned end of the window.",
       "visual": {
         "kind": "hook",
         "headline": "17 DECEMBER • SERVICE UPDATE"
@@ -19,7 +19,7 @@
     {
       "title": "THE PLANNED MAINTENANCE",
       "visual_text": "MATCHMAKING STOPS 30 MINUTES BEFORE DOWNTIME",
-      "narration": "The official status page lists v44.10 maintenance for nine am UTC on Thursday, 17 December. Matchmaking is scheduled to be disabled 30 minutes before the downtime begins.",
+      "narration": "Epic lists v44.10 maintenance for nine am UTC on Thursday, 17 December. Matchmaking is scheduled to stop 30 minutes earlier.",
       "visual": {
         "kind": "status",
         "headline": "FORTNITE • PLANNED MAINTENANCE"
@@ -28,7 +28,7 @@
     {
       "title": "THE TIMING IS A WINDOW",
       "visual_text": "09:00–10:30 UTC • SCHEDULED, NOT GUARANTEED",
-      "narration": "The planned window runs until half past ten UTC. That is a schedule, not a guaranteed restart time. If work takes longer, check Epic's live status page for changes.",
+      "narration": "The planned window ends at half past ten UTC. That is a schedule, not a guaranteed restart time. If work takes longer, check Epic's live status page.",
       "visual": {
         "kind": "timeline",
         "headline": "CHECK EPIC FOR LIVE CHANGES"
@@ -37,7 +37,7 @@
     {
       "title": "A PLANNED PAUSE",
       "visual_text": "A SCHEDULED WINDOW IS NOT AN UNEXPECTED OUTAGE",
-      "narration": "A scheduled maintenance notice is different from an unexpected outage. It tells you when services are planned to go offline, not the exact minute everything will be ready again.",
+      "narration": "A planned maintenance notice is not an unexpected outage. It tells you when services are due to pause, not the exact minute they will be ready again.",
       "visual": {
         "kind": "island",
         "headline": "MAINTENANCE • SERVICE PAUSE"
@@ -46,7 +46,7 @@
     {
       "title": "CHECK BEFORE RETURNING",
       "visual_text": "CHECK • WAIT • VERIFY • JOIN",
-      "narration": "Before you open the game, check the status page for the latest service updates. If a service still shows maintenance, wait for Epic's confirmation instead of trusting old countdowns.",
+      "narration": "Before opening the game, check Epic's status page. If a service still shows maintenance, wait for the official update instead of trusting old countdowns.",
       "visual": {
         "kind": "landmarks",
         "headline": "USE EPIC'S LIVE STATUS PAGE"
@@ -55,7 +55,7 @@
     {
       "title": "CHECK BEFORE YOU QUEUE",
       "visual_text": "USE EPIC'S LIVE STATUS PAGE",
-      "narration": "So the key times are half past eight UTC for matchmaking to stop, nine for maintenance to begin, and half past ten for the planned window to end. Check Epic before you queue.",
+      "narration": "So remember: matchmaking is due to stop at half past eight UTC, downtime begins at nine, and the planned window ends at half past ten. Check Epic before you queue.",
       "visual": {
         "kind": "closing",
         "headline": "CHECK EPIC BEFORE YOU QUEUE"
@@ -127,5 +127,6 @@
     },
     "watch_time_and_completion": "Not returned by Metricool for these rows; no values inferred."
   },
-  "production_note": "Metricool brand prime_pas checked. Scheduled-post query for 17–24 December returned no scheduled posts. Metricool published-video analytics returned 12 rows, with the latest on 9 December; latest metrics recorded above. This package focuses only on the official service window and status-check guidance. TikTok only; no YouTube or football assets changed. Status visuals are illustrative, not a live service-status indicator."
+  "production_note": "Metricool brand prime_pas checked. Scheduled-post query for 17–24 December returned no scheduled posts. Metricool published-video analytics returned 12 rows, with the latest on 9 December; latest metrics recorded above. This package focuses only on the official service window and status-check guidance. TikTok only; no YouTube or football assets changed. Status visuals are illustrative, not a live service-status indicator. Renderer calibration: a prior 174-word draft measured 77.28 seconds and failed the 65–75 second gate. Revised narration is 155 words to target the required window; final duration must still be verified from the actual MP4.",
+  "render_revision": "fortnite-maintenance-window-status-155w-v2"
 }
