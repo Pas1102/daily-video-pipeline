@@ -1,0 +1,141 @@
+{
+  "title": "Fortnite Update Day: Reload Downtime and Doomsday Island",
+  "category": "FORTNITE RELOAD UPDATE",
+  "platform": "tiktok",
+  "channel": "@prime_pas",
+  "visual_mode": "animated_fortnite_update_window_v1",
+  "voice_speed": 0.8,
+  "narration": "Fortnite's Reload update brings a big change today, but first comes planned downtime. Epic has published the timing and confirmed what the new Doomsday Island brings. Epic lists v44.10 maintenance for nine am UTC on Thursday, 17 December. Matchmaking is scheduled to stop 30 minutes earlier. The planned window runs until half past ten. That is a schedule, not a guaranteed restart time. If maintenance takes longer, check Epic's live status page rather than relying on old countdowns. Epic's page will carry any timing changes. Epic announced Doomsday Island for Reload on 17 December. It is a new island setup, not just a routine maintenance notice. Players choose to support the Avengers or Doctor Doom. Castle Doom, Doomstadt and the Raft return, and the X-Mansion is added. Rivals contribute to a shared side score, with the first side to reach its goal unlocking side-specific chests. Epic scheduled matchmaking to stop at half past eight UTC, with maintenance starting at nine. Check the live status before joining. Which side would you back?",
+  "scenes": [
+    {
+      "title": "RELOAD UPDATE DAY",
+      "visual_text": "EPIC HAS PUBLISHED THE MAINTENANCE WINDOW",
+      "narration": "Fortnite's Reload update brings a big change today, but first comes planned downtime. Epic has published the timing and confirmed what the new Doomsday Island brings.",
+      "visual": {
+        "kind": "hook",
+        "headline": "17 DECEMBER • UPDATE DAY"
+      }
+    },
+    {
+      "title": "THE PLANNED MAINTENANCE",
+      "visual_text": "MATCHMAKING STOPS 30 MINUTES BEFORE DOWNTIME",
+      "narration": "Epic lists v44.10 maintenance for nine am UTC on Thursday, 17 December. Matchmaking is scheduled to stop 30 minutes earlier. The planned window runs until half past ten.",
+      "visual": {
+        "kind": "status",
+        "headline": "FORTNITE • PLANNED MAINTENANCE"
+      }
+    },
+    {
+      "title": "THE TIMING IS A WINDOW",
+      "visual_text": "09:00–10:30 UTC • SCHEDULED, NOT GUARANTEED",
+      "narration": "That is a schedule, not a guaranteed restart time. If maintenance takes longer, check Epic's live status page rather than relying on old countdowns. Epic's page will carry any timing changes.",
+      "visual": {
+        "kind": "timeline",
+        "headline": "CHECK EPIC FOR LIVE CHANGES"
+      }
+    },
+    {
+      "title": "DOOMSDAY ISLAND ARRIVES",
+      "visual_text": "A NEW RELOAD ISLAND IS ANNOUNCED FOR TODAY",
+      "narration": "Epic announced Doomsday Island for Reload on 17 December. It is a new island setup, not just a routine maintenance notice.",
+      "visual": {
+        "kind": "island",
+        "headline": "DOOMSDAY ISLAND • RELOAD"
+      }
+    },
+    {
+      "title": "FOUR LOCATIONS TO KNOW",
+      "visual_text": "CASTLE DOOM • DOOMSTADT • THE RAFT • X-MANSION",
+      "narration": "Players choose to support the Avengers or Doctor Doom. Castle Doom, Doomstadt and the Raft return, and the X-Mansion is added. Rivals contribute to a shared side score, with the first side to reach its goal unlocking side-specific chests.",
+      "visual": {
+        "kind": "landmarks",
+        "headline": "FOUR LOCATIONS • ONE ISLAND"
+      }
+    },
+    {
+      "title": "CHECK BEFORE YOU JOIN",
+      "visual_text": "USE EPIC'S LIVE STATUS PAGE",
+      "narration": "Epic scheduled matchmaking to stop at half past eight UTC, with maintenance starting at nine. Check the live status before joining. Which side would you back?",
+      "visual": {
+        "kind": "closing",
+        "headline": "WHICH SIDE WOULD YOU BACK?"
+      }
+    }
+  ],
+  "story_angle": "A launch-day practical explainer focused on Epic's scheduled v44.10 maintenance window and the Reload Doomsday Island launch. Distinct from the 15 December team-choice/map explainer because this story centres on service timing, matchmaking cutoff and how to verify changes before joining. No gear or combat-equipment detail.",
+  "verified_at": "2026-12-17T06:45:49+00:00",
+  "verified_timezone": "Europe/London",
+  "sources": [
+    {
+      "role": "primary",
+      "name": "Epic Games Public Status — Fortnite v44.10 scheduled maintenance",
+      "url": "https://status.epicgames.com/",
+      "published_at": "2026-12-16"
+    },
+    {
+      "role": "corroborating",
+      "name": "Epic Games — Doomsday Descends into Fortnite Reload",
+      "url": "https://www.fortnite.com/news/doomsday-descends-into-fortnite-reload",
+      "published_at": "2026-12-14"
+    }
+  ],
+  "confirmed_facts": [
+    "Epic's status page lists Fortnite v44.10 scheduled maintenance on 17 December 2026 from 09:00 to 10:30 UTC.",
+    "Epic says matchmaking will be disabled 30 minutes before the scheduled downtime.",
+    "Epic announced Doomsday Island for Fortnite Reload starting 17 December 2026.",
+    "Epic says players choose to support the Avengers or Doctor Doom; Castle Doom, Doomstadt and the Raft return, while the X-Mansion is a new point of interest.",
+    "Epic says players are paired with a rival and contribute to a shared side score; the first side to reach its goal unlocks side-specific chests."
+  ],
+  "editorial_caveats": [
+    "The maintenance period is a scheduled window, not a guaranteed service-restoration time.",
+    "Do not state that the update is live or that every service has returned without a fresh status check.",
+    "Keep the focus on maintenance, matchmaking and island locations; do not describe combat equipment.",
+    "The animation is original illustrative motion graphics, not actual gameplay or a literal in-game map."
+  ],
+  "rights": {
+    "video_visuals": "Original procedural animation authored in render/animated_fortnite_update_window.py: moving calendar, status dashboard, maintenance timeline, abstract island panorama, four landmark silhouettes and check-before-queue reminder. No gameplay capture, screenshots, character likenesses, logos or third-party images.",
+    "music": "Original procedural ambient synth bed generated in render/render_video.py; no third-party recording or copyrighted track.",
+    "narration": {
+      "model": "Kokoro-82M",
+      "voice": "bf_emma",
+      "license": "Apache-2.0"
+    }
+  },
+  "render_requirements": {
+    "target_duration_seconds": [
+      65,
+      75
+    ],
+    "minimum_duration_seconds": 60,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "scene_visuals": "Six distinct original moving scenes, each aligned to its narration; no static-card sequence.",
+    "captions": "Word-timed ASS lower-third captions; inspect timing, readability, punctuation and safe margins.",
+    "audio": "British-English Kokoro narration with original low-volume procedural synth bed.",
+    "editorial_review_required": true,
+    "publish_only_after_actual_mp4_inspection": true,
+    "caption_punctuation_spacing": "No spaces before punctuation."
+  },
+  "social_caption": "Fortnite's Reload update has a planned maintenance window today, plus Doomsday Island arrives in Reload. Check Epic's live status before joining. Which side would you back? #Fortnite #FortniteReload #FortniteNews #PrimePas",
+  "analytics_context": {
+    "latest_published_video_date": "2026-12-09",
+    "latest_published_video_metrics": {
+      "duration_seconds": 69,
+      "views": 219,
+      "likes": 2,
+      "comments": 0,
+      "shares": 0
+    },
+    "previous_published_video_metrics": {
+      "date": "2026-12-08",
+      "duration_seconds": 66,
+      "views": 636,
+      "likes": 5,
+      "comments": 0,
+      "shares": 0
+    },
+    "watch_time_and_completion": "Not returned by Metricool for these rows; no values inferred."
+  },
+  "production_note": "Metricool brand prime_pas checked. Scheduled-post query for 17–24 December returned no scheduled posts. Metricool published-video analytics returned 12 rows, with the latest on 9 December; latest metrics recorded above. The 15 December Doomsday package was checked and this package uses a different practical maintenance-window angle. TikTok only; no YouTube or football assets changed."
+}
