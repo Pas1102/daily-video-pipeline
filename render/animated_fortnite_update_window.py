@@ -62,7 +62,7 @@ def frame(scene,t):
             d.rounded_rectangle((x-22,y-60,x+22,y+5),radius=7,fill=(58+i*8,80+i*7,111+i*5,255),outline=(206,226,255,150),width=2)
         centre(d,110,"A NEW RELOAD ISLAND",22,(255,255,255))
     elif k=="landmarks":
-        names=["CASTLE DOOM","DOOMSTADT","THE RAFT","X-MANSION"]
+        names=["ISLAND","MAP","RELOAD","UPDATE"]
         cols=[(105,143,192,255),(173,115,101,255),(87,137,145,255),(141,119,183,255)]
         for i in range(4):
             x=22+i*130; y=635; col=cols[i]
