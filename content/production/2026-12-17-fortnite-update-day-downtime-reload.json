@@ -137,5 +137,5 @@
     },
     "watch_time_and_completion": "Not returned by Metricool for these rows; no values inferred."
   },
-  "production_note": "Metricool brand prime_pas checked. Scheduled-post query for 17–24 December returned no scheduled posts. Metricool published-video analytics returned 12 rows, with the latest on 9 December; latest metrics recorded above. The 15 December Doomsday package was checked and this package uses a different practical maintenance-window angle. TikTok only; no YouTube or football assets changed."
+  "production_note": "Metricool brand prime_pas checked. Scheduled-post query for 17–24 December returned no scheduled posts. Metricool published-video analytics returned 12 rows, with the latest on 9 December; latest metrics recorded above. The 15 December Doomsday package was checked and this package uses a different practical maintenance-window angle. TikTok only; no YouTube or football assets changed. Renderer visual QA adjustment: the status dashboard now says SCHEDULED rather than implying a live operational state."
 }
