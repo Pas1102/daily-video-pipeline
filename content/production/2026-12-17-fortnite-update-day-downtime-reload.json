@@ -1,19 +1,19 @@
 {
-  "title": "Fortnite Reload: Today's Maintenance Window Explained",
+  "title": "Fortnite: Today's Maintenance Window Explained",
   "category": "FORTNITE RELOAD UPDATE",
   "platform": "tiktok",
   "channel": "@prime_pas",
   "visual_mode": "animated_fortnite_update_window_v1",
   "voice_speed": 0.8,
-  "narration": "Fortnite's Reload update has a big day ahead, but the first thing to know is the maintenance window. Epic has published a schedule, including when matchmaking stops. The official status page lists v44.10 maintenance for nine am UTC on Thursday, 17 December. Matchmaking is scheduled to be disabled 30 minutes before the downtime begins. The planned window runs until half past ten UTC. That is a schedule, not a guaranteed restart time. If work takes longer, check Epic's live status page for changes. A scheduled maintenance notice is different from an unexpected outage. It tells you when services are planned to go offline, not the exact minute everything will be ready again. Epic has also published a new Reload island announcement on the official Fortnite news page. Check Epic's own update feed for the content details, rather than relying on reposts. So the key times are half past eight UTC for matchmaking to stop, nine for maintenance to begin, and half past ten for the planned window to end. Check Epic before you queue.",
+  "narration": "Fortnite has scheduled maintenance today, and the important part is the timing. Epic has published when matchmaking stops, when downtime begins, and the planned end of the window. The official status page lists v44.10 maintenance for nine am UTC on Thursday, 17 December. Matchmaking is scheduled to be disabled 30 minutes before the downtime begins. The planned window runs until half past ten UTC. That is a schedule, not a guaranteed restart time. If work takes longer, check Epic's live status page for changes. A scheduled maintenance notice is different from an unexpected outage. It tells you when services are planned to go offline, not the exact minute everything will be ready again. Before you open the game, check the status page for the latest service updates. If a service still shows maintenance, wait for Epic's confirmation instead of trusting old countdowns. So the key times are half past eight UTC for matchmaking to stop, nine for maintenance to begin, and half past ten for the planned window to end. Check Epic before you queue.",
   "scenes": [
     {
-      "title": "RELOAD UPDATE DAY",
-      "visual_text": "EPIC HAS PUBLISHED THE MAINTENANCE WINDOW",
-      "narration": "Fortnite's Reload update has a big day ahead, but the first thing to know is the maintenance window. Epic has published a schedule, including when matchmaking stops.",
+      "title": "FORTNITE MAINTENANCE TODAY",
+      "visual_text": "EPIC HAS PUBLISHED THE SERVICE WINDOW",
+      "narration": "Fortnite has scheduled maintenance today, and the important part is the timing. Epic has published when matchmaking stops, when downtime begins, and the planned end of the window.",
       "visual": {
         "kind": "hook",
-        "headline": "17 DECEMBER • UPDATE DAY"
+        "headline": "17 DECEMBER • SERVICE UPDATE"
       }
     },
     {
@@ -35,21 +35,21 @@
       }
     },
     {
-      "title": "A SCHEDULED SERVICE WINDOW",
-      "visual_text": "PLANNED MAINTENANCE IS NOT AN UNEXPECTED OUTAGE",
+      "title": "A PLANNED PAUSE",
+      "visual_text": "A SCHEDULED WINDOW IS NOT AN UNEXPECTED OUTAGE",
       "narration": "A scheduled maintenance notice is different from an unexpected outage. It tells you when services are planned to go offline, not the exact minute everything will be ready again.",
       "visual": {
         "kind": "island",
-        "headline": "UPDATE DAY • RELOAD"
+        "headline": "MAINTENANCE • SERVICE PAUSE"
       }
     },
     {
-      "title": "A NEW RELOAD ANNOUNCEMENT",
-      "visual_text": "CHECK EPIC'S OFFICIAL NEWS FEED",
-      "narration": "Epic has also published a new Reload island announcement on the official Fortnite news page. Check Epic's own update feed for the content details, rather than relying on reposts.",
+      "title": "CHECK BEFORE RETURNING",
+      "visual_text": "CHECK • WAIT • VERIFY • JOIN",
+      "narration": "Before you open the game, check the status page for the latest service updates. If a service still shows maintenance, wait for Epic's confirmation instead of trusting old countdowns.",
       "visual": {
         "kind": "landmarks",
-        "headline": "ISLAND • MAP • RELOAD • UPDATE"
+        "headline": "USE EPIC'S LIVE STATUS PAGE"
       }
     },
     {
@@ -62,7 +62,7 @@
       }
     }
   ],
-  "story_angle": "A practical launch-day explainer focused on Epic's scheduled v44.10 maintenance window, the matchmaking cutoff and how to verify service changes. Distinct from recent island-mechanics and team-choice explainers; no gear or combat-equipment details.",
+  "story_angle": "A practical Fortnite service-status explainer focused only on Epic's scheduled v44.10 maintenance window, the matchmaking cutoff and how to verify when services are ready. Distinct from gameplay and island-mechanics topics.",
   "verified_at": "2026-12-17T06:45:49+00:00",
   "verified_timezone": "Europe/London",
   "sources": [
@@ -71,26 +71,19 @@
       "name": "Epic Games Public Status — Fortnite v44.10 scheduled maintenance",
       "url": "https://status.epicgames.com/",
       "published_at": "2026-12-16"
-    },
-    {
-      "role": "corroborating",
-      "name": "Epic Games — Fortnite official news feed",
-      "url": "https://www.fortnite.com/news?category=updates&lang=en-US"
     }
   ],
   "confirmed_facts": [
     "Epic's status page lists Fortnite v44.10 scheduled maintenance on 17 December 2026 from 09:00 to 10:30 UTC.",
-    "Epic says matchmaking will be disabled 30 minutes before the scheduled downtime.",
-    "Epic's official Fortnite news feed lists a new Reload island announcement."
+    "Epic says matchmaking will be disabled 30 minutes before the scheduled downtime."
   ],
   "editorial_caveats": [
     "The maintenance period is a scheduled window, not a guaranteed service-restoration time.",
-    "Do not state that the update is live or that every service has returned without a fresh status check.",
-    "Keep the focus on maintenance timing and service status; avoid combat-equipment details.",
-    "The animation is original illustrative motion graphics, not actual gameplay or a literal in-game map."
+    "Do not state that every service has returned without a fresh status check.",
+    "The animation is original illustrative service-status motion graphics, not actual game footage or a live status feed."
   ],
   "rights": {
-    "video_visuals": "Original procedural animation authored in render/animated_fortnite_update_window.py: moving calendar, status dashboard, maintenance timeline, abstract island panorama, four landmark silhouettes and check-before-queue reminder. No gameplay capture, screenshots, character likenesses, logos or third-party images.",
+    "video_visuals": "Original procedural animation authored in render/animated_fortnite_update_window.py: moving date calendar, scheduled-status dashboard, maintenance timeline, server maintenance pause and four-step status-check sequence. No gameplay capture, screenshots, logos or third-party images.",
     "music": "Original procedural ambient synth bed generated in render/render_video.py; no third-party recording or copyrighted track.",
     "narration": {
       "model": "Kokoro-82M",
@@ -114,7 +107,7 @@
     "publish_only_after_actual_mp4_inspection": true,
     "caption_punctuation_spacing": "No spaces before punctuation."
   },
-  "social_caption": "Fortnite's Reload update has a planned maintenance window today. Matchmaking stops 30 minutes before the 9am UTC start. Check Epic's live status before joining. #Fortnite #FortniteReload #FortniteNews #PrimePas",
+  "social_caption": "Fortnite has scheduled maintenance today. Matchmaking stops 30 minutes before the 9am UTC downtime start. Check Epic's live status before joining. #Fortnite #FortniteNews #PrimePas",
   "analytics_context": {
     "latest_published_video_date": "2026-12-09",
     "latest_published_video_metrics": {
@@ -134,5 +127,5 @@
     },
     "watch_time_and_completion": "Not returned by Metricool for these rows; no values inferred."
   },
-  "production_note": "Metricool brand prime_pas checked. Scheduled-post query for 17–24 December returned no scheduled posts. Metricool published-video analytics returned 12 rows, with the latest on 9 December; latest metrics recorded above. This package focuses on the official maintenance window and status-check guidance, not the previously covered island-mechanics angle. TikTok only; no YouTube or football assets changed. Renderer status panel label is SCHEDULED, not a live operational claim."
+  "production_note": "Metricool brand prime_pas checked. Scheduled-post query for 17–24 December returned no scheduled posts. Metricool published-video analytics returned 12 rows, with the latest on 9 December; latest metrics recorded above. This package focuses only on the official service window and status-check guidance. TikTok only; no YouTube or football assets changed. Status visuals are illustrative, not a live service-status indicator."
 }
