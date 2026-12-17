@@ -85,10 +85,6 @@ def frame(scene,t):
         d.ellipse((px-7,618,px+7,632),fill=(255,255,255,255))
         centre(d,105,"CHECK • WAIT • VERIFY • JOIN",18,(255,255,255))
     else:
-                d.rectangle((x+18,y-130,x+108,y),fill=col); d.polygon([(x+12,y-130),(x+63,y-185),(x+114,y-130)],fill=col)
-            ff=f(11); b=d.textbbox((0,0),names[i],font=ff); d.text((x+65-(b[2]-b[0])/2,y+24),names[i],font=ff,fill=(245,248,255))
-        d.line((35,670,505,670),fill=(225,235,250,100),width=3); centre(d,105,"FOUR PLACES TO RECOGNISE",20,(255,255,255))
-    else:
         d.rounded_rectangle((85,270,455,650),radius=28,fill=(13,34,54,245),outline=(*c,230),width=5)
         d.ellipse((190,340,350,500),outline=(*c,230),width=10)
         d.line((220,420,260,460,325,380),fill=(255,255,255,255),width=14,joint="curve")
