@@ -1,0 +1,138 @@
+{
+  "title": "Fortnite Winterfest 2026: The Island Has Changed",
+  "category": "FORTNITE WINTERFEST MAP UPDATE",
+  "platform": "tiktok",
+  "channel": "@prime_pas",
+  "visual_mode": "animated_fortnite_winterfest_v1",
+  "voice_speed": 0.8,
+  "narration": "Fortnite’s map has had a proper festive makeover, but the biggest Winterfest change is not sitting inside the presents. It is happening across the Island. Epic says snow and seasonal decorations now cover more than half the map. So this is not just one little Christmas corner; the winter look reaches across a huge part of the Island. One of the standout locations is the glowing Candy Cane forest. It gives the seasonal map a clear landmark to explore, rather than making every area feel identical. Crackshot’s Cabin is back too, running from 17 December through 8 January. Players can visit and unwrap one of fourteen different presents during the event. Those rewards include outfits, a snowman Sprite called Snowbud, and other festive cosmetics. Epic says four presents unlock Snaffle, while eight unlock Tanker. So the big story is a map-wide winter refresh, with the Cabin and presents alongside it. Which would you explore first: the Candy Cane forest or the Cabin?",
+  "scenes": [
+    {
+      "title": "WINTERFEST CHANGES THE WHOLE ISLAND",
+      "visual_text": "THE BIGGEST CHANGE IS OUTSIDE THE CABIN",
+      "narration": "Fortnite’s map has had a proper festive makeover, but the biggest Winterfest change is not sitting inside the presents. It is happening across the Island.",
+      "visual": {
+        "kind": "hook",
+        "headline": "WINTERFEST HAS TAKEN OVER THE ISLAND"
+      }
+    },
+    {
+      "title": "SNOW COVERS MORE THAN HALF THE MAP",
+      "visual_text": "EPIC SAYS MORE THAN HALF THE ISLAND IS FESTIVE",
+      "narration": "Epic says snow and seasonal decorations now cover more than half the map. So this is not just one little Christmas corner; the winter look reaches across a huge part of the Island.",
+      "visual": {
+        "kind": "island",
+        "headline": "MORE THAN HALF THE MAP"
+      }
+    },
+    {
+      "title": "FIND THE GLOWING CANDY CANE FOREST",
+      "visual_text": "A DISTINCTIVE NEW WINTER LANDMARK",
+      "narration": "One of the standout locations is the glowing Candy Cane forest. It gives the seasonal map a clear landmark to explore, rather than making every area feel identical.",
+      "visual": {
+        "kind": "calendar",
+        "headline": "THE GLOWING CANDY CANE FOREST"
+      }
+    },
+    {
+      "title": "CRACKSHOT’S CABIN IS BACK",
+      "visual_text": "17 DECEMBER 2026 → 8 JANUARY 2027",
+      "narration": "Crackshot’s Cabin is back too, running from 17 December through 8 January. Players can visit and unwrap one of fourteen different presents during the event.",
+      "visual": {
+        "kind": "gifts",
+        "headline": "14 PRESENTS ACROSS WINTERFEST"
+      }
+    },
+    {
+      "title": "THE PRESENTS HAVE MILESTONE REWARDS",
+      "visual_text": "4 PRESENTS: SNAFFLE • 8 PRESENTS: TANKER",
+      "narration": "Those rewards include outfits, a snowman Sprite called Snowbud, and other festive cosmetics. Epic says four presents unlock Snaffle, while eight unlock Tanker.",
+      "visual": {
+        "kind": "unwrap",
+        "headline": "TWO OUTFITS ARE MILESTONE REWARDS"
+      }
+    },
+    {
+      "title": "WHERE WOULD YOU EXPLORE FIRST?",
+      "visual_text": "THE CANDY CANE FOREST OR CRACKSHOT’S CABIN?",
+      "narration": "So the big story is a map-wide winter refresh, with the Cabin and presents alongside it. Which would you explore first: the Candy Cane forest or the Cabin?",
+      "visual": {
+        "kind": "closing",
+        "headline": "YOUR FIRST WINTERFEST STOP?"
+      }
+    }
+  ],
+  "story_angle": "A map-first Winterfest tour: explain the scale of the snowy makeover and spotlight the Candy Cane forest before briefly covering Crackshot’s Cabin and the reward milestones. Deliberately distinct from the earlier date-window/gift-count explainer and the December 17 maintenance story.",
+  "verified_at": "2026-12-18T06:49:37+00:00",
+  "verified_timezone": "Europe/London",
+  "sources": [
+    {
+      "role": "primary",
+      "name": "Epic Games — Fortnite Winterfest 2026: There’s Snow Place Like Home",
+      "published_at": "2026-12-17",
+      "url": "https://www.fortnite.com/news/fortnite-winterfest-2026-theres-snow-place-like-home"
+    },
+    {
+      "role": "corroboration",
+      "name": "RadioTimes — Fortnite v44.10 Winterfest update coverage",
+      "published_at": "2026-12-17",
+      "url": "https://www.radiotimes.com/technology/gaming/fortnite-update-today-17-december-2026/"
+    }
+  ],
+  "confirmed_facts": [
+    "Epic states that Winterfest 2026 runs from 17 December 2026 through 8 January 2027.",
+    "Epic states snow and festive decoration cover more than half the map and identifies the glowing Candy Cane forest.",
+    "Epic says Crackshot’s Cabin returns and 14 unique presents are available across Winterfest.",
+    "Epic states that opening four presents unlocks Snaffle and opening eight unlocks Tanker; Snowbud is a snowman Sprite."
+  ],
+  "editorial_caveats": [
+    "Do not imply every present can be opened immediately; present availability is tied to the event.",
+    "Do not imply the whole map is snowy; Epic says more than half.",
+    "All visuals are original illustrative animation, not gameplay or official Fortnite assets."
+  ],
+  "rights": {
+    "video_visuals": "Original procedural Winterfest animation in render/animated_fortnite_winterfest.py. No gameplay capture, screenshots, logos, character likenesses or third-party images. Illustrative snow, island, forest-like seasonal landscape, cabin and gift motifs.",
+    "music": "Original procedural synth bed generated in render/render_video.py; no third-party recording or copyrighted track.",
+    "narration": {
+      "model": "Kokoro-82M",
+      "voice": "bf_emma",
+      "license": "Apache-2.0"
+    }
+  },
+  "render_requirements": {
+    "target_duration_seconds": [
+      65,
+      75
+    ],
+    "minimum_duration_seconds": 60,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "scene_visuals": "Six distinct original moving scenes aligned to the map makeover, Candy Cane forest, Cabin and reward milestones; reject repetitive gift-only or static-card treatment.",
+    "captions": "Word-timed ASS lower-third captions; inspect timing, readability, punctuation and safe margins.",
+    "audio": "British-English Kokoro narration and original low-volume procedural synth bed.",
+    "editorial_review_required": true,
+    "publish_only_after_actual_mp4_inspection": true,
+    "caption_punctuation_spacing": "No spaces before punctuation."
+  },
+  "social_caption": "Winterfest has changed more than just the Cabin. Epic says snow and festive details cover over half the Island, including a glowing Candy Cane forest. #Fortnite #Winterfest #FortniteNews #PrimePas",
+  "analytics_context": {
+    "latest_known_published_video_date": "2026-12-09",
+    "latest_known_published_video_metrics": {
+      "views": 219,
+      "likes": 2,
+      "comments": 0,
+      "shares": 0
+    },
+    "previous_known_video_metrics": {
+      "date": "2026-12-08",
+      "views": 636,
+      "likes": 5,
+      "comments": 0,
+      "shares": 0
+    },
+    "watch_time_and_completion": "Not returned in the available previous analytics; no values inferred."
+  },
+  "production_note": "Fortnite TikTok only. Metricool brand prime_pas verified as blog ID 8418544; scheduled-post query for 18–26 December 2026 returned no scheduled posts. Recent repository packages checked: December 13 Winterfest dates/gifts, December 15 Reload Doomsday sides, December 16 Fortnite Infinite, December 17 v44.10 maintenance. This package takes a map-first visual angle rather than repeating those stories. Football packages are not modified.",
+  "render_revision": "winterfest-island-map-first-v1"
+}
