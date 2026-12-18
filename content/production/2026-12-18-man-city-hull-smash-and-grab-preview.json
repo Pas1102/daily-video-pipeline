@@ -5,12 +5,12 @@
   "channel": "@prime_pas",
   "visual_mode": "animated_football_story_v1",
   "voice_speed": 0.82,
-  "narration": "Manchester City have won their last seventeen Premier League home games against promoted teams. That is the record Hull must try to break across the division. It is a significant benchmark, but it does not decide Saturday's game. Hull arrive sixth, with twenty-four points from fifteen matches, after winning four of their last five. That puts the promoted side in sixth place, a start that gives this trip real ambition. The Premier League describes Hull's wins over Tottenham and Brighton as smash-and-grab performances: absorb pressure, then attack at the right moment. Those results show why simply keeping the ball away from Hull may not be enough. That creates the tactical question. City's patient possession meets a Hull side deliberately organised to disrupt rhythm and deny clean routes through midfield. The first pass after winning the ball could matter as much as City's first pass into the final third. If City pin Hull deep, the visitors must turn clearances into controlled counters. If they cannot, City may keep the pressure on until space opens. The longer Hull spend defending, the harder that escape becomes. Kick-off is three o'clock on Saturday at the Etihad. Hull do not need to dominate the ball. They need to make City's possession uncomfortable. Can they turn that plan into another result?",
+  "narration": "Manchester City have won their last seventeen Premier League home games against promoted teams. Hull must try to break that run. It is a formidable record, but not a result already decided. Hull arrive sixth, with twenty-four points from fifteen matches, and four wins in their last five. For a promoted side, that is a remarkable start. The Premier League points to two clues: Hull beat Tottenham and Brighton by two goals to nil. Both wins came through a smash-and-grab approach: absorb pressure, then strike. That sets up the tactical clash. City's patient possession meets Hull's deliberate disruption. The first pass after winning the ball could matter as much as City's first pass into the final third. If City pin Hull deep, the visitors need to turn clearances into controlled counters. If they cannot, City can keep the pressure on until space opens. That escape route is the test. Kick-off is three o'clock on Saturday at the Etihad. Hull do not need to dominate the ball. They need to make City's possession uncomfortable. Can they?",
   "scenes": [
     {
       "title": "The 17-game wall",
       "visual_text": "17 STRAIGHT HOME WINS VS PROMOTED CLUBS",
-      "narration": "Manchester City have won their last seventeen Premier League home games against promoted teams. That is the record Hull must try to break across the division. It is a significant benchmark, but it does not decide Saturday's game.",
+      "narration": "Manchester City have won their last seventeen Premier League home games against promoted teams. Hull must try to break that run. It is a formidable record, but not a result already decided.",
       "visual": {
         "kind": "opening",
         "headline": "17 HOME WINS. CAN HULL END IT?",
@@ -27,7 +27,7 @@
     {
       "title": "Hull's unexpected position",
       "visual_text": "SIXTH PLACE • 24 POINTS • 15 MATCHES",
-      "narration": "Hull arrive sixth, with twenty-four points from fifteen matches, after winning four of their last five. That puts the promoted side in sixth place, a start that gives this trip real ambition.",
+      "narration": "Hull arrive sixth, with twenty-four points from fifteen matches, and four wins in their last five. For a promoted side, that is a remarkable start.",
       "visual": {
         "kind": "results",
         "headline": "HULL'S PROMOTED-TEAM START",
@@ -55,11 +55,21 @@
     },
     {
       "title": "The smash-and-grab pattern",
-      "visual_text": "SPURS 0–2 HULL • BRIGHTON 0–2 HULL",
-      "narration": "The Premier League describes Hull's wins over Tottenham and Brighton as smash-and-grab performances: absorb pressure, then attack at the right moment. Those results show why simply keeping the ball away from Hull may not be enough.",
+      "visual_text": "TOTTENHAM 0–2 HULL • BRIGHTON 0–2 HULL",
+      "narration": "The Premier League points to two clues: Hull beat Tottenham and Brighton by two goals to nil. Both wins came through a smash-and-grab approach: absorb pressure, then strike.",
       "visual": {
-        "kind": "form",
-        "headline": "ABSORB PRESSURE. STRIKE."
+        "kind": "results",
+        "headline": "HULL'S TWO RECENT CUPBOARD-STYLE PUNCHES",
+        "results": [
+          {
+            "opponent": "TOTTENHAM",
+            "score": "0–2"
+          },
+          {
+            "opponent": "BRIGHTON",
+            "score": "0–2"
+          }
+        ]
       },
       "sources": [
         "https://www.premierleague.com/en/news/4797095/ten-key-questions-for-matchweek-16s-fixtures/"
@@ -71,7 +81,7 @@
     {
       "title": "The tactical collision",
       "visual_text": "CITY'S POSSESSION VS HULL'S DISRUPTION",
-      "narration": "That creates the tactical question. City's patient possession meets a Hull side deliberately organised to disrupt rhythm and deny clean routes through midfield. The first pass after winning the ball could matter as much as City's first pass into the final third.",
+      "narration": "That sets up the tactical clash. City's patient possession meets Hull's deliberate disruption. The first pass after winning the ball could matter as much as City's first pass into the final third.",
       "visual": {
         "kind": "tactics",
         "headline": "POSSESSION AGAINST DISRUPTION"
@@ -86,7 +96,7 @@
     {
       "title": "Where the match could turn",
       "visual_text": "CAN HULL TURN CLEARANCES INTO COUNTERS?",
-      "narration": "If City pin Hull deep, the visitors must turn clearances into controlled counters. If they cannot, City may keep the pressure on until space opens. The longer Hull spend defending, the harder that escape becomes.",
+      "narration": "If City pin Hull deep, the visitors need to turn clearances into controlled counters. If they cannot, City can keep the pressure on until space opens. That escape route is the test.",
       "visual": {
         "kind": "debate",
         "headline": "CAN HULL ESCAPE THE PRESSURE?",
@@ -103,7 +113,7 @@
     {
       "title": "The test at the Etihad",
       "visual_text": "SATURDAY 19 DECEMBER • 15:00 GMT",
-      "narration": "Kick-off is three o'clock on Saturday at the Etihad. Hull do not need to dominate the ball. They need to make City's possession uncomfortable. Can they turn that plan into another result?",
+      "narration": "Kick-off is three o'clock on Saturday at the Etihad. Hull do not need to dominate the ball. They need to make City's possession uncomfortable. Can they?",
       "visual": {
         "kind": "closing",
         "headline": "MAKE POSSESSION UNCOMFORTABLE",
