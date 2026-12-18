@@ -1,0 +1,179 @@
+{
+  "title": "Man City vs Hull: Can the Tigers Break City's 17-Game Home Run?",
+  "category": "FOOTBALL PREMIER LEAGUE MATCH PREVIEW",
+  "platform": "youtube",
+  "channel": "@prime_pas",
+  "visual_mode": "animated_football_story_v1",
+  "voice_speed": 0.82,
+  "narration": "Manchester City have won their last seventeen Premier League home games against promoted teams. That is the record Hull must try to break across the division. It is a significant benchmark, but it does not decide Saturday's game. Hull arrive sixth, with twenty-four points from fifteen matches, after winning four of their last five. That puts the promoted side in sixth place, a start that gives this trip real ambition. The Premier League describes Hull's wins over Tottenham and Brighton as smash-and-grab performances: absorb pressure, then attack at the right moment. Those results show why simply keeping the ball away from Hull may not be enough. That creates the tactical question. City's patient possession meets a Hull side deliberately organised to disrupt rhythm and deny clean routes through midfield. The first pass after winning the ball could matter as much as City's first pass into the final third. If City pin Hull deep, the visitors must turn clearances into controlled counters. If they cannot, City may keep the pressure on until space opens. The longer Hull spend defending, the harder that escape becomes. Kick-off is three o'clock on Saturday at the Etihad. Hull do not need to dominate the ball. They need to make City's possession uncomfortable. Can they turn that plan into another result?",
+  "scenes": [
+    {
+      "title": "The 17-game wall",
+      "visual_text": "17 STRAIGHT HOME WINS VS PROMOTED CLUBS",
+      "narration": "Manchester City have won their last seventeen Premier League home games against promoted teams. That is the record Hull must try to break across the division. It is a significant benchmark, but it does not decide Saturday's game.",
+      "visual": {
+        "kind": "opening",
+        "headline": "17 HOME WINS. CAN HULL END IT?",
+        "left_label": "MAN CITY",
+        "right_label": "HULL CITY"
+      },
+      "sources": [
+        "https://www.premierleague.com/en/news/4797095/ten-key-questions-for-matchweek-16s-fixtures/"
+      ],
+      "verified_at": "2026-12-18T06:46:57+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "Hull's unexpected position",
+      "visual_text": "SIXTH PLACE • 24 POINTS • 15 MATCHES",
+      "narration": "Hull arrive sixth, with twenty-four points from fifteen matches, after winning four of their last five. That puts the promoted side in sixth place, a start that gives this trip real ambition.",
+      "visual": {
+        "kind": "results",
+        "headline": "HULL'S PROMOTED-TEAM START",
+        "results": [
+          {
+            "opponent": "POINTS",
+            "score": "24"
+          },
+          {
+            "opponent": "GAMES",
+            "score": "15"
+          },
+          {
+            "opponent": "LAST FIVE",
+            "score": "4 WINS"
+          }
+        ]
+      },
+      "sources": [
+        "https://www.premierleague.com/en/news/4797095/ten-key-questions-for-matchweek-16s-fixtures/"
+      ],
+      "verified_at": "2026-12-18T06:46:57+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "The smash-and-grab pattern",
+      "visual_text": "SPURS 0–2 HULL • BRIGHTON 0–2 HULL",
+      "narration": "The Premier League describes Hull's wins over Tottenham and Brighton as smash-and-grab performances: absorb pressure, then attack at the right moment. Those results show why simply keeping the ball away from Hull may not be enough.",
+      "visual": {
+        "kind": "form",
+        "headline": "ABSORB PRESSURE. STRIKE."
+      },
+      "sources": [
+        "https://www.premierleague.com/en/news/4797095/ten-key-questions-for-matchweek-16s-fixtures/"
+      ],
+      "verified_at": "2026-12-18T06:46:57+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "The tactical collision",
+      "visual_text": "CITY'S POSSESSION VS HULL'S DISRUPTION",
+      "narration": "That creates the tactical question. City's patient possession meets a Hull side deliberately organised to disrupt rhythm and deny clean routes through midfield. The first pass after winning the ball could matter as much as City's first pass into the final third.",
+      "visual": {
+        "kind": "tactics",
+        "headline": "POSSESSION AGAINST DISRUPTION"
+      },
+      "sources": [
+        "https://www.premierleague.com/en/news/4797095/ten-key-questions-for-matchweek-16s-fixtures/"
+      ],
+      "verified_at": "2026-12-18T06:46:57+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "Where the match could turn",
+      "visual_text": "CAN HULL TURN CLEARANCES INTO COUNTERS?",
+      "narration": "If City pin Hull deep, the visitors must turn clearances into controlled counters. If they cannot, City may keep the pressure on until space opens. The longer Hull spend defending, the harder that escape becomes.",
+      "visual": {
+        "kind": "debate",
+        "headline": "CAN HULL ESCAPE THE PRESSURE?",
+        "left_label": "HULL COUNTERS",
+        "right_label": "CITY CONTROL"
+      },
+      "sources": [
+        "https://www.premierleague.com/en/news/4797095/ten-key-questions-for-matchweek-16s-fixtures/"
+      ],
+      "verified_at": "2026-12-18T06:46:57+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "The test at the Etihad",
+      "visual_text": "SATURDAY 19 DECEMBER • 15:00 GMT",
+      "narration": "Kick-off is three o'clock on Saturday at the Etihad. Hull do not need to dominate the ball. They need to make City's possession uncomfortable. Can they turn that plan into another result?",
+      "visual": {
+        "kind": "closing",
+        "headline": "MAKE POSSESSION UNCOMFORTABLE",
+        "left_label": "CITY'S RECORD",
+        "right_label": "HULL'S COUNTERPUNCH"
+      },
+      "sources": [
+        "https://www.premierleague.com/en/matches/premier-league/2026-27"
+      ],
+      "verified_at": "2026-12-18T06:46:57+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    }
+  ],
+  "story_angle": "A tactical preview of Manchester City's long home winning run against promoted sides and Hull City's ability to disrupt possession and counter.",
+  "verified_at": "2026-12-18T06:46:57+00:00",
+  "verified_timezone": "Europe/London",
+  "sources": [
+    {
+      "role": "primary_league",
+      "name": "Premier League — Ten key questions for Matchweek 16",
+      "url": "https://www.premierleague.com/en/news/4797095/ten-key-questions-for-matchweek-16s-fixtures/",
+      "published_at": "2026-12-17"
+    },
+    {
+      "role": "primary_fixture",
+      "name": "Premier League — 2026/27 fixtures and matches",
+      "url": "https://www.premierleague.com/en/matches/premier-league/2026-27",
+      "published_at": "2026-12-18"
+    }
+  ],
+  "confirmed_facts": [
+    "Manchester City have won each of their last 17 Premier League home games against promoted sides, according to the Premier League preview.",
+    "Hull City have four wins in their last five league matches and 24 points from 15 matches, according to the Premier League preview.",
+    "Hull beat Tottenham Hotspur 2-0 on Monday 14 December 2026.",
+    "Hull beat Brighton & Hove Albion 2-0 in November 2026.",
+    "Manchester City host Hull City on Saturday 19 December 2026 at 15:00 GMT."
+  ],
+  "editorial_caveats": [
+    "The tactical description is an interpretation of the Premier League preview, not a guaranteed match pattern.",
+    "No score prediction is made.",
+    "All motion graphics are illustrative and are not match footage."
+  ],
+  "rights": {
+    "video_visuals": "Original procedural football motion graphics; no broadcast footage, club crests, player likenesses or third-party images.",
+    "music": "Original procedural synth bed generated by renderer.",
+    "narration": {
+      "model": "Kokoro-82M",
+      "voice": "bf_emma",
+      "license": "Apache-2.0"
+    }
+  },
+  "render_requirements": {
+    "target_duration_seconds": [
+      60,
+      75
+    ],
+    "minimum_duration_seconds": 60,
+    "maximum_duration_seconds": 75,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "scene_visuals": "Six distinct original animated layouts: split head-to-head opener, data/result stack, tactical pitch, passing-lane animation, counter-attack debate layout, closing head-to-head.",
+    "captions": "Word-timed ASS captions; inspect timing, contrast, line breaks, safe-area placement and readability.",
+    "audio": "British-English Kokoro narration with original low-volume procedural synth bed.",
+    "watermark": "@prime_pas",
+    "editorial_review_required": true,
+    "publish_only_after_actual_mp4_inspection": true,
+    "caption_punctuation_spacing": "No spaces before punctuation."
+  },
+  "production_note": "Fresh 18 December research candidate. Recheck match details before scheduling; inspect actual MP4 and QA report before Metricool upload.",
+  "render_revision": "hull-manchester-city-preview-v1"
+}
