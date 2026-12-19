@@ -4,7 +4,7 @@
   "platform": "youtube",
   "channel": "@prime_pas",
   "visual_mode": "animated_football_story_v1",
-  "voice_speed": 0.95,
+  "voice_speed": 0.9,
   "narration": "Liverpool v Spurs has produced 211 Premier League goals, more than any other fixture. So why does this meeting arrive with both attacks under scrutiny? Liverpool have failed to score in four separate home league games this season — already one more than across the whole of the previous two campaigns combined. That is striking when Alexander Isak has been scoring relatively consistently. Liverpool need to turn possession and pressure into clearer chances, not just territory. Spurs have conceded just seven goals in their last ten league matches. But they have also failed to score in six games this season. The tactical test is clear: can Liverpool move the ball quickly enough to pull Spurs out of shape? And can Spurs threaten without losing the defensive structure that has kept goals out? The Premier League identifies Florian Wirtz as its most creative player statistically. If he finds space between the lines, Liverpool could unlock the game. Kick-off is 5:30 at Anfield. Which side solves its scoring problem first?",
   "scenes": [
     {
@@ -182,6 +182,6 @@
     "publish_only_after_actual_mp4_inspection": true,
     "caption_punctuation_spacing": "No spaces before punctuation."
   },
-  "production_note": "Fresh 19 December 2026 research candidate. This is a pre-match statistics/tactical story, not a generic fixture preview. Verify the final MP4 and QA report before Metricool scheduling.",
+  "production_note": "First render measured 58.58 seconds at voice_speed 0.95 and was rejected before video assembly. Adjusted to 0.90; rerender and verify the actual duration remains within the approved 60–75 second target.",
   "render_revision": "liverpool-spurs-goalscoring-contradiction-v1"
 }
