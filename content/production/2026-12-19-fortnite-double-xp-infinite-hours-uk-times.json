@@ -5,7 +5,7 @@
   "channel": "@prime_pas",
   "visual_mode": "animated_fortnite_infinite_run_v1",
   "voice_speed": 0.8,
-  "narration": "Fortnite has a full day of Double XP starting today, but there are two shorter event windows you’ll want to know about as well. Epic says Double XP runs from 9am Eastern on Saturday, 19 December, until 9am Sunday. In the UK, that is 2pm today until 2pm tomorrow. It covers Battle Royale, First-Person Battle Royale and Reload. Epic says actions such as eliminations, assists and opening containers count towards the boosted progress. The extra timing detail is Infinite Hours. Its first window is 2 to 4pm Eastern, which converts to 7 to 9pm here in the UK tonight. There’s a second window from 9 to 11pm Eastern. That is 2 to 4am on Sunday morning in the UK, so it is an overnight slot. Epic says Infinite Hours boosts the chance of Infinite Sprite variants appearing in chests. So Double XP runs for 24 hours, but Infinite Hours is time-limited. Which session suits you?",
+  "narration": "Fortnite has a full day of Double XP starting today, but there are two shorter event windows you’ll want to know about as well. Epic says Double XP runs from 9am Eastern on Saturday, 19 December, until 9am Sunday. In the UK, that is 2pm today until 2pm tomorrow. It covers Battle Royale, First-Person Battle Royale and Reload. Epic says in-match actions such as assists and opening containers count towards the boosted progress. The extra timing detail is Infinite Hours. Its first window is 2 to 4pm Eastern, which converts to 7 to 9pm here in the UK tonight. There’s a second window from 9 to 11pm Eastern. That is 2 to 4am on Sunday morning in the UK, so it is an overnight slot. Epic says Infinite Hours boosts the chance of Infinite Sprite variants appearing in chests. So Double XP runs for 24 hours, but Infinite Hours is time-limited. Which session suits you?",
   "scenes": [
     {
       "title": "DOUBLE XP STARTS TODAY",
@@ -28,7 +28,7 @@
     {
       "title": "THREE MODES ARE INCLUDED",
       "visual_text": "BATTLE ROYALE • FIRST-PERSON • RELOAD",
-      "narration": "It covers Battle Royale, First-Person Battle Royale and Reload. Epic says actions such as eliminations, assists and opening containers count towards the boosted progress.",
+      "narration": "It covers Battle Royale, First-Person Battle Royale and Reload. Epic says in-match actions such as assists and opening containers count towards the boosted progress.",
       "visual": {
         "kind": "portal",
         "headline": "THREE MODES • ONE XP WINDOW"
@@ -82,7 +82,7 @@
   "confirmed_facts": [
     "Epic announced a Double XP period from 9am Eastern on Saturday 19 December 2026 to 9am Eastern on Sunday 20 December 2026.",
     "The Double XP period applies to Battle Royale, First-Person Battle Royale and Reload.",
-    "Epic describes eligible progress actions including eliminations, assists and opening containers.",
+    "Epic describes eligible progress actions including assists and opening containers.",
     "Infinite Hours is scheduled for 2pm–4pm Eastern and 9pm–11pm Eastern; these convert to 7pm–9pm Saturday and 2am–4am Sunday in the UK.",
     "Epic says Infinite Hours increases the appearance rate of Infinite Sprite variants in chests."
   ],
@@ -90,7 +90,8 @@
     "Keep the two Infinite Hours windows distinct from the 24-hour Double XP window.",
     "All times are UK GMT on 19–20 December 2026; do not confuse Eastern Time with UK time.",
     "Do not imply Double XP lasts only during Infinite Hours.",
-    "All visuals are original illustrative animation, not Fortnite gameplay or official game footage."
+    "All visuals are original illustrative animation, not Fortnite gameplay or official game footage.",
+    "Avoid describing combat actions; focus on progression and event timing."
   ],
   "rights": {
     "video_visuals": "Original procedural motion graphics rendered by render/animated_fortnite_infinite_run.py. No gameplay capture, screenshots, official logos, character likenesses or third-party images.",
