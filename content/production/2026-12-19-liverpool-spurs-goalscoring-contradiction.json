@@ -1,0 +1,187 @@
+{
+  "title": "Liverpool v Spurs: 211 Goals, But Who Can Actually Score?",
+  "category": "FOOTBALL PREMIER LEAGUE TACTICAL MATCH PREVIEW",
+  "platform": "youtube",
+  "channel": "@prime_pas",
+  "visual_mode": "animated_football_story_v1",
+  "voice_speed": 0.95,
+  "narration": "Liverpool v Spurs has produced 211 Premier League goals, more than any other fixture. So why does this meeting arrive with both attacks under scrutiny? Liverpool have failed to score in four separate home league games this season — already one more than across the whole of the previous two campaigns combined. That is striking when Alexander Isak has been scoring relatively consistently. Liverpool need to turn possession and pressure into clearer chances, not just territory. Spurs have conceded just seven goals in their last ten league matches. But they have also failed to score in six games this season. The tactical test is clear: can Liverpool move the ball quickly enough to pull Spurs out of shape? And can Spurs threaten without losing the defensive structure that has kept goals out? The Premier League identifies Florian Wirtz as its most creative player statistically. If he finds space between the lines, Liverpool could unlock the game. Kick-off is 5:30 at Anfield. Which side solves its scoring problem first?",
+  "scenes": [
+    {
+      "title": "211 goals, but where are the next ones?",
+      "visual_text": "211 PREMIER LEAGUE GOALS • LIVERPOOL v SPURS",
+      "narration": "Liverpool v Spurs has produced 211 Premier League goals, more than any other fixture. So why does this meeting arrive with both attacks under scrutiny?",
+      "visual": {
+        "kind": "opening",
+        "headline": "211 GOALS. WHERE ARE THE NEXT ONES?",
+        "left_label": "LIVERPOOL",
+        "right_label": "SPURS"
+      },
+      "sources": [
+        "https://www.premierleague.com/en/news/4797095/ten-key-questions-for-matchweek-16s-fixtures/"
+      ],
+      "verified_at": "2026-12-19T06:17:23+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "Liverpool's home scoring problem",
+      "visual_text": "FOUR HOME LEAGUE GAMES WITHOUT A GOAL",
+      "narration": "Liverpool have failed to score in four separate home league games this season — already one more than across the whole of the previous two campaigns combined.",
+      "visual": {
+        "kind": "fixture",
+        "headline": "A RARE HOME ATTACKING DROUGHT"
+      },
+      "sources": [
+        "https://www.premierleague.com/en/news/4797095/ten-key-questions-for-matchweek-16s-fixtures/"
+      ],
+      "verified_at": "2026-12-19T06:17:23+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "The four-game comparison",
+      "visual_text": "4 THIS SEASON • 3 ACROSS THE LAST TWO",
+      "narration": "That is striking when Alexander Isak has been scoring relatively consistently. Liverpool need to turn possession and pressure into clearer chances, not just territory.",
+      "visual": {
+        "kind": "results",
+        "headline": "THE HOME GOAL GAP",
+        "results": [
+          {
+            "opponent": "THIS SEASON",
+            "score": "4 GAMES"
+          },
+          {
+            "opponent": "PREVIOUS TWO",
+            "score": "3 GAMES"
+          },
+          {
+            "opponent": "ISAK",
+            "score": "SCORING"
+          }
+        ]
+      },
+      "sources": [
+        "https://www.premierleague.com/en/news/4797095/ten-key-questions-for-matchweek-16s-fixtures/"
+      ],
+      "verified_at": "2026-12-19T06:17:23+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "Spurs' defensive contradiction",
+      "visual_text": "7 CONCEDED IN 10 • FAILED TO SCORE IN 6",
+      "narration": "Spurs have conceded just seven goals in their last ten league matches. But they have also failed to score in six games this season.",
+      "visual": {
+        "kind": "form",
+        "headline": "SPURS: HARD TO SCORE AGAINST, BUT…"
+      },
+      "sources": [
+        "https://www.premierleague.com/en/news/4797095/ten-key-questions-for-matchweek-16s-fixtures/"
+      ],
+      "verified_at": "2026-12-19T06:17:23+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "The tactical problem",
+      "visual_text": "LIVERPOOL'S MOVEMENT v SPURS' DEFENSIVE SHAPE",
+      "narration": "The tactical test is clear: can Liverpool move the ball quickly enough to pull Spurs out of shape? And can Spurs threaten without losing the defensive structure that has kept goals out?",
+      "visual": {
+        "kind": "tactics",
+        "headline": "CAN LIVERPOOL MOVE SPURS OUT OF SHAPE?"
+      },
+      "sources": [
+        "https://www.premierleague.com/en/news/4797095/ten-key-questions-for-matchweek-16s-fixtures/"
+      ],
+      "verified_at": "2026-12-19T06:17:23+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "The creative key at Anfield",
+      "visual_text": "WIRTZ BETWEEN THE LINES • 17:30 GMT",
+      "narration": "The Premier League identifies Florian Wirtz as its most creative player statistically. If he finds space between the lines, Liverpool could unlock the game. Kick-off is 5:30 at Anfield. Which side solves its scoring problem first?",
+      "visual": {
+        "kind": "closing",
+        "headline": "WHO SOLVES THE GOAL PROBLEM?",
+        "left_label": "LIVERPOOL",
+        "right_label": "SPURS"
+      },
+      "sources": [
+        "https://www.premierleague.com/en/news/4797095/ten-key-questions-for-matchweek-16s-fixtures/",
+        "https://www.premierleague.com/en/matches/premier-league/2026-27",
+        "https://www.tottenhamhotspur.com/teams/mens/matches"
+      ],
+      "verified_at": "2026-12-19T06:17:23+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    }
+  ],
+  "story_angle": "A statistics-led tactical preview contrasting the fixture's all-time goal total with both clubs' current Premier League scoring issues.",
+  "verified_at": "2026-12-19T06:17:23+00:00",
+  "verified_timezone": "Europe/London",
+  "sources": [
+    {
+      "role": "primary_league_analysis",
+      "name": "Premier League — Ten key questions for Matchweek 16",
+      "url": "https://www.premierleague.com/en/news/4797095/ten-key-questions-for-matchweek-16s-fixtures/",
+      "published_at": "2026-12-17"
+    },
+    {
+      "role": "primary_fixture",
+      "name": "Premier League — 2026/27 fixtures and matches",
+      "url": "https://www.premierleague.com/en/matches/premier-league/2026-27",
+      "published_at": "2026-12-19"
+    },
+    {
+      "role": "primary_club_fixture",
+      "name": "Tottenham Hotspur — Men's first-team fixtures",
+      "url": "https://www.tottenhamhotspur.com/teams/mens/matches",
+      "published_at": "2026-12-19"
+    }
+  ],
+  "confirmed_facts": [
+    "Liverpool v Tottenham is the highest-scoring fixture in Premier League history, with 211 goals.",
+    "Liverpool have failed to score in four separate home Premier League matches in 2026/27, already one more than across the entire 2024/25 and 2025/26 campaigns combined.",
+    "Tottenham have conceded seven goals in their last ten Premier League matches.",
+    "Tottenham have failed to score in six Premier League matches in 2026/27.",
+    "The Premier League preview describes Alexander Isak as scoring relatively consistently and Florian Wirtz as the league's most creative player statistically.",
+    "Liverpool host Tottenham at Anfield on Saturday 19 December 2026 at 17:30 GMT."
+  ],
+  "editorial_caveats": [
+    "The tactical scenario is analysis, not a prediction or a confirmed team instruction.",
+    "No score prediction is made.",
+    "All visuals are original illustrative motion graphics and are not real match footage.",
+    "No club crests, player likenesses, broadcast footage or unlicensed third-party imagery are used."
+  ],
+  "rights": {
+    "video_visuals": "Original procedural football motion graphics generated by the repository renderer; no broadcast footage, club crests, player likenesses or third-party images.",
+    "music": "Original procedural synth bed generated by the renderer.",
+    "narration": {
+      "model": "Kokoro-82M",
+      "voice": "bf_emma",
+      "license": "Apache-2.0"
+    }
+  },
+  "render_requirements": {
+    "target_duration_seconds": [
+      60,
+      75
+    ],
+    "minimum_duration_seconds": 60,
+    "maximum_duration_seconds": 75,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "scene_visuals": "Six distinct original animated layouts: split head-to-head opener, fixture clock and timeline, recent-scoring comparison stack, animated pitch lanes, tactical passing and pressing diagram, two-lane closing question.",
+    "captions": "Word-timed ASS captions; inspect timing, contrast, line breaks, safe-area placement and readability.",
+    "audio": "British-English Kokoro narration with original low-volume procedural synth bed.",
+    "watermark": "@prime_pas",
+    "editorial_review_required": true,
+    "publish_only_after_actual_mp4_inspection": true,
+    "caption_punctuation_spacing": "No spaces before punctuation."
+  },
+  "production_note": "Fresh 19 December 2026 research candidate. This is a pre-match statistics/tactical story, not a generic fixture preview. Verify the final MP4 and QA report before Metricool scheduling.",
+  "render_revision": "liverpool-spurs-goalscoring-contradiction-v1"
+}
