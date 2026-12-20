@@ -1,0 +1,124 @@
+{
+  "title": "Fortnite Family Guy crossover: outfits versus Sidekicks",
+  "category": "FORTNITE FAMILY GUY ITEM SHOP UPDATE",
+  "platform": "tiktok",
+  "channel": "@prime_pas",
+  "visual_mode": "animated_fortnite_outfit_detail_v1",
+  "voice_speed": 0.8,
+  "narration": "Fortnite’s next big crossover is arriving during Winterfest, but there’s a detail worth getting right before the Item Shop changes: not every Family Guy character is an outfit. Epic confirms Classic Peter Griffin is an outfit, and he comes with a Santa Peter style. That means the festive look is a style, not a separate character release. Glenn Quagmire is the second outfit named in Epic’s announcement. The official post confirms both characters are planned for the Item Shop on December twentieth. Stewie Griffin and Brian, wearing a holiday sweater, are listed as Sidekicks. They’re not described as outfits, so don’t mix up the two categories. One important timing note for UK players: Epic gives the date, but not an exact release hour. December twentieth in the announcement may fall after midnight here. And these four are Item Shop cosmetics, not the Cabin’s free Winterfest presents. That’s the confirmed breakdown: two outfits, two Sidekicks, and no official price or time yet.",
+  "scenes": [
+    {
+      "title": "NOT EVERY CHARACTER IS AN OUTFIT",
+      "visual_text": "FAMILY GUY • FOUR CHARACTERS • TWO CATEGORIES",
+      "narration": "Fortnite’s next big crossover is arriving during Winterfest, but there’s a detail worth getting right before the Item Shop changes: not every Family Guy character is an outfit.",
+      "visual": {
+        "kind": "hook",
+        "headline": "FOUR CHARACTERS • TWO CATEGORIES"
+      }
+    },
+    {
+      "title": "CLASSIC PETER IS AN OUTFIT",
+      "visual_text": "SANTA PETER IS A STYLE",
+      "narration": "Epic confirms Classic Peter Griffin is an outfit, and he comes with a Santa Peter style. That means the festive look is a style, not a separate character release.",
+      "visual": {
+        "kind": "lineup",
+        "headline": "PETER • ONE OUTFIT • TWO LOOKS"
+      }
+    },
+    {
+      "title": "QUAGMIRE IS THE SECOND OUTFIT",
+      "visual_text": "BOTH OUTFITS ARE ITEM SHOP ARRIVALS",
+      "narration": "Glenn Quagmire is the second outfit named in Epic’s announcement. The official post confirms both characters are planned for the Item Shop on December twentieth.",
+      "visual": {
+        "kind": "texture",
+        "headline": "TWO OUTFITS CONFIRMED"
+      }
+    },
+    {
+      "title": "STEWIE AND BRIAN ARE SIDEKICKS",
+      "visual_text": "BRIAN • HOLIDAY SWEATER",
+      "narration": "Stewie Griffin and Brian, wearing a holiday sweater, are listed as Sidekicks. They’re not described as outfits, so don’t mix up the two categories.",
+      "visual": {
+        "kind": "contrast",
+        "headline": "SIDEKICKS ARE A DIFFERENT CATEGORY"
+      }
+    },
+    {
+      "title": "THE UK TIMING IS NOT SPECIFIED",
+      "visual_text": "EPIC CONFIRMS THE DATE • NOT THE HOUR",
+      "narration": "One important timing note for UK players: Epic gives the date, but not an exact release hour. December twentieth in the announcement may fall after midnight here.",
+      "visual": {
+        "kind": "progress",
+        "headline": "NO OFFICIAL RELEASE HOUR YET"
+      }
+    },
+    {
+      "title": "TWO OUTFITS • TWO SIDEKICKS",
+      "visual_text": "ITEM SHOP COSMETICS • NOT CABIN PRESENTS",
+      "narration": "And these four are Item Shop cosmetics, not the Cabin’s free Winterfest presents. That’s the confirmed breakdown: two outfits, two Sidekicks, and no official price or time yet.",
+      "visual": {
+        "kind": "verdict",
+        "headline": "THE CONFIRMED FAMILY GUY LINEUP"
+      }
+    }
+  ],
+  "story_angle": "A confirmation-only explainer separating the two Family Guy outfits from the two Sidekicks, with a clear caveat that Epic announced December 20 but did not give an exact release hour. Avoids prices, leaks, purchase prompts and recycled Winterfest map or Double XP angles.",
+  "verified_at": "2026-12-20T06:35:36+00:00",
+  "verified_timezone": "Europe/London",
+  "sources": [
+    {
+      "role": "primary",
+      "name": "Epic Games — Fortnite Winterfest 2026: There’s Snow Place Like Home",
+      "published_at": "2026-12-17",
+      "url": "https://www.fortnite.com/news/fortnite-winterfest-2026-theres-snow-place-like-home"
+    },
+    {
+      "role": "corroboration",
+      "name": "Clan Camp Gaming — Fortnite Family Guy Item Shop date and character categories",
+      "published_at": "2026-12-17",
+      "updated_at": "2026-12-19",
+      "url": "https://clancamp.gg/news/fortnite-family-guy-winterfest-item-shop"
+    }
+  ],
+  "confirmed_facts": [
+    "Epic says Family Guy is in the Item Shop on December 20; the announcement does not specify an exact release hour.",
+    "Classic Peter Griffin is an outfit and includes a Santa Peter style.",
+    "Glenn Quagmire is an outfit.",
+    "Stewie Griffin and Brian in a holiday sweater are Sidekicks.",
+    "Epic lists these cosmetics in the Item Shop section, separate from the 14 Crackshot's Cabin Winterfest presents."
+  ],
+  "editorial_caveats": [
+    "Do not state an exact release time or UK release date; Epic's announcement gives December 20 without an hour or timezone.",
+    "Do not invent V-Bucks prices, bundles, item availability duration or additional cosmetics.",
+    "Do not describe Sidekicks as playable outfits.",
+    "Do not imply any of these Item Shop cosmetics are free Winterfest Cabin presents.",
+    "No buying encouragement, spending pressure or age-inappropriate Family Guy humour."
+  ],
+  "rights": {
+    "video_visuals": "Original procedural animation generated by render/animated_fortnite_outfit_detail.py. Uses anonymous garment silhouettes, abstract fabric studies, non-character comparison graphics and moving particles only. No Family Guy character likenesses, screenshots, gameplay, official logos or third-party images.",
+    "music": "Original procedural synth bed generated by render/render_video.py; no third-party recording or copyrighted track.",
+    "narration": {
+      "model": "Kokoro-82M",
+      "voice": "bf_emma",
+      "license": "Apache-2.0"
+    }
+  },
+  "render_requirements": {
+    "target_duration_seconds": [
+      65,
+      75
+    ],
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "scene_visuals": "Six distinct original moving scenes using hook, lineup, texture, contrast, progress and verdict compositions. Anonymous illustrative silhouettes only; no character likenesses, gameplay, screenshots, logos or third-party assets.",
+    "captions": "Word-timed ASS lower-third captions; inspect timing, readability, punctuation and safe margins.",
+    "audio": "British-English Kokoro narration and original low-volume procedural synth bed.",
+    "editorial_review_required": true,
+    "publish_only_after_actual_mp4_inspection": true,
+    "caption_punctuation_spacing": "No spaces before punctuation."
+  },
+  "social_caption": "Four Family Guy characters are coming to Fortnite, but they are not all outfits. Epic confirms two outfits and two Sidekicks. Here’s the difference. #Fortnite #FamilyGuy #FortniteNews #Winterfest2026 #PrimePas",
+  "production_note": "Fortnite TikTok only. Metricool prime_pas brand 8418544 verified with Europe/London timezone. Scheduled posts for 20–28 December returned none. Latest published TikTok analytics available through 9 December were inspected; latest video 220 views, 2 likes, 0 comments, 0 shares. Recent package topics checked: Winterfest map and cabin, Double XP/Infinite Hours, prior SpriteDeck, outfit-detail and UEFN stories. This uses a distinct character-category explainer angle. Football packages untouched.",
+  "render_revision": "family-guy-categories-uk-caveat-v1"
+}
