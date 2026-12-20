@@ -1,0 +1,197 @@
+{
+  "title": "Arsenal v Man United: The Space Behind the Leaders",
+  "category": "FOOTBALL PREMIER LEAGUE TACTICAL MATCH PREVIEW",
+  "platform": "youtube",
+  "channel": "@prime_pas",
+  "visual_mode": "animated_football_story_v1",
+  "voice_speed": 0.9,
+  "narration": "Arsenal are favourites today. But Manchester United have a route into this game: attack the space behind the full-backs. The Premier League says Arsenal have conceded in each of their last seven matches in all competitions. United arrive nineteenth after losing at Crystal Palace, but they won three-two at the Emirates last season. So this is not simply about United trying to keep the ball. Their best chance may come from staying compact, winning it, then breaking quickly into the channels before Arsenal can reset. The balance is difficult. Press too high and Arsenal can play through the first line. Sit too deep and United invite pressure, crosses and second balls around their box. Team news could shape that plan. Matthijs de Ligt, Lisandro Martinez and Matheus Cunha are being assessed after missing the Palace match. Kobbie Mainoo and Marcus Rashford returned as substitutes and are pushing for starts. For Arsenal, Martin Zubimendi looks set to be available, while Bukayo Saka is still a doubt. Arsenal have the stronger league position, but that run of seven games without a clean sheet gives United a question to ask. Kick-off is four-thirty at the Emirates. Can United turn Arsenal's defensive vulnerability into a counter-attacking opportunity, or will the leaders control the game?",
+  "scenes": [
+    {
+      "title": "THE SPACE BEHIND ARSENAL",
+      "visual_text": "ARSENAL'S LAST SEVEN • CONCEDED IN ALL SEVEN",
+      "narration": "Arsenal are favourites today.",
+      "visual": {
+        "kind": "opening",
+        "headline": "THE SPACE BEHIND ARSENAL",
+        "left_label": "ARSENAL",
+        "right_label": "MAN UNITED"
+      },
+      "sources": [
+        "https://www.premierleague.com/en/news/4797095/ten-key-questions-for-matchweek-16s-fixtures"
+      ],
+      "verified_at": "2026-12-20T06:53:55+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "Two facts frame the contest",
+      "visual_text": "ARSENAL: 7 STRAIGHT GAMES CONCEDING • UNITED: 19TH",
+      "narration": "But Manchester United have a route into this game: attack the space behind the full-backs.",
+      "visual": {
+        "kind": "results",
+        "headline": "THE CONTRAST",
+        "results": [
+          {
+            "opponent": "ARSENAL",
+            "score": "7 GAMES"
+          },
+          {
+            "opponent": "UNITED",
+            "score": "19TH"
+          },
+          {
+            "opponent": "LAST VISIT",
+            "score": "3–2 WIN"
+          }
+        ]
+      },
+      "sources": [
+        "https://www.premierleague.com/en/news/4797095/ten-key-questions-for-matchweek-16s-fixtures",
+        "https://www.manutd.com/en/news/team-news-for-arsenal-v-man-united-encounter?t=y"
+      ],
+      "verified_at": "2026-12-20T06:53:55+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "United's possible route",
+      "visual_text": "WIN IT • RELEASE EARLY • ATTACK THE CHANNELS",
+      "narration": "The Premier League says Arsenal have conceded in each of their last seven matches in all competitions.",
+      "visual": {
+        "kind": "tactics",
+        "headline": "WIN IT. BREAK QUICKLY."
+      },
+      "sources": [
+        "https://www.premierleague.com/en/news/4797095/ten-key-questions-for-matchweek-16s-fixtures"
+      ],
+      "verified_at": "2026-12-20T06:53:55+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "The risk of either extreme",
+      "visual_text": "PRESS TOO HIGH OR SIT TOO DEEP?",
+      "narration": "United arrive nineteenth after losing at Crystal Palace, but they won three-two at the Emirates last season.",
+      "visual": {
+        "kind": "form",
+        "headline": "THE MIDFIELD BALANCE"
+      },
+      "sources": [
+        "https://www.premierleague.com/en/news/4797095/ten-key-questions-for-matchweek-16s-fixtures"
+      ],
+      "verified_at": "2026-12-20T06:53:55+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "Three United doubts",
+      "visual_text": "DE LIGT • MARTINEZ • CUNHA ASSESSED",
+      "narration": "So this is not simply about United trying to keep the ball. Their best chance may come from staying compact, winning it, then breaking quickly into the channels before Arsenal can reset.",
+      "visual": {
+        "kind": "fixture",
+        "headline": "TEAM NEWS CHANGES THE PLAN"
+      },
+      "sources": [
+        "https://www.manutd.com/en/news/team-news-for-arsenal-v-man-united-encounter?t=y",
+        "https://www.manutd.com/en/news/how-to-watch-and-follow-arsenal-v-manchester-united-20-dec-2026"
+      ],
+      "verified_at": "2026-12-20T06:53:55+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "The final tactical question",
+      "visual_text": "16:30 GMT • EMIRATES STADIUM",
+      "narration": "The balance is difficult. Press too high and Arsenal can play through the first line. Sit too deep and United invite pressure, crosses and second balls around their box. Team news could shape that plan. Matthijs de Ligt, Lisandro Martinez and Matheus Cunha are being assessed after missing the Palace match. Kobbie Mainoo and Marcus Rashford returned as substitutes and are pushing for starts. For Arsenal, Martin Zubimendi looks set to be available, while Bukayo Saka is still a doubt. Arsenal have the stronger league position, but that run of seven games without a clean sheet gives United a question to ask. Kick-off is four-thirty at the Emirates. Can United turn Arsenal's defensive vulnerability into a counter-attacking opportunity, or will the leaders control the game?",
+      "visual": {
+        "kind": "closing",
+        "headline": "CONTROL OR COUNTER?",
+        "left_label": "ARSENAL",
+        "right_label": "UNITED"
+      },
+      "sources": [
+        "https://www.manutd.com/en/news/team-news-for-arsenal-v-man-united-encounter?t=y",
+        "https://www.premierleague.com/en/matches/premier-league/2026-27"
+      ],
+      "verified_at": "2026-12-20T06:53:55+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    }
+  ],
+  "story_angle": "A tactical preview centred on Arsenal conceding in seven successive matches and the possibility that United can attack the space behind the full-backs with compact defending and fast transitions. Team availability is clearly described as assessment/doubt, not confirmed absence.",
+  "verified_at": "2026-12-20T06:53:55+00:00",
+  "verified_timezone": "Europe/London",
+  "sources": [
+    {
+      "role": "primary_league_analysis",
+      "name": "Premier League — Ten key questions for Matchweek 16",
+      "url": "https://www.premierleague.com/en/news/4797095/ten-key-questions-for-matchweek-16s-fixtures",
+      "published_at": "2026-12-17"
+    },
+    {
+      "role": "primary_club_team_news",
+      "name": "Manchester United — Team news for Arsenal encounter",
+      "url": "https://www.manutd.com/en/news/team-news-for-arsenal-v-man-united-encounter?t=y",
+      "published_at": "2026-12-20"
+    },
+    {
+      "role": "primary_club_fixture",
+      "name": "Manchester United — How to watch and follow Arsenal v United",
+      "url": "https://www.manutd.com/en/news/how-to-watch-and-follow-arsenal-v-manchester-united-20-dec-2026",
+      "published_at": "2026-12-16"
+    },
+    {
+      "role": "primary_league_fixture",
+      "name": "Premier League — 2026/27 fixtures and matches",
+      "url": "https://www.premierleague.com/en/matches/premier-league/2026-27",
+      "published_at": "2026-12-20"
+    }
+  ],
+  "confirmed_facts": [
+    "Arsenal have conceded in each of their last seven matches in all competitions, according to the Premier League preview.",
+    "Manchester United were 19th in the table ahead of the fixture.",
+    "Manchester United won 3-2 at the Emirates in the previous season's corresponding league fixture.",
+    "Matthijs de Ligt, Lisandro Martinez and Matheus Cunha were being assessed after missing the previous match.",
+    "Kobbie Mainoo and Marcus Rashford returned as substitutes and were pushing for starts.",
+    "Martin Zubimendi looked set to be available for Arsenal and Bukayo Saka remained a doubt.",
+    "Kick-off is scheduled for 16:30 GMT on Sunday 20 December 2026."
+  ],
+  "editorial_caveats": [
+    "The proposed counter-attacking route is tactical analysis, not a confirmed team instruction or prediction.",
+    "Do not describe players being assessed or doubtful as confirmed absentees.",
+    "No score prediction is made.",
+    "All visuals are original illustrative motion graphics, not real match footage.",
+    "No club crests, player likenesses, broadcast footage or unlicensed images are used."
+  ],
+  "rights": {
+    "video_visuals": "Original procedural football motion graphics generated by the repository renderer; no broadcast footage, club crests, player likenesses or third-party images.",
+    "music": "Original procedural synth bed generated by the renderer.",
+    "narration": {
+      "model": "Kokoro-82M",
+      "voice": "bf_emma",
+      "license": "Apache-2.0"
+    }
+  },
+  "render_requirements": {
+    "target_duration_seconds": [
+      60,
+      75
+    ],
+    "minimum_duration_seconds": 60,
+    "maximum_duration_seconds": 75,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "scene_visuals": "Six distinct original animated layouts: split head-to-head opener, statistics comparison, animated transition diagram, tactical balance pitch, team-news timeline, two-lane closing question.",
+    "captions": "Word-timed ASS captions; inspect timing, contrast, line breaks, safe-area placement and readability.",
+    "audio": "British-English Kokoro narration with original low-volume procedural synth bed.",
+    "watermark": "@prime_pas",
+    "editorial_review_required": true,
+    "publish_only_after_actual_mp4_inspection": true,
+    "caption_punctuation_spacing": "No spaces before punctuation."
+  },
+  "social_caption": "Arsenal have conceded in seven straight matches. Can Manchester United exploit the space behind them at the Emirates? A tactical look at today's contest. #PremierLeague #Arsenal #ManchesterUnited #Football #PrimePas",
+  "production_note": "YouTube Shorts only. Recent football production topics reviewed: Palace–Sunderland, Fleetwood–Everton, Man City–Hull and Liverpool–Spurs. This is a distinct tactical preview for Arsenal v Manchester United. Scheduled Metricool posts checked for 20–28 December; none returned. No Fortnite/TikTok work is included.",
+  "render_revision": "arsenal-united-space-behind-v1"
+}
