@@ -5,12 +5,12 @@
   "channel": "@prime_pas",
   "visual_mode": "animated_football_story_v1",
   "voice_speed": 0.9,
-  "narration": "Arsenal are favourites today. But Manchester United have a route into this game: attack the space behind the full-backs. The Premier League says Arsenal have conceded in each of their last seven matches in all competitions. United arrive nineteenth after losing at Crystal Palace, but they won three-two at the Emirates last season. So this is not simply about United trying to keep the ball. Their best chance may come from staying compact, winning it, then breaking quickly into the channels before Arsenal can reset. The balance is difficult. Press too high and Arsenal can play through the first line. Sit too deep and United invite pressure, crosses and second balls around their box. Team news could shape that plan. Matthijs de Ligt, Lisandro Martinez and Matheus Cunha are being assessed after missing the Palace match. Kobbie Mainoo and Marcus Rashford returned as substitutes and are pushing for starts. For Arsenal, Martin Zubimendi looks set to be available, while Bukayo Saka is still a doubt. Arsenal have the stronger league position, but that run of seven games without a clean sheet gives United a question to ask. Kick-off is four-thirty at the Emirates. Can United turn Arsenal's defensive vulnerability into a counter-attacking opportunity, or will the leaders control the game?",
+  "narration": "Arsenal are favourites at the Emirates, but the key question is not simply how United stop them. It is where the visitors can hurt the leaders, especially when Arsenal's full-backs move forward. The Premier League says Arsenal have conceded in seven consecutive matches across all competitions. That does not guarantee a goal today, but it gives United a clear target when possession changes hands. United's possible route is to stay compact, win the ball, then break quickly into the channels before Arsenal can recover their defensive shape. The first forward pass could be decisive. There is precedent. United have troubled bigger rivals by sitting deeper and countering, including a three-two victory at Arsenal last season. But one result does not decide today's contest. The trade-off is real. Drop too deep and Arsenal can pin United back with sustained pressure; press too high and space opens behind the first line for runners to attack. Arsenal's attack has lacked fluency recently, the Premier League preview says. That is an opening, not a guarantee. Can United exploit it without surrendering control? Kick-off is four-thirty at the Emirates.",
   "scenes": [
     {
       "title": "THE SPACE BEHIND ARSENAL",
-      "visual_text": "ARSENAL'S LAST SEVEN • CONCEDED IN ALL SEVEN",
-      "narration": "Arsenal are favourites today.",
+      "visual_text": "THE QUESTION: WHERE CAN UNITED HURT THEM?",
+      "narration": "Arsenal are favourites at the Emirates, but the key question is not simply how United stop them. It is where the visitors can hurt the leaders, especially when Arsenal's full-backs move forward.",
       "visual": {
         "kind": "opening",
         "headline": "THE SPACE BEHIND ARSENAL",
@@ -20,44 +20,43 @@
       "sources": [
         "https://www.premierleague.com/en/news/4797095/ten-key-questions-for-matchweek-16s-fixtures"
       ],
-      "verified_at": "2026-12-20T06:53:55+00:00",
+      "verified_at": "2026-12-20T07:01:16+00:00",
       "verified_timezone": "Europe/London",
       "visual_mode": "animated_football_story_v1"
     },
     {
-      "title": "Two facts frame the contest",
-      "visual_text": "ARSENAL: 7 STRAIGHT GAMES CONCEDING • UNITED: 19TH",
-      "narration": "But Manchester United have a route into this game: attack the space behind the full-backs.",
+      "title": "SEVEN GAMES, SEVEN CONCESSIONS",
+      "visual_text": "ARSENAL HAVE CONCEDED IN SEVEN STRAIGHT",
+      "narration": "The Premier League says Arsenal have conceded in seven consecutive matches across all competitions. That does not guarantee a goal today, but it gives United a clear target when possession changes hands.",
       "visual": {
         "kind": "results",
-        "headline": "THE CONTRAST",
+        "headline": "SEVEN GAMES WITHOUT A CLEAN SHEET",
         "results": [
           {
             "opponent": "ARSENAL",
-            "score": "7 GAMES"
+            "score": "7 STRAIGHT"
           },
           {
             "opponent": "UNITED",
-            "score": "19TH"
+            "score": "UNDERDOGS"
           },
           {
-            "opponent": "LAST VISIT",
-            "score": "3–2 WIN"
+            "opponent": "TARGET",
+            "score": "TRANSITIONS"
           }
         ]
       },
       "sources": [
-        "https://www.premierleague.com/en/news/4797095/ten-key-questions-for-matchweek-16s-fixtures",
-        "https://www.manutd.com/en/news/team-news-for-arsenal-v-man-united-encounter?t=y"
+        "https://www.premierleague.com/en/news/4797095/ten-key-questions-for-matchweek-16s-fixtures"
       ],
-      "verified_at": "2026-12-20T06:53:55+00:00",
+      "verified_at": "2026-12-20T07:01:16+00:00",
       "verified_timezone": "Europe/London",
       "visual_mode": "animated_football_story_v1"
     },
     {
-      "title": "United's possible route",
-      "visual_text": "WIN IT • RELEASE EARLY • ATTACK THE CHANNELS",
-      "narration": "The Premier League says Arsenal have conceded in each of their last seven matches in all competitions.",
+      "title": "UNITED'S POSSIBLE ROUTE",
+      "visual_text": "STAY COMPACT • WIN IT • BREAK QUICKLY",
+      "narration": "United's possible route is to stay compact, win the ball, then break quickly into the channels before Arsenal can recover their defensive shape. The first forward pass could be decisive.",
       "visual": {
         "kind": "tactics",
         "headline": "WIN IT. BREAK QUICKLY."
@@ -65,14 +64,39 @@
       "sources": [
         "https://www.premierleague.com/en/news/4797095/ten-key-questions-for-matchweek-16s-fixtures"
       ],
-      "verified_at": "2026-12-20T06:53:55+00:00",
+      "verified_at": "2026-12-20T07:01:16+00:00",
       "verified_timezone": "Europe/London",
       "visual_mode": "animated_football_story_v1"
     },
     {
-      "title": "The risk of either extreme",
-      "visual_text": "PRESS TOO HIGH OR SIT TOO DEEP?",
-      "narration": "United arrive nineteenth after losing at Crystal Palace, but they won three-two at the Emirates last season.",
+      "title": "THERE IS PRECEDENT",
+      "visual_text": "UNITED WON 3–2 AT ARSENAL LAST SEASON",
+      "narration": "There is precedent. United have troubled bigger rivals by sitting deeper and countering, including a three-two victory at Arsenal last season. But one result does not decide today's contest.",
+      "visual": {
+        "kind": "results",
+        "headline": "THE UNDERDOG ROUTE",
+        "results": [
+          {
+            "opponent": "LAST SEASON",
+            "score": "3–2"
+          },
+          {
+            "opponent": "TODAY",
+            "score": "NEW TEST"
+          }
+        ]
+      },
+      "sources": [
+        "https://www.premierleague.com/en/news/4797095/ten-key-questions-for-matchweek-16s-fixtures"
+      ],
+      "verified_at": "2026-12-20T07:01:16+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "THE TACTICAL TRADE-OFF",
+      "visual_text": "TOO DEEP? TOO HIGH? BOTH HAVE A COST",
+      "narration": "The trade-off is real. Drop too deep and Arsenal can pin United back with sustained pressure; press too high and space opens behind the first line for runners to attack.",
       "visual": {
         "kind": "form",
         "headline": "THE MIDFIELD BALANCE"
@@ -80,30 +104,14 @@
       "sources": [
         "https://www.premierleague.com/en/news/4797095/ten-key-questions-for-matchweek-16s-fixtures"
       ],
-      "verified_at": "2026-12-20T06:53:55+00:00",
+      "verified_at": "2026-12-20T07:01:16+00:00",
       "verified_timezone": "Europe/London",
       "visual_mode": "animated_football_story_v1"
     },
     {
-      "title": "Three United doubts",
-      "visual_text": "DE LIGT • MARTINEZ • CUNHA ASSESSED",
-      "narration": "So this is not simply about United trying to keep the ball. Their best chance may come from staying compact, winning it, then breaking quickly into the channels before Arsenal can reset.",
-      "visual": {
-        "kind": "fixture",
-        "headline": "TEAM NEWS CHANGES THE PLAN"
-      },
-      "sources": [
-        "https://www.manutd.com/en/news/team-news-for-arsenal-v-man-united-encounter?t=y",
-        "https://www.manutd.com/en/news/how-to-watch-and-follow-arsenal-v-manchester-united-20-dec-2026"
-      ],
-      "verified_at": "2026-12-20T06:53:55+00:00",
-      "verified_timezone": "Europe/London",
-      "visual_mode": "animated_football_story_v1"
-    },
-    {
-      "title": "The final tactical question",
+      "title": "THE QUESTION BEFORE KICK-OFF",
       "visual_text": "16:30 GMT • EMIRATES STADIUM",
-      "narration": "The balance is difficult. Press too high and Arsenal can play through the first line. Sit too deep and United invite pressure, crosses and second balls around their box. Team news could shape that plan. Matthijs de Ligt, Lisandro Martinez and Matheus Cunha are being assessed after missing the Palace match. Kobbie Mainoo and Marcus Rashford returned as substitutes and are pushing for starts. For Arsenal, Martin Zubimendi looks set to be available, while Bukayo Saka is still a doubt. Arsenal have the stronger league position, but that run of seven games without a clean sheet gives United a question to ask. Kick-off is four-thirty at the Emirates. Can United turn Arsenal's defensive vulnerability into a counter-attacking opportunity, or will the leaders control the game?",
+      "narration": "Arsenal's attack has lacked fluency recently, the Premier League preview says. That is an opening, not a guarantee. Can United exploit it without surrendering control? Kick-off is four-thirty at the Emirates.",
       "visual": {
         "kind": "closing",
         "headline": "CONTROL OR COUNTER?",
@@ -111,16 +119,16 @@
         "right_label": "UNITED"
       },
       "sources": [
-        "https://www.manutd.com/en/news/team-news-for-arsenal-v-man-united-encounter?t=y",
+        "https://www.premierleague.com/en/news/4797095/ten-key-questions-for-matchweek-16s-fixtures",
         "https://www.premierleague.com/en/matches/premier-league/2026-27"
       ],
-      "verified_at": "2026-12-20T06:53:55+00:00",
+      "verified_at": "2026-12-20T07:01:16+00:00",
       "verified_timezone": "Europe/London",
       "visual_mode": "animated_football_story_v1"
     }
   ],
-  "story_angle": "A tactical preview centred on Arsenal conceding in seven successive matches and the possibility that United can attack the space behind the full-backs with compact defending and fast transitions. Team availability is clearly described as assessment/doubt, not confirmed absence.",
-  "verified_at": "2026-12-20T06:53:55+00:00",
+  "story_angle": "A tactical preview centred on Arsenal conceding in seven successive matches and Manchester United's possible counter-attacking route. The tactical interpretation is clearly presented as analysis, not a confirmed team instruction.",
+  "verified_at": "2026-12-20T07:01:16+00:00",
   "verified_timezone": "Europe/London",
   "sources": [
     {
@@ -130,18 +138,6 @@
       "published_at": "2026-12-17"
     },
     {
-      "role": "primary_club_team_news",
-      "name": "Manchester United — Team news for Arsenal encounter",
-      "url": "https://www.manutd.com/en/news/team-news-for-arsenal-v-man-united-encounter?t=y",
-      "published_at": "2026-12-20"
-    },
-    {
-      "role": "primary_club_fixture",
-      "name": "Manchester United — How to watch and follow Arsenal v United",
-      "url": "https://www.manutd.com/en/news/how-to-watch-and-follow-arsenal-v-manchester-united-20-dec-2026",
-      "published_at": "2026-12-16"
-    },
-    {
       "role": "primary_league_fixture",
       "name": "Premier League — 2026/27 fixtures and matches",
       "url": "https://www.premierleague.com/en/matches/premier-league/2026-27",
@@ -149,17 +145,14 @@
     }
   ],
   "confirmed_facts": [
-    "Arsenal have conceded in each of their last seven matches in all competitions, according to the Premier League preview.",
-    "Manchester United were 19th in the table ahead of the fixture.",
-    "Manchester United won 3-2 at the Emirates in the previous season's corresponding league fixture.",
-    "Matthijs de Ligt, Lisandro Martinez and Matheus Cunha were being assessed after missing the previous match.",
-    "Kobbie Mainoo and Marcus Rashford returned as substitutes and were pushing for starts.",
-    "Martin Zubimendi looked set to be available for Arsenal and Bukayo Saka remained a doubt.",
+    "The Premier League preview states Arsenal have conceded at least once in each of their last seven matches in all competitions.",
+    "The Premier League preview describes Manchester United as underdogs and discusses their counter-attacking record against major rivals.",
+    "Manchester United won 3-2 at Arsenal last season, according to the Premier League preview.",
     "Kick-off is scheduled for 16:30 GMT on Sunday 20 December 2026."
   ],
   "editorial_caveats": [
     "The proposed counter-attacking route is tactical analysis, not a confirmed team instruction or prediction.",
-    "Do not describe players being assessed or doubtful as confirmed absentees.",
+    "The seven-match defensive statistic is attributed to the Premier League preview published 17 December 2026.",
     "No score prediction is made.",
     "All visuals are original illustrative motion graphics, not real match footage.",
     "No club crests, player likenesses, broadcast footage or unlicensed images are used."
@@ -183,7 +176,7 @@
     "width": 1080,
     "height": 1920,
     "fps": 30,
-    "scene_visuals": "Six distinct original animated layouts: split head-to-head opener, statistics comparison, animated transition diagram, tactical balance pitch, team-news timeline, two-lane closing question.",
+    "scene_visuals": "Six balanced original animated layouts: split head-to-head opener, seven-match statistic comparison, animated counter-attacking diagram, previous-result timeline, tactical risk pitch graphic, two-lane closing question.",
     "captions": "Word-timed ASS captions; inspect timing, contrast, line breaks, safe-area placement and readability.",
     "audio": "British-English Kokoro narration with original low-volume procedural synth bed.",
     "watermark": "@prime_pas",
@@ -192,6 +185,6 @@
     "caption_punctuation_spacing": "No spaces before punctuation."
   },
   "social_caption": "Arsenal have conceded in seven straight matches. Can Manchester United exploit the space behind them at the Emirates? A tactical look at today's contest. #PremierLeague #Arsenal #ManchesterUnited #Football #PrimePas",
-  "production_note": "YouTube Shorts only. Recent football production topics reviewed: Palace–Sunderland, Fleetwood–Everton, Man City–Hull and Liverpool–Spurs. This is a distinct tactical preview for Arsenal v Manchester United. Scheduled Metricool posts checked for 20–28 December; none returned. No Fortnite/TikTok work is included.",
-  "render_revision": "arsenal-united-space-behind-v1"
+  "production_note": "YouTube Shorts only. Existing Arsenal v Manchester United package was rendered at 77 seconds and rejected in manual review because the closing scene held for 46.55 seconds. This revision balances narration across six scenes and targets 60–75 seconds. No Fortnite/TikTok work is included.",
+  "render_revision": "arsenal-united-space-behind-v2-balanced-scenes"
 }
