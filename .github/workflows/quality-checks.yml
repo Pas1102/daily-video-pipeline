@@ -9,6 +9,7 @@ on:
       - 'README.md'
       - 'docs/**'
       - 'CONTRIBUTING.md'
+      - 'AGENTS.md'
       - '.github/workflows/quality-checks.yml'
   push:
     branches: [main]
@@ -19,6 +20,7 @@ on:
       - 'README.md'
       - 'docs/**'
       - 'CONTRIBUTING.md'
+      - 'AGENTS.md'
       - '.github/workflows/quality-checks.yml'
   workflow_dispatch:
 
