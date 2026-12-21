@@ -1,0 +1,122 @@
+{
+  "title": "Fortnite Winterfest reward milestones: four presents for Snaffle, eight for Tanker",
+  "category": "FORTNITE WINTERFEST REWARD MILESTONES",
+  "platform": "tiktok",
+  "channel": "@prime_pas",
+  "visual_mode": "animated_fortnite_winterfest_v1",
+  "voice_speed": 0.8,
+  "narration": "Winterfest has a reward milestone many players could miss: the two headline rewards are tied to how many Cabin presents you open, not a random shop drop. Epic says Crackshot’s Cabin has fourteen unique presents across the event, running from seventeenth December through eighth January. The first milestone is four presents: open four and you unlock Snaffle. Keep that as your first clear target when tracking the Cabin rewards. The next milestone is eight: open eight and you unlock Tanker. Those are the two confirmed reward thresholds. But do not mistake those milestone numbers for a promise that every gift is available at once. Epic says log in each day to unwrap a new surprise, and the event window continues into January. Epic has not published the exact contents of each numbered gift or a daily refresh hour, so avoid guesses. Track your opened presents: four for Snaffle, eight for Tanker. That is the confirmed Winterfest progression.",
+  "scenes": [
+    {
+      "title": "TWO WINTERFEST MILESTONES MATTER",
+      "visual_text": "FOUR PRESENTS • EIGHT PRESENTS",
+      "narration": "Winterfest has a reward milestone many players could miss: the two headline rewards are tied to how many Cabin presents you open, not a random shop drop.",
+      "visual": {
+        "kind": "hook",
+        "headline": "TWO MILESTONES • TWO REWARDS"
+      }
+    },
+    {
+      "title": "FOURTEEN PRESENTS IN TOTAL",
+      "visual_text": "17 DECEMBER → 8 JANUARY",
+      "narration": "Epic says Crackshot’s Cabin has fourteen unique presents across the event, running from seventeenth December through eighth January.",
+      "visual": {
+        "kind": "calendar",
+        "headline": "14 UNIQUE CABIN PRESENTS"
+      }
+    },
+    {
+      "title": "THE FIRST TARGET IS FOUR",
+      "visual_text": "OPEN FOUR • UNLOCK SNAFFLE",
+      "narration": "The first milestone is four presents: open four and you unlock Snaffle. Keep that as your first clear target when tracking the Cabin rewards.",
+      "visual": {
+        "kind": "gifts",
+        "headline": "MILESTONE ONE • FOUR PRESENTS"
+      }
+    },
+    {
+      "title": "THE SECOND TARGET IS EIGHT",
+      "visual_text": "OPEN EIGHT • UNLOCK TANKER",
+      "narration": "The next milestone is eight: open eight and you unlock Tanker. Those are the two confirmed reward thresholds.",
+      "visual": {
+        "kind": "unwrap",
+        "headline": "MILESTONE TWO • EIGHT PRESENTS"
+      }
+    },
+    {
+      "title": "DON’T ASSUME EVERY GIFT IS READY",
+      "visual_text": "A NEW SURPRISE EACH DAY",
+      "narration": "But do not mistake those milestone numbers for a promise that every gift is available at once. Epic says log in each day to unwrap a new surprise, and the event window continues into January.",
+      "visual": {
+        "kind": "island",
+        "headline": "CHECK THE CABIN EACH DAY"
+      }
+    },
+    {
+      "title": "FOUR FOR SNAFFLE • EIGHT FOR TANKER",
+      "visual_text": "TRACK YOUR PRESENTS • CHECK IN GAME",
+      "narration": "Epic has not published the exact contents of each numbered gift or a daily refresh hour, so avoid guesses. Track your opened presents: four for Snaffle, eight for Tanker. That is the confirmed Winterfest progression.",
+      "visual": {
+        "kind": "closing",
+        "headline": "THE CONFIRMED REWARD MILESTONES"
+      }
+    }
+  ],
+  "story_angle": "A practical progression explainer focused only on the four-present and eight-present reward thresholds, rather than repeating the island takeover, Cabin tour, Family Guy crossover or general Winterfest announcement.",
+  "verified_at": "2026-12-21T06:30:28+00:00",
+  "verified_timezone": "Europe/London",
+  "sources": [
+    {
+      "role": "primary",
+      "name": "Epic Games — Fortnite Winterfest 2026: There’s Snow Place Like Home",
+      "published_at": "2026-12-17",
+      "url": "https://www.fortnite.com/news/fortnite-winterfest-2026-theres-snow-place-like-home"
+    },
+    {
+      "role": "corroboration",
+      "name": "Epic Games — Fortnite Battle Royale v44.10 Update Notes",
+      "published_at": "2026-12-17",
+      "url": "https://www.fortnite.com/@epic/battle-royale"
+    }
+  ],
+  "confirmed_facts": [
+    "Winterfest 2026 runs from 17 December 2026 through 8 January 2027.",
+    "Crackshot’s Cabin has 14 unique presents across the event.",
+    "Opening four presents unlocks Snaffle.",
+    "Opening eight presents unlocks Tanker.",
+    "Epic says to log in each day to unwrap a new surprise."
+  ],
+  "editorial_caveats": [
+    "Do not claim that every present is available simultaneously.",
+    "Do not invent the contents of each numbered present or a daily refresh hour.",
+    "Do not suggest spending money or buying anything.",
+    "Do not imply the two milestone rewards require opening all fourteen presents."
+  ],
+  "rights": {
+    "video_visuals": "Original procedural Winterfest animation generated by render/animated_fortnite_winterfest.py. Uses original snow, cabin, tree and gift illustrations only; no gameplay, screenshots, character likenesses, official logos or third-party images.",
+    "music": "Original procedural synth bed generated by render/render_video.py; no third-party recording or copyrighted track.",
+    "narration": {
+      "model": "Kokoro-82M",
+      "voice": "bf_emma",
+      "license": "Apache-2.0"
+    }
+  },
+  "render_requirements": {
+    "target_duration_seconds": [
+      65,
+      75
+    ],
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "scene_visuals": "Six distinct original moving Winterfest scenes using hook, calendar, gifts, unwrap, island and closing compositions; visual emphasis is the reward milestone sequence.",
+    "captions": "Word-timed ASS lower-third captions; inspect timing, readability, punctuation and safe margins.",
+    "audio": "British-English Kokoro narration and original low-volume procedural synth bed.",
+    "editorial_review_required": true,
+    "publish_only_after_actual_mp4_inspection": true,
+    "caption_punctuation_spacing": "No spaces before punctuation."
+  },
+  "social_caption": "Four Cabin presents unlock Snaffle. Eight unlock Tanker. Here’s the Winterfest reward progression Epic has confirmed. #Fortnite #Winterfest2026 #FortniteNews #PrimePas",
+  "production_note": "Fortnite TikTok only. Metricool prime_pas brand 8418544 confirmed, Europe/London timezone. Scheduled posts for 21–29 December returned none. Prior topics checked: Winterfest island/cabin overview, Double XP and Infinite Hours, Family Guy outfit-versus-Sidekick categories. This package focuses specifically on the four/eight present milestones. Football packages untouched.",
+  "render_revision": "winterfest-reward-milestones-uk-v1"
+}
