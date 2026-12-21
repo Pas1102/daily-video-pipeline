@@ -11,7 +11,6 @@ def valid_package():
         for i in range(1, 7)
     ]
     narration = " ".join(scene["narration"] for scene in scenes)
-    # Keep the fixture above the production renderer's minimum narration length.
     narration += " " + ("This additional sentence supplies enough words for the minimum narration requirement. " * 18)
     scenes[-1]["narration"] += " " + ("This additional sentence supplies enough words for the minimum narration requirement. " * 18)
     narration = " ".join(scene["narration"] for scene in scenes)
@@ -33,6 +32,15 @@ class ValidatePackageTests(unittest.TestCase):
     def test_accepts_valid_package(self):
         self.assertEqual(validate_package(self.path, self.package), [])
 
+    def test_accepts_named_source_without_public_url(self):
+        self.package["sources"] = [{"role": "primary", "name": "Official publisher — announcement title"}]
+        self.assertEqual(validate_package(self.path, self.package), [])
+
+    def test_rejects_source_without_name(self):
+        self.package["sources"] = [{"url": "https://example.com/source"}]
+        errors = validate_package(self.path, self.package)
+        self.assertTrue(any("source 1 needs a non-empty name" == error for error in errors))
+
     def test_rejects_short_narration(self):
         self.package["narration"] = "Too few words."
         errors = validate_package(self.path, self.package)
@@ -51,7 +59,7 @@ class ValidatePackageTests(unittest.TestCase):
     def test_rejects_non_https_source(self):
         self.package["sources"][0]["url"] = "http://example.com/source"
         errors = validate_package(self.path, self.package)
-        self.assertTrue(any("valid HTTPS URL" in error for error in errors))
+        self.assertTrue(any("URL must be a valid HTTPS URL" in error for error in errors))
 
     def test_rejects_invalid_date_in_filename(self):
         errors = validate_package(Path("2026-02-30-example.json"), self.package)
