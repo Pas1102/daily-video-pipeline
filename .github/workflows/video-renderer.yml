@@ -131,7 +131,7 @@ jobs:
           } >> "$GITHUB_STEP_SUMMARY"
       - name: Upload rendered MP4s and QA reports
         if: steps.render.outputs.has_output == 'true'
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: production-render-${{ github.run_id }}
           path: |
