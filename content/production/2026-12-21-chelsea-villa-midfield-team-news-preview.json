@@ -1,0 +1,201 @@
+{
+  "title": "Chelsea v Aston Villa: Can Emery's Side Make It Twelve?",
+  "category": "FOOTBALL PREMIER LEAGUE TEAM NEWS AND TACTICAL PREVIEW",
+  "platform": "youtube",
+  "channel": "@prime_pas",
+  "visual_mode": "animated_football_story_v1",
+  "voice_speed": 0.9,
+  "narration": "Aston Villa arrive at Stamford Bridge with a chance to extend their Premier League unbeaten run to twelve matches. But Emery is missing two players for this test. Leon Goretzka is expected to be out for three to four weeks, while Victor Lindelof is likely to miss around two, Emery confirmed. Amadou Onana remains a long-term absentee. Emery says the rest of his squad are training normally and available, including Matteo Ruggeri. That makes the midfield question especially interesting: how does Villa protect the centre and keep their passing rhythm without Goretzka? The answer may shape their press. Chelsea are at home for their final fixture before Christmas. Villa's run is impressive, but Stamford Bridge is a different test, not a formality. Emery says Villa still have work to do, despite the unbeaten stretch. Can they make it twelve, or will Chelsea stop the run tonight?",
+  "scenes": [
+    {
+      "title": "TWELVE UNBEATEN?",
+      "visual_text": "VILLA ARRIVE AT STAMFORD BRIDGE",
+      "narration": "Aston Villa arrive at Stamford Bridge with a chance to extend their Premier League unbeaten run to twelve matches. But Emery is missing two players for this test.",
+      "visual": {
+        "kind": "opening",
+        "headline": "TWELVE UNBEATEN?",
+        "left_label": "CHELSEA",
+        "right_label": "ASTON VILLA"
+      },
+      "sources": [
+        "https://www.premierleague.com/en/news/4797508/team-news-for-chelsea-clash",
+        "https://www.chelseafc.com/en/match/chelsea-vs-aston-villa-english-premier-league-2026-12-21"
+      ],
+      "verified_at": "2026-12-21T06:43:10+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "TWO ABSENCES CONFIRMED",
+      "visual_text": "GORETZKA: 3–4 WEEKS • LINDELÖF: ABOUT 2",
+      "narration": "Leon Goretzka is expected to be out for three to four weeks, while Victor Lindelof is likely to miss around two, Emery confirmed.",
+      "visual": {
+        "kind": "results",
+        "headline": "EMERY'S TEAM NEWS",
+        "results": [
+          {
+            "opponent": "GORETZKA",
+            "score": "3–4 WEEKS"
+          },
+          {
+            "opponent": "LINDELÖF",
+            "score": "ABOUT 2 WKS"
+          }
+        ]
+      },
+      "sources": [
+        "https://www.premierleague.com/en/news/4797508/team-news-for-chelsea-clash"
+      ],
+      "verified_at": "2026-12-21T06:43:10+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "ONANA ALSO OUT",
+      "visual_text": "THE REST OF THE SQUAD TRAINING NORMALLY",
+      "narration": "Amadou Onana remains a long-term absentee. Emery says the rest of his squad are training normally and available, including Matteo Ruggeri.",
+      "visual": {
+        "kind": "formline",
+        "headline": "AVAILABILITY CHECK",
+        "form": [
+          {
+            "opponent": "GORETZKA",
+            "result": "L"
+          },
+          {
+            "opponent": "LINDELÖF",
+            "result": "L"
+          },
+          {
+            "opponent": "ONANA",
+            "result": "L"
+          },
+          {
+            "opponent": "OTHERS",
+            "result": "W"
+          },
+          {
+            "opponent": "RUGGERI",
+            "result": "W"
+          }
+        ]
+      },
+      "sources": [
+        "https://www.premierleague.com/en/news/4797508/team-news-for-chelsea-clash"
+      ],
+      "verified_at": "2026-12-21T06:43:10+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "THE MIDFIELD QUESTION",
+      "visual_text": "PROTECT THE CENTRE • KEEP THE RHYTHM",
+      "narration": "That makes the midfield question especially interesting: how does Villa protect the centre and keep their passing rhythm without Goretzka? The answer may shape their press.",
+      "visual": {
+        "kind": "tactics",
+        "headline": "WHO CONTROLS THE CENTRE?"
+      },
+      "sources": [
+        "https://www.premierleague.com/en/news/4797508/team-news-for-chelsea-clash"
+      ],
+      "verified_at": "2026-12-21T06:43:10+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "A DIFFERENT TEST",
+      "visual_text": "STAMFORD BRIDGE • FINAL MATCH BEFORE CHRISTMAS",
+      "narration": "Chelsea are at home for their final fixture before Christmas. Villa's run is impressive, but Stamford Bridge is a different test, not a formality.",
+      "visual": {
+        "kind": "debate",
+        "headline": "CAN THE RUN SURVIVE?",
+        "left_label": "VILLA'S RUN",
+        "right_label": "CHELSEA AT HOME"
+      },
+      "sources": [
+        "https://www.chelseafc.com/en/match/chelsea-vs-aston-villa-english-premier-league-2026-12-21",
+        "https://www.premierleague.com/en/news/4797508/team-news-for-chelsea-clash"
+      ],
+      "verified_at": "2026-12-21T06:43:10+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "MAKE IT TWELVE?",
+      "visual_text": "CHELSEA v ASTON VILLA • 20:00 GMT",
+      "narration": "Emery says Villa still have work to do, despite the unbeaten stretch. Can they make it twelve, or will Chelsea stop the run tonight?",
+      "visual": {
+        "kind": "closing",
+        "headline": "MAKE IT TWELVE?",
+        "left_label": "EXTEND THE RUN",
+        "right_label": "CHELSEA STOP IT"
+      },
+      "sources": [
+        "https://www.premierleague.com/en/news/4797508/team-news-for-chelsea-clash",
+        "https://www.chelseafc.com/en/match/chelsea-vs-aston-villa-english-premier-league-2026-12-21"
+      ],
+      "verified_at": "2026-12-21T06:43:10+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    }
+  ],
+  "story_angle": "A time-sensitive team-news and tactical preview focused on Aston Villa's chance to extend an 11-match Premier League unbeaten run, with confirmed absences for Leon Goretzka, Victor Lindelof and Amadou Onana. The midfield implications are analysis, not a claimed team selection.",
+  "verified_at": "2026-12-21T06:43:10+00:00",
+  "verified_timezone": "Europe/London",
+  "sources": [
+    {
+      "role": "primary_league_team_news",
+      "name": "Premier League — Team news for Chelsea clash",
+      "url": "https://www.premierleague.com/en/news/4797508/team-news-for-chelsea-clash",
+      "published_at": "2026-12-18"
+    },
+    {
+      "role": "official_fixture",
+      "name": "Chelsea FC — Chelsea v Aston Villa match page",
+      "url": "https://www.chelseafc.com/en/match/chelsea-vs-aston-villa-english-premier-league-2026-12-21",
+      "published_at": "2026-12-21"
+    }
+  ],
+  "confirmed_facts": [
+    "Aston Villa were seeking a twelfth consecutive Premier League match unbeaten, having gone 11 league matches without defeat, according to the Premier League's 18 December report.",
+    "Unai Emery said Leon Goretzka and Victor Lindelof would be unavailable for the Chelsea match; he estimated Goretzka's absence at three to four weeks and Lindelof's at around two weeks.",
+    "Emery described Amadou Onana as a long-term absentee and said the other players were training normally and available, including Matteo Ruggeri.",
+    "Chelsea host Aston Villa at Stamford Bridge on Monday 21 December 2026 at 20:00 GMT."
+  ],
+  "editorial_caveats": [
+    "The tactical midfield discussion is analysis, not a confirmed formation or team selection.",
+    "The unbeaten-run statistic is attributed to the Premier League report published 18 December 2026.",
+    "All graphics are original illustrative motion graphics, not match footage.",
+    "No club crests, player likenesses, broadcast footage, unlicensed images or third-party music are used."
+  ],
+  "rights": {
+    "video_visuals": "Original procedural football motion graphics generated by the repository renderer; no broadcast footage, club crests, player likenesses or third-party images.",
+    "music": "Original procedural synth bed generated by the renderer.",
+    "narration": {
+      "model": "Kokoro-82M",
+      "voice": "bf_emma",
+      "license": "Apache-2.0"
+    }
+  },
+  "render_requirements": {
+    "target_duration_seconds": [
+      60,
+      75
+    ],
+    "minimum_duration_seconds": 60,
+    "maximum_duration_seconds": 75,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "scene_visuals": "Six balanced original animated layouts: split fixture opener, two-player injury timeline, availability strip, animated midfield pitch diagram, two-sided debate card, final choice reveal.",
+    "captions": "Word-timed ASS captions; inspect timing, contrast, line breaks, safe-area placement and readability.",
+    "audio": "British-English Kokoro narration with original low-volume procedural synth bed.",
+    "watermark": "@prime_pas",
+    "editorial_review_required": true,
+    "publish_only_after_actual_mp4_inspection": true,
+    "caption_punctuation_spacing": "No spaces before punctuation."
+  },
+  "social_caption": "Aston Villa arrive unbeaten in 11 Premier League matches, but Emery has confirmed key absences before Chelsea away. Can Villa make it 12? #PremierLeague #Chelsea #AstonVilla #Football #PrimePas",
+  "production_note": "YouTube Shorts only. This story is distinct from the 13 December Villa six-goal match report: the focus here is fresh team news and the tactical implications ahead of Chelsea v Aston Villa on 21 December. Do not create or publish TikTok/Fortnite content.",
+  "render_revision": "chelsea-villa-team-news-tactical-preview-v1"
+}
