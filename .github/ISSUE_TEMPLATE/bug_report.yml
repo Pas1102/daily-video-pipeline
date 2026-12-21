@@ -1,0 +1,51 @@
+name: Bug report
+description: Report a reproducible defect in the renderer or GitHub Actions workflow
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not include passwords, API keys, access tokens, private account details, or confidential production material.
+  - type: input
+    id: workflow
+    attributes:
+      label: Workflow run URL
+      description: Link the relevant GitHub Actions run, if applicable.
+      placeholder: https://github.com/Pas1102/daily-video-pipeline/actions/runs/...
+    validations:
+      required: false
+  - type: input
+    id: package
+    attributes:
+      label: Production package
+      description: Provide the filename only; remove sensitive details.
+    validations:
+      required: false
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behaviour
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behaviour
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction steps
+      description: Give the smallest reproducible set of steps.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant logs
+      description: Remove secrets and personal information before pasting logs.
+      render: text
+    validations:
+      required: false
