@@ -70,7 +70,7 @@ jobs:
             echo "- Manual editorial inspection of the actual MP4 is still required."
           } >> "$GITHUB_STEP_SUMMARY"
       - name: Upload preview MP4 and QA report
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: fortnite-spritedeck-preview-${{ github.run_id }}
           path: |
