@@ -55,5 +55,5 @@ python -m unittest discover -s tests -v
 python tools/validate_packages.py
 ```
 
-The **Repository quality checks** GitHub Actions workflow runs these checks for relevant pull requests and pushes to `main`. It validates package structure, narration length, scene consistency, source URL format, and verification timestamps. These checks are structural only; they do not verify whether a story is true, whether a visual is appropriate, or whether a video is ready to publish.
+The **Repository quality checks** GitHub Actions workflow runs these checks for relevant pull requests and pushes to `main`. It validates package structure, narration length, scene consistency, named source records (and HTTPS URLs when a URL is supplied), and verification timestamps. Some official source records intentionally identify a publication by title without embedding a direct URL; the package must still name the source. These checks are structural only; they do not verify whether a story is true, whether a visual is appropriate, or whether a video is ready to publish.
 
