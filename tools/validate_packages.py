@@ -18,11 +18,11 @@ PRODUCTION_DIR = ROOT / "content" / "production"
 MIN_WORDS = 140
 MIN_SCENES = 4
 MAX_SCENES = 8
-DATE_PREFIX = re.compile(r"^(\\d{4}-\\d{2}-\\d{2})-[a-z0-9][a-z0-9-]*\\.json$")
+DATE_PREFIX = re.compile(r"^(\d{4}-\d{2}-\d{2})-[a-z0-9][a-z0-9-]*\.json$")
 
 
 def _word_count(value: str) -> int:
-    return len(re.findall(r"\\b[\\w’'-]+\\b", value))
+    return len(re.findall(r"\b[\w’'-]+\b", value))
 
 
 def validate_package(path: Path, package: object) -> list[str]:
@@ -124,7 +124,7 @@ def main() -> int:
             print(f"FAIL {path.relative_to(ROOT)}")
             for error in errors:
                 print(f"  - {error}")
-        print(f"\\nValidation failed for {len(failures)} package(s).")
+        print(f"\nValidation failed for {len(failures)} package(s).")
         return 1
     count = len(list(PRODUCTION_DIR.glob("*.json")))
     print(f"PASS: all {count} production package(s) passed structural validation.")
