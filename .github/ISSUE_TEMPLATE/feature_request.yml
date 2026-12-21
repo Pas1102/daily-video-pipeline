@@ -1,0 +1,35 @@
+name: Feature request
+description: Propose a focused improvement to the renderer or maintainer experience
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not include credentials, private account data, or confidential production material. Check the README and roadmap first.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem to solve
+      description: What concrete limitation or user problem does this address?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behaviour
+      description: Describe the smallest useful change.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+    validations:
+      required: false
+  - type: textarea
+    id: validation
+    attributes:
+      label: How should this be tested?
+    validations:
+      required: true
