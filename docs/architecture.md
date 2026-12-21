@@ -1,23 +1,25 @@
 # Architecture
 
-## Purpose
+## Purpose and scope
 
-Daily Video Pipeline is a cloud-first workflow for producing two separate vertical-video formats:
+Daily Video Pipeline is a cloud-first renderer for two distinct content streams:
 
-- Fortnite topics for TikTok.
-- Football topics for YouTube Shorts.
+- Fortnite topics prepared for TikTok.
+- Football topics prepared for YouTube Shorts.
 
-The repository describes and implements the rendering stage. Research, editorial decisions, account connections, and final publishing approval remain separate responsibilities.
+The intended operating model is quality-first: production packages are rendered when they are ready; this repository does not require a daily upload or guarantee a publishing cadence.
+
+This repository implements package validation, rendering, and technical QA. It does not implement editorial research, human approval, social-account authentication, or the final act of publishing.
 
 ## Production flow
 
-1. A reviewed production package is stored as JSON under `content/production/`.
+1. An upstream workflow or maintainer prepares a reviewed JSON package under `content/production/`.
 2. A change to a production package triggers the cloud-render workflow.
-3. GitHub Actions checks out the repository and prepares Python, FFmpeg, fonts, and the narration dependencies.
-4. The renderer reads the package, generates narration and timed captions, creates the scene videos, and assembles the final MP4.
-5. The renderer probes the exported file and writes a `qa-report.json`.
-6. GitHub Actions verifies that the MP4 and QA report exist, then stores the output as an Actions artifact.
-7. For production-package runs, the workflow may publish the MP4 as a GitHub Release asset for a separate publishing workflow to review and ingest.
+3. GitHub Actions checks out the repository and prepares Python, FFmpeg, fonts, and narration dependencies.
+4. The renderer generates narration, timed captions, procedural audio, and the selected original scene visuals.
+5. The renderer probes the exported MP4 and writes `qa-report.json`.
+6. GitHub Actions verifies that the MP4 and QA report exist, then stores them as a short-lived Actions artifact.
+7. For production-package runs, the workflow creates a public GitHub Release containing the MP4. This is an asset handoff, not a social-media publication.
 
 ## Main components
 
@@ -27,10 +29,17 @@ The repository describes and implements the rendering stage. Research, editorial
 - `render/animated_*.py`: topic- or format-specific scene generators.
 - `.github/workflows/video-renderer.yml`: cloud rendering and artifact/release handling.
 - `.github/workflows/cloud-render-smoke-test.yml`: a separate cloud export smoke test.
+- `.github/workflows/quality-checks.yml`: dependency-free structural validation and unit tests.
+
+## Platform separation
+
+Keep Fortnite and football packages separate. A package's category, visual mode, intended destination, and editorial context must not be inferred from a previous package or silently changed during rendering.
+
+The renderer must not schedule or publish content. Any downstream publishing integration must independently verify the selected platform, connected account, media file, caption, and publication result.
 
 ## Quality boundaries
 
-A successful GitHub Actions run demonstrates that the checks in that workflow passed. It does not prove that a video is factually accurate, visually excellent, legally cleared for every platform, or ready to publish.
+A successful GitHub Actions run demonstrates only that the checks in that workflow passed. It does not prove that a video is factually accurate, visually excellent, legally cleared for every platform, or ready to publish.
 
 Before publication, a human reviewer must inspect the actual MP4 and its source package for:
 
@@ -41,7 +50,7 @@ Before publication, a human reviewer must inspect the actual MP4 and its source 
 - Correct destination platform and account.
 - Platform-specific policy and rights requirements.
 
-The renderer's QA report records technical properties and declared asset information. It is not a substitute for this editorial review.
+The renderer's QA report records technical properties and declared asset information. It is not a substitute for editorial review.
 
 ## Cost and credentials
 
@@ -51,4 +60,6 @@ Credentials for external publishing services must never be committed to this rep
 
 ## Current limitations
 
-This repository is a specialised production pipeline, not yet a general-purpose video-rendering library. The renderer has topic-specific modules and environment assumptions. Reusable public interfaces, dependency pinning, automated unit tests, and a documented licensing model should be treated as separate engineering work rather than assumed to exist.
+This repository is a specialised production pipeline, not yet a general-purpose video-rendering library. The renderer has topic-specific modules and environment assumptions. The dependency-free quality checks validate package structure, not the complete renderer environment or visual output.
+
+Before presenting the project as a reusable open-source tool, the maintainer should resolve the licence, document a supported installation path, pin and audit runtime dependencies, add focused tests for critical renderer behaviour, and provide a repeatable sample-render procedure.
