@@ -43,6 +43,7 @@ A push to `content/production/*.json` automatically starts the renderer. A manua
 
 - [Architecture](docs/architecture.md) — production flow, components, QA boundaries, and current limitations.
 - [Contributing](CONTRIBUTING.md) — contribution expectations, safety rules, and current licensing status.
+- [Agent guidance](AGENTS.md) — repository-specific instructions and required validation for AI coding agents.
 
 Please note: the repository is public, but it does not yet include an open-source licence. Public visibility alone does not grant reuse or redistribution rights.
 
