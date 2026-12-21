@@ -1,0 +1,36 @@
+name: Repository quality checks
+
+on:
+  pull_request:
+    paths:
+      - 'content/production/**'
+      - 'tools/**'
+      - 'tests/**'
+      - '.github/workflows/quality-checks.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'content/production/**'
+      - 'tools/**'
+      - 'tests/**'
+      - '.github/workflows/quality-checks.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Run validator unit tests
+        run: python -m unittest discover -s tests -v
+      - name: Validate all production packages
+        run: python tools/validate_packages.py
