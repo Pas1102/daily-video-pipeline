@@ -6,6 +6,9 @@ on:
       - 'content/production/**'
       - 'tools/**'
       - 'tests/**'
+      - 'README.md'
+      - 'docs/**'
+      - 'CONTRIBUTING.md'
       - '.github/workflows/quality-checks.yml'
   push:
     branches: [main]
