@@ -38,3 +38,10 @@ The budget is £0. Do not enable billing, buy credits, start paid trials or subs
 ## Manual cloud render
 
 A push to `content/production/*.json` automatically starts the renderer. A manual workflow dispatch can render the current production packages. No local software or laptop is required.
+
+## Project documentation
+
+- [Architecture](docs/architecture.md) — production flow, components, QA boundaries, and current limitations.
+- [Contributing](CONTRIBUTING.md) — contribution expectations, safety rules, and current licensing status.
+
+Please note: the repository is public, but it does not yet include an open-source licence. Public visibility alone does not grant reuse or redistribution rights.
