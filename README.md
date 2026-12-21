@@ -52,6 +52,7 @@ Please note: the repository is public, but it does not yet include an open-sourc
 The package validator and its unit tests use only the Python standard library; they do not require FFmpeg, Kokoro, or the rendering dependencies.
 
 ```bash
+python -m compileall -q render tools tests
 python -m unittest discover -s tests -v
 python tools/validate_packages.py
 ```
