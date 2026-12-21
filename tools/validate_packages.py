@@ -82,10 +82,14 @@ def validate_package(path: Path, package: object) -> list[str]:
             if not isinstance(source, dict):
                 errors.append(f"source {index} must be an object")
                 continue
+            name = source.get("name")
+            if not isinstance(name, str) or not name.strip():
+                errors.append(f"source {index} needs a non-empty name")
             url = source.get("url")
-            parsed = urlparse(url) if isinstance(url, str) else None
-            if not parsed or parsed.scheme != "https" or not parsed.netloc:
-                errors.append(f"source {index} must have a valid HTTPS URL")
+            if url is not None:
+                parsed = urlparse(url) if isinstance(url, str) else None
+                if not parsed or parsed.scheme != "https" or not parsed.netloc:
+                    errors.append(f"source {index} URL must be a valid HTTPS URL")
 
     verified_at = package.get("verified_at")
     if verified_at is not None:
