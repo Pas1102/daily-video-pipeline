@@ -45,3 +45,15 @@ A push to `content/production/*.json` automatically starts the renderer. A manua
 - [Contributing](CONTRIBUTING.md) — contribution expectations, safety rules, and current licensing status.
 
 Please note: the repository is public, but it does not yet include an open-source licence. Public visibility alone does not grant reuse or redistribution rights.
+
+## Maintainer checks
+
+The package validator and its unit tests use only the Python standard library; they do not require FFmpeg, Kokoro, or the rendering dependencies.
+
+```bash
+python -m unittest discover -s tests -v
+python tools/validate_packages.py
+```
+
+The **Repository quality checks** GitHub Actions workflow runs these checks for relevant pull requests and pushes to `main`. It validates package structure, narration length, scene consistency, source URL format, and verification timestamps. These checks are structural only; they do not verify whether a story is true, whether a visual is appropriate, or whether a video is ready to publish.
+
