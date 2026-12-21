@@ -51,6 +51,8 @@ A push to `content/production/*.json` automatically starts the renderer. A manua
 - [Agent guidance](AGENTS.md) — repository-specific instructions and required validation for AI coding agents.
 - [Maintainer roadmap](docs/maintainer-roadmap.md) — concrete work required to make the project easier to adopt and maintain.
 - [Security policy](SECURITY.md) — responsible vulnerability reporting.
+- [Support](SUPPORT.md) — how to ask questions and report defects.
+- [Code of Conduct](CODE_OF_CONDUCT.md) — expected community behaviour.
 
 **Licensing status:** the repository is public, but it does not yet include an open-source licence. Public visibility alone does not grant permission to reuse, modify, or redistribute the code. The project owner must choose and add a licence before accepting outside code contributions.
 
