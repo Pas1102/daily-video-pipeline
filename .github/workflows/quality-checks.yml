@@ -10,6 +10,9 @@ on:
       - 'docs/**'
       - 'CONTRIBUTING.md'
       - 'AGENTS.md'
+      - 'SECURITY.md'
+      - '.github/ISSUE_TEMPLATE/**'
+      - 'docs/maintainer-roadmap.md'
       - '.github/workflows/quality-checks.yml'
   push:
     branches: [main]
@@ -21,6 +24,9 @@ on:
       - 'docs/**'
       - 'CONTRIBUTING.md'
       - 'AGENTS.md'
+      - 'SECURITY.md'
+      - '.github/ISSUE_TEMPLATE/**'
+      - 'docs/maintainer-roadmap.md'
       - '.github/workflows/quality-checks.yml'
   workflow_dispatch:
 
