@@ -1,0 +1,133 @@
+{
+  "title": "Fortnite v44.10: Verse Predicts and one-camera motion capture",
+  "category": "FORTNITE UEFN CREATOR UPDATE",
+  "platform": "tiktok",
+  "channel": "@prime_pas",
+  "visual_mode": "animated_uefn_update_v1",
+  "voice_speed": 0.8,
+  "narration": "Fortnite's v44.10 update, released on 17 December, could make custom islands feel quicker, but the biggest change is happening behind the scenes. Verse Predicts lets selected functions respond on a player's device immediately, instead of waiting for a server round trip. Epic's example is simple: press a button and a door can start opening straight away. The server still has the final say. If the prediction is wrong, the game corrects what the player sees. Rewards, damage and eliminations stay server-authoritative, so this is not a shortcut around fair play. Version 44.10 also adds experimental Markerless Motion Capture. One camera can capture full-body movement, with optional face capture, for Fortnite characters and MetaHumans. Supported phones and webcams can be used. The update also adds an experimental Verse Timeline API for timed sequences, but there's no visual editor yet. Both new creator tools are experimental. So the headline isn't a new Battle Royale mode: it's more responsive interactions and fresh animation tools, with the server still protecting fairness.",
+  "scenes": [
+    {
+      "title": "THE BIG CHANGE IS BEHIND THE SCENES",
+      "visual_text": "FORTNITE v44.10 • CREATOR TOOLS",
+      "narration": "Fortnite's v44.10 update, released on 17 December, could make custom islands feel quicker, but the biggest change is happening behind the scenes.",
+      "visual": {
+        "kind": "hook",
+        "headline": "A FASTER FEELING ISLAND?"
+      }
+    },
+    {
+      "title": "VERSE PREDICTS RESPONDS EARLIER",
+      "visual_text": "PLAYER INPUT → IMMEDIATE LOCAL RESPONSE",
+      "narration": "Verse Predicts lets selected functions respond on a player's device immediately, instead of waiting for a server round trip. Epic's example is simple: press a button and a door can start opening straight away.",
+      "visual": {
+        "kind": "prediction",
+        "headline": "RESPOND WITHOUT THE ROUND TRIP"
+      }
+    },
+    {
+      "title": "THE SERVER STILL HAS FINAL SAY",
+      "visual_text": "PREDICT FIRST • SERVER CONFIRMS",
+      "narration": "The server still has the final say. If the prediction is wrong, the game corrects what the player sees. Rewards, damage and eliminations stay server-authoritative, so this is not a shortcut around fair play.",
+      "visual": {
+        "kind": "server",
+        "headline": "FAIRNESS STAYS SERVER-SIDE"
+      }
+    },
+    {
+      "title": "ONE CAMERA CAN CAPTURE FULL-BODY MOTION",
+      "visual_text": "MARKERLESS MOTION CAPTURE • EXPERIMENTAL",
+      "narration": "Version 44.10 also adds experimental Markerless Motion Capture. One camera can capture full-body movement, with optional face capture, for Fortnite characters and MetaHumans. Supported phones and webcams can be used.",
+      "visual": {
+        "kind": "mocap",
+        "headline": "ONE CAMERA • FULL-BODY ANIMATION"
+      }
+    },
+    {
+      "title": "A NEW WAY TO BUILD TIMED SEQUENCES",
+      "visual_text": "VERSE TIMELINE API • EXPERIMENTAL",
+      "narration": "The update also adds an experimental Verse Timeline API for timed sequences, but there's no visual editor yet.",
+      "visual": {
+        "kind": "timeline",
+        "headline": "TIMED SEQUENCES IN VERSE"
+      }
+    },
+    {
+      "title": "CREATOR TOOLS, NOT A NEW MODE",
+      "visual_text": "EXPERIMENTAL TOOLS • SERVER-SIDE FAIRNESS",
+      "narration": "Both new creator tools are experimental. So the headline isn't a new Battle Royale mode: it's more responsive interactions and fresh animation tools, with the server still protecting fairness.",
+      "visual": {
+        "kind": "closing",
+        "headline": "WHAT v44.10 REALLY CHANGES"
+      }
+    }
+  ],
+  "story_angle": "A creator-focused explanation of the v44.10 Verse Predicts and experimental Markerless Motion Capture features, with the server-authority caveat. Distinct from Winterfest, cosmetic crossovers, reward milestones, and maintenance stories.",
+  "verified_at": "2026-12-22T06:15:02+00:00",
+  "verified_timezone": "Europe/London",
+  "sources": [
+    {
+      "role": "primary",
+      "name": "Epic Developer Community — 44.10 Fortnite Ecosystem Updates and Release Notes",
+      "published_at": "2026-12-17",
+      "url": "https://dev.epicgames.com/documentation/en-us/fortnite/44-10-fortnite-ecosystem-updates-and-release-notes?lang=en-US"
+    },
+    {
+      "role": "primary_detail",
+      "name": "Epic Developer Community — Execute Client-Side Verse with Predicts in Fortnite",
+      "url": "https://dev.epicgames.com/documentation/fortnite/execute-clientside-verse-with-predicts-in-fortnite?lang=en-US"
+    },
+    {
+      "role": "primary_detail",
+      "name": "Epic Developer Community — Animation from Mono Video Capture",
+      "url": "https://dev.epicgames.com/documentation/metahuman/character-animation-from-mono-video-capture-in-unreal-engine-and-unreal-editor-for-fortnite"
+    },
+    {
+      "role": "corroboration",
+      "name": "Clan Camp Gaming — Fortnite Creative and UEFN v44.10: Verse Predicts, 4 GB Uploads and Fixes",
+      "published_at": "2026-12-17",
+      "url": "https://clancamp.gg/news/fortnite-creative-uefn-v44-10-patch-notes"
+    }
+  ],
+  "confirmed_facts": [
+    "Fortnite v44.10 was released on 17 December 2026.",
+    "Verse Predicts lets selected Verse functions execute on the player's device without waiting for a server round trip; the server still runs the function and has final authority.",
+    "Rewards, damage, eliminations and other fairness-critical rules must remain server-authoritative.",
+    "Experimental Markerless Motion Capture can capture body animation, or face and body together, from a single camera; supported consumer devices include webcams and smartphones.",
+    "The Verse Timeline API is experimental and code-only in this release; there is no visual timeline editor."
+  ],
+  "editorial_caveats": [
+    "Do not claim that all Verse code runs client-side or that built-in Creative devices become client-authoritative.",
+    "Do not suggest that client-side prediction bypasses server validation or improves every island automatically.",
+    "Clearly label Markerless Motion Capture and Verse Timeline as experimental.",
+    "Do not imply experimental features are ready for published islands.",
+    "No paid services, credits, billing, gameplay footage or third-party visuals."
+  ],
+  "rights": {
+    "video_visuals": "Original procedural animation generated by render/animated_uefn_update.py. Abstract UI panels, original stick-figure motion, network-flow diagrams and timeline graphics only; no Fortnite gameplay capture, character likenesses, screenshots, logos or third-party images.",
+    "music": "Original procedural synth bed generated by render/render_video.py; no third-party recording or copyrighted track.",
+    "narration": {
+      "model": "Kokoro-82M",
+      "voice": "bf_emma",
+      "license": "Apache-2.0"
+    }
+  },
+  "render_requirements": {
+    "target_duration_seconds": [
+      65,
+      75
+    ],
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "scene_visuals": "Six distinct original moving scenes: animated feature hook, immediate input-response flow, server-authority correction flow, single-camera motion-capture silhouette, code-timeline progression, and final creator-tools summary.",
+    "captions": "Word-timed ASS lower-third captions; inspect timing, readability, punctuation and safe margins.",
+    "audio": "British-English Kokoro narration and original low-volume procedural synth bed.",
+    "editorial_review_required": true,
+    "publish_only_after_actual_mp4_inspection": true,
+    "caption_punctuation_spacing": "No spaces before punctuation."
+  },
+  "social_caption": "Fortnite v44.10 adds Verse Predicts and experimental one-camera motion capture in UEFN. Here's what actually changes — and why the server still has the final say. #Fortnite #UEFN #FortniteUpdate #PrimePas",
+  "production_note": "Fortnite TikTok only. Metricool prime_pas brand 8418544 confirmed, Europe/London timezone. Scheduled posts checked for 22–30 December and none returned. Previous topics reviewed: Winterfest island/cabin, Double XP and Infinite Hours, Family Guy categories, and Winterfest reward milestones. This is a creator-tools angle based on Epic's v44.10 notes. Football packages untouched.",
+  "render_revision": "uefn-v4410-creator-tools-uk-v1"
+}
