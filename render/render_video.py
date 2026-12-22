@@ -493,6 +493,14 @@ def main():
         kinds = [str((scene.get("visual") or {}).get("kind", "")) for scene in scenes]
         if any(kind not in allowed for kind in kinds):
             raise SystemExit("Sprite story contains an unsupported animated scene.")
+    elif visual_mode == "animated_uefn_update_v1":
+        rights = data.get("rights") or {}
+        if rights.get("video_visuals") is None or rights.get("music") is None:
+            raise SystemExit("UEFN update animation requires explicit original-visual and audio rights declarations.")
+        allowed = {"hook", "prediction", "server", "mocap", "timeline", "closing"}
+        kinds = [str((scene.get("visual") or {}).get("kind", "")) for scene in scenes]
+        if len(kinds) != 6 or len(set(kinds)) != 6 or any(kind not in allowed for kind in kinds):
+            raise SystemExit("UEFN update story requires six distinct supported original animated scenes.")
     elif visual_mode == "animated_uefn_outfits_v1":
         rights = data.get("rights") or {}
         if rights.get("video_visuals") is None or rights.get("music") is None:
@@ -700,6 +708,9 @@ def main():
         elif visual_mode == "animated_chapter_finale_v1":
             from animated_chapter_finale import make_animated_chapter_finale_scene_video
             make_animated_chapter_finale_scene_video(scene, i, len(scenes), scene_duration, mp4, data["category"])
+        elif visual_mode == "animated_uefn_update_v1":
+            from animated_uefn_update import make_animated_uefn_update_scene_video
+            make_animated_uefn_update_scene_video(scene, i, len(scenes), scene_duration, mp4, data["category"])
         elif visual_mode == "animated_uefn_outfits_v1":
             from animated_uefn_outfits import make_animated_uefn_outfit_scene_video
             make_animated_uefn_outfit_scene_video(scene, i, len(scenes), scene_duration, mp4, data["category"])
