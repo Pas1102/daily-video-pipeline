@@ -1,0 +1,189 @@
+{
+  "title": "Chelsea Had the Ball. Villa Had the Goals.",
+  "category": "FOOTBALL PREMIER LEAGUE MATCH RECAP AND TACTICAL STORY",
+  "platform": "youtube",
+  "channel": "@prime_pas",
+  "visual_mode": "animated_football_story_v1",
+  "voice_speed": 0.9,
+  "narration": "Chelsea had most of the ball. Aston Villa had the goals. A two-nil win at Stamford Bridge has pushed Villa's Premier League unbeaten run to twelve matches. Alysson scored both before half-time. His opener was a back-post header, and his second arrived after another quick Villa break in the thirty-seventh minute. The pattern mattered. Villa drew Chelsea forward, then attacked the space left behind. Nicolas Jackson helped launch both moves, while Johan Manzambi supplied both assists. Chelsea pushed hard after the break and twice found the net, but both efforts were ruled out for offside. Villa's lead survived the pressure. João Gomes was sent off after a second yellow, leaving Villa with ten for more than half an hour. Alysson then saw red too, but VAR overturned that decision to yellow. Villa still held on for a clean sheet and three points. Alysson now has seven goals in his last seven league appearances. Is this run becoming a genuine title-race warning?",
+  "scenes": [
+    {
+      "title": "THE BALL WAS CHELSEA'S",
+      "visual_text": "THE GOALS BELONGED TO VILLA",
+      "narration": "Chelsea had most of the ball. Aston Villa had the goals. A two-nil win at Stamford Bridge has pushed Villa's Premier League unbeaten run to twelve matches.",
+      "visual": {
+        "kind": "opening",
+        "headline": "CHELSEA HAD THE BALL. VILLA HAD THE GOALS.",
+        "left_label": "CHELSEA",
+        "right_label": "ASTON VILLA"
+      },
+      "sources": [
+        "https://www.avfc.co.uk/news/2026/december/21/report-chelsea-0-2-aston-villa/",
+        "https://www.premierleague.com/en/news/4803216/match-report-chelsea-0-2-aston-villa"
+      ],
+      "verified_at": "2026-12-22T06:46:46+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "ALYSSON STRIKES TWICE",
+      "visual_text": "9'  •  37'  •  TWO FIRST-HALF GOALS",
+      "narration": "Alysson scored both before half-time. His opener was a back-post header, and his second arrived after another quick Villa break in the thirty-seventh minute.",
+      "visual": {
+        "kind": "results",
+        "headline": "ALYSSON: TWO GOALS",
+        "results": [
+          {
+            "opponent": "9 MIN",
+            "score": "HEADER"
+          },
+          {
+            "opponent": "37 MIN",
+            "score": "FINISH"
+          }
+        ]
+      },
+      "sources": [
+        "https://www.avfc.co.uk/news/2026/december/21/report-chelsea-0-2-aston-villa/",
+        "https://www.premierleague.com/en/news/4803216/match-report-chelsea-0-2-aston-villa"
+      ],
+      "verified_at": "2026-12-22T06:46:46+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "THE BREAK DID THE DAMAGE",
+      "visual_text": "WIN IT • RELEASE • ATTACK",
+      "narration": "The pattern mattered. Villa drew Chelsea forward, then attacked the space left behind. Nicolas Jackson helped launch both moves, while Johan Manzambi supplied both assists.",
+      "visual": {
+        "kind": "tactics",
+        "headline": "VILLA'S COUNTERATTACK ROUTE"
+      },
+      "sources": [
+        "https://www.avfc.co.uk/news/2026/december/21/report-chelsea-0-2-aston-villa/",
+        "https://www.premierleague.com/en/news/4803216/match-report-chelsea-0-2-aston-villa"
+      ],
+      "verified_at": "2026-12-22T06:46:46+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "CHELSEA PUSHED BACK",
+      "visual_text": "TWO GOALS RULED OUT FOR OFFSIDE",
+      "narration": "Chelsea pushed hard after the break and twice found the net, but both efforts were ruled out for offside. Villa's lead survived the pressure.",
+      "visual": {
+        "kind": "form",
+        "headline": "CHELSEA PRESSURE — NO GOAL"
+      },
+      "sources": [
+        "https://www.avfc.co.uk/news/2026/december/21/report-chelsea-0-2-aston-villa/",
+        "https://www.premierleague.com/en/news/4803216/match-report-chelsea-0-2-aston-villa"
+      ],
+      "verified_at": "2026-12-22T06:46:46+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "THE RED-CARD TWIST",
+      "visual_text": "GOMES SENT OFF • ALYSSON RED OVERTURNED",
+      "narration": "João Gomes was sent off after a second yellow, leaving Villa with ten for more than half an hour. Alysson then saw red too, but VAR overturned that decision to yellow.",
+      "visual": {
+        "kind": "debate",
+        "headline": "A WILD SECOND HALF"
+      },
+      "sources": [
+        "https://www.avfc.co.uk/news/2026/december/21/report-chelsea-0-2-aston-villa/",
+        "https://www.premierleague.com/en/news/4803216/match-report-chelsea-0-2-aston-villa"
+      ],
+      "verified_at": "2026-12-22T06:46:46+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "TWELVE UNBEATEN",
+      "visual_text": "VILLA HOLD ON • CLEAN SHEET • THREE POINTS",
+      "narration": "Villa still held on for a clean sheet and three points. Alysson now has seven goals in his last seven league appearances. Is this run becoming a genuine title-race warning?",
+      "visual": {
+        "kind": "closing",
+        "headline": "12 LEAGUE GAMES UNBEATEN",
+        "left_label": "VILLA'S MOMENTUM",
+        "right_label": "WHAT COMES NEXT?"
+      },
+      "sources": [
+        "https://www.avfc.co.uk/news/2026/december/21/report-chelsea-0-2-aston-villa/",
+        "https://www.premierleague.com/en/news/4803216/match-report-chelsea-0-2-aston-villa"
+      ],
+      "verified_at": "2026-12-22T06:46:46+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    }
+  ],
+  "story_angle": "A post-match tactical recap of Aston Villa's 2-0 win at Chelsea: Alysson's first-half brace, the counterattacking pattern behind both goals, Chelsea's disallowed goals, and the red-card drama. Distinct from the previous Chelsea-Villa pre-match package.",
+  "verified_at": "2026-12-22T06:46:46+00:00",
+  "verified_timezone": "Europe/London",
+  "sources": [
+    {
+      "role": "official_club_match_report",
+      "name": "Aston Villa — Chelsea 0-2 Aston Villa",
+      "url": "https://www.avfc.co.uk/news/2026/december/21/report-chelsea-0-2-aston-villa/",
+      "published_at": "2026-12-21"
+    },
+    {
+      "role": "official_league_match_report",
+      "name": "Premier League — Match report: Chelsea 0-2 Aston Villa",
+      "url": "https://www.premierleague.com/en/news/4803216/match-report-chelsea-0-2-aston-villa",
+      "published_at": "2026-12-21"
+    },
+    {
+      "role": "official_league_match_analysis",
+      "name": "Premier League — Matchweek 16 live blog",
+      "url": "https://www.premierleague.com/en/matchweek/2026_16/blog",
+      "published_at": "2026-12-21"
+    }
+  ],
+  "confirmed_facts": [
+    "Aston Villa beat Chelsea 2-0 at Stamford Bridge on 21 December 2026.",
+    "Alysson scored both goals, in the ninth and thirty-seventh minutes.",
+    "Johan Manzambi assisted both goals.",
+    "João Gomes was sent off after receiving a second yellow card.",
+    "Alysson's straight red card was overturned after VAR review and changed to a yellow card.",
+    "Chelsea had two goals ruled out for offside.",
+    "Aston Villa extended their Premier League unbeaten run to twelve matches.",
+    "Alysson had scored seven goals in his last seven Premier League appearances."
+  ],
+  "editorial_caveats": [
+    "This is a post-match recap and tactical analysis, not a claim that illustrative graphics are match footage.",
+    "The counterattacking explanation is analysis grounded in the official report's descriptions of Villa's breaks.",
+    "No unlicensed footage, club crests, player likenesses, third-party images or third-party music are used."
+  ],
+  "rights": {
+    "video_visuals": "Original procedural football motion graphics generated by the repository renderer; no broadcast footage, club crests, player likenesses or third-party images.",
+    "music": "Original procedural synth bed generated by the renderer.",
+    "narration": {
+      "model": "Kokoro-82M",
+      "voice": "bf_emma",
+      "license": "Apache-2.0"
+    }
+  },
+  "render_requirements": {
+    "target_duration_seconds": [
+      60,
+      75
+    ],
+    "minimum_duration_seconds": 60,
+    "maximum_duration_seconds": 75,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "scene_visuals": "Six distinct animated layouts: split-team hook, two-goal data reveal, animated counterattack pitch diagram, pressure/offside scoreboard, disciplinary timeline, unbeaten-run payoff.",
+    "captions": "Word-timed ASS captions; inspect timing, contrast, line breaks, safe-area placement and readability.",
+    "audio": "British-English Kokoro narration with original low-volume procedural synth bed.",
+    "watermark": "@prime_pas",
+    "editorial_review_required": true,
+    "publish_only_after_actual_mp4_inspection": true,
+    "caption_punctuation_spacing": "No spaces before punctuation."
+  },
+  "social_caption": "Chelsea had the ball. Aston Villa had the goals. Alysson's brace, two assists from Manzambi and a chaotic second half helped Villa make it 12 Premier League games unbeaten. #PremierLeague #AstonVilla #Chelsea #Football #PrimePas",
+  "production_note": "YouTube Shorts only. Distinct from the 21 December Chelsea v Aston Villa pre-match team-news preview: this is a post-match tactical recap of the completed 2-0 result. Do not create or publish TikTok/Fortnite content.",
+  "render_revision": "villa-chelsea-postmatch-counterattack-recap-v1"
+}
