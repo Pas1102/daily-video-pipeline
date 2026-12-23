@@ -624,22 +624,32 @@ def main():
             if not segment_words:
                 aligned = False
                 break
-            target = normalize_word(segment_words[-1])
-            found = None
-            for j in range(token_cursor, len(timed_words)):
-                if normalize_word(timed_words[j][0]) == target:
-                    found = j
+            # Match every word in this scene in order. Matching only the final word
+            # can stop at an earlier duplicate (for example, "yellow" in "second
+            # yellow" instead of the scene's final "yellow"), producing a near-zero
+            # scene followed by an overlong closing card.
+            last_end = None
+            for segment_word in segment_words:
+                target = normalize_word(segment_word)
+                found = None
+                for j in range(token_cursor, len(timed_words)):
+                    if normalize_word(timed_words[j][0]) == target:
+                        found = j
+                        break
+                if found is None:
+                    aligned = False
                     break
-            if found is None:
+                last_end = float(timed_words[found][2])
+                token_cursor = found + 1
+            if not aligned or last_end is None:
                 aligned = False
                 break
-            end_time = min(audio_duration_for_scenes, float(timed_words[found][2]))
+            end_time = min(audio_duration_for_scenes, last_end)
             if end_time <= cursor:
                 aligned = False
                 break
             scene_durations.append(end_time - cursor)
             cursor = end_time
-            token_cursor = found + 1
         if not aligned or len(scene_durations) != len(scenes):
             raise SystemExit("Scene narration could not be aligned to word timestamps; refusing unsynced fallback.")
         scene_durations[-1] += max(0.0, audio_duration_for_scenes - cursor)
@@ -651,9 +661,13 @@ def main():
         scene_durations = [audio_duration_for_scenes / len(scenes)] * len(scenes)
     sf.write(str(wav), narration_audio, 24000)
     audio_duration = float(probe(wav)["format"]["duration"])
-    if str(data.get("category", "")).upper().startswith("FORTNITE"):
+    category_upper = str(data.get("category", "")).upper()
+    if category_upper.startswith("FORTNITE"):
         if not 65 <= audio_duration <= 75:
             raise SystemExit(f"Fortnite narration duration {audio_duration:.2f}s is outside the required 65–75s range.")
+    elif category_upper.startswith("FOOTBALL"):
+        if not 60 <= audio_duration <= 75:
+            raise SystemExit(f"Football narration duration {audio_duration:.2f}s is outside the required 60–75s range.")
     elif audio_duration < 60 or audio_duration > 82:
         raise SystemExit(f"Rendered narration duration {audio_duration:.2f}s is outside the safe 60–82s range.")
     if use_scene_scripts and len(timed_words) < 12:
@@ -670,6 +684,11 @@ def main():
                       if float(value) < 4.0 or float(value) > 18.0]
         if bad_scenes:
             raise SystemExit("Fortnite scene pacing is outside 4–18 seconds per scene: " + str(bad_scenes))
+    elif str(data.get("category", "")).upper().startswith("FOOTBALL"):
+        bad_scenes = [(i + 1, round(float(value), 3)) for i, value in enumerate(scene_durations)
+                      if float(value) < 6.0 or float(value) > 16.0]
+        if bad_scenes:
+            raise SystemExit("Football scene pacing is outside 6–16 seconds per scene: " + str(bad_scenes))
     for i, scene in enumerate(scenes):
         scene_duration = scene_durations[i]
         mp4 = work / f"scene-{i+1:02d}.mp4"
@@ -761,9 +780,13 @@ def main():
     if not audio: raise SystemExit("QA FAIL: missing narration audio.")
     if int(audio.get("sample_rate", 0)) != 48000 or int(audio.get("channels", 0)) != 2:
         raise SystemExit("QA FAIL: audio must be 48 kHz stereo.")
-    if str(data.get("category", "")).upper().startswith("FORTNITE"):
+    category_upper = str(data.get("category", "")).upper()
+    if category_upper.startswith("FORTNITE"):
         if not 65 <= duration <= 75:
             raise SystemExit(f"QA FAIL: Fortnite duration {duration:.2f}s is outside the required 65–75 second range.")
+    elif category_upper.startswith("FOOTBALL"):
+        if not 60 <= duration <= 75:
+            raise SystemExit(f"QA FAIL: football duration {duration:.2f}s is outside the required 60–75 second range.")
     elif duration < 60 or duration > 82:
         raise SystemExit("QA FAIL: duration is outside the 60–82 second range.")
     if not ass.exists() or len([line for line in ass.read_text(encoding="utf-8").splitlines() if line.startswith("Dialogue:")]) < 10:
