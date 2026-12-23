@@ -59,7 +59,7 @@
         ]
       },
       "sources": [
-        "https://www.itfc.co.uk/news/2026/december/12/team-news---newcastle-united--h-/",
+        "https://www.itfc.co.uk/news/2026/december/12/town-0-newcastle-3/",
         "https://www.itfc.co.uk/news/2026/december/20/brighton-v-ipswich-town-match-report/"
       ],
       "verified_at": "2026-12-23T06:49:54+00:00",
@@ -135,7 +135,7 @@
     {
       "role": "official_match_report",
       "name": "Ipswich Town — Brighton 4 Town 0",
-      "url": "https://www.itfc.co.uk/news/2026/december/20/brighton-v-ipswich-town-match-report/",
+      "url": "https://www.itfc.co.uk/news/2026/december/12/town-0-newcastle-3/",
       "published_at": "2026-12-20"
     },
     {
@@ -143,6 +143,12 @@
       "name": "Ipswich Town — Men's fixtures",
       "url": "https://www.itfc.co.uk/matches",
       "published_at": "2026-12-23"
+    },
+    {
+      "role": "official_match_report",
+      "name": "Ipswich Town — Brighton 4 Town 0",
+      "url": "https://www.itfc.co.uk/news/2026/december/20/brighton-v-ipswich-town-match-report/",
+      "published_at": "2026-12-20"
     }
   ],
   "confirmed_facts": [
