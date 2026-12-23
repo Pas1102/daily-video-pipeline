@@ -1,0 +1,193 @@
+{
+  "title": "Ipswich Sack Gary O’Neil After Six Months — What Went Wrong?",
+  "category": "FOOTBALL PREMIER LEAGUE MANAGERIAL NEWS AND CLUB CONTEXT",
+  "platform": "youtube",
+  "channel": "@prime_pas",
+  "visual_mode": "animated_football_story_v1",
+  "voice_speed": 0.82,
+  "narration": "Six months. Two heavy defeats. And now Ipswich Town have dismissed Gary O’Neil. The club confirmed his departure on December twentieth, saying only that it had parted company with its manager immediately. O’Neil arrived in June on a three-year deal, after reaching a European semi-final with Strasbourg. Ipswich had made a long-term appointment, but the results turned sharply. On December twelfth, Newcastle won three-nil at Portman Road. Eight days later, Brighton scored four without reply. Ipswich’s official reports confirm both defeats. At Brighton, the score finished four-nil. Ipswich’s report says Leif Davis went off injured after twenty minutes, while Abdul Fatawu forced a save at the other end. But the club statement did not give a reason for the dismissal, and it did not name a successor. Any claim about the board’s thinking would be speculation. The next test is Brentford at Portman Road on Boxing Day. Ipswich now need a new manager, a response on the pitch, and clarity for supporters. Was this the right moment to act?",
+  "scenes": [
+    {
+      "title": "SIX MONTHS, THEN OUT",
+      "visual_text": "IPSWICH PART COMPANY WITH GARY O'NEIL",
+      "narration": "Six months. Two heavy defeats. And now Ipswich Town have dismissed Gary O’Neil. The club confirmed his departure on December twentieth, saying only that it had parted company with its manager immediately.",
+      "visual": {
+        "kind": "opening",
+        "headline": "IPSWICH PART COMPANY WITH GARY O’NEIL",
+        "left_label": "JUNE 2026",
+        "right_label": "DECEMBER 2026"
+      },
+      "sources": [
+        "https://www.itfc.co.uk/news/2026/december/20/ipswich-town-club-statement/",
+        "https://www.itfc.co.uk/news/2026/june/23/gary-oneil-appointed-ipswich-town-manager"
+      ],
+      "verified_at": "2026-12-23T06:49:54+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "A THREE-YEAR APPOINTMENT",
+      "visual_text": "APPOINTED JUNE 23 • DEAL TO SUMMER 2029",
+      "narration": "O’Neil arrived in June on a three-year deal, after reaching a European semi-final with Strasbourg. Ipswich had made a long-term appointment, but the results turned sharply.",
+      "visual": {
+        "kind": "fixture",
+        "headline": "A THREE-YEAR PROJECT"
+      },
+      "sources": [
+        "https://www.itfc.co.uk/news/2026/june/23/gary-oneil-appointed-ipswich-town-manager"
+      ],
+      "verified_at": "2026-12-23T06:49:54+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "BACK-TO-BACK HEAVY DEFEATS",
+      "visual_text": "NEWCASTLE 3–0 IPSWICH • BRIGHTON 4–0 IPSWICH",
+      "narration": "On December twelfth, Newcastle won three-nil at Portman Road. Eight days later, Brighton scored four without reply. Ipswich’s official reports confirm both defeats.",
+      "visual": {
+        "kind": "results",
+        "headline": "TWO DEFEATS, SEVEN GOALS CONCEDED",
+        "results": [
+          {
+            "opponent": "NEWCASTLE",
+            "score": "3–0"
+          },
+          {
+            "opponent": "BRIGHTON",
+            "score": "4–0"
+          }
+        ]
+      },
+      "sources": [
+        "https://www.itfc.co.uk/news/2026/december/12/team-news---newcastle-united--h-/",
+        "https://www.itfc.co.uk/news/2026/december/20/brighton-v-ipswich-town-match-report/"
+      ],
+      "verified_at": "2026-12-23T06:49:54+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "THE BRIGHTON DEFEAT",
+      "visual_text": "DAVIS OFF INJURED • FATAWU FORCED A SAVE",
+      "narration": "At Brighton, the score finished four-nil. Ipswich’s report says Leif Davis went off injured after twenty minutes, while Abdul Fatawu forced a save at the other end.",
+      "visual": {
+        "kind": "tactics",
+        "headline": "A DIFFICULT AFTERNOON AT BRIGHTON"
+      },
+      "sources": [
+        "https://www.itfc.co.uk/news/2026/december/20/brighton-v-ipswich-town-match-report/"
+      ],
+      "verified_at": "2026-12-23T06:49:54+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "WHAT THE CLUB HAS NOT SAID",
+      "visual_text": "NO REASON GIVEN • NO SUCCESSOR NAMED",
+      "narration": "But the club statement did not give a reason for the dismissal, and it did not name a successor. Any claim about the board’s thinking would be speculation.",
+      "visual": {
+        "kind": "debate",
+        "headline": "WHY NOW?",
+        "left_label": "RESULTS",
+        "right_label": "NEXT APPOINTMENT"
+      },
+      "sources": [
+        "https://www.itfc.co.uk/news/2026/december/20/ipswich-town-club-statement/"
+      ],
+      "verified_at": "2026-12-23T06:49:54+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "BOXING DAY IS NEXT",
+      "visual_text": "IPSWICH v BRENTFORD • DECEMBER 26",
+      "narration": "The next test is Brentford at Portman Road on Boxing Day. Ipswich now need a new manager, a response on the pitch, and clarity for supporters. Was this the right moment to act?",
+      "visual": {
+        "kind": "closing",
+        "headline": "THE NEXT TEST: BOXING DAY",
+        "left_label": "IPSWICH v BRENTFORD",
+        "right_label": "WHAT HAPPENS NEXT?"
+      },
+      "sources": [
+        "https://www.itfc.co.uk/matches"
+      ],
+      "verified_at": "2026-12-23T06:49:54+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    }
+  ],
+  "story_angle": "A fact-led update on Ipswich Town's confirmed dismissal of Gary O'Neil: his June appointment, two recent heavy defeats, the club's limited public explanation and the Boxing Day fixture. Clearly separates confirmed facts from speculation.",
+  "verified_at": "2026-12-23T06:49:54+00:00",
+  "verified_timezone": "Europe/London",
+  "sources": [
+    {
+      "role": "official_club_statement",
+      "name": "Ipswich Town — Club statement: Gary O'Neil",
+      "url": "https://www.itfc.co.uk/news/2026/december/20/ipswich-town-club-statement/",
+      "published_at": "2026-12-20"
+    },
+    {
+      "role": "official_club_appointment",
+      "name": "Ipswich Town — Welcome, Gary O'Neil",
+      "url": "https://www.itfc.co.uk/news/2026/june/23/gary-oneil-appointed-ipswich-town-manager",
+      "published_at": "2026-06-23"
+    },
+    {
+      "role": "official_match_report",
+      "name": "Ipswich Town — Brighton 4 Town 0",
+      "url": "https://www.itfc.co.uk/news/2026/december/20/brighton-v-ipswich-town-match-report/",
+      "published_at": "2026-12-20"
+    },
+    {
+      "role": "official_fixture_list",
+      "name": "Ipswich Town — Men's fixtures",
+      "url": "https://www.itfc.co.uk/matches",
+      "published_at": "2026-12-23"
+    }
+  ],
+  "confirmed_facts": [
+    "Ipswich Town confirmed on 20 December 2026 that it had parted company with manager Gary O'Neil with immediate effect.",
+    "Ipswich appointed O'Neil on 23 June 2026 on a three-year deal to summer 2029.",
+    "Newcastle beat Ipswich 3-0 at Portman Road on 12 December 2026.",
+    "Brighton beat Ipswich 4-0 on 20 December 2026.",
+    "Leif Davis was substituted after 20 minutes in the Brighton match.",
+    "Abdul Fatawu forced a save in the Brighton match.",
+    "Ipswich's next listed league fixture is at home to Brentford on 26 December 2026 at 15:00."
+  ],
+  "editorial_caveats": [
+    "Ipswich Town's public statement did not specify the reason for O'Neil's departure or name a successor.",
+    "No claim is made about the board's internal reasoning.",
+    "The two recent defeats are presented as context, not as a confirmed stated reason for the dismissal.",
+    "All visuals are original illustrative motion graphics, not match footage."
+  ],
+  "rights": {
+    "video_visuals": "Original procedural football motion graphics generated by the repository renderer; no broadcast footage, club crests, player likenesses or third-party images.",
+    "music": "Original procedural synth bed generated by the renderer.",
+    "narration": {
+      "model": "Kokoro-82M",
+      "voice": "bf_emma",
+      "license": "Apache-2.0"
+    }
+  },
+  "render_requirements": {
+    "target_duration_seconds": [
+      60,
+      75
+    ],
+    "minimum_duration_seconds": 60,
+    "maximum_duration_seconds": 75,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "scene_visuals": "Six distinct animated layouts: timeline hook, appointment clock, two-result comparison, animated tactical pitch, balanced question/debate layout, Boxing Day closing payoff.",
+    "captions": "Word-timed ASS captions; inspect timing, contrast, line breaks, safe-area placement and readability.",
+    "audio": "British-English Kokoro narration with original low-volume procedural synth bed.",
+    "watermark": "@prime_pas",
+    "editorial_review_required": true,
+    "publish_only_after_actual_mp4_inspection": true,
+    "caption_punctuation_spacing": "No spaces before punctuation."
+  },
+  "social_caption": "Ipswich Town have parted company with Gary O’Neil after six months. Two heavy defeats came before the club's announcement, but Ipswich have not publicly stated its reasons. What should happen next? #IpswichTown #PremierLeague #Football #PrimePas",
+  "production_note": "YouTube Shorts only. Distinct from previous Chelsea–Aston Villa recap. Do not create or publish TikTok/Fortnite content.",
+  "render_revision": "ipswich-oneil-dismissal-sequential-scene-alignment-v1"
+}
