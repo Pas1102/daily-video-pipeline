@@ -1,0 +1,129 @@
+{
+  "title": "Fortnite Frozen Sprites arrive tomorrow — UK start time explained",
+  "category": "FORTNITE WINTERFEST UPDATE",
+  "platform": "tiktok",
+  "channel": "@prime_pas",
+  "visual_mode": "animated_fortnite_spritedeck_v1",
+  "voice_speed": 0.8,
+  "narration": "Frozen Sprites are the next Fortnite Winterfest addition, and the UK start time is easy to miss. Epic’s in-game news says they arrive Thursday, the twenty-fourth of December, at nine AM Eastern. In December, that converts to two PM in the UK. So the announced Christmas Eve start is two in the afternoon, not nine in the morning. That is the time to remember. Epic’s version forty-four point ten update notes already mention Frozen Sprite variants. The latest announcement adds the specific arrival time, but not a complete public list of every variant. It also gives no confirmed end time. So be careful with posts claiming exact odds, guaranteed results, or a full roster before Epic confirms those details. Winterfest itself runs from the seventeenth of December through the eighth of January. That is the wider event window, not proof that the Frozen Sprite release lasts throughout Winterfest. Here is the confirmed detail: Thursday, the twenty-fourth of December, at two PM UK time. Check the live game after the announced start, and separate confirmed information from speculation.",
+  "scenes": [
+    {
+      "title": "FROZEN SPRITES ARRIVE TOMORROW",
+      "visual_text": "DROP DAY • THURSDAY 24 DECEMBER",
+      "narration": "Frozen Sprites are the next Fortnite Winterfest addition, and the UK start time is easy to miss. Epic’s in-game news says they arrive Thursday, the twenty-fourth of December, at nine AM Eastern.",
+      "visual": {
+        "kind": "hook",
+        "headline": "FROZEN SPRITES • TOMORROW"
+      }
+    },
+    {
+      "title": "THE UK START IS TWO PM",
+      "visual_text": "9 AM EASTERN → 2 PM UK",
+      "narration": "In December, that converts to two PM in the UK. So the announced Christmas Eve start is two in the afternoon, not nine in the morning. That is the time to remember.",
+      "visual": {
+        "kind": "deck",
+        "headline": "THURSDAY • 2 PM UK"
+      }
+    },
+    {
+      "title": "WHAT EPIC HAS CONFIRMED",
+      "visual_text": "FROZEN SPRITE VARIANTS • v44.10",
+      "narration": "Epic’s version forty-four point ten update notes already mention Frozen Sprite variants. The latest announcement adds the specific arrival time, but not a complete public list of every variant.",
+      "visual": {
+        "kind": "stamps",
+        "headline": "FROZEN VARIANTS CONFIRMED"
+      }
+    },
+    {
+      "title": "NO CONFIRMED END TIME",
+      "visual_text": "NO FULL PUBLIC ROSTER YET",
+      "narration": "It also gives no confirmed end time. So be careful with posts claiming exact odds, guaranteed results, or a full roster before Epic confirms those details.",
+      "visual": {
+        "kind": "calendar",
+        "headline": "WHAT ISN’T CONFIRMED"
+      }
+    },
+    {
+      "title": "WINTERFEST RUNS INTO JANUARY",
+      "visual_text": "17 DECEMBER → 8 JANUARY",
+      "narration": "Winterfest itself runs from the seventeenth of December through the eighth of January. That is the wider event window, not proof that the Frozen Sprite release lasts throughout Winterfest.",
+      "visual": {
+        "kind": "wishlist",
+        "headline": "WINTERFEST • 17 DEC — 8 JAN"
+      }
+    },
+    {
+      "title": "THE TIME TO REMEMBER",
+      "visual_text": "THURSDAY 24 DECEMBER • 2 PM UK",
+      "narration": "Here is the confirmed detail: Thursday, the twenty-fourth of December, at two PM UK time. Check the live game after the announced start, and separate confirmed information from speculation.",
+      "visual": {
+        "kind": "filters",
+        "headline": "CONFIRMED • 2 PM UK"
+      }
+    }
+  ],
+  "story_angle": "A practical pre-event explainer for the newly announced Frozen Sprite Drop Day: convert the official in-game 9 AM Eastern start to 2 PM UK time, and separate confirmed details from unannounced roster and end-time claims. Distinct from previous Winterfest map, Cabin reward, creator-tool, cosmetic-crossover and Double XP stories.",
+  "verified_at": "2026-12-23T06:42:12+00:00",
+  "verified_timezone": "Europe/London",
+  "sources": [
+    {
+      "role": "primary",
+      "name": "Epic Games — Fortnite Winterfest 2026: There’s Snow Place Like Home",
+      "published_at": "2026-12-17",
+      "url": "https://www.fortnite.com/news/fortnite-winterfest-2026-theres-snow-place-like-home"
+    },
+    {
+      "role": "primary",
+      "name": "Epic Games — Fortnite Battle Royale v44.10 update notes and official in-game news feed",
+      "published_at": "2026-12-17",
+      "url": "https://www.fortnite.com/@epic/battle-royale"
+    },
+    {
+      "role": "corroboration",
+      "name": "FortniteInsider — Fortnite Drop Day brings Frozen Sprites on December 24 at 9 AM ET",
+      "published_at": "2026-12-22",
+      "url": "https://fortniteinsider.gg/fortnite-drop-day-frozen-sprites/"
+    }
+  ],
+  "confirmed_facts": [
+    "Epic's in-game news announcement says Frozen Sprite variants arrive on Thursday 24 December 2026 at 9 AM Eastern.",
+    "On 24 December 2026, 9 AM Eastern converts to 2 PM in the United Kingdom (GMT).",
+    "Epic's v44.10 update notes refer to Frozen Sprite variants.",
+    "Epic's Winterfest 2026 event runs from 17 December 2026 through 8 January 2027."
+  ],
+  "editorial_caveats": [
+    "Do not state a full Frozen Sprite roster; the official in-game announcement does not provide one.",
+    "Do not invent an end time or exact odds.",
+    "Do not describe any specific weapon or item in chest rewards.",
+    "Do not imply the announced time guarantees a particular variant in an individual match.",
+    "Keep the story age-appropriate and do not encourage spending."
+  ],
+  "rights": {
+    "video_visuals": "Original procedural SpriteDeck animation generated by render/animated_fortnite_spritedeck.py: abstract floating-island rift, crystal collection wall, animated progress medallions, release-calendar composition, confirmation/wishlist comparison and rotating filter scene. No Fortnite gameplay capture, screenshots, character likenesses, official logos, third-party images or third-party footage.",
+    "music": "Original procedural synth bed generated by render/render_video.py; no third-party recording or copyrighted track.",
+    "narration": {
+      "model": "Kokoro-82M",
+      "voice": "bf_emma",
+      "license": "Apache-2.0"
+    }
+  },
+  "render_requirements": {
+    "target_duration_seconds": [
+      65,
+      75
+    ],
+    "minimum_duration_seconds": 60,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "scene_visuals": "Six distinct moving original SpriteDeck compositions; scene-specific crystal, collection, milestone, date, confirmation and filtering animations. No static-card fallback.",
+    "captions": "Word-timed ASS lower-third captions; inspect timing, readability, punctuation and safe margins.",
+    "audio": "British-English Kokoro narration and original low-volume procedural synth bed.",
+    "editorial_review_required": true,
+    "publish_only_after_actual_mp4_inspection": true,
+    "caption_punctuation_spacing": "No spaces before punctuation."
+  },
+  "social_caption": "Frozen Sprites arrive on Christmas Eve at 2 PM UK time. Here’s what Epic has confirmed — and what it hasn’t. #Fortnite #Winterfest2026 #FrozenSprites #PrimePas",
+  "production_note": "Fortnite TikTok only. Metricool brand prime_pas (blog ID 8418544), Europe/London. Scheduled posts checked for 23–31 December 2026; none returned. Previous recent topics reviewed: Winterfest island/Cabin, Double XP and Infinite Hours, Family Guy outfit-versus-Sidekick categories, Winterfest present milestones, and UEFN v44.10 creator tools. Football packages and YouTube workflow must remain untouched.",
+  "render_revision": "frozen-sprite-drop-day-uk-time-spritedeck-v1"
+}
