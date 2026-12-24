@@ -565,6 +565,14 @@ def main():
         kinds = [str((scene.get("visual") or {}).get("kind", "")) for scene in scenes]
         if len(kinds) != 6 or len(set(kinds)) != 6 or any(kind not in allowed for kind in kinds):
             raise SystemExit("Update-window story requires six distinct original animated scenes.")
+    elif visual_mode == "animated_fortnite_stw_quality_v1":
+        rights = data.get("rights") or {}
+        if rights.get("video_visuals") is None or rights.get("music") is None:
+            raise SystemExit("Save the World animation requires explicit original-visual and audio rights declarations.")
+        allowed = {"hook", "matchmaking", "confirm", "quest_popup", "fog", "closing"}
+        kinds = [str((scene.get("visual") or {}).get("kind", "")) for scene in scenes]
+        if len(kinds) != 6 or len(set(kinds)) != 6 or any(kind not in allowed for kind in kinds):
+            raise SystemExit("Save the World story requires six distinct supported original animated scenes.")
     elif visual_mode == "animated_chapter_finale_v1":
         rights = data.get("rights") or {}
         if rights.get("video_visuals") is None or rights.get("music") is None:
@@ -724,6 +732,9 @@ def main():
         elif visual_mode == "animated_fortnite_update_window_v1":
             from animated_fortnite_update_window import make_animated_update_window_scene_video
             make_animated_update_window_scene_video(scene, i, len(scenes), scene_duration, mp4, data["category"])
+        elif visual_mode == "animated_fortnite_stw_quality_v1":
+            from animated_fortnite_stw_quality import make_animated_stw_quality_scene_video
+            make_animated_stw_quality_scene_video(scene, i, len(scenes), scene_duration, mp4, data["category"])
         elif visual_mode == "animated_chapter_finale_v1":
             from animated_chapter_finale import make_animated_chapter_finale_scene_video
             make_animated_chapter_finale_scene_video(scene, i, len(scenes), scene_duration, mp4, data["category"])
