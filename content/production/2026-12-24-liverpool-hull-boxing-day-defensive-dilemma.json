@@ -1,0 +1,211 @@
+{
+  "title": "Liverpool's Boxing Day Defensive Headache: Van Dijk Doubt, Araujo Suspended",
+  "category": "FOOTBALL PREMIER LEAGUE MATCH PREVIEW AND TEAM NEWS",
+  "platform": "youtube",
+  "channel": "@prime_pas",
+  "visual_mode": "animated_football_story_v1",
+  "voice_speed": 0.82,
+  "narration": "Virgil van Dijk is a doubt. Ronald Araujo is suspended. Liverpool could be without two centre-backs for their Boxing Day trip to Hull, and that changes the whole selection picture. The fixture is Saturday at half past five at the MKM Stadium. Liverpool arrive after beating Tottenham two-one, but the defensive picture has shifted since that win. Araujo's ban is confirmed: his fifth Premier League booking means a one-match suspension. That removes one option before the team is even selected, regardless of Van Dijk's fitness. Van Dijk is less clear. Liverpool's latest update says he has missed training this week. With three days to go, the club has not ruled him out. Ryan Gravenberch is also unlikely to feature, while Giovanni Leoni is edging closer after playing three under-twenty-one matches, including ninety minutes at the weekend. So the question is not whether Liverpool can name a strong team. It is how they protect the centre of defence if their captain cannot play. Hull kick off Saturday at seventeen-thirty.",
+  "scenes": [
+    {
+      "title": "TWO CENTRE-BACK QUESTIONS",
+      "visual_text": "VAN DIJK DOUBT • ARAUJO SUSPENDED",
+      "narration": "Virgil van Dijk is a doubt. Ronald Araujo is suspended. Liverpool could be without two centre-backs for their Boxing Day trip to Hull, and that changes the whole selection picture.",
+      "visual": {
+        "kind": "opening",
+        "headline": "LIVERPOOL'S BACK-LINE PROBLEM",
+        "left_label": "VAN DIJK",
+        "right_label": "ARAUJO OUT"
+      },
+      "sources": [
+        "https://www.liverpoolfc.com/news/lfc-injury-update-van-dijk-gravenberch-leoni-bradley-and-ekitike",
+        "https://www.liverpoolfc.com/news/ronald-araujo-suspended-for-hull-city-v-liverpool",
+        "https://www.premierleague.com/en/news/4803742/predicted-line-ups-for-premier-league-teams-matchweek-17",
+        "https://www.liverpoolfc.com/tickets/match/hull-city-v-liverpool-english-premier-league-20261226"
+      ],
+      "verified_at": "2026-12-24T06:05:07+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "BOXING DAY AT HULL",
+      "visual_text": "SATURDAY 26 DECEMBER • 17:30 GMT",
+      "narration": "The fixture is Saturday at half past five at the MKM Stadium. Liverpool arrive after beating Tottenham two-one, but the defensive picture has shifted since that win.",
+      "visual": {
+        "kind": "fixture",
+        "headline": "BOXING DAY AT HULL",
+        "left_label": "26 DEC • 17:30",
+        "right_label": "MKM STADIUM"
+      },
+      "sources": [
+        "https://www.liverpoolfc.com/news/lfc-injury-update-van-dijk-gravenberch-leoni-bradley-and-ekitike",
+        "https://www.liverpoolfc.com/news/ronald-araujo-suspended-for-hull-city-v-liverpool",
+        "https://www.premierleague.com/en/news/4803742/predicted-line-ups-for-premier-league-teams-matchweek-17",
+        "https://www.liverpoolfc.com/tickets/match/hull-city-v-liverpool-english-premier-league-20261226"
+      ],
+      "verified_at": "2026-12-24T06:05:07+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "ARAUJO'S BAN IS CONFIRMED",
+      "visual_text": "FIFTH YELLOW • ONE-MATCH SUSPENSION",
+      "narration": "Araujo's ban is confirmed: his fifth Premier League booking means a one-match suspension. That removes one option before the team is even selected, regardless of Van Dijk's fitness.",
+      "visual": {
+        "kind": "results",
+        "headline": "ARAUJO: ONE-MATCH BAN",
+        "results": [
+          {
+            "opponent": "FIFTH BOOKING",
+            "score": "YELLOW 5"
+          },
+          {
+            "opponent": "HULL CITY",
+            "score": "SUSPENDED"
+          }
+        ]
+      },
+      "sources": [
+        "https://www.liverpoolfc.com/news/lfc-injury-update-van-dijk-gravenberch-leoni-bradley-and-ekitike",
+        "https://www.liverpoolfc.com/news/ronald-araujo-suspended-for-hull-city-v-liverpool",
+        "https://www.premierleague.com/en/news/4803742/predicted-line-ups-for-premier-league-teams-matchweek-17",
+        "https://www.liverpoolfc.com/tickets/match/hull-city-v-liverpool-english-premier-league-20261226"
+      ],
+      "verified_at": "2026-12-24T06:05:07+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "VAN DIJK: WAITING ON FITNESS",
+      "visual_text": "MISSED TRAINING THIS WEEK • NOT RULED OUT",
+      "narration": "Van Dijk is less clear. Liverpool's latest update says he has missed training this week. With three days to go, the club has not ruled him out.",
+      "visual": {
+        "kind": "tactics",
+        "headline": "VAN DIJK'S STATUS IS UNCERTAIN"
+      },
+      "sources": [
+        "https://www.liverpoolfc.com/news/lfc-injury-update-van-dijk-gravenberch-leoni-bradley-and-ekitike",
+        "https://www.liverpoolfc.com/news/ronald-araujo-suspended-for-hull-city-v-liverpool",
+        "https://www.premierleague.com/en/news/4803742/predicted-line-ups-for-premier-league-teams-matchweek-17",
+        "https://www.liverpoolfc.com/tickets/match/hull-city-v-liverpool-english-premier-league-20261226"
+      ],
+      "verified_at": "2026-12-24T06:05:07+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "MORE MIDFIELD AND DEFENCE ABSENCES",
+      "visual_text": "GRAVENBERCH UNLIKELY • LEONI CLOSER",
+      "narration": "Ryan Gravenberch is also unlikely to feature, while Giovanni Leoni is edging closer after playing three under-twenty-one matches, including ninety minutes at the weekend.",
+      "visual": {
+        "kind": "form",
+        "headline": "WHO IS AVAILABLE FOR HULL?",
+        "left_label": "GRAVENBERCH: UNLIKELY",
+        "right_label": "LEONI: CLOSER"
+      },
+      "sources": [
+        "https://www.liverpoolfc.com/news/lfc-injury-update-van-dijk-gravenberch-leoni-bradley-and-ekitike",
+        "https://www.liverpoolfc.com/news/ronald-araujo-suspended-for-hull-city-v-liverpool",
+        "https://www.premierleague.com/en/news/4803742/predicted-line-ups-for-premier-league-teams-matchweek-17",
+        "https://www.liverpoolfc.com/tickets/match/hull-city-v-liverpool-english-premier-league-20261226"
+      ],
+      "verified_at": "2026-12-24T06:05:07+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "THE BIG SELECTION QUESTION",
+      "visual_text": "WHO PARTNERS THE CENTRE-BACK?",
+      "narration": "So the question is not whether Liverpool can name a strong team. It is how they protect the centre of defence if their captain cannot play. Hull kick off Saturday at seventeen-thirty.",
+      "visual": {
+        "kind": "closing",
+        "headline": "WHO STARTS IN THE CENTRE?",
+        "left_label": "HULL v LIVERPOOL",
+        "right_label": "SATURDAY • 17:30"
+      },
+      "sources": [
+        "https://www.liverpoolfc.com/news/lfc-injury-update-van-dijk-gravenberch-leoni-bradley-and-ekitike",
+        "https://www.liverpoolfc.com/news/ronald-araujo-suspended-for-hull-city-v-liverpool",
+        "https://www.premierleague.com/en/news/4803742/predicted-line-ups-for-premier-league-teams-matchweek-17",
+        "https://www.liverpoolfc.com/tickets/match/hull-city-v-liverpool-english-premier-league-20261226"
+      ],
+      "verified_at": "2026-12-24T06:05:07+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    }
+  ],
+  "story_angle": "A fact-led Hull v Liverpool preview focused on the confirmed Ronald Araujo suspension and Virgil van Dijk's unresolved availability, with clear distinctions between confirmed absence and doubt.",
+  "verified_at": "2026-12-24T06:05:07+00:00",
+  "verified_timezone": "Europe/London",
+  "sources": [
+    {
+      "role": "official_club_injury_update",
+      "name": "Liverpool FC — LFC injury update: Van Dijk, Gravenberch, Leoni, Bradley and Ekitike",
+      "url": "https://www.liverpoolfc.com/news/lfc-injury-update-van-dijk-gravenberch-leoni-bradley-and-ekitike",
+      "published_at": "2026-12-23"
+    },
+    {
+      "role": "official_club_suspension_confirmation",
+      "name": "Liverpool FC — Ronald Araujo suspended for Hull City v Liverpool",
+      "url": "https://www.liverpoolfc.com/news/ronald-araujo-suspended-for-hull-city-v-liverpool",
+      "published_at": "2026-12-20"
+    },
+    {
+      "role": "league_fixture_and_team_news",
+      "name": "Premier League — Predicted line-ups for Premier League teams Matchweek 17",
+      "url": "https://www.premierleague.com/en/news/4803742/predicted-line-ups-for-premier-league-teams-matchweek-17",
+      "published_at": "2026-12-23"
+    },
+    {
+      "role": "official_fixture_confirmation",
+      "name": "Liverpool FC — Hull City v Liverpool match details",
+      "url": "https://www.liverpoolfc.com/tickets/match/hull-city-v-liverpool-english-premier-league-20261226",
+      "published_at": "2026-12-20"
+    }
+  ],
+  "confirmed_facts": [
+    "Liverpool's official update on 23 December said Virgil van Dijk had not trained in the two training days that week; his availability for Hull was not ruled out.",
+    "Liverpool's official update said Ryan Gravenberch was not expected to be available for Hull but had progressed to training in boots.",
+    "Liverpool confirmed Ronald Araujo would miss the Hull match through a one-match suspension after receiving his fifth Premier League yellow card.",
+    "Liverpool's official update said Giovanni Leoni had played three U21 matches, including 90 minutes, and was nearing a possible first senior minutes.",
+    "Hull City v Liverpool is scheduled for Saturday 26 December 2026 at 17:30 GMT at MKM Stadium.",
+    "Liverpool beat Tottenham Hotspur 2-1 on 19 December 2026."
+  ],
+  "editorial_caveats": [
+    "Van Dijk is described as a doubt, not ruled out.",
+    "Araujo's suspension is confirmed and is not described as an injury.",
+    "Gravenberch is described as unlikely, not definitively unavailable.",
+    "No predicted starting centre-back pairing is presented as confirmed.",
+    "Visuals are original illustrative motion graphics, not real match footage."
+  ],
+  "rights": {
+    "video_visuals": "Original procedural football motion graphics generated by repository renderer; no broadcast footage, club crests, player likenesses or third-party images.",
+    "music": "Original procedural synth bed generated by renderer.",
+    "narration": {
+      "model": "Kokoro-82M",
+      "voice": "bf_emma",
+      "license": "Apache-2.0"
+    }
+  },
+  "render_requirements": {
+    "target_duration_seconds": [
+      60,
+      75
+    ],
+    "minimum_duration_seconds": 60,
+    "maximum_duration_seconds": 75,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "scene_visuals": "Six distinct animated layouts: centre-back dilemma hook, fixture countdown, suspension status card, defensive pitch diagram, availability comparison, selection question payoff.",
+    "captions": "Word-timed ASS captions; inspect timing, contrast, line breaks, safe-area placement and readability.",
+    "audio": "British-English Kokoro narration with original low-volume procedural synth bed.",
+    "watermark": "@prime_pas",
+    "editorial_review_required": true,
+    "publish_only_after_actual_mp4_inspection": true,
+    "caption_punctuation_spacing": "No spaces before punctuation."
+  },
+  "social_caption": "Liverpool could face a Boxing Day defensive reshuffle: Ronald Araujo is suspended and Virgil van Dijk remains a doubt. Who should start at centre-back? #Liverpool #HullCity #PremierLeague #Football #PrimePas",
+  "production_note": "YouTube Shorts only. Distinct from previous Ipswich managerial story. Do not create or publish TikTok/Fortnite content.",
+  "render_revision": "hull-liverpool-boxing-day-defensive-availability-v1"
+}
