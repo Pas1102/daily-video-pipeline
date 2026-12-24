@@ -1,0 +1,123 @@
+{
+  "title": "Fortnite Save the World v44.10: Four Quiet Quality-of-Life Fixes",
+  "category": "FORTNITE SAVE THE WORLD UPDATE",
+  "platform": "tiktok",
+  "channel": "@prime_pas",
+  "visual_mode": "animated_fortnite_stw_quality_v1",
+  "voice_speed": 0.8,
+  "narration": "Save the World players, Fortnite's v44.10 update quietly fixes several issues — easy to miss if you only follow Battle Royale. Here's the useful part. Storm Shield and Wargames Assist now match you with the closest-level Storm Shield Mission, making the matchmaking choice more relevant to your progress. Joining a party mission already running from Homebase no longer launches you straight in. You can confirm before entering, instead of being sent in automatically. Epic fixed the Quest Complete pop-up so it appears properly after Venture Challenge quests. That means the completion message is no longer missing on return to Homebase. In Wargames, the fog in the Rolling Fog Challenge now displays correctly on low and medium graphics settings. These are quality-of-life fixes, not a new season. They target small interruptions and visual problems that can make a session feel less polished. The changes are for Save the World, not Battle Royale.",
+  "scenes": [
+    {
+      "title": "SAVE THE WORLD GOT A QUIET UPDATE",
+      "visual_text": "v44.10 • FOUR QUALITY-OF-LIFE FIXES",
+      "narration": "Save the World players, Fortnite's v44.10 update quietly fixes several issues — easy to miss if you only follow Battle Royale. Here's the useful part.",
+      "visual": {
+        "kind": "hook",
+        "headline": "FOUR FIXES WORTH KNOWING"
+      }
+    },
+    {
+      "title": "MATCHMAKING NOW TARGETS CLOSER LEVELS",
+      "visual_text": "CLOSEST-LEVEL STORM SHIELD MISSION",
+      "narration": "Storm Shield and Wargames Assist now match you with the closest-level Storm Shield Mission, making the matchmaking choice more relevant to your progress.",
+      "visual": {
+        "kind": "matchmaking",
+        "headline": "CLOSER-LEVEL MATCHMAKING"
+      }
+    },
+    {
+      "title": "YOU CAN CONFIRM BEFORE JOINING",
+      "visual_text": "NO MORE AUTOMATIC MISSION ENTRY",
+      "narration": "Joining a party mission already running from Homebase no longer launches you straight in. You can confirm before entering, instead of being sent in automatically.",
+      "visual": {
+        "kind": "confirm",
+        "headline": "CONFIRM BEFORE YOU ENTER"
+      }
+    },
+    {
+      "title": "QUEST COMPLETION POP-UP FIXED",
+      "visual_text": "VENTURE CHALLENGE FEEDBACK",
+      "narration": "Epic fixed the Quest Complete pop-up so it appears properly after Venture Challenge quests. That means the completion message is no longer missing on return to Homebase.",
+      "visual": {
+        "kind": "quest_popup",
+        "headline": "QUEST COMPLETE POP-UP FIX"
+      }
+    },
+    {
+      "title": "ROLLING FOG NOW DISPLAYS PROPERLY",
+      "visual_text": "LOW + MEDIUM GRAPHICS SETTINGS",
+      "narration": "In Wargames, the fog in the Rolling Fog Challenge now displays correctly on low and medium graphics settings. These are quality-of-life fixes, not a new season.",
+      "visual": {
+        "kind": "fog",
+        "headline": "ROLLING FOG • FIXED"
+      }
+    },
+    {
+      "title": "THE SAVE THE WORLD RECAP",
+      "visual_text": "MATCHMAKING • CONFIRMATION • QUESTS • FOG",
+      "narration": "They target small interruptions and visual problems that can make a session feel less polished. The changes are for Save the World, not Battle Royale.",
+      "visual": {
+        "kind": "closing",
+        "headline": "SAVE THE WORLD ONLY"
+      }
+    }
+  ],
+  "story_angle": "A practical Save the World-only explainer of four v44.10 quality-of-life fixes: closer-level Storm Shield matchmaking, a confirmation before joining an in-progress party mission from Homebase, restored Venture Challenge completion pop-ups, and corrected Rolling Fog visuals on low and medium settings. Distinct from recent Battle Royale Winterfest, Frozen Sprite, rewards and UEFN topics.",
+  "verified_at": "2026-12-24T06:46:50+00:00",
+  "verified_timezone": "Europe/London",
+  "sources": [
+    {
+      "role": "primary",
+      "name": "Epic Games — Save the World v44.10 Update Notes",
+      "published_at": "2026-12-17",
+      "url": "https://communities.epicgames.com/thread/save-the-world-v44-10-update-notes/GPSj"
+    },
+    {
+      "role": "primary",
+      "name": "Epic Games — Fixes and Improvements in v44.10",
+      "published_at": "2026-12-17",
+      "url": "https://communities.epicgames.com/thread/fixes-and-improvements-in-v44-10/SlUV"
+    }
+  ],
+  "confirmed_facts": [
+    "Epic says Storm Shield and Wargames Assist now match players into the closest-level Storm Shield Mission.",
+    "Joining a party's Mission in progress from Homebase no longer launches the player before confirmation.",
+    "The Quest Complete pop-up issue after Venture Challenge Quests was fixed.",
+    "The Rolling Fog Challenge fog now displays properly on low and medium graphics settings."
+  ],
+  "editorial_caveats": [
+    "These are Save the World changes; do not imply they apply to Battle Royale.",
+    "Do not describe combat, weapons, loot crates, random rewards, paid offers or in-game purchases.",
+    "Do not claim a new mode or season launched in v44.10.",
+    "Use original illustrative diagrams only; never imply they are actual Fortnite gameplay or screenshots.",
+    "Keep the content age-appropriate and do not encourage spending."
+  ],
+  "rights": {
+    "video_visuals": "Original procedural motion graphics generated by render/animated_fortnite_stw_quality.py: abstract Homebase-inspired command hub, level-matching network diagram, confirmation panel, animated quest-complete notification, moving fog layers over a stylised valley, and animated four-fix recap. No Fortnite gameplay capture, screenshots, UI reproduction, logos, character likenesses, third-party images or third-party footage.",
+    "music": "Original procedural synth bed generated by render/render_video.py; no third-party recording or copyrighted track.",
+    "narration": {
+      "model": "Kokoro-82M",
+      "voice": "bf_emma",
+      "license": "Apache-2.0"
+    }
+  },
+  "render_requirements": {
+    "target_duration_seconds": [
+      65,
+      75
+    ],
+    "minimum_duration_seconds": 60,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "scene_visuals": "Six distinct original moving scenes with scene-specific diagrams and motion. No static-card fallback.",
+    "captions": "Word-timed ASS lower-third captions; inspect timing, readability, punctuation and safe margins.",
+    "audio": "British-English Kokoro narration and original low-volume procedural synth bed.",
+    "editorial_review_required": true,
+    "publish_only_after_actual_mp4_inspection": true,
+    "caption_punctuation_spacing": "No spaces before punctuation."
+  },
+  "social_caption": "Save the World v44.10 has a few quiet quality-of-life fixes: closer-level matchmaking, confirmation before joining, fixed quest pop-ups and corrected Rolling Fog visuals. #Fortnite #SaveTheWorld #FortniteUpdate #PrimePas",
+  "production_note": "Fortnite TikTok only. Metricool brand prime_pas (blog ID 8418544), Europe/London. Scheduled-post check for 24 Dec 2026–2 Jan 2027 returned no scheduled posts. Recent published TikTok records available through 9 Dec; recent content includes SpriteDeck, outfit detail, nostalgia and event stories. This package uses a Save the World quality-of-life angle distinct from recent Battle Royale Winterfest, Frozen Sprites, UEFN and reward-milestone topics. Do not modify football packages or YouTube workflow.",
+  "render_revision": "save-the-world-v44-10-quality-fixes-original-motion-v1"
+}
