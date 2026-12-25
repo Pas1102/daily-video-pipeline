@@ -86,3 +86,8 @@ Codex discovers project-scoped skills from `.agents/skills/` when the repository
 At the start and end of every Codex conversation in this repository, follow the `obsidian-chat-sync` skill when `OBSIDIAN_VAULT_PATH` is configured and accessible. Load relevant canonical project context at the start; at the end, save only durable decisions, verified progress, blockers, and next actions. Use `python tools/obsidian_capture.py` for the dated session log. Never claim a sync unless the write succeeded. If the vault path is unavailable, report that limitation and continue the task without inventing a path.
 
 This repository instruction applies to Codex conversations only. It does not create a ChatGPT-wide new-chat trigger.
+
+
+## Mandatory Second Brain continuity
+
+Before doing project work, follow `.agents/skills/second-brain-continuity/SKILL.md`: read the canonical Obsidian project state and prior failure lessons. During work, capture durable decisions, changes, tests, failures, and prevention rules. Before ending, reconcile the canonical project note and append the session log. The user's canonical vault is `C:\\Users\\pasam\\Documents\\Second Brain`. Use `tools/second_brain_log.py` for structured session/failure entries when local filesystem access is available. Never claim a read/write occurred unless it succeeded. This repository instruction applies when this repo is open; other clients/projects require the same global protocol to be installed in their own instructions.
