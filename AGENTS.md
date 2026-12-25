@@ -79,3 +79,10 @@ When a user provides a supported video URL, invoke `video-url-analysis` and foll
 To install the local Windows dependencies, run `powershell -ExecutionPolicy Bypass -File tools/install_video_analysis_windows.ps1` from the repository root. Verify `yt-dlp --version`, `ffmpeg -version`, and `whisper --help` before claiming the local setup is ready. If a command is unavailable, report the exact missing dependency and do not claim successful installation.
 
 Codex discovers project-scoped skills from `.agents/skills/` when the repository is opened. If the skills do not appear immediately, restart Codex or reopen the repository so it reloads project skills.
+
+
+## Obsidian continuity
+
+At the start and end of every Codex conversation in this repository, follow the `obsidian-chat-sync` skill when `OBSIDIAN_VAULT_PATH` is configured and accessible. Load relevant canonical project context at the start; at the end, save only durable decisions, verified progress, blockers, and next actions. Use `python tools/obsidian_capture.py` for the dated session log. Never claim a sync unless the write succeeded. If the vault path is unavailable, report that limitation and continue the task without inventing a path.
+
+This repository instruction applies to Codex conversations only. It does not create a ChatGPT-wide new-chat trigger.
