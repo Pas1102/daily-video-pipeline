@@ -1,5 +1,11 @@
 # Repository guidance for coding agents
 
+## Mandatory continuity — do this automatically
+
+At the beginning of every session, during meaningful milestones, and before ending, follow `.agents/skills/obsidian-chat-sync/SKILL.md`. This is mandatory; never wait for the user to request a log or remind you. Read the relevant canonical Obsidian context first, record durable decisions/progress/tests/failures as work happens, and append a verified session handover before ending. Capture exact errors, attempted fixes, evidence-based root causes, outcomes, and prevention rules. Verify every write. If the vault/bridge is unavailable, record the exact blocker where possible and explicitly say Obsidian was not updated. Do not silently skip logging or claim success without evidence.
+
+Canonical vault: `C:\\Users\\pasam\\Documents\\Second Brain`. Use the existing canonical project notes and logs; do not create duplicate histories. Never store credentials or secrets.
+
 ## Project boundaries
 
 Daily Video Pipeline is a specialised, cloud-first renderer for two separate content streams:
@@ -80,14 +86,6 @@ To install the local Windows dependencies, run `powershell -ExecutionPolicy Bypa
 
 Codex discovers project-scoped skills from `.agents/skills/` when the repository is opened. If the skills do not appear immediately, restart Codex or reopen the repository so it reloads project skills.
 
+## Scope boundary
 
-## Obsidian continuity
-
-At the start and end of every Codex conversation in this repository, follow the `obsidian-chat-sync` skill when `OBSIDIAN_VAULT_PATH` is configured and accessible. Load relevant canonical project context at the start; at the end, save only durable decisions, verified progress, blockers, and next actions. Use `python tools/obsidian_capture.py` for the dated session log. Never claim a sync unless the write succeeded. If the vault path is unavailable, report that limitation and continue the task without inventing a path.
-
-This repository instruction applies to Codex conversations only. It does not create a ChatGPT-wide new-chat trigger.
-
-
-## Mandatory Second Brain continuity
-
-Before doing project work, follow `.agents/skills/second-brain-continuity/SKILL.md`: read the canonical Obsidian project state and prior failure lessons. During work, capture durable decisions, changes, tests, failures, and prevention rules. Before ending, reconcile the canonical project note and append the session log. The user's canonical vault is `C:\\Users\\pasam\\Documents\\Second Brain`. Use `tools/second_brain_log.py` for structured session/failure entries when local filesystem access is available. Never claim a read/write occurred unless it succeeded. This repository instruction applies when this repo is open; other clients/projects require the same global protocol to be installed in their own instructions.
+This repository instruction is read by Codex when this repository is open. It does not automatically configure Codex globally, Claude, or ChatGPT. Each client needs its own global instruction/skill configuration and an actual vault connection test. Never imply that a repo change alone makes every client sync.
