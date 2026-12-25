@@ -5,7 +5,7 @@
   "channel": "@prime_pas",
   "visual_mode": "animated_fortnite_spritedeck_v1",
   "voice_speed": 0.8,
-  "narration": "Fortnite has quietly added a useful Winterfest shortcut, and it is not another present. Open your Locker and look for the new Winterfest filter. Epic says it brings your festive cosmetics from every previous Winterfest together in one place. That means you can browse older holiday items without scrolling through your entire collection. The filter is a way to organise cosmetics you already own; it does not unlock missing items or promise that old cosmetics are available to claim. It is a collection filter, not a new reward track or a separate event. Winterfest itself runs from the seventeenth of December through the eighth of January, and Crackshot’s Cabin has fourteen presents across the event. But today's tip is about the Locker, not the Cabin rewards. If you want to revisit your older festive looks, open Locker, choose Winterfest, and browse the collection. Simple, quick, and easy to overlook. Did you spot this filter already, or is it new to you? That's the Winterfest detail worth checking today.",
+  "narration": "Fortnite has quietly added a useful Winterfest shortcut, and it is not another present. Open your Locker and look for the new Winterfest filter. Epic says it brings your festive cosmetics from every previous Winterfest together in one place. That means you can browse older holiday items without scrolling through your entire collection. The filter is a way to organise cosmetics you already own; it does not unlock missing items or promise that old cosmetics are available to claim. It is a collection filter, not a new reward track or a separate event. Winterfest itself runs from the seventeenth of December through the eighth of January, and Crackshot’s Cabin has fourteen presents across the event. Keep the Locker filter separate from those Cabin rewards; they do different jobs. If you want to revisit older festive looks, open Locker, choose Winterfest, and browse. Simple, easy to miss. Did you spot this filter already? That's the Winterfest detail worth checking today.",
   "scenes": [
     {
       "title": "A WINTERFEST SHORTCUT YOU MAY HAVE MISSED",
@@ -46,7 +46,7 @@
     {
       "title": "DON'T CONFUSE THE LOCKER WITH THE CABIN",
       "visual_text": "WINTERFEST RUNS 17 DEC — 8 JAN",
-      "narration": "Winterfest itself runs from the seventeenth of December through the eighth of January, and Crackshot’s Cabin has fourteen presents across the event. But today's tip is about the Locker, not the Cabin rewards.",
+      "narration": "Winterfest itself runs from the seventeenth of December through the eighth of January, and Crackshot’s Cabin has fourteen presents across the event. Keep the Locker filter separate from those Cabin rewards; they do different jobs.",
       "visual": {
         "kind": "wishlist",
         "headline": "LOCKER FILTER ≠ CABIN PRESENTS"
@@ -55,7 +55,7 @@
     {
       "title": "WHERE TO FIND IT",
       "visual_text": "LOCKER → WINTERFEST",
-      "narration": "If you want to revisit your older festive looks, open Locker, choose Winterfest, and browse the collection. Simple, quick, and easy to overlook. Did you spot this filter already, or is it new to you? That's the Winterfest detail worth checking today.",
+      "narration": "If you want to revisit older festive looks, open Locker, choose Winterfest, and browse. Simple, easy to miss. Did you spot this filter already? That's the Winterfest detail worth checking today.",
       "visual": {
         "kind": "filters",
         "headline": "OPEN LOCKER • CHOOSE WINTERFEST"
