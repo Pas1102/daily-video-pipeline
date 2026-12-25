@@ -1,0 +1,115 @@
+{
+  "title": "Fortnite Winterfest Locker Filter: Find Every Festive Cosmetic",
+  "category": "FORTNITE WINTERFEST FEATURE EXPLAINER",
+  "platform": "tiktok",
+  "channel": "@prime_pas",
+  "visual_mode": "animated_fortnite_spritedeck_v1",
+  "voice_speed": 0.8,
+  "narration": "Fortnite has quietly added a useful Winterfest shortcut, and it is not another present. Open your Locker and look for the new Winterfest filter. Epic says it brings your festive cosmetics from every previous Winterfest together in one place. That means you can browse older holiday items without scrolling through your entire collection. The filter is a way to organise cosmetics you already own; it does not unlock missing items or promise that old cosmetics are available to claim. It is a collection filter, not a new reward track or a separate event. Winterfest itself runs from the seventeenth of December through the eighth of January, and Crackshot’s Cabin has fourteen presents across the event. But today's tip is about the Locker, not the Cabin rewards. If you want to revisit your older festive looks, open Locker, choose Winterfest, and browse the collection. Simple, quick, and easy to overlook. Did you spot this filter already, or is it new to you? That's the Winterfest detail worth checking today.",
+  "scenes": [
+    {
+      "title": "A WINTERFEST SHORTCUT YOU MAY HAVE MISSED",
+      "visual_text": "THE NEW LOCKER FILTER",
+      "narration": "Fortnite has quietly added a useful Winterfest shortcut, and it is not another present. Open your Locker and look for the new Winterfest filter.",
+      "visual": {
+        "kind": "hook",
+        "headline": "A NEW WAY TO FIND OLD FESTIVE COSMETICS"
+      }
+    },
+    {
+      "title": "ALL YOUR FESTIVE COSMETICS IN ONE PLACE",
+      "visual_text": "EVERY PREVIOUS WINTERFEST",
+      "narration": "Epic says it brings your festive cosmetics from every previous Winterfest together in one place.",
+      "visual": {
+        "kind": "deck",
+        "headline": "ONE PLACE FOR EVERY WINTERFEST"
+      }
+    },
+    {
+      "title": "BROWSE THE COLLECTION YOU ALREADY HAVE",
+      "visual_text": "NO NEED TO SCROLL THROUGH EVERYTHING",
+      "narration": "That means you can browse older holiday items without scrolling through your entire collection.",
+      "visual": {
+        "kind": "stamps",
+        "headline": "BROWSE YOUR COLLECTION"
+      }
+    },
+    {
+      "title": "WHAT THE FILTER DOES — AND DOESN'T",
+      "visual_text": "ORGANISES COSMETICS • DOES NOT UNLOCK ITEMS",
+      "narration": "The filter is a way to organise cosmetics you already own; it does not unlock missing items or promise that old cosmetics are available to claim. It is a collection filter, not a new reward track or a separate event.",
+      "visual": {
+        "kind": "calendar",
+        "headline": "A FILTER, NOT A REWARD TRACK"
+      }
+    },
+    {
+      "title": "DON'T CONFUSE THE LOCKER WITH THE CABIN",
+      "visual_text": "WINTERFEST RUNS 17 DEC — 8 JAN",
+      "narration": "Winterfest itself runs from the seventeenth of December through the eighth of January, and Crackshot’s Cabin has fourteen presents across the event. But today's tip is about the Locker, not the Cabin rewards.",
+      "visual": {
+        "kind": "wishlist",
+        "headline": "LOCKER FILTER ≠ CABIN PRESENTS"
+      }
+    },
+    {
+      "title": "WHERE TO FIND IT",
+      "visual_text": "LOCKER → WINTERFEST",
+      "narration": "If you want to revisit your older festive looks, open Locker, choose Winterfest, and browse the collection. Simple, quick, and easy to overlook. Did you spot this filter already, or is it new to you? That's the Winterfest detail worth checking today.",
+      "visual": {
+        "kind": "filters",
+        "headline": "OPEN LOCKER • CHOOSE WINTERFEST"
+      }
+    }
+  ],
+  "story_angle": "A practical, non-purchase-focused explainer of the new Winterfest Locker filter. It brings festive cosmetics from every previous Winterfest together in one place. Clarifies that this is an organisation filter, not an unlock or a promise that retired cosmetics are claimable. Distinct from previous Winterfest cabin reward milestones, map coverage, Frozen Sprite arrival, and Save the World update topics.",
+  "verified_at": "2026-12-25T06:09:45+00:00",
+  "verified_timezone": "Europe/London",
+  "sources": [
+    {
+      "role": "primary",
+      "name": "Epic Games — Fortnite Winterfest 2026: There’s Snow Place Like Home",
+      "published_at": "2026-12-17",
+      "url": "https://www.fortnite.com/news/fortnite-winterfest-2026-theres-snow-place-like-home"
+    }
+  ],
+  "confirmed_facts": [
+    "Epic says the Locker has a new Winterfest filter to see festive cosmetics from every previous Winterfest in one place.",
+    "Epic says Winterfest 2026 runs from December 17, 2026 through January 8, 2027.",
+    "Epic says Crackshot’s Cabin has 14 unique presents available across Winterfest."
+  ],
+  "editorial_caveats": [
+    "Do not imply the filter unlocks cosmetics or makes retired items claimable.",
+    "Do not encourage spending, purchases, V-Bucks use, or Item Shop visits.",
+    "Distinguish the Locker filter from Crackshot’s Cabin presents.",
+    "Use original illustrative collection animation only; do not imitate Fortnite's actual interface or imply visuals are gameplay."
+  ],
+  "rights": {
+    "video_visuals": "Original procedural motion graphics generated by render/animated_fortnite_spritedeck.py. Abstract floating collection wall, medallions, orbiting markers, linked lists and animated filter selector. No Fortnite gameplay, screenshots, UI reproduction, logos, character likenesses, third-party images or footage.",
+    "music": "Original procedural synth bed generated by render/render_video.py; no third-party recording or copyrighted track.",
+    "narration": {
+      "model": "Kokoro-82M",
+      "voice": "bf_emma",
+      "license": "Apache-2.0"
+    }
+  },
+  "render_requirements": {
+    "target_duration_seconds": [
+      65,
+      75
+    ],
+    "minimum_duration_seconds": 60,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "scene_visuals": "Six distinct original moving collection and filter scenes, using the approved SpriteDeck renderer. No static-card fallback.",
+    "captions": "Word-timed ASS lower-third captions; inspect timing, readability, punctuation and safe margins.",
+    "audio": "British-English Kokoro narration and original low-volume procedural synth bed.",
+    "editorial_review_required": true,
+    "publish_only_after_actual_mp4_inspection": true,
+    "caption_punctuation_spacing": "No spaces before punctuation."
+  },
+  "social_caption": "One useful Fortnite Winterfest detail: the new Locker filter brings festive cosmetics from previous Winterfests together in one place. It organises your collection; it doesn't unlock missing items. #Fortnite #Winterfest #FortniteTips #PrimePas",
+  "production_note": "Fortnite TikTok only. Metricool brand prime_pas (blog ID 8418544), Europe/London. Metricool scheduled-post and analytics lookup was attempted in this run but requires interactive account input and is unavailable in this non-interactive execution; do not publish or schedule without a fresh duplicate check. Do not modify football packages or YouTube workflow.",
+  "render_revision": "winterfest-locker-filter-original-collection-motion-v1"
+}
