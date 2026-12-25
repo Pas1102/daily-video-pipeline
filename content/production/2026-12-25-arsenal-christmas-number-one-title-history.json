@@ -1,0 +1,173 @@
+{
+  "title": "Arsenal Are Top at Christmas — But Does History Back Them?",
+  "category": "FOOTBALL PREMIER LEAGUE TITLE RACE STATISTICS AND HISTORY",
+  "platform": "youtube",
+  "channel": "@prime_pas",
+  "visual_mode": "animated_football_story_v1",
+  "voice_speed": 0.82,
+  "narration": "Arsenal are Christmas number one, six points clear. But does that mean the Premier League title race is already over? The history is more interesting. Across thirty four completed Premier League seasons, the team top on Christmas Day went on to win the title eighteen times. That is just over half. But Arsenal's six point cushion changes the picture. They are the eighth team to lead by at least six at Christmas. Six of the previous seven became champions. There is one famous warning. Newcastle led by ten points in nineteen ninety five, then lost the title to Manchester United. A big lead is not a guarantee. And City are the threat. The Premier League says all five recent Christmas leaders who were overtaken were eventually caught by Manchester City. They are six points behind again. So Arsenal have history on their side, but the season is far from decided. Is this finally the year they turn Christmas control into another title?",
+  "scenes": [
+    {
+      "title": "CHRISTMAS NUMBER ONE",
+      "visual_text": "ARSENAL • 6 POINTS CLEAR",
+      "narration": "Arsenal are Christmas number one, six points clear. But does that mean the Premier League title race is already over? The history is more interesting.",
+      "visual": {
+        "kind": "opening",
+        "headline": "CHRISTMAS NUMBER ONE",
+        "left_label": "ARSENAL",
+        "right_label": "6 POINTS CLEAR"
+      },
+      "sources": [
+        "https://www.premierleague.com/en/news/4200102/do-teams-top-of-premier-league-table-at-christmas-win-title-race"
+      ],
+      "verified_at": "2026-12-25T06:43:55+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "THE CHRISTMAS RECORD",
+      "visual_text": "18 OF 34 CHRISTMAS LEADERS WON THE TITLE",
+      "narration": "Across thirty four completed Premier League seasons, the team top on Christmas Day went on to win the title eighteen times. That is just over half.",
+      "visual": {
+        "kind": "results",
+        "headline": "18 OF 34 WENT ON TO WIN",
+        "results": [
+          {
+            "opponent": "CHRISTMAS LEADERS",
+            "score": "18 TITLES"
+          },
+          {
+            "opponent": "DID NOT WIN",
+            "score": "16 SEASONS"
+          }
+        ]
+      },
+      "sources": [
+        "https://www.premierleague.com/en/news/4200102/do-teams-top-of-premier-league-table-at-christmas-win-title-race"
+      ],
+      "verified_at": "2026-12-25T06:43:55+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "THE SIX-POINT ADVANTAGE",
+      "visual_text": "6 OF THE PREVIOUS 7 WON THE TITLE",
+      "narration": "But Arsenal's six point cushion changes the picture. They are the eighth team to lead by at least six at Christmas. Six of the previous seven became champions.",
+      "visual": {
+        "kind": "form",
+        "headline": "SIX-POINT LEADS MATTER",
+        "left_label": "6 OF 7",
+        "right_label": "BECAME CHAMPIONS"
+      },
+      "sources": [
+        "https://www.premierleague.com/en/news/4200102/do-teams-top-of-premier-league-table-at-christmas-win-title-race"
+      ],
+      "verified_at": "2026-12-25T06:43:55+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "NEWCASTLE'S WARNING",
+      "visual_text": "1995/96 • 10-POINT LEAD • FINISHED SECOND",
+      "narration": "There is one famous warning. Newcastle led by ten points in nineteen ninety five, then lost the title to Manchester United. A big lead is not a guarantee.",
+      "visual": {
+        "kind": "fixture",
+        "headline": "THE 1995/96 WARNING",
+        "left_label": "NEWCASTLE +10",
+        "right_label": "MAN UNITED CHAMPIONS"
+      },
+      "sources": [
+        "https://www.premierleague.com/en/news/4200102/do-teams-top-of-premier-league-table-at-christmas-win-title-race"
+      ],
+      "verified_at": "2026-12-25T06:43:55+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "CITY'S COMEBACK PATTERN",
+      "visual_text": "FIVE RECENT COMEBACKS • ALL BY MAN CITY",
+      "narration": "And City are the threat. The Premier League says all five recent Christmas leaders who were overtaken were eventually caught by Manchester City. They are six points behind again.",
+      "visual": {
+        "kind": "tactics",
+        "headline": "CITY HAVE DONE THIS BEFORE"
+      },
+      "sources": [
+        "https://www.premierleague.com/en/news/4200102/do-teams-top-of-premier-league-table-at-christmas-win-title-race"
+      ],
+      "verified_at": "2026-12-25T06:43:55+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "THE TITLE RACE QUESTION",
+      "visual_text": "ARSENAL 1ST • MAN CITY 6 POINTS BACK",
+      "narration": "So Arsenal have history on their side, but the season is far from decided. Is this finally the year they turn Christmas control into another title?",
+      "visual": {
+        "kind": "closing",
+        "headline": "CAN ARSENAL FINISH THE JOB?",
+        "left_label": "ARSENAL",
+        "right_label": "MAN CITY • -6"
+      },
+      "sources": [
+        "https://www.premierleague.com/en/news/4200102/do-teams-top-of-premier-league-table-at-christmas-win-title-race"
+      ],
+      "verified_at": "2026-12-25T06:43:55+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    }
+  ],
+  "story_angle": "A Christmas Day statistical explainer: the overall record of Premier League Christmas leaders, the stronger historical record for teams six points clear, Newcastle's 1995/96 collapse, and Manchester City's recent comeback pattern.",
+  "verified_at": "2026-12-25T06:43:55+00:00",
+  "verified_timezone": "Europe/London",
+  "sources": [
+    {
+      "role": "official_league_historical_statistics",
+      "name": "Premier League — Do the top team at Christmas usually win the Premier League?",
+      "url": "https://www.premierleague.com/en/news/4200102/do-teams-top-of-premier-league-table-at-christmas-win-title-race",
+      "published_at": "2026-12-23"
+    }
+  ],
+  "confirmed_facts": [
+    "Arsenal are top of the Premier League on 25 December 2026 with 37 points from 16 matches and a six-point lead over Manchester City.",
+    "The Premier League says the Christmas leader went on to win the title in 18 of the competition's 34 completed seasons.",
+    "Arsenal are the eighth team to lead by at least six points at Christmas; six of the previous seven won the title.",
+    "Newcastle led by ten points at Christmas in 1995/96 but finished second.",
+    "The Premier League says the last five occasions when Christmas leaders were overtaken ended with Manchester City winning the title."
+  ],
+  "editorial_caveats": [
+    "Historical rates describe past seasons and do not predict the 2026/27 outcome.",
+    "The overall 18-of-34 record is distinct from the six-of-seven record for leaders six or more points clear.",
+    "Manchester City are six points behind Arsenal at Christmas; the video does not claim the comeback is certain.",
+    "All visuals are original illustrative motion graphics, not real match footage."
+  ],
+  "rights": {
+    "video_visuals": "Original procedural football motion graphics generated by repository renderer; no broadcast footage, club crests, player likenesses or third-party images.",
+    "music": "Original procedural synth bed generated by renderer.",
+    "narration": {
+      "model": "Kokoro-82M",
+      "voice": "bf_emma",
+      "license": "Apache-2.0"
+    }
+  },
+  "render_requirements": {
+    "target_duration_seconds": [
+      60,
+      75
+    ],
+    "minimum_duration_seconds": 60,
+    "maximum_duration_seconds": 75,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "scene_visuals": "Six distinct animated layouts: Christmas number one hook, historical win/loss data, six-point lead comparison, Newcastle 1995/96 timeline, Manchester City comeback tactics graphic, title-race debate payoff.",
+    "captions": "Word-timed ASS captions; inspect timing, contrast, line breaks, safe-area placement and readability.",
+    "audio": "British-English Kokoro narration with original low-volume procedural synth bed.",
+    "watermark": "@prime_pas",
+    "editorial_review_required": true,
+    "publish_only_after_actual_mp4_inspection": true,
+    "caption_punctuation_spacing": "No spaces before punctuation."
+  },
+  "social_caption": "Arsenal are six points clear at Christmas — but history says the title race is not settled. 18 of 34 Christmas leaders went on to win the Premier League. Can City catch them again? #PremierLeague #Arsenal #ManCity #Football #PrimePas",
+  "production_note": "YouTube Shorts only. Christmas Day historical-statistics explainer, distinct from the prior Liverpool-Hull team-news preview. Do not create or publish TikTok/Fortnite content.",
+  "render_revision": "christmas-number-one-title-history-v1"
+}
