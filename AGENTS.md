@@ -64,3 +64,18 @@ For every meaningful change, include:
 - Any migration or compatibility impact.
 
 Do not invent external users, adoption, stars, forks, reviews, or performance metrics.
+
+## Local video-analysis skills for Codex
+
+The repository includes project-scoped Codex skills under `.agents/skills/`:
+
+- `yt-dlp` — public video metadata, captions, and authorized retrieval.
+- `ffmpeg` — media inspection, audio extraction, and timestamped representative frames.
+- `whisper` — local speech transcription with segment timestamps.
+- `video-url-analysis` — coordinates the three tools into a structured TikTok/YouTube analysis.
+
+When a user provides a supported video URL, invoke `video-url-analysis` and follow its authorization, evidence, and reporting rules. These skills provide workflow instructions; they do not themselves install the external executables.
+
+To install the local Windows dependencies, run `powershell -ExecutionPolicy Bypass -File tools/install_video_analysis_windows.ps1` from the repository root. Verify `yt-dlp --version`, `ffmpeg -version`, and `whisper --help` before claiming the local setup is ready. If a command is unavailable, report the exact missing dependency and do not claim successful installation.
+
+Codex discovers project-scoped skills from `.agents/skills/` when the repository is opened. If the skills do not appear immediately, restart Codex or reopen the repository so it reloads project skills.
