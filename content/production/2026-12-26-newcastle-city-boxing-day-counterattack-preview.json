@@ -1,0 +1,186 @@
+{
+  "title": "Newcastle's Counterattack Could Expose Man City's Away Problem",
+  "category": "FOOTBALL PREMIER LEAGUE MATCH PREVIEW AND TACTICAL EXPLAINER",
+  "platform": "youtube",
+  "channel": "@prime_pas",
+  "visual_mode": "animated_football_story_v1",
+  "voice_speed": 0.82,
+  "narration": "Manchester City head to Newcastle tonight, and the warning signs are clear. Newcastle are flying, while City's recent away form has become a real problem. This is a tactical test, not just another big fixture. Newcastle have collected twelve points across the last five Premier League matchweeks, more than any other side. Their latest statement was a four one win away at Brentford, with Harvey Barnes scoring twice. City arrive after beating Hull two one, but their last four away matches in all competitions have brought no wins. That contrast sets up the key battle. City want control and territory; Newcastle have already shown they can hurt a high defensive line with quick breaks. The Premier League highlighted that exact pattern in last season's corresponding fixture. Watch the space behind City's full-backs, and how quickly Newcastle can release Barnes into it. Barnes has scored six times since the November international break, from just nine shots. That is the sharpest individual threat in this matchup. If City keep Newcastle pinned back, their possession could settle the game. But if Newcastle escape the press, the home side have a route to cause real damage. Kick-off is eight tonight at St James' Park. Which approach wins: City's control, or Newcastle's counter? ",
+  "scenes": [
+    {
+      "title": "THE AWAY-DAY WARNING",
+      "visual_text": "NEWCASTLE v MAN CITY • 20:00",
+      "narration": "Manchester City head to Newcastle tonight, and the warning signs are clear. Newcastle are flying, while City's recent away form has become a real problem. This is a tactical test, not just another big fixture.",
+      "visual": {
+        "kind": "opening",
+        "headline": "CITY'S AWAY-DAY WARNING",
+        "left_label": "NEWCASTLE",
+        "right_label": "MAN CITY"
+      },
+      "sources": [
+        "https://www.premierleague.com/en/news/4803768/ten-key-questions-for-matchweek-17-fixtures-in-premier-league",
+        "https://www.premierleague.com/en/match/2645363/newcastle-united-manchester-city"
+      ],
+      "verified_at": "2026-12-26T06:41:48+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "NEWCASTLE'S MOMENTUM",
+      "visual_text": "12 POINTS • LAST 5 MATCHWEEKS",
+      "narration": "Newcastle have collected twelve points across the last five Premier League matchweeks, more than any other side. Their latest statement was a four one win away at Brentford, with Harvey Barnes scoring twice.",
+      "visual": {
+        "kind": "results",
+        "headline": "NEWCASTLE: 12 POINTS IN FIVE",
+        "results": [
+          {
+            "opponent": "LAST FIVE MATCHWEEKS",
+            "score": "12 POINTS"
+          },
+          {
+            "opponent": "BRENTFORD AWAY",
+            "score": "4–1"
+          }
+        ]
+      },
+      "sources": [
+        "https://www.premierleague.com/en/news/4803768/ten-key-questions-for-matchweek-17-fixtures-in-premier-league",
+        "https://www.premierleague.com/en/match/2645363/newcastle-united-manchester-city"
+      ],
+      "verified_at": "2026-12-26T06:41:48+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "CITY'S AWAY FORM",
+      "visual_text": "FOUR AWAY GAMES • NO WINS",
+      "narration": "City arrive after beating Hull two one, but their last four away matches in all competitions have brought no wins. That contrast sets up the key battle.",
+      "visual": {
+        "kind": "form",
+        "headline": "CITY'S LAST FOUR AWAY GAMES",
+        "left_label": "NO WINS",
+        "right_label": "NEWCASTLE IN FORM"
+      },
+      "sources": [
+        "https://www.premierleague.com/en/news/4803768/ten-key-questions-for-matchweek-17-fixtures-in-premier-league",
+        "https://www.premierleague.com/en/match/2645363/newcastle-united-manchester-city"
+      ],
+      "verified_at": "2026-12-26T06:41:48+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "THE SPACE BEHIND THE LINE",
+      "visual_text": "CITY POSSESSION • NEWCASTLE FAST BREAKS",
+      "narration": "City want control and territory; Newcastle have already shown they can hurt a high defensive line with quick breaks. The Premier League highlighted that exact pattern in last season's corresponding fixture.",
+      "visual": {
+        "kind": "tactics",
+        "headline": "SPACE BEHIND CITY'S HIGH LINE",
+        "left_label": "CITY BUILD-UP",
+        "right_label": "NEWCASTLE BREAK"
+      },
+      "sources": [
+        "https://www.premierleague.com/en/news/4803768/ten-key-questions-for-matchweek-17-fixtures-in-premier-league"
+      ],
+      "verified_at": "2026-12-26T06:41:48+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "BARNES IS THE THREAT",
+      "visual_text": "6 GOALS • 9 SHOTS SINCE NOVEMBER BREAK",
+      "narration": "Watch the space behind City's full-backs, and how quickly Newcastle can release Barnes into it. Barnes has scored six times since the November international break, from just nine shots.",
+      "visual": {
+        "kind": "player_spotlight",
+        "headline": "HARVEY BARNES: SIX GOALS",
+        "left_label": "6 GOALS",
+        "right_label": "9 SHOTS"
+      },
+      "sources": [
+        "https://www.premierleague.com/en/news/4803768/ten-key-questions-for-matchweek-17-fixtures-in-premier-league"
+      ],
+      "verified_at": "2026-12-26T06:41:48+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "CONTROL OR COUNTER?",
+      "visual_text": "ST JAMES' PARK • 20:00 GMT",
+      "narration": "That is the sharpest individual threat in this matchup. If City keep Newcastle pinned back, their possession could settle the game. But if Newcastle escape the press, the home side have a route to cause real damage. Kick-off is eight tonight at St James' Park. Which approach wins: City's control, or Newcastle's counter?",
+      "visual": {
+        "kind": "closing",
+        "headline": "CONTROL OR COUNTER?",
+        "left_label": "MAN CITY",
+        "right_label": "NEWCASTLE"
+      },
+      "sources": [
+        "https://www.premierleague.com/en/news/4803768/ten-key-questions-for-matchweek-17-fixtures-in-premier-league",
+        "https://www.premierleague.com/en/match/2645363/newcastle-united-manchester-city"
+      ],
+      "verified_at": "2026-12-26T06:41:48+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    }
+  ],
+  "story_angle": "A Boxing Day tactical preview: Newcastle's strong recent form and fast breaks against Manchester City's poor recent away form, with Harvey Barnes' finishing as a key threat.",
+  "verified_at": "2026-12-26T06:41:48+00:00",
+  "verified_timezone": "Europe/London",
+  "sources": [
+    {
+      "role": "official_league_tactical_preview",
+      "name": "Premier League — Ten key questions for Matchweek 17",
+      "url": "https://www.premierleague.com/en/news/4803768/ten-key-questions-for-matchweek-17-fixtures-in-premier-league",
+      "published_at": "2026-12-24"
+    },
+    {
+      "role": "official_league_match_centre",
+      "name": "Premier League — Newcastle United v Manchester City",
+      "url": "https://www.premierleague.com/en/match/2645363/newcastle-united-manchester-city",
+      "published_at": "2026-12-26"
+    }
+  ],
+  "confirmed_facts": [
+    "Newcastle collected 12 points over the last five Premier League matchweeks, more than any other side, according to the Premier League's 24 December preview.",
+    "Newcastle beat Brentford 4-1 away in their most recent league match, with Harvey Barnes scoring twice.",
+    "Manchester City beat Hull City 2-1 in their most recent league match.",
+    "Manchester City were winless in their last four away matches in all competitions at the time of the Premier League's 24 December preview.",
+    "The Premier League identified Newcastle's fast breaks behind City's high defensive line as a defining tactical pattern in the previous corresponding fixture.",
+    "Harvey Barnes had scored six goals from nine shots since the November international break, according to the Premier League's 24 December preview.",
+    "Newcastle United v Manchester City is scheduled for 20:00 GMT on Saturday 26 December 2026 at St James' Park."
+  ],
+  "editorial_caveats": [
+    "The four-match away sequence and Barnes statistics are as reported in the Premier League preview published 24 December 2026.",
+    "This is a pre-match tactical analysis, not a claim about the match result.",
+    "All visualisations are original illustrative motion graphics and are not real match footage."
+  ],
+  "rights": {
+    "video_visuals": "Original procedural football motion graphics generated by repository renderer; no broadcast footage, club crests, player likenesses or third-party images.",
+    "music": "Original procedural synth bed generated by renderer.",
+    "narration": {
+      "model": "Kokoro-82M",
+      "voice": "bf_emma",
+      "license": "Apache-2.0"
+    }
+  },
+  "render_requirements": {
+    "target_duration_seconds": [
+      60,
+      75
+    ],
+    "minimum_duration_seconds": 60,
+    "maximum_duration_seconds": 75,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "scene_visuals": "Six distinct animated layouts: fixture hook, Newcastle recent-points/results graphic, City's away-form comparison, high-line counterattack tactical diagram, Harvey Barnes statistical spotlight, control-versus-counter closing debate.",
+    "captions": "Word-timed ASS captions; inspect timing, contrast, line breaks, safe-area placement and readability.",
+    "audio": "British-English Kokoro narration with original low-volume procedural synth bed.",
+    "watermark": "@prime_pas",
+    "editorial_review_required": true,
+    "publish_only_after_actual_mp4_inspection": true,
+    "caption_punctuation_spacing": "No spaces before punctuation."
+  },
+  "social_caption": "Newcastle are flying, City have struggled away, and the space behind the high line could decide tonight. Can Barnes punish them? #PremierLeague #Newcastle #ManCity #Football #PrimePas",
+  "production_note": "YouTube Shorts only. Boxing Day tactical match preview, distinct from recent Arsenal title-history and Liverpool team-news packages. Do not create or publish TikTok/Fortnite content.",
+  "render_revision": "newcastle-city-boxing-day-counterattack-preview-v1"
+}
