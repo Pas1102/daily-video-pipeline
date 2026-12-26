@@ -1,0 +1,134 @@
+{
+  "title": "Fortnite New Year 2027 Event: What Epic Has Actually Confirmed",
+  "category": "FORTNITE NEWS FACT CHECK",
+  "platform": "tiktok",
+  "channel": "@prime_pas",
+  "visual_mode": "animated_fortnite_update_window_v1",
+  "voice_speed": 0.8,
+  "narration": "Seeing claims about a Fortnite New Year's Eve event? As of 26 December, Epic's public news listings show no confirmed event time or format. The distinction matters because online posts can recycle old clips or turn guesses into headlines. Epic's Fortnite news page highlights Winterfest and the Infinite season, but lists no New Year's countdown, start time or event instructions. A date circulating online is not an official announcement. Treat rumours, edited clips and guessed schedules as unconfirmed. Epic confirms Winterfest runs until 8 January, with Crackshot's Cabin and daily presents. Its own page describes the Cabin and presents; it does not announce a separate midnight broadcast. Check Epic's Fortnite news page and Battle Royale updates. A real announcement should give a date, time and format, rather than relying on a repost without a source. So, today, the answer is simple: no public confirmation found. Treat other claims as rumours until Epic publishes details.",
+  "scenes": [
+    {
+      "title": "THE NEW YEAR EVENT CLAIM — CONFIRMED?",
+      "visual_text": "WHAT HAS EPIC ACTUALLY ANNOUNCED?",
+      "narration": "Seeing claims about a Fortnite New Year's Eve event? As of 26 December, Epic's public news listings show no confirmed event time or format. The distinction matters because online posts can recycle old clips or turn guesses into headlines.",
+      "visual": {
+        "kind": "hook",
+        "headline": "NEW YEAR EVENT: FACT OR RUMOUR?"
+      }
+    },
+    {
+      "title": "CHECK THE OFFICIAL NEWS",
+      "visual_text": "NO OFFICIAL COUNTDOWN OR START TIME",
+      "narration": "Epic's Fortnite news page highlights Winterfest and the Infinite season, but lists no New Year's countdown, start time or event instructions.",
+      "visual": {
+        "kind": "status",
+        "headline": "NO OFFICIAL EVENT DETAILS LISTED"
+      }
+    },
+    {
+      "title": "A DATE ONLINE IS NOT CONFIRMATION",
+      "visual_text": "RUMOUR ≠ OFFICIAL ANNOUNCEMENT",
+      "narration": "A date circulating online is not an official announcement. Treat rumours, edited clips and guessed schedules as unconfirmed.",
+      "visual": {
+        "kind": "timeline",
+        "headline": "CHECK THE SOURCE BEFORE SHARING"
+      }
+    },
+    {
+      "title": "WHAT IS ACTUALLY CONFIRMED?",
+      "visual_text": "WINTERFEST RUNS THROUGH 8 JANUARY",
+      "narration": "Epic confirms Winterfest runs until 8 January, with Crackshot's Cabin and daily presents. Its own page describes the Cabin and presents; it does not announce a separate midnight broadcast.",
+      "visual": {
+        "kind": "island",
+        "headline": "WINTERFEST IS CONFIRMED"
+      }
+    },
+    {
+      "title": "WHERE TO VERIFY A REAL ANNOUNCEMENT",
+      "visual_text": "EPIC NEWS • BATTLE ROYALE UPDATES",
+      "narration": "Check Epic's Fortnite news page and Battle Royale updates. A real announcement should give a date, time and format, rather than relying on a repost without a source.",
+      "visual": {
+        "kind": "landmarks",
+        "headline": "FOLLOW EPIC'S OWN UPDATES"
+      }
+    },
+    {
+      "title": "THE HONEST ANSWER — 26 DECEMBER",
+      "visual_text": "NO PUBLIC CONFIRMATION FOUND",
+      "narration": "So, today, the answer is simple: no public confirmation found. Treat other claims as rumours until Epic publishes details.",
+      "visual": {
+        "kind": "closing",
+        "headline": "UNCONFIRMED UNTIL EPIC SAYS SO"
+      }
+    }
+  ],
+  "story_angle": "A source-check explainer distinguishing the confirmed Winterfest seasonal event from unconfirmed New Year's Eve live-event claims. Avoids repeating previous Winterfest rewards, map coverage, Frozen Sprite, Locker filter, Double XP or Infinite Hours content.",
+  "verified_at": "2026-12-26T06:46:52+00:00",
+  "verified_timezone": "Europe/London",
+  "sources": [
+    {
+      "role": "primary",
+      "name": "Epic Games — Fortnite News",
+      "published_at": "Current listing checked 2026-12-26",
+      "url": "https://www.fortnite.com/news"
+    },
+    {
+      "role": "primary",
+      "name": "Epic Games — Battle Royale updates and announcements",
+      "published_at": "Current channel checked 2026-12-26",
+      "url": "https://www.fortnite.com/@epic/battle-royale?lang=en-US"
+    },
+    {
+      "role": "primary_context",
+      "name": "Epic Games — Winterfest 2026",
+      "published_at": "2026-12-17",
+      "url": "https://www.fortnite.com/news/fortnite-winterfest-2026-theres-snow-place-like-home"
+    },
+    {
+      "role": "corroboration",
+      "name": "Games.gg — Next Fortnite live event status, updated 2026-12-25",
+      "published_at": "2026-12-25",
+      "url": "https://games.gg/fortnite/guides/when-is-the-fortnite-live-event-out-of-time-recap/"
+    }
+  ],
+  "confirmed_facts": [
+    "Epic's public Fortnite News and Battle Royale announcement listings were checked on 2026-12-26 and did not list a New Year's Eve live-event time or format.",
+    "Epic's Winterfest 2026 announcement states Winterfest runs from 2026-12-17 through 2027-01-08.",
+    "A seasonal Winterfest event does not itself confirm a separate New Year's Eve live show."
+  ],
+  "editorial_caveats": [
+    "Phrase the absence carefully as 'no public confirmation found in the official listings checked as of 2026-12-26'; do not claim Epic has definitively ruled out an event.",
+    "Do not repeat leaked event details, guessed dates, countdowns, or unverified footage claims.",
+    "Do not use gameplay, character likenesses, logos, third-party images, or copyrighted music.",
+    "Keep the video informational and age-appropriate."
+  ],
+  "rights": {
+    "video_visuals": "Original procedural motion graphics generated by the approved animated_fortnite_update_window_v1 renderer. Six distinct moving compositions: fact-check hook, official-listing status board, source-verification timeline, abstract seasonal island calendar, official-source locator motif, and final confirmation stamp. No gameplay, screenshots, UI reproduction, logos, character likenesses, or third-party images.",
+    "music": "Original procedural synth bed generated by render/render_video.py; no third-party recording or copyrighted track.",
+    "narration": {
+      "model": "Kokoro-82M",
+      "voice": "bf_emma",
+      "license": "Apache-2.0"
+    }
+  },
+  "render_requirements": {
+    "target_duration_seconds": [
+      65,
+      75
+    ],
+    "minimum_duration_seconds": 60,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "scene_visuals": "Six distinct original moving scenes using the approved update-window animation system; no static-card fallback.",
+    "captions": "Word-timed ASS lower-third captions; inspect timing, readability, punctuation and safe margins.",
+    "audio": "British-English Kokoro narration and original low-volume procedural synth bed.",
+    "editorial_review_required": true,
+    "publish_only_after_actual_mp4_inspection": true,
+    "caption_punctuation_spacing": "No spaces before punctuation."
+  },
+  "social_caption": "Seeing claims about a Fortnite New Year's Eve event? Here's what Epic's public updates actually confirm as of 26 December — and what's still unconfirmed. #Fortnite #FortniteNews #Winterfest #PrimePas",
+  "production_note": "Fortnite TikTok only. Metricool scheduled-post lookup for 2026-12-26 through 2027-01-03 was attempted but the connected app requested interactive user input; do not upload, schedule, or publish without a successful duplicate check and actual media upload. No football or YouTube files changed.",
+  "render_revision": "new-year-event-confirmation-check-original-motion-v1",
+  "narration_word_count": 154
+}
