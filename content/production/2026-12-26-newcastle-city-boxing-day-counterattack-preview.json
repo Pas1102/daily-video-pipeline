@@ -5,12 +5,12 @@
   "channel": "@prime_pas",
   "visual_mode": "animated_football_story_v1",
   "voice_speed": 0.82,
-  "narration": "Manchester City head to Newcastle tonight, and the warning signs are clear. Newcastle are flying, while City's recent away form has become a real problem. This is a tactical test, not just another big fixture. Newcastle have collected twelve points across the last five Premier League matchweeks, more than any other side. Their latest statement was a four one win away at Brentford, with Harvey Barnes scoring twice. City arrive after beating Hull two one, but their last four away matches in all competitions have brought no wins. That contrast sets up the key battle. City want control and territory; Newcastle have already shown they can hurt a high defensive line with quick breaks. The Premier League highlighted that exact pattern in last season's corresponding fixture. Watch the space behind City's full-backs, and how quickly Newcastle can release Barnes into it. Barnes has scored six times since the November international break, from just nine shots. That is the sharpest individual threat in this matchup. If City keep Newcastle pinned back, their possession could settle the game. But if Newcastle escape the press, the home side have a route to cause real damage. Kick-off is eight tonight at St James' Park. Which approach wins: City's control, or Newcastle's counter? ",
+  "narration": "Manchester City visit Newcastle tonight, and the warning signs are clear. Newcastle are flying, while City's recent away form has become a real problem. This is a tactical test. Newcastle have taken twelve points across the last five Premier League matchweeks, more than any other side. Their latest statement was a four one win away at Brentford. City arrive after beating Hull two one, but they have gone four away matches in all competitions without a win. That contrast sets up the key battle. City want control and territory; Newcastle can hurt a high defensive line with quick breaks. The Premier League highlighted that exact pattern in last season's corresponding fixture. Watch the space behind City's full-backs, and how quickly Newcastle release Harvey Barnes into it. He has scored six times since the November international break, from nine shots. If City keep Newcastle pinned back, possession could settle the game. But if Newcastle escape the press, they have a route to cause damage. Kick-off is eight at St James' Park. Control or counter?",
   "scenes": [
     {
       "title": "THE AWAY-DAY WARNING",
       "visual_text": "NEWCASTLE v MAN CITY • 20:00",
-      "narration": "Manchester City head to Newcastle tonight, and the warning signs are clear. Newcastle are flying, while City's recent away form has become a real problem. This is a tactical test, not just another big fixture.",
+      "narration": "Manchester City visit Newcastle tonight, and the warning signs are clear. Newcastle are flying, while City's recent away form has become a real problem. This is a tactical test.",
       "visual": {
         "kind": "opening",
         "headline": "CITY'S AWAY-DAY WARNING",
@@ -28,7 +28,7 @@
     {
       "title": "NEWCASTLE'S MOMENTUM",
       "visual_text": "12 POINTS • LAST 5 MATCHWEEKS",
-      "narration": "Newcastle have collected twelve points across the last five Premier League matchweeks, more than any other side. Their latest statement was a four one win away at Brentford, with Harvey Barnes scoring twice.",
+      "narration": "Newcastle have taken twelve points across the last five Premier League matchweeks, more than any other side. Their latest statement was a four one win away at Brentford.",
       "visual": {
         "kind": "results",
         "headline": "NEWCASTLE: 12 POINTS IN FIVE",
@@ -54,7 +54,7 @@
     {
       "title": "CITY'S AWAY FORM",
       "visual_text": "FOUR AWAY GAMES • NO WINS",
-      "narration": "City arrive after beating Hull two one, but their last four away matches in all competitions have brought no wins. That contrast sets up the key battle.",
+      "narration": "City arrive after beating Hull two one, but they have gone four away matches in all competitions without a win. That contrast sets up the key battle.",
       "visual": {
         "kind": "form",
         "headline": "CITY'S LAST FOUR AWAY GAMES",
@@ -72,7 +72,7 @@
     {
       "title": "THE SPACE BEHIND THE LINE",
       "visual_text": "CITY POSSESSION • NEWCASTLE FAST BREAKS",
-      "narration": "City want control and territory; Newcastle have already shown they can hurt a high defensive line with quick breaks. The Premier League highlighted that exact pattern in last season's corresponding fixture.",
+      "narration": "City want control and territory; Newcastle can hurt a high defensive line with quick breaks. The Premier League highlighted that exact pattern in last season's corresponding fixture.",
       "visual": {
         "kind": "tactics",
         "headline": "SPACE BEHIND CITY'S HIGH LINE",
@@ -89,7 +89,7 @@
     {
       "title": "BARNES IS THE THREAT",
       "visual_text": "6 GOALS • 9 SHOTS SINCE NOVEMBER BREAK",
-      "narration": "Watch the space behind City's full-backs, and how quickly Newcastle can release Barnes into it. Barnes has scored six times since the November international break, from just nine shots.",
+      "narration": "Watch the space behind City's full-backs, and how quickly Newcastle release Harvey Barnes into it. He has scored six times since the November international break, from nine shots.",
       "visual": {
         "kind": "player_spotlight",
         "headline": "HARVEY BARNES: SIX GOALS",
@@ -106,7 +106,7 @@
     {
       "title": "CONTROL OR COUNTER?",
       "visual_text": "ST JAMES' PARK • 20:00 GMT",
-      "narration": "That is the sharpest individual threat in this matchup. If City keep Newcastle pinned back, their possession could settle the game. But if Newcastle escape the press, the home side have a route to cause real damage. Kick-off is eight tonight at St James' Park. Which approach wins: City's control, or Newcastle's counter?",
+      "narration": "If City keep Newcastle pinned back, possession could settle the game. But if Newcastle escape the press, they have a route to cause damage. Kick-off is eight at St James' Park. Control or counter?",
       "visual": {
         "kind": "closing",
         "headline": "CONTROL OR COUNTER?",
@@ -140,8 +140,8 @@
     }
   ],
   "confirmed_facts": [
-    "Newcastle collected 12 points over the last five Premier League matchweeks, more than any other side, according to the Premier League's 24 December preview.",
-    "Newcastle beat Brentford 4-1 away in their most recent league match, with Harvey Barnes scoring twice.",
+    "Newcastle took 12 points across the last five Premier League matchweeks, more than any other side, according to the Premier League's 24 December preview.",
+    "Newcastle beat Brentford 4-1 away in their most recent league match.",
     "Manchester City beat Hull City 2-1 in their most recent league match.",
     "Manchester City were winless in their last four away matches in all competitions at the time of the Premier League's 24 December preview.",
     "The Premier League identified Newcastle's fast breaks behind City's high defensive line as a defining tactical pattern in the previous corresponding fixture.",
@@ -182,5 +182,5 @@
   },
   "social_caption": "Newcastle are flying, City have struggled away, and the space behind the high line could decide tonight. Can Barnes punish them? #PremierLeague #Newcastle #ManCity #Football #PrimePas",
   "production_note": "YouTube Shorts only. Boxing Day tactical match preview, distinct from recent Arsenal title-history and Liverpool team-news packages. Do not create or publish TikTok/Fortnite content.",
-  "render_revision": "newcastle-city-boxing-day-counterattack-preview-v1"
+  "render_revision": "newcastle-city-boxing-day-counterattack-preview-v2"
 }
