@@ -1,0 +1,194 @@
+{
+  "title": "Doku's 125-Second Response Saved City's Night",
+  "category": "FOOTBALL PREMIER LEAGUE MATCH RECAP AND TACTICAL EXPLAINER",
+  "platform": "youtube",
+  "channel": "@prime_pas",
+  "visual_mode": "animated_football_story_v1",
+  "voice_speed": 0.82,
+  "narration": "Manchester City left St James' Park with three points, but the turning point came in just over two minutes. City led through Erling Haaland, who finished Joško Gvardiol's through-ball in the seventeenth minute. Newcastle hit back when Gianluigi Donnarumma's throw went straight to Jacob Murphy, who lifted the ball into the net. Then came the decisive response. Only 125 seconds after Murphy equalised, Jérémy Doku cut inside from the left and curled City back in front. The Premier League says that goal ended Doku's fifteen-game scoring drought. Haaland's opener was his sixteenth league goal and his sixth consecutive league match with a goal. The match also exposed a costly City weakness: Donnarumma's mistake was reported as his fourth error leading to a Premier League goal this season, the most in the division. He later made an important save to protect the lead. City won two-one and moved within three points of Arsenal before the leaders' Sunday match. A win built on a fast response, but one that still leaves a question about City's goalkeeping errors.",
+  "scenes": [
+    {
+      "title": "THE 125-SECOND TURNAROUND",
+      "visual_text": "NEWCASTLE 1–2 MAN CITY",
+      "narration": "Manchester City left St James' Park with three points, but the turning point came in just over two minutes.",
+      "visual": {
+        "kind": "opening",
+        "headline": "THE 125-SECOND TURNAROUND",
+        "left_label": "NEWCASTLE",
+        "right_label": "MAN CITY"
+      },
+      "sources": [
+        "https://www.premierleague.com/en/match/2645363/newcastle-united-vs-manchester-city"
+      ],
+      "verified_at": "2026-12-27T06:11:26+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "HAALAND STRIKES FIRST",
+      "visual_text": "17' • HAALAND",
+      "narration": "City led through Erling Haaland, who finished Joško Gvardiol's through-ball in the seventeenth minute.",
+      "visual": {
+        "kind": "results",
+        "headline": "HAALAND OPENS IT",
+        "results": [
+          {
+            "opponent": "17 MINUTES",
+            "score": "HAALAND"
+          },
+          {
+            "opponent": "ASSIST",
+            "score": "GVARDIOL"
+          }
+        ]
+      },
+      "sources": [
+        "https://www.premierleague.com/en/match/2645363/newcastle-united-vs-manchester-city",
+        "https://www.mancity.com/news/mens/newcastle-v-city-boxing-day-2026-match-report-63933909"
+      ],
+      "verified_at": "2026-12-27T06:11:26+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "NEWCASTLE PUNISH THE ERROR",
+      "visual_text": "41' • MURPHY",
+      "narration": "Newcastle hit back when Gianluigi Donnarumma's throw went straight to Jacob Murphy, who lifted the ball into the net.",
+      "visual": {
+        "kind": "form",
+        "headline": "THE COSTLY THROW",
+        "left_label": "DONNARUMMA ERROR",
+        "right_label": "MURPHY EQUALISES"
+      },
+      "sources": [
+        "https://www.premierleague.com/en/match/2645363/newcastle-united-vs-manchester-city",
+        "https://www.premierleague.com/en/news/4803781/key-talking-points-from-saturdays-matches"
+      ],
+      "verified_at": "2026-12-27T06:11:26+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "DOKU ANSWERS IMMEDIATELY",
+      "visual_text": "125 SECONDS LATER • 44'",
+      "narration": "Then came the decisive response. Only 125 seconds after Murphy equalised, Jérémy Doku cut inside from the left and curled City back in front.",
+      "visual": {
+        "kind": "tactics",
+        "headline": "125 SECONDS: CITY STRIKE BACK",
+        "left_label": "CUT INSIDE",
+        "right_label": "FAR-CORNER FINISH"
+      },
+      "sources": [
+        "https://www.premierleague.com/en/news/4803781/key-talking-points-from-saturdays-matches",
+        "https://www.mancity.com/news/mens/newcastle-v-city-boxing-day-2026-match-report-63933909"
+      ],
+      "verified_at": "2026-12-27T06:11:26+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "TWO STRIKERS, TWO MILESTONES",
+      "visual_text": "HAALAND 16 • DOKU ENDS DROUGHT",
+      "narration": "The Premier League says that goal ended Doku's fifteen-game scoring drought. Haaland's opener was his sixteenth league goal and his sixth consecutive league match with a goal.",
+      "visual": {
+        "kind": "player_spotlight",
+        "headline": "TWO DIFFERENT MILESTONES",
+        "left_label": "HAALAND: 16 LEAGUE GOALS",
+        "right_label": "DOKU: DROUGHT ENDED"
+      },
+      "sources": [
+        "https://www.premierleague.com/en/news/4803781/key-talking-points-from-saturdays-matches"
+      ],
+      "verified_at": "2026-12-27T06:11:26+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "THREE POINTS, ONE QUESTION",
+      "visual_text": "CITY WIN 2–1 • 3 POINTS OFF TOP",
+      "narration": "The match also exposed a costly City weakness: Donnarumma's mistake was reported as his fourth error leading to a Premier League goal this season, the most in the division. He later made an important save to protect the lead. City won two-one and moved within three points of Arsenal before the leaders' Sunday match. A win built on a fast response, but one that still leaves a question about City's goalkeeping errors.",
+      "visual": {
+        "kind": "closing",
+        "headline": "A BIG WIN. A BIG QUESTION.",
+        "left_label": "3 POINTS OFF TOP",
+        "right_label": "GOALKEEPING ERRORS"
+      },
+      "sources": [
+        "https://www.premierleague.com/en/news/4803781/key-talking-points-from-saturdays-matches",
+        "https://www.premierleague.com/en/match/2645363/newcastle-united-vs-manchester-city"
+      ],
+      "verified_at": "2026-12-27T06:11:26+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    }
+  ],
+  "story_angle": "A post-match tactical recap focused on City's rapid response to Newcastle's equaliser, Doku's decisive finish, Haaland's scoring run and Donnarumma's costly distribution error.",
+  "verified_at": "2026-12-27T06:11:26+00:00",
+  "verified_timezone": "Europe/London",
+  "sources": [
+    {
+      "role": "official_league_match_centre",
+      "name": "Premier League — Newcastle United v Manchester City",
+      "url": "https://www.premierleague.com/en/match/2645363/newcastle-united-vs-manchester-city",
+      "published_at": "2026-12-26"
+    },
+    {
+      "role": "official_league_analysis",
+      "name": "Premier League — Key talking points from Saturday's matches",
+      "url": "https://www.premierleague.com/en/news/4803781/key-talking-points-from-saturdays-matches",
+      "published_at": "2026-12-26"
+    },
+    {
+      "role": "official_club_match_report",
+      "name": "Manchester City — Haaland and Doku on target in Boxing Day victory",
+      "url": "https://www.mancity.com/news/mens/newcastle-v-city-boxing-day-2026-match-report-63933909",
+      "published_at": "2026-12-26"
+    }
+  ],
+  "confirmed_facts": [
+    "Manchester City beat Newcastle United 2-1 at St James' Park on 26 December 2026.",
+    "Erling Haaland scored in the 17th minute, assisted by Joško Gvardiol.",
+    "Jacob Murphy equalised in the 41st minute after intercepting Gianluigi Donnarumma's throw.",
+    "Jérémy Doku scored in the 44th minute, 125 seconds after Newcastle equalised.",
+    "The Premier League reported that Doku's goal ended a 15-game scoring drought.",
+    "The Premier League reported Haaland's goal was his 16th league goal and his sixth consecutive league match with a goal.",
+    "The Premier League reported Donnarumma had made four errors leading to goals in the league this season, more than any other player.",
+    "Donnarumma made a later save to help preserve City's lead.",
+    "The win moved Manchester City within three points of Arsenal before Arsenal's match on 27 December."
+  ],
+  "editorial_caveats": [
+    "This is a post-match recap and analysis, not a live match update.",
+    "The goalkeeper error statistic is attributed to the Premier League's 26 December analysis.",
+    "All graphics are original illustrative motion graphics and are not real match footage."
+  ],
+  "rights": {
+    "video_visuals": "Original procedural football motion graphics generated by repository renderer; no broadcast footage, club crests, player likenesses or third-party images.",
+    "music": "Original procedural synth bed generated by renderer.",
+    "narration": {
+      "model": "Kokoro-82M",
+      "voice": "bf_emma",
+      "license": "Apache-2.0"
+    }
+  },
+  "render_requirements": {
+    "target_duration_seconds": [
+      60,
+      75
+    ],
+    "minimum_duration_seconds": 60,
+    "maximum_duration_seconds": 75,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "scene_visuals": "Six distinct animated layouts: match result hook, Haaland and Gvardiol scoring timeline, Donnarumma distribution error and Murphy equaliser, Doku's immediate cut-inside finish, Haaland and Doku statistical spotlight, closing result and unresolved goalkeeping question.",
+    "captions": "Word-timed ASS captions; inspect timing, contrast, line breaks, safe-area placement and readability.",
+    "audio": "British-English Kokoro narration with original low-volume procedural synth bed.",
+    "watermark": "@prime_pas",
+    "editorial_review_required": true,
+    "publish_only_after_actual_mp4_inspection": true,
+    "caption_punctuation_spacing": "No spaces before punctuation."
+  },
+  "social_caption": "Donnarumma's throw gave Newcastle a way back in. Doku needed just 125 seconds to put City back ahead. Was that City's biggest moment of Boxing Day? #PremierLeague #ManCity #Newcastle #Football #PrimePas",
+  "production_note": "YouTube Shorts only. Post-match tactical recap of Newcastle 1-2 Manchester City on 26 December 2026. Distinct from the previous day's pre-match preview. Do not create or publish TikTok/Fortnite content.",
+  "render_revision": "newcastle-city-boxing-day-125-second-response-v1"
+}
