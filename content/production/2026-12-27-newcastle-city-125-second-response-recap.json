@@ -5,12 +5,12 @@
   "channel": "@prime_pas",
   "visual_mode": "animated_football_story_v1",
   "voice_speed": 0.82,
-  "narration": "Manchester City left St James' Park with three points, but the turning point came in just over two minutes. City led through Erling Haaland, who finished Joško Gvardiol's through-ball in the seventeenth minute. Newcastle hit back when Gianluigi Donnarumma's throw went straight to Jacob Murphy, who lifted the ball into the net. Then came the decisive response. Only 125 seconds after Murphy equalised, Jérémy Doku cut inside from the left and curled City back in front. The Premier League says that goal ended Doku's fifteen-game scoring drought. Haaland's opener was his sixteenth league goal and his sixth consecutive league match with a goal. The match also exposed a costly City weakness: Donnarumma's mistake was reported as his fourth error leading to a Premier League goal this season, the most in the division. He later made an important save to protect the lead. City won two-one and moved within three points of Arsenal before the leaders' Sunday match. A win built on a fast response, but one that still leaves a question about City's goalkeeping errors.",
+  "narration": "Manchester City beat Newcastle two-one at St James' Park, but the match turned on a frantic spell: Newcastle equalised, then City were ahead again just 125 seconds later. City struck first in the seventeenth minute. Joško Gvardiol threaded a pass through the defence, and Erling Haaland raced clear to finish. It was his sixteenth league goal. Newcastle levelled in the forty-first. Gianluigi Donnarumma's throw went straight to Jacob Murphy, who lifted the ball into the net from distance. It was a costly mistake. Yet Newcastle's momentum lasted barely two minutes. Doku cut in from the left and curled a superb finish into the far corner in the forty-fourth minute. The Premier League says Doku's goal ended a fifteen-game scoring drought. Haaland has now scored in six consecutive league matches, a remarkable run through the festive period. Donnarumma later made an important save, but his throw was his fourth error leading to a Premier League goal this season, the most in the division. City moved within three points of Arsenal.",
   "scenes": [
     {
       "title": "THE 125-SECOND TURNAROUND",
       "visual_text": "NEWCASTLE 1–2 MAN CITY",
-      "narration": "Manchester City left St James' Park with three points, but the turning point came in just over two minutes.",
+      "narration": "Manchester City beat Newcastle two-one at St James' Park, but the match turned on a frantic spell: Newcastle equalised, then City were ahead again just 125 seconds later.",
       "visual": {
         "kind": "opening",
         "headline": "THE 125-SECOND TURNAROUND",
@@ -27,10 +27,10 @@
     {
       "title": "HAALAND STRIKES FIRST",
       "visual_text": "17' • HAALAND",
-      "narration": "City led through Erling Haaland, who finished Joško Gvardiol's through-ball in the seventeenth minute.",
+      "narration": "City struck first in the seventeenth minute. Joško Gvardiol threaded a pass through the defence, and Erling Haaland raced clear to finish. It was his sixteenth league goal.",
       "visual": {
         "kind": "results",
-        "headline": "HAALAND OPENS IT",
+        "headline": "HAALAND: SIXTEENTH LEAGUE GOAL",
         "results": [
           {
             "opponent": "17 MINUTES",
@@ -53,7 +53,7 @@
     {
       "title": "NEWCASTLE PUNISH THE ERROR",
       "visual_text": "41' • MURPHY",
-      "narration": "Newcastle hit back when Gianluigi Donnarumma's throw went straight to Jacob Murphy, who lifted the ball into the net.",
+      "narration": "Newcastle levelled in the forty-first. Gianluigi Donnarumma's throw went straight to Jacob Murphy, who lifted the ball into the net from distance. It was a costly mistake.",
       "visual": {
         "kind": "form",
         "headline": "THE COSTLY THROW",
@@ -71,7 +71,7 @@
     {
       "title": "DOKU ANSWERS IMMEDIATELY",
       "visual_text": "125 SECONDS LATER • 44'",
-      "narration": "Then came the decisive response. Only 125 seconds after Murphy equalised, Jérémy Doku cut inside from the left and curled City back in front.",
+      "narration": "Yet Newcastle's momentum lasted barely two minutes. Doku cut in from the left and curled a superb finish into the far corner in the forty-fourth minute.",
       "visual": {
         "kind": "tactics",
         "headline": "125 SECONDS: CITY STRIKE BACK",
@@ -89,10 +89,10 @@
     {
       "title": "TWO STRIKERS, TWO MILESTONES",
       "visual_text": "HAALAND 16 • DOKU ENDS DROUGHT",
-      "narration": "The Premier League says that goal ended Doku's fifteen-game scoring drought. Haaland's opener was his sixteenth league goal and his sixth consecutive league match with a goal.",
+      "narration": "The Premier League says Doku's goal ended a fifteen-game scoring drought. Haaland has now scored in six consecutive league matches, a remarkable run through the festive period.",
       "visual": {
         "kind": "player_spotlight",
-        "headline": "TWO DIFFERENT MILESTONES",
+        "headline": "DOKU'S DROUGHT ENDS",
         "left_label": "HAALAND: 16 LEAGUE GOALS",
         "right_label": "DOKU: DROUGHT ENDED"
       },
@@ -106,10 +106,10 @@
     {
       "title": "THREE POINTS, ONE QUESTION",
       "visual_text": "CITY WIN 2–1 • 3 POINTS OFF TOP",
-      "narration": "The match also exposed a costly City weakness: Donnarumma's mistake was reported as his fourth error leading to a Premier League goal this season, the most in the division. He later made an important save to protect the lead. City won two-one and moved within three points of Arsenal before the leaders' Sunday match. A win built on a fast response, but one that still leaves a question about City's goalkeeping errors.",
+      "narration": "Donnarumma later made an important save, but his throw was his fourth error leading to a Premier League goal this season, the most in the division. City moved within three points of Arsenal.",
       "visual": {
         "kind": "closing",
-        "headline": "A BIG WIN. A BIG QUESTION.",
+        "headline": "THREE POINTS OFF TOP. ONE BIG QUESTION.",
         "left_label": "3 POINTS OFF TOP",
         "right_label": "GOALKEEPING ERRORS"
       },
@@ -190,5 +190,5 @@
   },
   "social_caption": "Donnarumma's throw gave Newcastle a way back in. Doku needed just 125 seconds to put City back ahead. Was that City's biggest moment of Boxing Day? #PremierLeague #ManCity #Newcastle #Football #PrimePas",
   "production_note": "YouTube Shorts only. Post-match tactical recap of Newcastle 1-2 Manchester City on 26 December 2026. Distinct from the previous day's pre-match preview. Do not create or publish TikTok/Fortnite content.",
-  "render_revision": "newcastle-city-boxing-day-125-second-response-v1"
+  "render_revision": "newcastle-city-boxing-day-125-second-response-v2-balanced-scenes"
 }
