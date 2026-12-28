@@ -1,0 +1,201 @@
+{
+  "title": "João Pedro's Hat-Trick — Then the Knee Scare",
+  "category": "FOOTBALL PREMIER LEAGUE MATCH RECAP AND PLAYER IMPACT",
+  "platform": "youtube",
+  "channel": "@prime_pas",
+  "visual_mode": "animated_football_story_v1",
+  "voice_speed": 0.82,
+  "narration": "João Pedro returned to Chelsea's starting eleven — and scored a hat-trick. But the biggest question came after his third goal. At Coventry, the Brazilian made his first start since October, following a thigh injury. He opened the scoring after seven minutes, finishing Malo Gusto's cross. Coventry hit back, but Chelsea took control after the break. Pedro struck again in the fifty-sixth minute, then completed his treble six minutes later. That made it three goals in his first start for more than two months. The Premier League says Chelsea's win rate is seventy-one per cent when he starts, against thirty per cent when he doesn't. But Pedro was substituted in the sixty-sixth minute, four minutes after his third goal. Xabi Alonso said he felt something in his knee and it was too early to know more. So Chelsea got the result, and a reminder of Pedro's impact. Now the question is whether he will be fit for the next match. That's the story to watch.",
+  "scenes": [
+    {
+      "title": "THE HAT-TRICK AND THE KNEE SCARE",
+      "visual_text": "3 GOALS • ONE BIG QUESTION",
+      "narration": "João Pedro returned to Chelsea's starting eleven — and scored a hat-trick. But the biggest question came after his third goal.",
+      "visual": {
+        "kind": "opening",
+        "headline": "HAT-TRICK. THEN A KNEE SCARE.",
+        "left_label": "JOÃO PEDRO",
+        "right_label": "CHELSEA 3–1"
+      },
+      "sources": [
+        "https://www.chelseafc.com/en/news/article/xabi-alonso-on-joao-pedro-fitness-after-hat-trick-heroics-at-coventry",
+        "https://www.premierleague.com/en/news/4778205/chelsea-gano-con-un-hat-trick-de-joao-pedro"
+      ],
+      "verified_at": "2026-12-28T06:39:37+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "FIRST START SINCE OCTOBER",
+      "visual_text": "7' • GUSTO CROSS • PEDRO GOAL",
+      "narration": "At Coventry, the Brazilian made his first start since October, following a thigh injury. He opened the scoring after seven minutes, finishing Malo Gusto's cross.",
+      "visual": {
+        "kind": "results",
+        "headline": "BACK IN THE XI — STRAIGHT ON THE SCORESHEET",
+        "results": [
+          {
+            "opponent": "7 MINUTES",
+            "score": "PEDRO"
+          },
+          {
+            "opponent": "ASSIST",
+            "score": "GUSTO"
+          }
+        ]
+      },
+      "sources": [
+        "https://www.chelseafc.com/en/news/article/match-report-coventry-city-1-3-chelsea",
+        "https://www.premierleague.com/en/news/4778205/chelsea-gano-con-un-hat-trick-de-joao-pedro"
+      ],
+      "verified_at": "2026-12-28T06:39:37+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "THE SECOND-HALF DOUBLE",
+      "visual_text": "56' AND 62' • TWO MORE",
+      "narration": "Coventry hit back, but Chelsea took control after the break. Pedro struck again in the fifty-sixth minute, then completed his treble six minutes later.",
+      "visual": {
+        "kind": "form",
+        "headline": "TWO MORE AFTER THE BREAK",
+        "left_label": "56' SECOND GOAL",
+        "right_label": "62' HAT-TRICK"
+      },
+      "sources": [
+        "https://www.chelseafc.com/en/news/article/match-report-coventry-city-1-3-chelsea",
+        "https://www.chelseafc.com/en/match/coventry-city-vs-chelsea-english-premier-league-2026-12-27"
+      ],
+      "verified_at": "2026-12-28T06:39:37+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "WHY HIS RETURN MATTERS",
+      "visual_text": "71% WIN RATE WITH PEDRO STARTING",
+      "narration": "That made it three goals in his first start for more than two months. The Premier League says Chelsea's win rate is seventy-one per cent when he starts, against thirty per cent when he doesn't.",
+      "visual": {
+        "kind": "tactics",
+        "headline": "CHELSEA'S ATTACKING DIFFERENCE",
+        "left_label": "PEDRO STARTS",
+        "right_label": "TEAM PERFORMANCE"
+      },
+      "sources": [
+        "https://www.premierleague.com/en/news/4805003/key-talking-points-from-sunday-27-december-matches-in-premier-league/",
+        "https://www.premierleague.com/en/news/4778205/chelsea-gano-con-un-hat-trick-de-joao-pedro"
+      ],
+      "verified_at": "2026-12-28T06:39:37+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "THE MANAGER'S KNEE UPDATE",
+      "visual_text": "SUBSTITUTED 66' • KNEE ISSUE",
+      "narration": "But Pedro was substituted in the sixty-sixth minute, four minutes after his third goal. Xabi Alonso said he felt something in his knee and it was too early to know more.",
+      "visual": {
+        "kind": "debate",
+        "headline": "A HAT-TRICK — BUT WILL HE BE FIT?",
+        "left_label": "THREE GOALS",
+        "right_label": "KNEE ISSUE"
+      },
+      "sources": [
+        "https://www.chelseafc.com/en/news/article/xabi-alonso-on-joao-pedro-fitness-after-hat-trick-heroics-at-coventry",
+        "https://www.chelseafc.com/en/news/article/match-report-coventry-city-1-3-chelsea"
+      ],
+      "verified_at": "2026-12-28T06:39:37+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "THE QUESTION FOR CHELSEA",
+      "visual_text": "RESULT SECURED • FITNESS UNCERTAIN",
+      "narration": "So Chelsea got the result, and a reminder of Pedro's impact. Now the question is whether he will be fit for the next match. That's the story to watch.",
+      "visual": {
+        "kind": "closing",
+        "headline": "HOW IMPORTANT IS PEDRO TO CHELSEA?",
+        "left_label": "IMPACT: PROVEN",
+        "right_label": "FITNESS: UNCERTAIN"
+      },
+      "sources": [
+        "https://www.chelseafc.com/en/news/article/xabi-alonso-on-joao-pedro-fitness-after-hat-trick-heroics-at-coventry",
+        "https://www.premierleague.com/en/news/4805003/key-talking-points-from-sunday-27-december-matches-in-premier-league/"
+      ],
+      "verified_at": "2026-12-28T06:39:37+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    }
+  ],
+  "story_angle": "A post-match story about João Pedro's return to Chelsea's starting XI, his hat-trick at Coventry, the statistical impact of his starts, and the knee concern that followed his third goal.",
+  "verified_at": "2026-12-28T06:39:37+00:00",
+  "verified_timezone": "Europe/London",
+  "sources": [
+    {
+      "role": "official_club_match_report",
+      "name": "Chelsea — Match report: Coventry City 1-3 Chelsea",
+      "url": "https://www.chelseafc.com/en/news/article/match-report-coventry-city-1-3-chelsea",
+      "published_at": "2026-12-27"
+    },
+    {
+      "role": "official_club_injury_update",
+      "name": "Chelsea — Xabi Alonso on João Pedro fitness after hat-trick heroics at Coventry",
+      "url": "https://www.chelseafc.com/en/news/article/xabi-alonso-on-joao-pedro-fitness-after-hat-trick-heroics-at-coventry",
+      "published_at": "2026-12-27"
+    },
+    {
+      "role": "official_league_analysis",
+      "name": "Premier League — Top talking points from Sunday 27 December matches",
+      "url": "https://www.premierleague.com/en/news/4805003/key-talking-points-from-sunday-27-december-matches-in-premier-league/",
+      "published_at": "2026-12-27"
+    },
+    {
+      "role": "official_league_match_report",
+      "name": "Premier League — João Pedro hits hat-trick in first start for two months",
+      "url": "https://www.premierleague.com/en/news/4778205/chelsea-gano-con-un-hat-trick-de-joao-pedro",
+      "published_at": "2026-12-27"
+    }
+  ],
+  "confirmed_facts": [
+    "Chelsea beat Coventry City 3-1 on 27 December 2026.",
+    "João Pedro made his first Chelsea start since October after recovering from a thigh injury.",
+    "João Pedro scored in the 7th, 56th and 62nd minutes.",
+    "Ephron Mason-Clark scored Coventry's goal in the 76th minute.",
+    "João Pedro was substituted in the 66th minute.",
+    "Chelsea head coach Xabi Alonso said Pedro felt something in his knee and that it was too early to provide a further update.",
+    "The Premier League reported Chelsea's win rate this season was 71 per cent when Pedro starts and 30 per cent when he does not."
+  ],
+  "editorial_caveats": [
+    "The knee issue is not presented as a confirmed injury diagnosis; the manager said more information was needed.",
+    "The win-rate comparison is attributed to the Premier League and is descriptive, not proof of causation.",
+    "This is a post-match recap, not a live update.",
+    "All visuals are original illustrative motion graphics, not match footage."
+  ],
+  "rights": {
+    "video_visuals": "Original procedural football motion graphics generated by repository renderer; no broadcast footage, club crests, player likenesses or third-party images.",
+    "music": "Original procedural synth bed generated by renderer.",
+    "narration": {
+      "model": "Kokoro-82M",
+      "voice": "bf_emma",
+      "license": "Apache-2.0"
+    }
+  },
+  "render_requirements": {
+    "target_duration_seconds": [
+      60,
+      75
+    ],
+    "minimum_duration_seconds": 60,
+    "maximum_duration_seconds": 75,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "scene_visuals": "Six distinct animated layouts: split-panel hat-trick hook, scoring timeline, animated pitch flank lanes, passing-lane tactical explainer, two-sided knee-status debate, closing question card.",
+    "captions": "Word-timed ASS captions; inspect timing, contrast, line breaks, safe-area placement and readability.",
+    "audio": "British-English Kokoro narration with original low-volume procedural synth bed.",
+    "watermark": "@prime_pas",
+    "editorial_review_required": true,
+    "publish_only_after_actual_mp4_inspection": true,
+    "caption_punctuation_spacing": "No spaces before punctuation."
+  },
+  "social_caption": "João Pedro returned to Chelsea's starting XI and scored three — then came off with a knee concern. Hat-trick hero, but will he be fit for the next match? #Chelsea #PremierLeague #JoaoPedro #Football #PrimePas",
+  "production_note": "YouTube Shorts only. Post-match recap of Coventry City 1-3 Chelsea on 27 December 2026. Do not create or publish TikTok/Fortnite content.",
+  "render_revision": "joao-pedro-coventry-hat-trick-knee-update-v1"
+}
