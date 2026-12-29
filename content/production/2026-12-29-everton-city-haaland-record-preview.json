@@ -1,0 +1,191 @@
+{
+  "title": "Can Everton Finally Stop Haaland and Man City?",
+  "category": "FOOTBALL PREMIER LEAGUE MATCH PREVIEW AND TACTICAL EXPLAINER",
+  "platform": "youtube",
+  "channel": "@prime_pas",
+  "visual_mode": "animated_football_story_v1",
+  "voice_speed": 0.82,
+  "narration": "Everton have not beaten Manchester City in the Premier League for eighteen matches. Can David Moyes finally stop that run tonight? City arrive after beating Newcastle two-one, but Everton are at home and know this is a chance to change a long-running pattern. History is heavily against them: their last league win over City came in January 2017, when Everton won four-nil. Erling Haaland is the obvious threat. He has scored seven goals in six Premier League games against Everton, and arrives on a five-game league scoring streak. But the pressure is on Everton too. They have lost their last three league matches. A fourth would be their first run of four defeats since the start of the 2024-25 season. Moyes has to find a way to keep Haaland away from dangerous central spaces, protect the space behind the defence, and make City's back line defend transitions. That's the tactical question: can Everton turn home energy into a disciplined performance, or will Haaland extend the streak again? Kick-off is eight-fifteen tonight.",
+  "scenes": [
+    {
+      "title": "EIGHTEEN MATCHES WITHOUT A WIN",
+      "visual_text": "18 LEAGUE GAMES • NO EVERTON WIN",
+      "narration": "Everton have not beaten Manchester City in the Premier League for eighteen matches. Can David Moyes finally stop that run tonight?",
+      "visual": {
+        "kind": "opening",
+        "headline": "EVERTON'S CITY CURSE: CAN MOYES END IT?",
+        "left_label": "EVERTON",
+        "right_label": "18 MATCHES"
+      },
+      "sources": [
+        "https://www.premierleague.com/en/news/4809284/ten-key-questions-for-premier-league-matchweek-18-fixtures-including-aston-villa-v-liverpool",
+        "https://www.mancity.com/news/mens/everton-v-man-city-premier-league-match-preview-29-december-63933899"
+      ],
+      "verified_at": "2026-12-29T06:21:34+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "CITY ARRIVE AFTER NEWCASTLE WIN",
+      "visual_text": "CITY 2–1 NEWCASTLE • EVERTON AT HOME",
+      "narration": "City arrive after beating Newcastle two-one, but Everton are at home and know this is a chance to change a long-running pattern.",
+      "visual": {
+        "kind": "results",
+        "headline": "CITY BRING MOMENTUM — EVERTON HAVE HOME ADVANTAGE",
+        "results": [
+          {
+            "opponent": "LAST MATCH",
+            "score": "CITY 2–1 NEWCASTLE"
+          },
+          {
+            "opponent": "TONIGHT",
+            "score": "EVERTON HOME"
+          }
+        ]
+      },
+      "sources": [
+        "https://www.mancity.com/news/mens/newcastle-v-city-boxing-day-2026-match-report-63933909",
+        "https://www.mancity.com/news/mens/everton-v-man-city-premier-league-match-preview-29-december-63933899"
+      ],
+      "verified_at": "2026-12-29T06:21:34+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "THE HISTORICAL GAP",
+      "visual_text": "LAST EVERTON LEAGUE WIN: JAN 2017",
+      "narration": "History is heavily against them: their last league win over City came in January 2017, when Everton won four-nil.",
+      "visual": {
+        "kind": "form",
+        "headline": "THE LAST TIME EVERTON BEAT CITY",
+        "left_label": "JANUARY 2017",
+        "right_label": "EVERTON 4–0 CITY"
+      },
+      "sources": [
+        "https://www.premierleague.com/en/news/4809284/ten-key-questions-for-premier-league-matchweek-18-fixtures-including-aston-villa-v-liverpool"
+      ],
+      "verified_at": "2026-12-29T06:21:34+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "HAALAND'S EVERTON RECORD",
+      "visual_text": "7 GOALS IN 6 GAMES VS EVERTON",
+      "narration": "Erling Haaland is the obvious threat. He has scored seven goals in six Premier League games against Everton, and arrives on a five-game league scoring streak.",
+      "visual": {
+        "kind": "tactics",
+        "headline": "HAALAND: EVERTON'S RECURRING PROBLEM",
+        "left_label": "7 GOALS / 6 GAMES",
+        "right_label": "5-GAME SCORING RUN"
+      },
+      "sources": [
+        "https://www.premierleague.com/en/news/4809284/ten-key-questions-for-premier-league-matchweek-18-fixtures-including-aston-villa-v-liverpool",
+        "https://www.mancity.com/news/mens/everton-v-man-city-premier-league-match-preview-29-december-63933899"
+      ],
+      "verified_at": "2026-12-29T06:21:34+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "EVERTON'S FORM TEST",
+      "visual_text": "3 STRAIGHT LEAGUE DEFEATS",
+      "narration": "But the pressure is on Everton too. They have lost their last three league matches. A fourth would be their first run of four defeats since the start of the 2024-25 season.",
+      "visual": {
+        "kind": "debate",
+        "headline": "CAN EVERTON STOP THE SLIDE?",
+        "left_label": "3 DEFEATS IN A ROW",
+        "right_label": "FOURTH WOULD BE A FIRST SINCE 2024"
+      },
+      "sources": [
+        "https://www.premierleague.com/en/news/4809284/ten-key-questions-for-premier-league-matchweek-18-fixtures-including-aston-villa-v-liverpool"
+      ],
+      "verified_at": "2026-12-29T06:21:34+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "THE TACTICAL QUESTION",
+      "visual_text": "STOP HAALAND • DEFEND TRANSITIONS",
+      "narration": "Moyes has to find a way to keep Haaland away from dangerous central spaces, protect the space behind the defence, and make City's back line defend transitions. That's the tactical question: can Everton turn home energy into a disciplined performance, or will Haaland extend the streak again? Kick-off is eight-fifteen tonight.",
+      "visual": {
+        "kind": "closing",
+        "headline": "CAN MOYES FINALLY STOP HAALAND?",
+        "left_label": "EVERTON'S PLAN",
+        "right_label": "CITY'S THREAT"
+      },
+      "sources": [
+        "https://www.premierleague.com/en/news/4809284/ten-key-questions-for-premier-league-matchweek-18-fixtures-including-aston-villa-v-liverpool",
+        "https://www.mancity.com/news/mens/everton-v-man-city-premier-league-match-preview-29-december-63933899"
+      ],
+      "verified_at": "2026-12-29T06:21:34+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    }
+  ],
+  "story_angle": "A match preview built around Everton's 18-game Premier League winless run against Manchester City, Haaland's record against Everton, and Everton's recent three-match losing run. The tactical angle is Everton's need to protect central spaces and defend City's transitions.",
+  "verified_at": "2026-12-29T06:21:34+00:00",
+  "verified_timezone": "Europe/London",
+  "sources": [
+    {
+      "role": "official_league_match_preview_and_statistics",
+      "name": "Premier League — Ten key questions for Matchweek 18",
+      "url": "https://www.premierleague.com/en/news/4809284/ten-key-questions-for-premier-league-matchweek-18-fixtures-including-aston-villa-v-liverpool",
+      "published_at": "2026-12-28"
+    },
+    {
+      "role": "official_club_match_preview",
+      "name": "Manchester City — Everton v City: Match preview",
+      "url": "https://www.mancity.com/news/mens/everton-v-man-city-premier-league-match-preview-29-december-63933899",
+      "published_at": "2026-12-28"
+    },
+    {
+      "role": "official_club_previous_match_report",
+      "name": "Manchester City — Haaland and Doku on target in Boxing Day victory at Newcastle",
+      "url": "https://www.mancity.com/news/mens/newcastle-v-city-boxing-day-2026-match-report-63933909",
+      "published_at": "2026-12-26"
+    }
+  ],
+  "confirmed_facts": [
+    "Everton have not beaten Manchester City in the Premier League in 18 matches; their last league win was 4-0 in January 2017.",
+    "Erling Haaland has scored seven goals in six Premier League matches against Everton.",
+    "Haaland has scored in five consecutive Premier League matches in December 2026.",
+    "Everton have lost their last three Premier League matches.",
+    "Everton last suffered four consecutive Premier League defeats under Sean Dyche at the beginning of the 2024-25 season.",
+    "Everton host Manchester City on 29 December 2026, kick-off 20:15 UK time."
+  ],
+  "editorial_caveats": [
+    "This is a pre-match preview prepared before kick-off; no result or line-up is predicted as fact.",
+    "The tactical recommendations are original analysis, not confirmed team instructions.",
+    "All visual assets are original illustrative motion graphics, not match footage."
+  ],
+  "rights": {
+    "video_visuals": "Original procedural football motion graphics generated by repository renderer; no broadcast footage, club crests, player likenesses or third-party images.",
+    "music": "Original procedural synth bed generated by renderer.",
+    "narration": {
+      "model": "Kokoro-82M",
+      "voice": "bf_emma",
+      "license": "Apache-2.0"
+    }
+  },
+  "render_requirements": {
+    "target_duration_seconds": [
+      60,
+      75
+    ],
+    "minimum_duration_seconds": 60,
+    "maximum_duration_seconds": 75,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "scene_visuals": "Six distinct animated layouts: dramatic streak hook, match context score panels, historical result timeline, striker stats tactical pitch, Everton form debate, final tactical question.",
+    "captions": "Word-timed ASS captions; inspect timing, contrast, line breaks, safe-area placement and readability.",
+    "audio": "British-English Kokoro narration with original low-volume procedural synth bed.",
+    "watermark": "@prime_pas",
+    "editorial_review_required": true,
+    "publish_only_after_actual_mp4_inspection": true,
+    "caption_punctuation_spacing": "No spaces before punctuation."
+  },
+  "social_caption": "Everton have gone 18 Premier League games without beating Man City. Haaland has seven goals in six against them. Can Moyes change the pattern tonight? #Everton #ManCity #PremierLeague #Football #PrimePas",
+  "production_note": "YouTube Shorts only. Pre-match tactical preview of Everton v Manchester City on 29 December 2026, 20:15 UK. Do not create or publish TikTok/Fortnite content.",
+  "render_revision": "everton-city-haaland-record-preview-v1"
+}
