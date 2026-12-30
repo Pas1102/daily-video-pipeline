@@ -1,0 +1,197 @@
+{
+  "title": "Villa's 13-Game Unbeaten Run Meets Liverpool's Villa Park Goal Streak",
+  "category": "FOOTBALL PREMIER LEAGUE MATCH PREVIEW AND TACTICAL EXPLAINER",
+  "platform": "youtube",
+  "channel": "@prime_pas",
+  "visual_mode": "animated_football_story_v1",
+  "voice_speed": 0.82,
+  "narration": "Villa are unbeaten in thirteen Premier League matches. But Liverpool have scored at least twice on each of their last nine league visits to Villa Park. Something has to give. Unai Emery's side beat Leeds two-nil on Boxing Day. They have also kept clean sheets in each of their last three league matches, and a win tonight would make it fourteen unbeaten. Liverpool have won sixteen Premier League games at Villa Park, more than at any other away ground. Yet they have not won on their last three league visits. Those nine recent meetings produced forty-three goals. That is an average of nearly five per game, so this fixture has often been open, even when the stakes are high. Villa's Nicolas Jackson and Johan Manzambi have combined for thirteen goals and nine assists across the last thirteen league matches. Manzambi alone has five goal involvements in his last three. The question is whether Villa can keep their defensive shape while still attacking with that threat. Liverpool arrive fourth, Villa fifth. Kick-off is eight-fifteen tonight at Villa Park.",
+  "scenes": [
+    {
+      "title": "THIRTEEN UNBEATEN — BUT LIVERPOOL SCORE HERE",
+      "visual_text": "VILLA: 13 UNBEATEN • LIVERPOOL: 2+ IN 9 VISITS",
+      "narration": "Villa are unbeaten in thirteen Premier League matches. But Liverpool have scored at least twice on each of their last nine league visits to Villa Park. Something has to give.",
+      "visual": {
+        "kind": "opening",
+        "headline": "TWO RUNS COLLIDE AT VILLA PARK",
+        "left_label": "VILLA • 13 UNBEATEN",
+        "right_label": "LIVERPOOL • 9 GAMES"
+      },
+      "sources": [
+        "https://www.avfc.co.uk/news/2026/december/29/prematch-team-news-for-liverpool-encounter/",
+        "https://www.liverpoolfc.com/news/aston-villa-v-liverpool-pre-match-stats-to-know"
+      ],
+      "verified_at": "2026-12-30T06:49:20+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "VILLA'S FORM",
+      "visual_text": "3 STRAIGHT CLEAN SHEETS",
+      "narration": "Unai Emery's side beat Leeds two-nil on Boxing Day. They have also kept clean sheets in each of their last three league matches, and a win tonight would make it fourteen unbeaten.",
+      "visual": {
+        "kind": "results",
+        "headline": "EMERY'S SIDE ARRIVE IN FORM",
+        "results": [
+          {
+            "opponent": "BOXING DAY",
+            "score": "VILLA 2–0 LEEDS"
+          },
+          {
+            "opponent": "RECENT LEAGUE RUN",
+            "score": "3 CLEAN SHEETS"
+          }
+        ]
+      },
+      "sources": [
+        "https://www.avfc.co.uk/news/2026/december/26/report-villa-v-leeds/",
+        "https://www.liverpoolfc.com/news/aston-villa-v-liverpool-pre-match-stats-to-know"
+      ],
+      "verified_at": "2026-12-30T06:49:20+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "LIVERPOOL'S MIXED VILLA PARK RECORD",
+      "visual_text": "16 WINS HERE • NO WIN IN LAST 3 VISITS",
+      "narration": "Liverpool have won sixteen Premier League games at Villa Park, more than at any other away ground. Yet they have not won on their last three league visits.",
+      "visual": {
+        "kind": "form",
+        "headline": "HISTORY FAVOURS LIVERPOOL — RECENTLY, NOT SO MUCH",
+        "left_label": "16 PL WINS AT VILLA PARK",
+        "right_label": "0 WINS IN LAST 3 VISITS"
+      },
+      "sources": [
+        "https://www.liverpoolfc.com/news/aston-villa-v-liverpool-pre-match-stats-to-know"
+      ],
+      "verified_at": "2026-12-30T06:49:20+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "WHY THIS FIXTURE CAN OPEN UP",
+      "visual_text": "43 GOALS IN THE LAST 9 VILLA PARK LEAGUE MEETINGS",
+      "narration": "Those nine recent meetings produced forty-three goals. That is an average of nearly five per game, so this fixture has often been open, even when the stakes are high.",
+      "visual": {
+        "kind": "tactics",
+        "headline": "43 GOALS ACROSS 9 MEETINGS",
+        "left_label": "4.8 GOALS PER GAME",
+        "right_label": "EXPECT A FAST, OPEN CONTEST"
+      },
+      "sources": [
+        "https://www.liverpoolfc.com/news/aston-villa-v-liverpool-pre-match-stats-to-know"
+      ],
+      "verified_at": "2026-12-30T06:49:20+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "VILLA'S ATTACKING PAIR",
+      "visual_text": "JACKSON + MANZAMBI: 13 GOALS • 9 ASSISTS",
+      "narration": "Villa's Nicolas Jackson and Johan Manzambi have combined for thirteen goals and nine assists across the last thirteen league matches. Manzambi alone has five goal involvements in his last three.",
+      "visual": {
+        "kind": "debate",
+        "headline": "VILLA HAVE TWO IN-FORM ATTACKERS",
+        "left_label": "13 GOALS",
+        "right_label": "9 ASSISTS"
+      },
+      "sources": [
+        "https://www.liverpoolfc.com/news/aston-villa-v-liverpool-pre-match-stats-to-know"
+      ],
+      "verified_at": "2026-12-30T06:49:20+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "THE TACTICAL QUESTION",
+      "visual_text": "CAN VILLA STAY COMPACT AND STILL THREATEN?",
+      "narration": "The question is whether Villa can keep their defensive shape while still attacking with that threat. Liverpool arrive fourth, Villa fifth. Kick-off is eight-fifteen tonight at Villa Park.",
+      "visual": {
+        "kind": "closing",
+        "headline": "WHO CONTROLS THE FINAL NIGHT OF 2026?",
+        "left_label": "VILLA • 5TH",
+        "right_label": "LIVERPOOL • 4TH"
+      },
+      "sources": [
+        "https://www.avfc.co.uk/news/2026/december/29/prematch-team-news-for-liverpool-encounter/",
+        "https://www.liverpoolfc.com/news/aston-villa-v-liverpool-pre-match-stats-to-know"
+      ],
+      "verified_at": "2026-12-30T06:49:20+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    }
+  ],
+  "story_angle": "A pre-match statistical and tactical explainer: Aston Villa's 13-match unbeaten run meets Liverpool's record of scoring at least twice in nine consecutive league visits to Villa Park. The analysis uses official club statistics and keeps tactical interpretation separate from confirmed facts.",
+  "verified_at": "2026-12-30T06:49:20+00:00",
+  "verified_timezone": "Europe/London",
+  "sources": [
+    {
+      "role": "official_aston_villa_team_news_and_form",
+      "name": "Aston Villa — Team news for Liverpool encounter",
+      "url": "https://www.avfc.co.uk/news/2026/december/29/prematch-team-news-for-liverpool-encounter/",
+      "published_at": "2026-12-29"
+    },
+    {
+      "role": "official_liverpool_club_stats",
+      "name": "Liverpool FC — Aston Villa v Liverpool: 19 pre-match stats to know",
+      "url": "https://www.liverpoolfc.com/news/aston-villa-v-liverpool-pre-match-stats-to-know",
+      "published_at": "2026-12-29"
+    },
+    {
+      "role": "official_aston_villa_match_report",
+      "name": "Aston Villa — Aston Villa 2-0 Leeds United",
+      "url": "https://www.avfc.co.uk/news/2026/december/26/report-villa-v-leeds/",
+      "published_at": "2026-12-26"
+    },
+    {
+      "role": "official_manager_press_conference",
+      "name": "Aston Villa — Emery looks ahead to Liverpool",
+      "url": "https://www.avfc.co.uk/news/2026/december/29/prematch-emery-looks-ahead-to-liverpool/",
+      "published_at": "2026-12-29"
+    }
+  ],
+  "confirmed_facts": [
+    "Aston Villa entered the match on a 13-match unbeaten Premier League run.",
+    "Liverpool had scored at least twice in each of their previous nine Premier League away matches at Villa Park.",
+    "Liverpool had 16 Premier League wins at Villa Park, more than at any other away ground.",
+    "The last nine Premier League meetings between the clubs at Villa Park produced 43 goals.",
+    "Aston Villa's Nicolas Jackson and Johan Manzambi had 13 goals and nine assists combined in the last 13 Premier League matches.",
+    "Manzambi had five goal involvements in his last three Premier League appearances.",
+    "Aston Villa hosted Liverpool on 30 December 2026 at 20:15 GMT."
+  ],
+  "editorial_caveats": [
+    "This is a pre-match preview prepared before kick-off; no result or line-up is presented as fact.",
+    "Tactical framing is original analysis, not a confirmed statement of either manager's match plan.",
+    "All visuals are original illustrative motion graphics, not real match footage."
+  ],
+  "rights": {
+    "video_visuals": "Original procedural football motion graphics generated by repository renderer; no broadcast footage, club crests, player likenesses or third-party images.",
+    "music": "Original procedural synth bed generated by renderer.",
+    "narration": {
+      "model": "Kokoro-82M",
+      "voice": "bf_emma",
+      "license": "Apache-2.0"
+    }
+  },
+  "render_requirements": {
+    "target_duration_seconds": [
+      60,
+      75
+    ],
+    "minimum_duration_seconds": 60,
+    "maximum_duration_seconds": 75,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "scene_visuals": "Six distinct animated layouts: streak collision hook, Villa form/results panels, head-to-head record split, goal-rate data visualisation, attacking player stat comparison, final tactical question and league-position graphic.",
+    "captions": "Word-timed ASS captions; inspect timing, contrast, line breaks, safe-area placement and readability.",
+    "audio": "British-English Kokoro narration with original low-volume procedural synth bed.",
+    "watermark": "@prime_pas",
+    "editorial_review_required": true,
+    "publish_only_after_actual_mp4_inspection": true,
+    "caption_punctuation_spacing": "No spaces before punctuation."
+  },
+  "social_caption": "Villa are unbeaten in 13 league games. Liverpool have scored at least twice on each of their last nine league visits to Villa Park. Which run ends tonight? #AVFC #LFC #PremierLeague #Football #PrimePas",
+  "production_note": "YouTube Shorts only. Aston Villa v Liverpool pre-match statistical and tactical preview for 30 December 2026, 20:15 GMT. Do not create or publish TikTok/Fortnite content.",
+  "render_revision": "villa-liverpool-unbeaten-run-goal-streak-v1"
+}
