@@ -5,7 +5,7 @@
   "channel": "@prime_pas",
   "visual_mode": "animated_football_story_v1",
   "voice_speed": 0.82,
-  "narration": "Villa are unbeaten in thirteen Premier League matches. But Liverpool have scored at least twice on each of their last nine league visits to Villa Park. Something has to give. Unai Emery's side beat Leeds two-nil on Boxing Day. They have also kept clean sheets in each of their last three league matches, and a win tonight would make it fourteen unbeaten. Liverpool have won sixteen Premier League games at Villa Park, more than at any other away ground. Yet they have not won on their last three league visits. Those nine recent meetings produced forty-three goals. That is an average of nearly five per game, so this fixture has often been open, even when the stakes are high. Villa's Nicolas Jackson and Johan Manzambi have combined for thirteen goals and nine assists across the last thirteen league matches. Manzambi alone has five goal involvements in his last three. The question is whether Villa can keep their defensive shape while still attacking with that threat. Liverpool arrive fourth, Villa fifth. Kick-off is eight-fifteen tonight at Villa Park.",
+  "narration": "Villa are unbeaten in thirteen Premier League matches. But Liverpool have scored at least twice on each of their last nine league visits to Villa Park. Something has to give. Unai Emery's side beat Leeds two-nil on Boxing Day. They have also kept clean sheets in each of their last three league matches, and a win tonight would make it fourteen unbeaten. Liverpool have won sixteen Premier League games at Villa Park, more than at any other away ground. Yet they have not won on their last three league visits. Those nine recent meetings produced forty-three goals. That is an average of nearly five per game, so this fixture has often been open, even when the stakes are high. Villa's Nicolas Jackson and Johan Manzambi have combined for thirteen goals and nine assists across the last thirteen league matches. Manzambi alone has five goal involvements in his last three. The question is whether Villa can keep their defensive shape while still attacking with that threat. It is the final Premier League night of 2026. Kick-off is eight-fifteen tonight at Villa Park.",
   "scenes": [
     {
       "title": "THIRTEEN UNBEATEN — BUT LIVERPOOL SCORE HERE",
@@ -105,7 +105,7 @@
     {
       "title": "THE TACTICAL QUESTION",
       "visual_text": "CAN VILLA STAY COMPACT AND STILL THREATEN?",
-      "narration": "The question is whether Villa can keep their defensive shape while still attacking with that threat. Liverpool arrive fourth, Villa fifth. Kick-off is eight-fifteen tonight at Villa Park.",
+      "narration": "The question is whether Villa can keep their defensive shape while still attacking with that threat. It is the final Premier League night of 2026. Kick-off is eight-fifteen tonight at Villa Park.",
       "visual": {
         "kind": "closing",
         "headline": "WHO CONTROLS THE FINAL NIGHT OF 2026?",
