@@ -1,0 +1,214 @@
+{
+  "title": "Liverpool's 2-5 Villa Comeback Sets a Premier League First",
+  "category": "FOOTBALL PREMIER LEAGUE MATCH REPORT AND HISTORICAL RECORD EXPLAINER",
+  "platform": "youtube",
+  "channel": "@prime_pas",
+  "visual_mode": "animated_football_story_v1",
+  "voice_speed": 0.82,
+  "narration": "Liverpool were two goals down at Villa Park. They left with a five-two win — and a place in Premier League history. Pau Torres opened the scoring from a corner, then John McGinn converted a penalty five minutes later. Villa looked firmly in control. The turning point came in the fortieth minute. Tyrone Mings was sent off after a VAR review. Villa had to play the rest of the match with ten men. Liverpool made the extra player count before half-time. Trey Nyoni drove through the defence and scored in added time. Suddenly, it was two-one. Alexis Mac Allister equalised on sixty-two minutes. Federico Chiesa came off the bench and scored with what was described as his first touch, putting Liverpool ahead. Lewis Koumas and Florian Wirtz added two more late goals. Liverpool became the first team in Premier League history to win an away match by three goals after trailing by two. That is the record — not just a comeback.",
+  "scenes": [
+    {
+      "title": "TWO DOWN. FIVE SCORED.",
+      "visual_text": "VILLA 2–0 LIVERPOOL → VILLA 2–5 LIVERPOOL",
+      "narration": "Liverpool were two goals down at Villa Park. They left with a five-two win — and a place in Premier League history.",
+      "visual": {
+        "kind": "opening",
+        "headline": "THE COMEBACK THAT MADE HISTORY",
+        "left_label": "VILLA 2–0",
+        "right_label": "LIVERPOOL 5–2"
+      },
+      "sources": [
+        "https://www.liverpoolfc.com/news/liverpool-make-premier-league-history-comeback-win-aston-villa",
+        "https://www.liverpoolfc.com/news/aston-villa-2-5-liverpool-premier-league-match-report",
+        "https://www.avfc.co.uk/news/2026/december/30/report-aston-villa-liverpool-premier-league"
+      ],
+      "verified_at": "2026-12-31T06:10:00+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "VILLA TAKE CONTROL",
+      "visual_text": "PAU TORRES 21' • JOHN McGINN 26' PEN",
+      "narration": "Pau Torres opened the scoring from a corner, then John McGinn converted a penalty five minutes later. Villa looked firmly in control.",
+      "visual": {
+        "kind": "timeline",
+        "headline": "VILLA STRIKE TWICE",
+        "events": [
+          {
+            "time": "21'",
+            "label": "PAU TORRES",
+            "score": "1–0"
+          },
+          {
+            "time": "26'",
+            "label": "JOHN McGINN • PENALTY",
+            "score": "2–0"
+          }
+        ]
+      },
+      "sources": [
+        "https://www.liverpoolfc.com/news/liverpool-make-premier-league-history-comeback-win-aston-villa",
+        "https://www.liverpoolfc.com/news/aston-villa-2-5-liverpool-premier-league-match-report",
+        "https://www.avfc.co.uk/news/2026/december/30/report-aston-villa-liverpool-premier-league"
+      ],
+      "verified_at": "2026-12-31T06:10:00+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "THE TURNING POINT",
+      "visual_text": "TYRONE MINGS SENT OFF • 40'",
+      "narration": "The turning point came in the fortieth minute. Tyrone Mings was sent off after a VAR review. Villa had to play the rest of the match with ten men.",
+      "visual": {
+        "kind": "discipline",
+        "headline": "A RED CARD CHANGES THE GAME",
+        "time": "40'",
+        "label": "TYRONE MINGS • SENT OFF",
+        "subtext": "VAR REVIEW"
+      },
+      "sources": [
+        "https://www.liverpoolfc.com/news/liverpool-make-premier-league-history-comeback-win-aston-villa",
+        "https://www.liverpoolfc.com/news/aston-villa-2-5-liverpool-premier-league-match-report",
+        "https://www.avfc.co.uk/news/2026/december/30/report-aston-villa-liverpool-premier-league"
+      ],
+      "verified_at": "2026-12-31T06:10:00+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "NYONI GIVES LIVERPOOL HOPE",
+      "visual_text": "TREY NYONI 45+8'",
+      "narration": "Liverpool made the extra player count before half-time. Trey Nyoni drove through the defence and scored in added time. Suddenly, it was two-one.",
+      "visual": {
+        "kind": "player_moment",
+        "headline": "A LIFELINE BEFORE THE BREAK",
+        "player": "TREY NYONI",
+        "time": "45+8'",
+        "score": "2–1"
+      },
+      "sources": [
+        "https://www.liverpoolfc.com/news/liverpool-make-premier-league-history-comeback-win-aston-villa",
+        "https://www.liverpoolfc.com/news/aston-villa-2-5-liverpool-premier-league-match-report",
+        "https://www.avfc.co.uk/news/2026/december/30/report-aston-villa-liverpool-premier-league"
+      ],
+      "verified_at": "2026-12-31T06:10:00+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "THE COMEBACK GATHERS PACE",
+      "visual_text": "MAC ALLISTER 62' • CHIESA 71'",
+      "narration": "Alexis Mac Allister equalised on sixty-two minutes. Federico Chiesa came off the bench and scored with what was described as his first touch, putting Liverpool ahead.",
+      "visual": {
+        "kind": "scoreboard",
+        "headline": "LIVERPOOL TURN IT AROUND",
+        "events": [
+          {
+            "time": "62'",
+            "player": "MAC ALLISTER",
+            "score": "2–2"
+          },
+          {
+            "time": "71'",
+            "player": "CHIESA",
+            "score": "2–3"
+          }
+        ]
+      },
+      "sources": [
+        "https://www.liverpoolfc.com/news/liverpool-make-premier-league-history-comeback-win-aston-villa",
+        "https://www.liverpoolfc.com/news/aston-villa-2-5-liverpool-premier-league-match-report",
+        "https://www.avfc.co.uk/news/2026/december/30/report-aston-villa-liverpool-premier-league"
+      ],
+      "verified_at": "2026-12-31T06:10:00+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "A PREMIER LEAGUE FIRST",
+      "visual_text": "KOUMAS 87' • WIRTZ 89' • FINAL 2–5",
+      "narration": "Lewis Koumas and Florian Wirtz added two more late goals. Liverpool became the first team in Premier League history to win an away match by three goals after trailing by two. That is the record — not just a comeback.",
+      "visual": {
+        "kind": "record",
+        "headline": "FIRST IN PREMIER LEAGUE HISTORY",
+        "stat": "2 GOALS DOWN → WIN BY 3",
+        "footer": "KOUMAS 87' • WIRTZ 89' • FINAL 2–5"
+      },
+      "sources": [
+        "https://www.liverpoolfc.com/news/liverpool-make-premier-league-history-comeback-win-aston-villa",
+        "https://www.liverpoolfc.com/news/aston-villa-2-5-liverpool-premier-league-match-report",
+        "https://www.avfc.co.uk/news/2026/december/30/report-aston-villa-liverpool-premier-league"
+      ],
+      "verified_at": "2026-12-31T06:10:00+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    }
+  ],
+  "story_angle": "Post-match tactical and historical explainer: Liverpool came from 2-0 down to beat Aston Villa 5-2 after Tyrone Mings was sent off. Liverpool's official report states this was the first away win by a three-goal margin in Premier League history after trailing by two goals.",
+  "verified_at": "2026-12-31T06:10:00+00:00",
+  "verified_timezone": "Europe/London",
+  "sources": [
+    {
+      "role": "official_liverpool_historical_record",
+      "name": "Liverpool FC — Liverpool make Premier League history with comeback win at Aston Villa",
+      "url": "https://www.liverpoolfc.com/news/liverpool-make-premier-league-history-comeback-win-aston-villa",
+      "published_at": "2026-12-30"
+    },
+    {
+      "role": "official_liverpool_match_report",
+      "name": "Liverpool FC — Aston Villa 2-5 Liverpool match report",
+      "url": "https://www.liverpoolfc.com/news/aston-villa-2-5-liverpool-premier-league-match-report",
+      "published_at": "2026-12-30"
+    },
+    {
+      "role": "official_aston_villa_match_report",
+      "name": "Aston Villa — Aston Villa 2-5 Liverpool",
+      "url": "https://www.avfc.co.uk/news/2026/december/30/report-aston-villa-liverpool-premier-league",
+      "published_at": "2026-12-30"
+    }
+  ],
+  "confirmed_facts": [
+    "Aston Villa led 2-0 through Pau Torres (21') and John McGinn's penalty (26').",
+    "Tyrone Mings was sent off in the 40th minute following a VAR review.",
+    "Trey Nyoni scored in first-half added time.",
+    "Alexis Mac Allister equalised in the 62nd minute.",
+    "Federico Chiesa scored in the 71st minute.",
+    "Lewis Koumas and Florian Wirtz scored late goals; the final score was 2-5.",
+    "Liverpool's official report states this was the first away win in Premier League history by a three-goal margin after trailing by two goals."
+  ],
+  "editorial_caveats": [
+    "The red card is described as the match turning point, not as proof that Villa would otherwise have won.",
+    "The historical-record claim is attributed to Liverpool FC's official report; avoid extending it beyond its stated scope.",
+    "All visuals are original illustrative motion graphics, not match footage."
+  ],
+  "rights": {
+    "video_visuals": "Original procedural football motion graphics generated by repository renderer; no broadcast footage, club crests, player likenesses or third-party images.",
+    "music": "Original procedural synth bed generated by renderer.",
+    "narration": {
+      "model": "Kokoro-82M",
+      "voice": "bf_emma",
+      "license": "Apache-2.0"
+    }
+  },
+  "render_requirements": {
+    "target_duration_seconds": [
+      60,
+      75
+    ],
+    "minimum_duration_seconds": 60,
+    "maximum_duration_seconds": 75,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "scene_visuals": "Six distinct animated layouts: comeback score hook, goal timeline, red-card incident graphic, Nyoni player moment, second-half scoring board, historical-record payoff.",
+    "captions": "Word-timed ASS captions; inspect timing, contrast, line breaks, safe-area placement and readability.",
+    "audio": "British-English Kokoro narration with original low-volume procedural synth bed.",
+    "watermark": "@prime_pas",
+    "editorial_review_required": true,
+    "publish_only_after_actual_mp4_inspection": true,
+    "caption_punctuation_spacing": "No spaces before punctuation."
+  },
+  "social_caption": "Two goals down. A red card. Five goals scored. Liverpool's 5-2 win at Villa Park set a new Premier League record. #LFC #AVFC #PremierLeague #Football #PrimePas",
+  "production_note": "YouTube Shorts only. Post-match historical and tactical explainer for Aston Villa 2-5 Liverpool on 30 December 2026. Do not create or publish TikTok/Fortnite content.",
+  "render_revision": "villa-liverpool-historic-comeback-v1"
+}
