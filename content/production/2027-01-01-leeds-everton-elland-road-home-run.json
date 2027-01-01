@@ -1,12 +1,12 @@
 {
   "title": "Leeds' Home Fortress vs Everton's Away Struggles",
   "category": "FOOTBALL",
-  "narration": "Leeds are fifth and Everton are fourteenth, but the biggest contrast tonight is their home and away form. Elland Road has become a difficult place to visit. Leeds are unbeaten in their last twelve Premier League home matches: eight wins and four draws. They have also won each of their last four league games at Elland Road. Their latest five league results include wins over Ipswich, Fulham and Hull, a draw at Liverpool, and a defeat at Aston Villa. The five-nil win at Hull was emphatic. Everton stopped a three-match losing run by drawing nil-nil with Manchester City. But they are still six league matches without a win, and have won only once in fourteen away league games. Dominic Calvert-Lewin has eleven league goals this season and now faces his former club. Everton also confirm Harrison Armstrong is fit, while Jack Grealish returns to the squad. Leeds have thirty points in fifth; Everton have nineteen in fourteenth. Kick-off is eight tonight at Elland Road. Can Everton finally end their away struggles, or will Leeds make it five home wins in a row?",
+  "narration": "Leeds are fifth, Everton fourteenth. But tonight's biggest contrast is simple: Leeds are strong at Elland Road, while Everton struggle on the road. Leeds are unbeaten in twelve home league matches: eight wins, four draws. They have won their last four at Elland Road. Their last five league results include wins over Ipswich, Fulham and Hull, a draw at Liverpool and a defeat at Aston Villa. Everton ended a three-game losing run with a goalless draw against Manchester City. Yet they are six league matches without a win, and have one away win in fourteen. Dominic Calvert-Lewin has eleven league goals and faces his former club. Everton confirm Harrison Armstrong is fit, and Jack Grealish returns to the squad. Leeds have thirty points in fifth; Everton nineteen in fourteenth. Kick-off is eight tonight. Can Everton end their away struggles, or will Leeds make it five home wins in a row?",
   "hook": "Twelve home games unbeaten. Everton have one away win in fourteen.",
   "scenes": [
     {
       "title": "Leeds' home fortress",
-      "narration": "Leeds are fifth and Everton are fourteenth, but the biggest contrast tonight is their home and away form. Elland Road has become a difficult place to visit.",
+      "narration": "Leeds are fifth, Everton fourteenth. But tonight's biggest contrast is simple: Leeds are strong at Elland Road, while Everton struggle on the road.",
       "visual_text": "LEEDS 5TH • EVERTON 14TH\nELLAND ROAD FORM",
       "visual": {
         "kind": "opening",
@@ -24,7 +24,7 @@
     },
     {
       "title": "Twelve unbeaten at home",
-      "narration": "Leeds are unbeaten in their last twelve Premier League home matches: eight wins and four draws. They have also won each of their last four league games at Elland Road.",
+      "narration": "Leeds are unbeaten in twelve home league matches: eight wins, four draws. They have won their last four at Elland Road.",
       "visual_text": "12 HOME LEAGUE GAMES UNBEATEN\n8 WINS • 4 DRAWS\n4 HOME WINS IN A ROW",
       "visual": {
         "kind": "fixture",
@@ -39,7 +39,7 @@
     },
     {
       "title": "Leeds' recent run",
-      "narration": "Their latest five league results include wins over Ipswich, Fulham and Hull, a draw at Liverpool, and a defeat at Aston Villa. The five-nil win at Hull was emphatic.",
+      "narration": "Their last five league results include wins over Ipswich, Fulham and Hull, a draw at Liverpool and a defeat at Aston Villa.",
       "visual_text": "LAST FIVE LEAGUE RESULTS\nIPS W • LIV D • FUL W • AVL L • HUL W",
       "visual": {
         "kind": "formline",
@@ -77,7 +77,7 @@
     },
     {
       "title": "Everton's away problem",
-      "narration": "Everton stopped a three-match losing run by drawing nil-nil with Manchester City. But they are still six league matches without a win, and have won only once in fourteen away league games.",
+      "narration": "Everton ended a three-game losing run with a goalless draw against Manchester City. Yet they are six league matches without a win, and have one away win in fourteen.",
       "visual_text": "EVERTON: 6 LEAGUE GAMES WITHOUT A WIN\n1 WIN IN 14 AWAY",
       "visual": {
         "kind": "results",
@@ -107,7 +107,7 @@
     },
     {
       "title": "Calvert-Lewin returns",
-      "narration": "Dominic Calvert-Lewin has eleven league goals this season and now faces his former club. Everton also confirm Harrison Armstrong is fit, while Jack Grealish returns to the squad.",
+      "narration": "Dominic Calvert-Lewin has eleven league goals and faces his former club. Everton confirm Harrison Armstrong is fit, and Jack Grealish returns to the squad.",
       "visual_text": "CALVERT-LEWIN: 11 LEAGUE GOALS\nARMSTRONG FIT • GREALISH RETURNS",
       "visual": {
         "kind": "tactics",
@@ -123,7 +123,7 @@
     },
     {
       "title": "The New Year's Day test",
-      "narration": "Leeds have thirty points in fifth; Everton have nineteen in fourteenth. Kick-off is eight tonight at Elland Road. Can Everton finally end their away struggles, or will Leeds make it five home wins in a row?",
+      "narration": "Leeds have thirty points in fifth; Everton nineteen in fourteenth. Kick-off is eight tonight. Can Everton end their away struggles, or will Leeds make it five home wins in a row?",
       "visual_text": "LEEDS 30 PTS • EVERTON 19 PTS\n1 JANUARY • 20:00 GMT",
       "visual": {
         "kind": "closing",
@@ -219,5 +219,6 @@
   },
   "social_caption": "Leeds are unbeaten in 12 home Premier League games. Everton have just one win in 14 away league matches. Can the Toffees change the story at Elland Road tonight? #LUFC #EFC #PremierLeague #Football #PrimePas",
   "production_note": "YouTube Shorts only. New Year's Day 2027 Leeds United vs Everton preview. Do not create or publish TikTok/Fortnite content.",
-  "render_revision": "leeds-everton-new-years-day-home-away-form-v1"
+  "render_revision": "leeds-everton-new-years-day-home-away-form-v1",
+  "voice_speed": 0.86
 }
