@@ -1,0 +1,223 @@
+{
+  "title": "Leeds' Home Fortress vs Everton's Away Struggles",
+  "category": "FOOTBALL",
+  "narration": "Leeds are fifth and Everton are fourteenth, but the biggest contrast tonight is their home and away form. Elland Road has become a difficult place to visit. Leeds are unbeaten in their last twelve Premier League home matches: eight wins and four draws. They have also won each of their last four league games at Elland Road. Their latest five league results include wins over Ipswich, Fulham and Hull, a draw at Liverpool, and a defeat at Aston Villa. The five-nil win at Hull was emphatic. Everton stopped a three-match losing run by drawing nil-nil with Manchester City. But they are still six league matches without a win, and have won only once in fourteen away league games. Dominic Calvert-Lewin has eleven league goals this season and now faces his former club. Everton also confirm Harrison Armstrong is fit, while Jack Grealish returns to the squad. Leeds have thirty points in fifth; Everton have nineteen in fourteenth. Kick-off is eight tonight at Elland Road. Can Everton finally end their away struggles, or will Leeds make it five home wins in a row?",
+  "hook": "Twelve home games unbeaten. Everton have one away win in fourteen.",
+  "scenes": [
+    {
+      "title": "Leeds' home fortress",
+      "narration": "Leeds are fifth and Everton are fourteenth, but the biggest contrast tonight is their home and away form. Elland Road has become a difficult place to visit.",
+      "visual_text": "LEEDS 5TH • EVERTON 14TH\nELLAND ROAD FORM",
+      "visual": {
+        "kind": "opening",
+        "headline": "A HOME FORTRESS VS AN AWAY DROUGHT",
+        "left_label": "LEEDS • 5TH",
+        "right_label": "EVERTON • 14TH"
+      },
+      "sources": [
+        "https://www.premierleague.com/en/news/4814534",
+        "https://www.premierleague.com/en/match/2645380/leeds-united-vs-everton/stats"
+      ],
+      "verified_at": "2027-01-01T06:42:42+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "Twelve unbeaten at home",
+      "narration": "Leeds are unbeaten in their last twelve Premier League home matches: eight wins and four draws. They have also won each of their last four league games at Elland Road.",
+      "visual_text": "12 HOME LEAGUE GAMES UNBEATEN\n8 WINS • 4 DRAWS\n4 HOME WINS IN A ROW",
+      "visual": {
+        "kind": "fixture",
+        "headline": "12 HOME MATCHES WITHOUT DEFEAT"
+      },
+      "sources": [
+        "https://www.premierleague.com/en/news/4814534"
+      ],
+      "verified_at": "2027-01-01T06:42:42+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "Leeds' recent run",
+      "narration": "Their latest five league results include wins over Ipswich, Fulham and Hull, a draw at Liverpool, and a defeat at Aston Villa. The five-nil win at Hull was emphatic.",
+      "visual_text": "LAST FIVE LEAGUE RESULTS\nIPS W • LIV D • FUL W • AVL L • HUL W",
+      "visual": {
+        "kind": "formline",
+        "headline": "LEEDS: 3 WINS IN THEIR LAST 5",
+        "form": [
+          {
+            "opponent": "IPS",
+            "result": "W"
+          },
+          {
+            "opponent": "LIV",
+            "result": "D"
+          },
+          {
+            "opponent": "FUL",
+            "result": "W"
+          },
+          {
+            "opponent": "AVL",
+            "result": "L"
+          },
+          {
+            "opponent": "HUL",
+            "result": "W"
+          }
+        ]
+      },
+      "sources": [
+        "https://www.premierleague.com/en/match/2645380/leeds-united-vs-everton/stats",
+        "https://www.leedsunited.com/en/news/leeds-united-vs-everton-team-news-key-stats-and-everything-you-need-to-know"
+      ],
+      "verified_at": "2027-01-01T06:42:42+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "Everton's away problem",
+      "narration": "Everton stopped a three-match losing run by drawing nil-nil with Manchester City. But they are still six league matches without a win, and have won only once in fourteen away league games.",
+      "visual_text": "EVERTON: 6 LEAGUE GAMES WITHOUT A WIN\n1 WIN IN 14 AWAY",
+      "visual": {
+        "kind": "results",
+        "headline": "THE AWAY RECORD NEEDS TO CHANGE",
+        "results": [
+          {
+            "opponent": "FULHAM",
+            "score": "2–2"
+          },
+          {
+            "opponent": "BRIGHTON",
+            "score": "1–2"
+          },
+          {
+            "opponent": "FOREST",
+            "score": "1–2"
+          }
+        ]
+      },
+      "sources": [
+        "https://www.premierleague.com/en/news/4814534",
+        "https://www.evertonfc.com/news/2026/december/31/everton-team-news-for-2027-opener-at-leeds/"
+      ],
+      "verified_at": "2027-01-01T06:42:42+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "Calvert-Lewin returns",
+      "narration": "Dominic Calvert-Lewin has eleven league goals this season and now faces his former club. Everton also confirm Harrison Armstrong is fit, while Jack Grealish returns to the squad.",
+      "visual_text": "CALVERT-LEWIN: 11 LEAGUE GOALS\nARMSTRONG FIT • GREALISH RETURNS",
+      "visual": {
+        "kind": "tactics",
+        "headline": "THE FORMER CLUB STORYLINE"
+      },
+      "sources": [
+        "https://www.leedsunited.com/en/news/leeds-united-vs-everton-team-news-key-stats-and-everything-you-need-to-know",
+        "https://www.evertonfc.com/news/2026/december/31/everton-team-news-for-2027-opener-at-leeds/"
+      ],
+      "verified_at": "2027-01-01T06:42:42+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "The New Year's Day test",
+      "narration": "Leeds have thirty points in fifth; Everton have nineteen in fourteenth. Kick-off is eight tonight at Elland Road. Can Everton finally end their away struggles, or will Leeds make it five home wins in a row?",
+      "visual_text": "LEEDS 30 PTS • EVERTON 19 PTS\n1 JANUARY • 20:00 GMT",
+      "visual": {
+        "kind": "closing",
+        "headline": "CAN EVERTON BREAK THE RUN?",
+        "left_label": "LEEDS: 5 HOME WINS?",
+        "right_label": "EVERTON: AWAY RESPONSE?"
+      },
+      "sources": [
+        "https://www.premierleague.com/en/match/2645380/leeds-united-vs-everton/info",
+        "https://www.premierleague.com/en/match/2645380/leeds-united-vs-everton/stats"
+      ],
+      "verified_at": "2027-01-01T06:42:42+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    }
+  ],
+  "story_angle": "New Year's Day match preview built around the sharp contrast between Leeds' twelve-match unbeaten home league run and Everton's poor away record. Includes the Calvert-Lewin return storyline and verified squad updates.",
+  "verified_at": "2027-01-01T06:42:42+00:00",
+  "verified_timezone": "Europe/London",
+  "sources": [
+    {
+      "role": "official_leeds_preview",
+      "name": "Leeds United — Leeds United vs Everton: Team news, key stats and everything you need to know",
+      "url": "https://www.leedsunited.com/en/news/leeds-united-vs-everton-team-news-key-stats-and-everything-you-need-to-know",
+      "published_at": "2026-12-31"
+    },
+    {
+      "role": "official_everton_team_news",
+      "name": "Everton — Everton Team News For 2027 Opener At Leeds",
+      "url": "https://www.evertonfc.com/news/2026/december/31/everton-team-news-for-2027-opener-at-leeds/",
+      "published_at": "2026-12-31"
+    },
+    {
+      "role": "premier_league_matchweek_preview",
+      "name": "Premier League — Ten KEY questions for Matchweek 19's fixtures",
+      "url": "https://www.premierleague.com/en/news/4814534",
+      "published_at": "2026-12-31"
+    },
+    {
+      "role": "official_premier_league_match_stats",
+      "name": "Premier League — Leeds United vs Everton match stats",
+      "url": "https://www.premierleague.com/en/match/2645380/leeds-united-vs-everton/stats",
+      "published_at": "2026-12-31"
+    },
+    {
+      "role": "official_fixture",
+      "name": "Premier League — Leeds United vs Everton match information",
+      "url": "https://www.premierleague.com/en/match/2645380/leeds-united-vs-everton/info",
+      "published_at": "2026-12-31"
+    }
+  ],
+  "confirmed_facts": [
+    "Leeds are fifth with 30 points after 18 matches; Everton are fourteenth with 19 points.",
+    "Leeds are unbeaten in their last 12 home Premier League matches, with eight wins and four draws, and have won their last four home league matches.",
+    "Leeds' last five league results listed in the official match stats are: Ipswich 2-1 Leeds, Liverpool 0-0 Leeds, Leeds 3-0 Fulham, Aston Villa 2-0 Leeds, Hull 0-5 Leeds.",
+    "Everton's 0-0 draw with Manchester City ended a three-match losing run, but they have gone six Premier League matches without a win and have one win in their last 14 away league matches.",
+    "Dominic Calvert-Lewin has scored 11 Premier League goals this season.",
+    "Everton manager David Moyes confirmed Harrison Armstrong is fit and Jack Grealish returns to the squad; Christian Nørgaard is likely to be the only absentee."
+  ],
+  "editorial_caveats": [
+    "This is a preview; no result or performance is predicted as fact.",
+    "Leeds' strong home run and Everton's away record are attributed to the Premier League's published Matchweek 19 preview.",
+    "Squad updates are stated as reported by Everton and do not imply a confirmed starting XI.",
+    "All graphics are original illustrative motion graphics, not match footage."
+  ],
+  "rights": {
+    "video_visuals": "Original procedural football motion graphics generated by the repository renderer; no broadcast footage, club crests, player likenesses or third-party images.",
+    "music": "Original procedural synth bed generated by renderer.",
+    "narration": {
+      "model": "Kokoro-82M",
+      "voice": "bf_emma",
+      "license": "Apache-2.0"
+    }
+  },
+  "visual_mode": "animated_football_story_v1",
+  "render_requirements": {
+    "target_duration_seconds": [
+      60,
+      75
+    ],
+    "minimum_duration_seconds": 60,
+    "maximum_duration_seconds": 75,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "scene_visuals": "Six distinct animated layouts: split-screen matchup reveal, animated matchday clock, five-match form strip, away-record results stack, animated tactical pitch/player storyline, and final two-sided debate reveal. All are illustrative motion graphics, not match footage.",
+    "captions": "Word-timed ASS captions; inspect timing, contrast, line breaks, safe-area placement and readability.",
+    "audio": "British-English Kokoro narration with original low-volume procedural synth bed.",
+    "watermark": "@prime_pas",
+    "editorial_review_required": true,
+    "publish_only_after_actual_mp4_inspection": true,
+    "caption_punctuation_spacing": "No spaces before punctuation."
+  },
+  "social_caption": "Leeds are unbeaten in 12 home Premier League games. Everton have just one win in 14 away league matches. Can the Toffees change the story at Elland Road tonight? #LUFC #EFC #PremierLeague #Football #PrimePas",
+  "production_note": "YouTube Shorts only. New Year's Day 2027 Leeds United vs Everton preview. Do not create or publish TikTok/Fortnite content.",
+  "render_revision": "leeds-everton-new-years-day-home-away-form-v1"
+}
