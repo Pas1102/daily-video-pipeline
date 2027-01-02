@@ -1,0 +1,207 @@
+{
+  "title": "Why Is Phil Foden Spending So Much Time on the Bench?",
+  "category": "FOOTBALL",
+  "platform": "youtube",
+  "channel": "@prime_pas",
+  "visual_mode": "animated_football_story_v1",
+  "voice_speed": 0.86,
+  "hook": "Why is Phil Foden spending so much time on the bench?",
+  "narration": "Phil Foden has played just twelve Premier League matches this season. But why has one of City's most gifted midfielders spent so much time watching from the bench? Manchester City host Tottenham on Sunday, third January, at half past four. It is City's first Premier League fixture of 2027, and Foden's minutes are a talking point. The club's figures say Foden has one goal and two assists from those twelve league appearances. Those numbers describe his output, but not the full picture of his role. He was left on the bench for four of City's last six league matches. That is a clear reduction in involvement, even though it does not tell us why each decision was made. Head coach Enzo Maresca says squad depth is the reason, not poor form. He pointed to competition from several players across Foden's positions, including Rayan Cherki and Enzo Fernandez. Maresca says he has no doubt Foden will contribute later in the season. Sunday's match is the next test, not a promised start. Is Foden being underused, or is competition simply fierce?",
+  "scenes": [
+    {
+      "title": "WHY IS FODEN ON THE BENCH?",
+      "narration": "Phil Foden has played just twelve Premier League matches this season. But why has one of City's most gifted midfielders spent so much time watching from the bench?",
+      "visual_text": "FODEN • 12 PL APPEARANCES",
+      "visual": {
+        "kind": "opening",
+        "headline": "WHY IS FODEN ON THE BENCH?",
+        "left_label": "12 APPS",
+        "right_label": "1 GOAL • 2 ASSISTS"
+      },
+      "sources": [
+        "https://www.mancity.com/news/mens/enzo-maresca-202627-manchester-city-tottenham-preview-63934394"
+      ],
+      "verified_at": "2027-01-02T06:48:41+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "CITY HOST SPURS ON SUNDAY",
+      "narration": "Manchester City host Tottenham on Sunday, third January, at half past four. It is City's first Premier League fixture of 2027, and Foden's minutes are a talking point.",
+      "visual_text": "MAN CITY v TOTTENHAM • SUN 3 JAN • 16:30 GMT",
+      "visual": {
+        "kind": "fixture",
+        "headline": "CITY v SPURS • SUNDAY 16:30"
+      },
+      "sources": [
+        "https://www.mancity.com/news/mens/city-v-spurs-match-preview-pl-3-jan-2027-63934167",
+        "https://www.mancity.com/news/mens/enzo-maresca-202627-manchester-city-tottenham-preview-63934394"
+      ],
+      "verified_at": "2027-01-02T06:48:41+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "THE OUTPUT SO FAR",
+      "narration": "The club's figures say Foden has one goal and two assists from those twelve league appearances. Those numbers describe his output, but not the full picture of his role.",
+      "visual_text": "12 APPEARANCES • 1 GOAL • 2 ASSISTS",
+      "visual": {
+        "kind": "formline",
+        "headline": "FODEN'S LEAGUE OUTPUT",
+        "form": [
+          {
+            "opponent": "GOAL",
+            "result": "G"
+          },
+          {
+            "opponent": "ASSIST",
+            "result": "A"
+          },
+          {
+            "opponent": "ASSIST",
+            "result": "A"
+          }
+        ]
+      },
+      "sources": [
+        "https://www.mancity.com/news/mens/enzo-maresca-202627-manchester-city-tottenham-preview-63934394"
+      ],
+      "verified_at": "2027-01-02T06:48:41+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "FOUR OF THE LAST SIX ON THE BENCH",
+      "narration": "He was left on the bench for four of City's last six league matches. That is a clear reduction in involvement, even though it does not tell us why each decision was made.",
+      "visual_text": "4 OF CITY'S LAST 6 LEAGUE MATCHES • UNUSED SUBSTITUTE",
+      "visual": {
+        "kind": "results",
+        "headline": "FOUR OF THE LAST SIX: BENCH",
+        "results": [
+          {
+            "opponent": "MATCH 1",
+            "score": "BENCH"
+          },
+          {
+            "opponent": "MATCH 2",
+            "score": "BENCH"
+          },
+          {
+            "opponent": "MATCH 3",
+            "score": "BENCH"
+          },
+          {
+            "opponent": "MATCH 4",
+            "score": "BENCH"
+          }
+        ]
+      },
+      "sources": [
+        "https://www.mancity.com/news/mens/enzo-maresca-202627-manchester-city-tottenham-preview-63934394"
+      ],
+      "verified_at": "2027-01-02T06:48:41+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "MARESCA'S EXPLANATION",
+      "narration": "Head coach Enzo Maresca says squad depth is the reason, not poor form. He pointed to competition from several players across Foden's positions, including Rayan Cherki and Enzo Fernandez.",
+      "visual_text": "MARESCA: SQUAD DEPTH, NOT POOR FORM",
+      "visual": {
+        "kind": "tactics",
+        "headline": "COMPETITION FOR MIDFIELD PLACES"
+      },
+      "sources": [
+        "https://www.mancity.com/news/mens/enzo-maresca-202627-manchester-city-tottenham-preview-63934394",
+        "https://www.mancity.com/citytv/mens/enzo-maresca-manchester-city-tottenham-202627-press-conference-63934394"
+      ],
+      "verified_at": "2027-01-02T06:48:41+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    },
+    {
+      "title": "A BIG QUESTION BEFORE SPURS",
+      "narration": "Maresca says he has no doubt Foden will contribute later in the season. Sunday's match is the next test, not a promised start. Is Foden being underused, or is competition simply fierce?",
+      "visual_text": "UNDERUSED OR JUST STRONG COMPETITION?",
+      "visual": {
+        "kind": "closing",
+        "headline": "WHAT SHOULD HAPPEN NEXT?",
+        "left_label": "FODEN NEEDS MORE MINUTES",
+        "right_label": "COMPETITION IS HEALTHY"
+      },
+      "sources": [
+        "https://www.mancity.com/news/mens/city-v-spurs-match-preview-pl-3-jan-2027-63934167",
+        "https://www.mancity.com/news/mens/enzo-maresca-202627-manchester-city-tottenham-preview-63934394"
+      ],
+      "verified_at": "2027-01-02T06:48:41+00:00",
+      "verified_timezone": "Europe/London",
+      "visual_mode": "animated_football_story_v1"
+    }
+  ],
+  "story_angle": "A current Manchester City squad-selection story ahead of the 3 January Premier League match against Tottenham: Foden's limited minutes, his 12 appearances and 1 goal plus 2 assists, and Enzo Maresca's explanation that squad depth—not poor form—is the reason.",
+  "verified_at": "2027-01-02T06:48:41+00:00",
+  "verified_timezone": "Europe/London",
+  "sources": [
+    {
+      "role": "official_manchester_city_match_preview",
+      "name": "Manchester City — City v Tottenham Hotspur: Kick-off time and TV information",
+      "url": "https://www.mancity.com/news/mens/city-v-spurs-match-preview-pl-3-jan-2027-63934167",
+      "published_at": "2026-12-31"
+    },
+    {
+      "role": "official_manchester_city_foden_and_maresca_update",
+      "name": "Manchester City — He is going to give us a lot – Enzo on Foden",
+      "url": "https://www.mancity.com/news/mens/enzo-maresca-202627-manchester-city-tottenham-preview-63934394",
+      "published_at": "2027-01-02"
+    },
+    {
+      "role": "official_manchester_city_press_conference",
+      "name": "Manchester City — Maresca on Spurs identity and De Zerbi connection",
+      "url": "https://www.mancity.com/citytv/mens/enzo-maresca-manchester-city-tottenham-202627-press-conference-63934394",
+      "published_at": "2027-01-01"
+    }
+  ],
+  "confirmed_facts": [
+    "Manchester City host Tottenham Hotspur at the Etihad Stadium on Sunday 3 January 2027 at 16:30 GMT.",
+    "Manchester City report that Phil Foden has played 12 Premier League matches this season, with one goal and two assists.",
+    "Foden remained on the bench for four of City's last six top-flight matches.",
+    "Enzo Maresca said Foden's limited involvement was due to squad depth and options, not poor form.",
+    "Maresca said he had no doubt Foden would contribute later in the season."
+  ],
+  "editorial_caveats": [
+    "Do not imply Foden is injured, out of favour, or guaranteed to start against Tottenham.",
+    "The bench statistic is not presented as evidence of a dispute or disciplinary issue.",
+    "Maresca's explanation is attributed to him and is not presented as independent fact about selection motives.",
+    "All visuals are original illustrative motion graphics, not match footage."
+  ],
+  "rights": {
+    "video_visuals": "Original procedural football motion graphics generated by repository renderer; no broadcast footage, club crests, player likenesses or third-party images.",
+    "music": "Original procedural synth bed generated by renderer.",
+    "narration": {
+      "model": "Kokoro-82M",
+      "voice": "bf_emma",
+      "license": "Apache-2.0"
+    }
+  },
+  "render_requirements": {
+    "target_duration_seconds": [
+      60,
+      75
+    ],
+    "minimum_duration_seconds": 60,
+    "maximum_duration_seconds": 75,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "scene_visuals": "Six distinct animated layouts: split-panel Foden hook, matchday clock, animated contribution stat strip, four-item bench-status sequence, animated pitch/competition diagram, and two-sided closing debate.",
+    "captions": "Word-timed ASS captions; inspect timing, contrast, line breaks, safe-area placement and readability.",
+    "audio": "British-English Kokoro narration with original low-volume procedural synth bed.",
+    "watermark": "@prime_pas",
+    "editorial_review_required": true,
+    "publish_only_after_actual_mp4_inspection": true,
+    "caption_punctuation_spacing": "No spaces before punctuation."
+  },
+  "social_caption": "Phil Foden has one goal and two assists in 12 Premier League appearances — and was on the bench for four of City's last six league matches. Enzo Maresca says squad depth, not poor form, explains it. Is Foden being underused? #ManCity #Foden #PremierLeague #Football #PrimePas",
+  "production_note": "YouTube Shorts only. Current Manchester City squad-selection story ahead of City v Tottenham on 3 January 2027. Do not create or publish TikTok/Fortnite content.",
+  "render_revision": "foden-city-spurs-squad-depth-2027-01-02-v1"
+}
